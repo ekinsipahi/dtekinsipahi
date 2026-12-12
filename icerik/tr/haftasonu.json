@@ -1,0 +1,89 @@
+{
+ "_not": "Türkçe 'hafta sonu açık dişçi × ilçe' ailesi. haric = bu ailede sayfası olmayan ilçeler (Şişli'nin kendi sayfası zaten hafta sonunu anlatır).",
+ "seg": "hafta-sonu-acik-disci",
+ "haric": [
+  "sisli"
+ ],
+ "sablon": {
+  "baslik": "{ad} Hafta Sonu Açık Dişçi: Cumartesi ve Pazar 07:00–23:00 | Dt. Ekin Sipahi",
+  "aciklama": "{ad} tarafında hafta sonu açık dişçi arayanlar için: Şişli'deki aile diş kliniğimiz cumartesi ve pazar 07:00–23:00 açık, yaklaşık {km} km uzakta. İki hekim de klinikte.",
+  "kirinti": "{ad} hafta sonu açık dişçi",
+  "h1": "{ad} tarafında hafta sonu açık dişçi arayanlar için: cumartesi ve pazar Şişli'de açığız.",
+  "giris": "Kliniğimiz {ad} içinde değil; Şişli Merkez'de, düz hatla yaklaşık {km} km uzakta. Cumartesi ve pazar bizim için olağan çalışma günleridir: saatler hafta içiyle aynıdır, 07:00 ile 23:00, ve iki hekim de kliniktedir.",
+  "konu": "{ad} bölgesinden hafta sonu randevusu",
+  "ozet": [
+   [
+    "Cumartesi ve pazar",
+    "07:00 – 23:00"
+   ],
+   [
+    "{ad} bölgesine uzaklık",
+    "Yaklaşık {km} km"
+   ],
+   [
+    "Kimler klinikte",
+    "İki hekim de"
+   ],
+   [
+    "Laboratuvar",
+    "Hafta sonu da çalışır"
+   ]
+  ],
+  "bolumler": [
+   {
+    "h": "Hafta sonu {ad} bölgesinden kliniğe ulaşım",
+    "p": [
+     "{yol}",
+     "Şişli-Mecidiyeköy metro istasyonundan ve Mecidiyeköy metrobüs durağından klinik yürüyerek yaklaşık beş dakikadır. Klinik dördüncü kattadır ve binada asansör var. Araçla gelirseniz binanın önünde park yeri var."
+    ]
+   },
+   {
+    "h": "Hafta sonu hangi tedaviler yapılır",
+    "p": [
+     "Hafta sonu Dr. Dt. Devrim Biriken Sipahi ve Dt. Ekin Sipahi ikisi de buradadır ve her tedavi yapılır. En sık hafta sonu ziyaretleri kanal tedavisi, çekim, dolgu ve ağrısı olanlardır.",
+     "Pazar günleri gelenlerin neredeyse hepsinin ağrısı vardır. Tedavi genellikle ikisinden biridir: 20 yaş dişi çekilir ya da kanal tedavisi yapılır. Kanal tedavisi çoğunlukla tek seansta biter."
+    ]
+   },
+   {
+    "h": "Kaplama ve implant dişleri pazartesiyi beklemez",
+    "p": [
+     "Ölçü 3D tarayıcıyla dijital olarak alınır ve laboratuvarımız hafta sonları da çalışır. Zirkonyum kaplamalar ve implantlara takılan dişler bu yüzden hafta sonu da ilerler; çoğu durumda kaplamalar bir günde takılır."
+    ]
+   },
+   {
+    "h": "Vakanıza iki hekim bakar",
+    "p": [
+     "35 yıllık hekimlik deneyimiyle Dr. Dt. Devrim Biriken Sipahi ve implant ile dijital iş akışıyla çalışan oğlu Dt. Ekin Sipahi vakanıza birlikte bakar. Hangi tedavinin gerektiğini, hangisinin gerekmediğini açıkça duyarsınız. Bir diş kurtarılabiliyorsa kurtarırız."
+    ]
+   },
+   {
+    "h": "Yola çıkmadan önce",
+    "p": [
+     "O gün bizi arayın ya da WhatsApp'tan yazın. Kliniğin yoğunluğuna göre hangi saatin uygun olduğunu söyleriz. Resmî ve dinî bayramlarda da açığız. Geceleri kapalıyız."
+    ]
+   }
+  ],
+  "sorular": [
+   {
+    "s": "Hafta sonu açık olan kliniğiniz {ad} içinde mi?",
+    "c": "Hayır. Şişli Merkez'dedir; {ad} bölgesine düz hatla yaklaşık {km} km uzaklıktadır."
+   },
+   {
+    "s": "Cumartesi ve pazar saat kaça kadar açıksınız?",
+    "c": "İki gün de 07:00 ile 23:00 arasında açığız."
+   },
+   {
+    "s": "Hafta sonu {ad} bölgesinden nasıl gelirim?",
+    "c": "{kisa}"
+   },
+   {
+    "s": "Hafta sonu iki hekim de klinikte mi?",
+    "c": "Evet. İki hekim de cumartesi ve pazar günü çalışır."
+   },
+   {
+    "s": "Pazar günü diş çekilebilir mi?",
+    "c": "Evet. 20 yaş dişi çekimi, pazar günlerinin en sık yapılan tedavilerinden biridir."
+   }
+  ]
+ }
+}

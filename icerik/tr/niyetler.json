@@ -1,0 +1,384 @@
+{
+ "sayfalar": [
+  {
+   "id": "emergency-dentist-istanbul",
+   "slug": "acil-dis-hekimi-istanbul",
+   "ad": "Acil diş hekimi",
+   "baslik": "Acil Diş Hekimi İstanbul, Her Gün 07:00–23:00 Açık | Dt. Ekin Sipahi",
+   "aciklama": "İstanbul'da diş ağrısı, şişlik ya da kırık diş mi var? Şişli'deki kliniğimiz her gün 07:00 ile 23:00 arasında açık. Önce arayın ya da yazın, ne zaman geleceğinizi söyleyelim.",
+   "h1": "İstanbul'da diş ağrısı mı var? Her gün 07:00 ile 23:00 arasında açığız.",
+   "giris": "Ağrınız varsa yola çıkmadan önce bizi arayın ya da yazın. Biz bir diş kliniğiyiz, hastane değiliz; geceleri hizmet veren bir klinik de değiliz. Ama haftanın yedi günü 07:00 ile 23:00 arasında buradayız.",
+   "konu": "acil bir diş sorunu",
+   "ozet": [
+    [
+     "Açık",
+     "Her gün, 07:00 – 23:00"
+    ],
+    [
+     "Kapalı",
+     "23:00 – 07:00"
+    ],
+    [
+     "Gelmeden önce",
+     "Arayın ya da WhatsApp'tan yazın"
+    ],
+    [
+     "Dil",
+     "İngilizce konuşulur"
+    ]
+   ],
+   "foto": {
+    "src": "/img/devrim-tedavi.webp",
+    "alt": "Dr. Dt. Devrim Biriken Sipahi bir hastayı tedavi ediyor"
+   },
+   "bolumler": [
+    {
+     "h": "Ağrıyan bir diş için neler yaparız",
+     "p": [
+      "Ağrıyla bize gelenlerin çoğunun ihtiyacı iki şeyden biridir: genellikle tek seansta biten bir kanal tedavisi ya da 20 yaş dişi çekimi. Apseli bir diş, enfeksiyonu da boşaltan bir kanal tedavisiyle tedavi edilir. Diş kurtarılamıyorsa çekilir; buna muayene ve röntgenden sonra karar verilir."
+     ]
+    },
+    {
+     "h": "Evde yapmamanız gerekenler",
+     "p": [
+      "Ev çözümleri önermiyoruz. Dişin üzerine aspirin ya da karanfil koymayın, sıcak uygulamayın. Elinizdeki bir ağrı kesici ağrıyı bir süre susturabilir ama çürüğün derinleşmesini durdurmaz. Artan antibiyotikleri kendi başınıza kullanmayın."
+     ]
+    },
+    {
+     "h": "Ne zaman hastaneye gitmelisiniz",
+     "p": [
+      "Göze ya da boyna doğru yayılan şişlik, nefes alma veya yutma güçlüğü, günün hangi saati olursa olsun doğrudan hastanenin acil bölümüne gitmek için bir nedendir. Kliniğimizin kapalı olduğu 23:00 ile 07:00 arasında da aynısı geçerlidir."
+     ]
+    },
+    {
+     "h": "Bize hızlıca nasıl ulaşırsınız",
+     "p": [
+      "WhatsApp'tan yazın ya da arayın. Nerenin ve ne zamandır ağrıdığını söyleyin; bir fotoğraf yardımcı olur. Aynı gün hangi saatte geleceğinizi size söyleriz."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Gece boyunca açık mısınız?",
+     "c": "Hayır. Klinik her gün 07:00 ile 23:00 arasında açıktır, 23:00 ile 07:00 arasında kapalıdır."
+    },
+    {
+     "s": "Bugün randevusuz gelebilir miyim?",
+     "c": "Çoğu zaman evet, ama size doğru saati söyleyebilmemiz için lütfen önce arayın ya da yazın."
+    },
+    {
+     "s": "Turistleri ve ziyaretçileri tedavi ediyor musunuz?",
+     "c": "Evet. Dt. Ekin Sipahi İngilizce konuşur ve sizinle doğrudan görüşür."
+    },
+    {
+     "s": "Yüzüm şişti. Ne yapmalıyım?",
+     "c": "Hemen bizimle iletişime geçin. Şişlik göze ya da boyna yayılıyorsa veya nefes alma ya da yutma güçlüğü varsa hastanenin acil bölümüne gidin."
+    }
+   ],
+   "ilgili": [
+    "dentist-open-late-istanbul",
+    "dentist-open-sunday-istanbul"
+   ]
+  },
+  {
+   "id": "dentist-open-late-istanbul",
+   "slug": "gece-acik-disci-istanbul",
+   "ad": "Gece açık dişçi",
+   "baslik": "Gece Açık Dişçi İstanbul, Her Gün 23:00'e Kadar | Dt. Ekin Sipahi",
+   "aciklama": "İstanbul'da haftanın her günü akşam 23:00'e kadar açık dişçi. Şişli'de metroya beş dakika uzaklıkta aile kliniği. İngilizce konuşulur.",
+   "h1": "İstanbul'da her gece 23:00'e kadar açık dişçi.",
+   "giris": "Şişli'deki kliniğimiz haftanın yedi günü 23:00'e kadar açıktır. Akşam saatlerinde yalnızca acil işler değil, her tür tedavi yapılır.",
+   "konu": "akşam saatleri için randevu",
+   "ozet": [
+    [
+     "Akşam saatleri",
+     "Her gün 23:00'e kadar"
+    ],
+    [
+     "Gece",
+     "23:00 – 07:00 arası kapalı"
+    ],
+    [
+     "Akşam yapılan tedaviler",
+     "Hepsi, kanal tedavisi dahil"
+    ],
+    [
+     "Metro",
+     "M2 Şişli-Mecidiyeköy, yürüyerek beş dakika"
+    ]
+   ],
+   "foto": {
+    "src": "/img/bekleme-salonu.webp",
+    "alt": "Kliniğin bekleme salonu"
+   },
+   "bolumler": [
+    {
+     "h": "Neden geç saate kadar açığız",
+     "p": [
+      "Hastalarımızın çoğu Mecidiyeköy ve Osmanbey çevresindeki ofislerde çalışır ve öğle arasında nadiren gelir. İşten önce ya da sonra gelirler. Klinik bu yüzden 07:00'de açılır ve 23:00'e kadar kapanmaz."
+     ]
+    },
+    {
+     "h": "Akşam neler yapılabilir",
+     "p": [
+      "20:00 ile 23:00 arasında her şey yapılır: muayene, dolgu, kanal tedavisi, çekim ve ağrılı vakalar. Çoğu zaman aynı gün gelebilirsiniz, ama size bir saat verebilmemiz için önce bizimle konuşmanız daha iyi olur."
+     ]
+    },
+    {
+     "h": "23:00'ten sonra",
+     "p": [
+      "Geceleri kapalıyız ve geceleri hizmet veren bir klinik değiliz. Göze ya da boyna yayılan şişlik, nefes alma veya yutma güçlüğü için hastanenin acil bölümüne gidin."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Saat kaçta kapanıyorsunuz?",
+     "c": "Haftanın her günü 23:00'te."
+    },
+    {
+     "s": "Akşam kanal tedavisi yaptırabilir miyim?",
+     "c": "Evet. Her tedavi akşam saatlerinde de yapılır."
+    },
+    {
+     "s": "Gece yarısından sonra açık mısınız?",
+     "c": "Hayır. 23:00 ile 07:00 arasında kapalıyız."
+    }
+   ],
+   "ilgili": [
+    "emergency-dentist-istanbul",
+    "weekend-dentist-istanbul"
+   ]
+  },
+  {
+   "id": "weekend-dentist-istanbul",
+   "slug": "hafta-sonu-acik-disci-istanbul",
+   "ad": "Hafta sonu açık dişçi",
+   "baslik": "Hafta Sonu Açık Dişçi İstanbul, Cumartesi ve Pazar 07:00–23:00 | Dt. Ekin Sipahi",
+   "aciklama": "İstanbul'da cumartesi ve pazar günü 07:00 ile 23:00 arasında açık diş hekimi. Hafta sonu iki hekim de klinikte, laboratuvar da çalışır.",
+   "h1": "İstanbul'da bütün hafta sonu açık dişçi.",
+   "giris": "Cumartesi ve pazar bizim için olağan çalışma günleridir. Saatler hafta içiyle aynıdır, 07:00 ile 23:00; iki hekim de klinikte.",
+   "konu": "hafta sonu randevusu",
+   "ozet": [
+    [
+     "Cumartesi",
+     "07:00 – 23:00"
+    ],
+    [
+     "Pazar",
+     "07:00 – 23:00"
+    ],
+    [
+     "Kimler klinikte",
+     "İki hekim de"
+    ],
+    [
+     "Laboratuvar",
+     "Hafta sonu da çalışır"
+    ]
+   ],
+   "foto": {
+    "src": "/img/iki-hekim.webp",
+    "alt": "Dt. Ekin Sipahi ve Dr. Dt. Devrim Biriken Sipahi bir hastayı birlikte tedavi ediyor"
+   },
+   "bolumler": [
+    {
+     "h": "Eksik bir hizmet değil",
+     "p": [
+      "Hafta sonu Dr. Dt. Devrim Biriken Sipahi ve Dt. Ekin Sipahi ikisi de buradadır ve her tedavi yapılır. En sık hafta sonu ziyaretleri kanal tedavisi, çekim, dolgu ve ağrısı olanlardır."
+     ]
+    },
+    {
+     "h": "Hafta sonu kaplama ve implant dişleri",
+     "p": [
+      "Laboratuvara bağlı işler, örneğin zirkonyum kaplamalar ve implantlara takılan dişler, pazartesiyi beklemek zorunda değildir. Ölçü 3D tarayıcıyla dijital olarak alınır, laboratuvarımız hafta sonları da çalışır ve çoğu durumda kaplamalar bir günde takılır."
+     ]
+    },
+    {
+     "h": "Nasıl ayarlanır",
+     "p": [
+      "O gün bizi arayın ya da yazın. Kliniğin yoğunluğuna göre hangi saatin uygun olduğunu size söyleriz."
+     ]
+    },
+    {
+     "h": "Resmî tatiller",
+     "p": [
+      "Resmî ve dinî bayramlarda da açığız. Önce arayın, uygun bir saat bulalım."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Cumartesi açık mısınız?",
+     "c": "Evet, 07:00 ile 23:00 arasında."
+    },
+    {
+     "s": "Hafta sonu iki hekim de klinikte mi?",
+     "c": "Evet. İki hekim de cumartesi ve pazar günü çalışır."
+    },
+    {
+     "s": "Hafta sonu kaplama yapılabilir mi?",
+     "c": "Çoğu durumda evet. Ölçü dijitaldir ve laboratuvarımız hafta sonları çalışır."
+    }
+   ],
+   "ilgili": [
+    "dentist-open-sunday-istanbul",
+    "dentist-open-late-istanbul"
+   ]
+  },
+  {
+   "id": "dentist-open-sunday-istanbul",
+   "slug": "pazar-gunu-acik-disci-istanbul",
+   "ad": "Pazar günü açık dişçi",
+   "baslik": "Pazar Günü Açık Dişçi İstanbul, 07:00–23:00 | Dt. Ekin Sipahi",
+   "aciklama": "İstanbul'da pazar günü 07:00 ile 23:00 arasında açık diş hekimi. Pazar günü gelenlerin çoğu ağrıyla gelir: 20 yaş dişi çekilir ya da kanal tedavisi aynı gün yapılır.",
+   "h1": "İstanbul'da pazar günü açık dişçi.",
+   "giris": "Şişli'deki kliniğimiz pazar günleri 07:00 ile 23:00 arasında açıktır. Pazar günü gördüğümüz hastaların çoğu ağrı nedeniyle gelir.",
+   "konu": "pazar günü randevusu",
+   "ozet": [
+    [
+     "Pazar saatleri",
+     "07:00 – 23:00"
+    ],
+    [
+     "En sık",
+     "20 yaş dişi çekimi, kanal tedavisi"
+    ],
+    [
+     "Kimler klinikte",
+     "İki hekim de"
+    ],
+    [
+     "Gelmeden önce",
+     "Arayın ya da WhatsApp'tan yazın"
+    ]
+   ],
+   "foto": {
+    "src": "/img/devrim-calisirken.webp",
+    "alt": "Dr. Dt. Devrim Biriken Sipahi bir hastayı tedavi ediyor"
+   },
+   "bolumler": [
+    {
+     "h": "Klinikte bir pazar nasıl geçer",
+     "p": [
+      "Pazar günleri gelenlerin neredeyse hepsinin ağrısı vardır. Tedavi genellikle ikisinden biridir: 20 yaş dişi çekilir ya da kanal tedavisi yapılır. Kanal tedavisi çoğunlukla tek seansta biter; yani ağrıdan kurtulmak için pazartesiyi beklemeniz gerekmez."
+     ]
+    },
+    {
+     "h": "Geri kalan her şey de mümkün",
+     "p": [
+      "Pazar yalnızca ağrı için değildir. İki hekim de klinikte ve her tedavi yapılır. Laboratuvarımız pazar günleri de çalışır; kaplamalar ve implant dişleri de ilerleyebilir."
+     ]
+    },
+    {
+     "h": "Önce arayın",
+     "p": [
+      "Gelmeden önce yazın ya da arayın. O gün uygun olan saati size söyleriz."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Gerçekten pazar günü açık mısınız?",
+     "c": "Evet. Her pazar 07:00 ile 23:00 arasında."
+    },
+    {
+     "s": "Pazar günü diş çekilebilir mi?",
+     "c": "Evet. 20 yaş dişi çekimi, pazar günlerinin en sık yapılan tedavilerinden biridir."
+    },
+    {
+     "s": "Laboratuvar pazar günü çalışır mı?",
+     "c": "Evet. Laboratuvarımız pazar günleri de çalışır."
+    }
+   ],
+   "ilgili": [
+    "weekend-dentist-istanbul",
+    "emergency-dentist-istanbul"
+   ]
+  },
+  {
+   "id": "dental-treatment-in-istanbul",
+   "slug": "yurt-disindan-gelenler",
+   "ad": "Yurt dışından gelenler",
+   "baslik": "Yurt Dışında Yaşayanlar İçin İstanbul'da Diş Tedavisi | Dt. Ekin Sipahi",
+   "aciklama": "Diş tedavisi için İstanbul'a mı geliyorsunuz? Önce röntgeninizi gönderin. Şişli'de dijital planlama yapan ve yalnızca gereken tedaviyi uygulayan bir aile kliniği.",
+   "h1": "Yurt dışında yaşıyorsanız, diş tedavisi için İstanbul'a gelmeden önce.",
+   "giris": "Uçak bileti almadan önce bize röntgeninizi gönderin. Ziyaretin ne için olacağını, kaç aşamalı olduğunu ve buna hiç ihtiyacınız olup olmadığını söyleriz.",
+   "konu": "yurt dışından gelecek bir hasta için tedavi",
+   "ozet": [
+    [
+     "İlk adım",
+     "Röntgeniniz WhatsApp'ta"
+    ],
+    [
+     "Zirkonyum kaplama",
+     "Çoğu durumda dijital taramadan bir gün sonra takılır"
+    ],
+    [
+     "İmplant",
+     "Yaklaşık üç ay arayla iki aşama"
+    ],
+    [
+     "Dil",
+     "İngilizce konuşulur"
+    ]
+   ],
+   "foto": {
+    "src": "/img/tedavi-odasi.webp",
+    "alt": "Kliniğin tedavi odası"
+   },
+   "bolumler": [
+    {
+     "h": "Nasıl bir klinikiz",
+     "p": [
+      "Biz bir aile kliniğiyiz: diş hekimliğinde 35 yıllık deneyimi olan bir anne ve ağız implantolojisi alanında ek eğitim almış oğlu. Yalnızca gereken tedaviyi yaparız ve bir gülüşü çabuk bitirmek için sağlıklı dişleri kesmeyiz. Dişler doğal bir tonda, her hastaya göre seçilerek yapılır."
+     ]
+    },
+    {
+     "h": "Ne kadar kalmanız gerekir",
+     "liste": [
+      "Zirkonyum kaplama: ölçü dijitaldir ve çoğu durumda kaplamalar taramadan bir gün sonra takılır.",
+      "Kompozit lamina: genellikle iki seans.",
+      "İmplant: iki aşama. Cerrahi ve yaklaşık üç ay sonra kalıcı dişler. Arada geçici diş takarsınız.",
+      "Beyazlatma: yaklaşık bir saatlik tek seans.",
+      "Kanal tedavisi: genellikle tek seans."
+     ]
+    },
+    {
+     "h": "Dijital planlama",
+     "p": [
+      "Ölçüler ağız içi 3D tarayıcıyla alınır. İmplantlar panoramik röntgen üzerinde planlanır; kemiğin üç boyutlu görülmesi gerekirse tomografi eklenir. Laboratuvarımız hafta sonları da çalışır."
+     ]
+    },
+    {
+     "h": "Yola çıkmadan önce",
+     "p": [
+      "Röntgeni ve birkaç fotoğrafı WhatsApp'tan gönderin. Size gerekli denen tedavi bize gereksiz görünüyorsa bunu söyleriz. Sonra tarihleri birlikte belirleriz. Klinik her gün 07:00 ile 23:00 arasında açıktır; bu da ziyaretleri kısa bir kalışa sığdırmaya yer bırakır."
+     ]
+    }
+   ],
+   "vaka": "zirkonyum",
+   "sorular": [
+    {
+     "s": "Yola çıkmadan önce neye ihtiyacım olduğunu söyleyebilir misiniz?",
+     "c": "Röntgeninizde ve fotoğraflarınızda gördüğümüzü söyleyebiliriz. Kesin plan, klinikteki muayeneden sonra yapılır."
+    },
+    {
+     "s": "İmplant için kaç kez gelmem gerekir?",
+     "c": "İki. Cerrahi ve yaklaşık üç ay sonra kalıcı dişler."
+    },
+    {
+     "s": "İngilizce konuşuyor musunuz?",
+     "c": "Evet. Dt. Ekin Sipahi İngilizce konuşur ve sizinle doğrudan görüşür."
+    },
+    {
+     "s": "Hafta sonları açık mısınız?",
+     "c": "Evet. Her gün 07:00 ile 23:00 arasında, cumartesi ve pazar dahil."
+    }
+   ],
+   "ilgili": [
+    "weekend-dentist-istanbul"
+   ]
+  }
+ ]
+}

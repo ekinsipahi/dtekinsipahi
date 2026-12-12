@@ -1,0 +1,537 @@
+{
+ "sayfalar": [
+  {
+   "id": "dental-implants",
+   "slug": "zahnimplantate",
+   "ad": "Zahnimplantate",
+   "sorun": "Fehlende Zähne",
+   "kisa": "Implantate, am digitalen Scan geplant, mit provisorischen Zähnen während der Einheilzeit.",
+   "baslik": "Zahnimplantate in Şişli, Istanbul | Dt. Ekin Sipahi",
+   "aciklama": "Zahnimplantate, geplant am Panorama-Röntgenbild und an einem digitalen Scan, in Şişli, Istanbul. Provisorische Zähne während der Einheilzeit. Täglich geöffnet 07:00–23:00.",
+   "h1": "Zahnimplantate, am digitalen Scan geplant.",
+   "giris": "Bevor wir über ein Implantat sprechen, prüfen wir, ob Ihr eigener Zahn erhalten werden kann. Wenn nicht, wird das Implantat am Röntgenbild und an einem digitalen Scan geplant, und Sie tragen provisorische Zähne, bis es eingeheilt ist.",
+   "konu": "Zahnimplantate",
+   "ozet": [
+    [
+     "Planung",
+     "Panorama-Röntgenbild in der Praxis, Tomographie, wenn der Knochen dreidimensional beurteilt werden muss, digitaler Abdruck"
+    ],
+    [
+     "Endgültige Zähne",
+     "Etwa drei Monate nach der Operation"
+    ],
+    [
+     "Während der Einheilzeit",
+     "Provisorische Zähne"
+    ],
+    [
+     "Implantatsystem",
+     "SIN"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Die erste Frage: Kann der Zahn bleiben?",
+     "p": [
+      "Ein Implantat ersetzt einen Zahn, der bereits verloren ist oder nicht gerettet werden kann. Wir halten es nicht für richtig, Zähne zu ziehen, die noch zu gebrauchen sind, um Implantate zu setzen. Deshalb ist der erste Schritt immer derselbe: Wir prüfen, ob eine Wurzelbehandlung oder eine Versorgung den Zahn in Ihrem Mund erhalten kann."
+     ]
+    },
+    {
+     "h": "So läuft die Behandlung ab",
+     "liste": [
+      "Untersuchung. Wir untersuchen Sie und machen in der Praxis ein Panorama-Röntgenbild. Muss der Knochen dreidimensional beurteilt werden, kommt eine Tomographie hinzu.",
+      "Operation. Das Implantat wird gesetzt. Sind Breite und Dichte des Knochens gut, kann das in derselben Sitzung wie die Zahnentfernung geschehen.",
+      "Provisorische Zähne. Sie gehen nicht mit einer Lücke nach Hause. Ist der Knochen gut, können die provisorischen Zähne sofort auf dem Implantat befestigt werden.",
+      "Endgültige Zähne. Etwa drei Monate später, wenn das Implantat mit dem Knochen verwachsen ist, wird der Abdruck mit einem digitalen Scanner genommen, und die endgültigen Zähne werden eingesetzt."
+     ]
+    },
+    {
+     "h": "Einzelner Zahn oder ganzer Kiefer",
+     "p": [
+      "Wir setzen einzelne Implantate und versorgen ganze Zahnbögen. Für einen ganzen Zahnbogen verwenden wir in der Regel verschraubte Zähne; zementierte Kronen sind für Versorgungen mit wenigen Einheiten gedacht. Ist nicht genug Knochen vorhanden, gehören kurze Implantate zu den Möglichkeiten, die wir prüfen."
+     ]
+    },
+    {
+     "h": "Ein Beispiel aus der Praxis",
+     "p": [
+      "Ein 65-jähriger Patient kam mit fehlenden hinteren Zähnen im rechten Unterkiefer. Wir setzten drei Implantate und planten darauf eine Brücke. Der Abdruck wurde mit dem digitalen Scanner genommen. Nach etwa drei Monaten Einheilzeit wurde die Zirkonbrücke angefertigt und an einem Tag eingesetzt."
+     ]
+    },
+    {
+     "h": "Was schiefgehen kann und was wir dann tun",
+     "p": [
+      "Ein Implantat kann verloren gehen. Übliche Gründe sind Entzündungen um das Implantat, starkes Rauchen und mangelhafte Zahnpflege. Ein verlorenes Implantat kann erneut gesetzt werden, manchmal an einer anderen Position. Das sagen wir Ihnen vor der Behandlung, nicht danach."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Bin ich ohne Zähne, während das Implantat einheilt?",
+     "c": "Nein. Während der Einheilzeit tragen Sie provisorische Zähne."
+    },
+    {
+     "s": "Wie lange dauert eine Implantatbehandlung?",
+     "c": "Die endgültigen Zähne werden etwa drei Monate nach der Operation eingesetzt, wenn das Implantat mit dem Knochen verwachsen ist."
+    },
+    {
+     "s": "Kann das Implantat am Tag der Zahnentfernung gesetzt werden?",
+     "c": "Ja, wenn Breite und Dichte des Knochens gut sind. Wir entscheiden nach der Untersuchung und dem Röntgenbild."
+    },
+    {
+     "s": "Welches Implantatsystem verwenden Sie?",
+     "c": "Wir verwenden das Implantatsystem SIN."
+    },
+    {
+     "s": "Ich lebe im Ausland. Wie oft muss ich kommen?",
+     "c": "Die Behandlung hat zwei Abschnitte im Abstand von etwa drei Monaten: die Operation und die endgültigen Zähne. Schicken Sie uns Ihr Röntgenbild per WhatsApp, und wir sagen Ihnen, was Ihr Fall braucht."
+    }
+   ],
+   "ilgili": [
+    "zirconia-crowns",
+    "root-canal-treatment"
+   ]
+  },
+  {
+   "id": "zirconia-crowns",
+   "slug": "zirkonkronen",
+   "ad": "Zirkonkronen",
+   "sorun": "Alte oder abgenutzte Kronen",
+   "kisa": "Erneuert in monolithischem Zirkon, in einer für Sie gewählten Farbe.",
+   "baslik": "Monolithische Zirkonkronen in Şişli, Istanbul | Dt. Ekin Sipahi",
+   "aciklama": "Monolithische Zirkonkronen für Front- und Seitenzähne in Şişli, Istanbul. Digitaler Abdruck, Zahnfarbe für jeden Patienten individuell gewählt. Täglich geöffnet 07:00–23:00.",
+   "h1": "Monolithische Zirkonkronen, in einer Farbe, die zu Ihrem Gesicht passt.",
+   "giris": "Wir verwenden monolithisches Zirkon für alle Zähne, auch für die Frontzähne. Der Abdruck ist digital, die Farbe wird für Sie gewählt, und wir machen keine Zähne, die wie weiße Fliesen aussehen.",
+   "konu": "Zirkonkronen",
+   "ozet": [
+    [
+     "Material",
+     "Monolithisches Zirkon, für Front- und Seitenzähne"
+    ],
+    [
+     "Abdruck",
+     "Digital, mit einem intraoralen 3D-Scanner"
+    ],
+    [
+     "Einsetzen",
+     "In den meisten Fällen einen Tag nach dem Scan"
+    ],
+    [
+     "Zahnfarbe",
+     "Für jeden Patienten individuell gewählt"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Wann eine Krone die richtige Lösung ist",
+     "p": [
+      "Eine Krone ist für einen Zahn gedacht, der viel Substanz verloren hat, etwa nach einer großen Füllung oder einer Wurzelbehandlung, und für alte Kronen, die erneuert werden müssen. Braucht der Zahn eine Wurzelbehandlung, kommt sie zuerst; die Krone wird danach angefertigt. Wir beschleifen keine gesunden Zähne ohne Grund: Wenn Sie sich nur ein schöneres Lächeln wünschen, prüfen wir zuerst Komposit-Veneers."
+     ]
+    },
+    {
+     "h": "Warum monolithisches Zirkon",
+     "p": [
+      "Zirkon ist hart und langlebig. Glaskeramik kann etwas zarter wirken, ist aber spröder. Wir halten monolithisches Zirkon für das bessere Material und verwenden es für jeden Zahn, auch für die Frontzähne."
+     ]
+    },
+    {
+     "h": "Farbe und Form",
+     "p": [
+      "Es gibt keine Standardfarbe. Die Farbe wird für jeden Menschen einzeln gewählt, und wir streben das natürlichste Ergebnis an, nicht das hellste. Auch die Form der Zähne wird passend zu Ihrem Gesicht gewählt."
+     ]
+    },
+    {
+     "h": "Wie viele Tage es dauert",
+     "p": [
+      "Der Abdruck wird digital mit einem 3D-Scanner genommen. Unser Labor arbeitet auch am Wochenende, und in den meisten Fällen werden die Kronen einen Tag nach dem Scan eingesetzt. Bis dahin tragen Sie provisorische Zähne. Provisorische Zähne sind nur für das Aussehen gedacht: Beißen Sie damit nicht auf harte Speisen."
+     ]
+    },
+    {
+     "h": "Pflege einer Krone",
+     "p": [
+      "Ein Zahn unter einer Krone kann trotzdem Karies bekommen, wenn er nicht geputzt wird, und das kann bis zum Verlust des Zahns gehen. Geruch unter einer Krone kommt von einer schlechten Passung oder von Karies darunter; bei einer gut sitzenden Krone ist er in der Regel kein Problem."
+     ]
+    }
+   ],
+   "vaka": "zirkonyum",
+   "sorular": [
+    {
+     "s": "Verwenden Sie Zirkon auch für Frontzähne?",
+     "c": "Ja. Wir verwenden monolithisches Zirkon für alle Zähne, auch für die Frontzähne."
+    },
+    {
+     "s": "Wie lange warte ich auf meine Kronen?",
+     "c": "Der Abdruck ist digital, und in den meisten Fällen werden die Kronen einen Tag nach dem Scan eingesetzt. Dazwischen tragen Sie provisorische Zähne."
+    },
+    {
+     "s": "Sehen meine Zähne zu weiß aus?",
+     "c": "Nein. Die Farbe wird für jeden Patienten individuell gewählt, und wir streben ein natürliches Ergebnis an."
+    },
+    {
+     "s": "Kann der Zahn unter einer Krone Karies bekommen?",
+     "c": "Ja, wenn er nicht geputzt und gepflegt wird. Eine Krone ersetzt das Zähneputzen nicht."
+    }
+   ],
+   "ilgili": [
+    "composite-veneers",
+    "dental-implants"
+   ]
+  },
+  {
+   "id": "composite-veneers",
+   "slug": "komposit-veneers",
+   "ad": "Komposit-Veneers",
+   "sorun": "Ein Lächeln, das Sie verändern möchten",
+   "kisa": "Komposit-Veneers, ohne die Zähne zu beschleifen.",
+   "baslik": "Komposit-Veneers ohne Beschleifen, Şişli Istanbul | Dt. Ekin Sipahi",
+   "aciklama": "Komposit-Veneers (Bonding), ohne die Zähne zu beschleifen, in Şişli, Istanbul. Das Design wird in Ihrem Mund ausprobiert, bevor etwas Dauerhaftes geschieht.",
+   "h1": "Komposit-Veneers, ohne Ihre Zähne zu beschleifen.",
+   "giris": "Die meisten, die uns auf ein neues Lächeln ansprechen, wünschen sich geradere, schönere Zähne, ohne dass diese beschliffen werden. Genau das leisten Komposit-Veneers, und sie sind die ästhetische Behandlung, die wir am häufigsten durchführen.",
+   "konu": "Komposit-Veneers",
+   "ozet": [
+    [
+     "Zahnsubstanz abtragen",
+     "Nein"
+    ],
+    [
+     "Sitzungen",
+     "In der Regel zwei"
+    ],
+    [
+     "Materialien",
+     "Tokuyama Estelite Asteria und 3M-Komposite"
+    ],
+    [
+     "Bevor etwas Dauerhaftes geschieht",
+     "Das Design wird in Ihrem Mund ausprobiert"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Was ein Komposit-Veneer ist",
+     "p": [
+      "Ein Komposit-Veneer, auch Bonding genannt, ist eine dünne Schicht zahnfarbenen Komposits, die direkt auf dem Zahn geformt wird. Der Zahn wird nicht abgeschliffen. Es eignet sich gut für leicht engstehende Zähne, Lücken und abgenutzte Kanten."
+     ]
+    },
+    {
+     "h": "Sie sehen es, bevor Sie sich entscheiden",
+     "p": [
+      "Wir beginnen mit einer Anprobe in Ihrem eigenen Mund. Sie sehen das Design auf Ihren Zähnen, und nichts Dauerhaftes geschieht, bevor Sie zugestimmt haben. Wenn Ihnen etwas nicht gefällt, ändern wir es gemeinsam. Die Arbeit ist in der Regel in zwei Sitzungen abgeschlossen."
+     ]
+    },
+    {
+     "h": "Komposit oder Keramik?",
+     "p": [
+      "Für Keramik- und e.max-Veneers müssen 0,5 bis 1 mm des Zahns abgetragen werden. Ein Keramik-Veneer, das den Zahn völlig unberührt lässt, gibt es nicht. Deshalb halten wir es nicht für richtig, die Zähne junger Patienten nur für ein besseres Aussehen zu beschleifen. Keramik ziehen wir eher bei älteren Patienten mit wenig Engstand in Betracht, und wir schauen auch auf Gewohnheiten wie Zähneknirschen, bevor wir wählen."
+     ]
+    },
+    {
+     "h": "Wie lange sie halten",
+     "p": [
+      "Bei guter Pflege und regelmäßigen Reinigungsterminen genügt bei einem Komposit-Veneer oft eine Politur. Es gibt Patienten, die nach zwanzig Jahren nur zum Polieren ihrer Veneers wiederkommen. Oberflächliche Verfärbungen werden beim Reinigungstermin weggeschliffen und poliert; die Farbe selbst verändert sich nicht dauerhaft."
+     ]
+    }
+   ],
+   "vaka": "kompozit",
+   "sorular": [
+    {
+     "s": "Werden meine Zähne für Komposit-Veneers beschliffen?",
+     "c": "Nein. Komposit-Veneers werden gesetzt, ohne die Zähne zu beschleifen."
+    },
+    {
+     "s": "Wie viele Termine brauchen Komposit-Veneers?",
+     "c": "In der Regel zwei Sitzungen. Das Design wird zuerst in Ihrem Mund ausprobiert."
+    },
+    {
+     "s": "Können Keramik-Veneers ohne Beschleifen gemacht werden?",
+     "c": "Nein. Für Keramik- und e.max-Veneers müssen 0,5 bis 1 mm Zahnsubstanz abgetragen werden. Wenn Sie Ihre Zähne nicht beschleifen lassen möchten, ist Komposit die bessere Wahl."
+    },
+    {
+     "s": "Verfärben sich Komposit-Veneers?",
+     "c": "Oberflächliche Verfärbungen können entstehen, sie werden beim Reinigungstermin wegpoliert."
+    }
+   ],
+   "ilgili": [
+    "teeth-whitening",
+    "zirconia-crowns"
+   ]
+  },
+  {
+   "id": "root-canal-treatment",
+   "slug": "wurzelbehandlung",
+   "ad": "Wurzelbehandlung",
+   "sorun": "Ein Zahn, den Sie nicht verlieren möchten",
+   "kisa": "In der Regel in einem Termin abgeschlossen, damit der Zahn in Ihrem Mund bleibt.",
+   "baslik": "Wurzelbehandlung in einem Termin, Şişli Istanbul | Dt. Ekin Sipahi",
+   "aciklama": "Wurzelbehandlung in Şişli, Istanbul, in der Regel in einer Sitzung von 10 bis 60 Minuten abgeschlossen. Ziel ist es, Ihren eigenen Zahn zu erhalten. Täglich geöffnet 07:00–23:00.",
+   "h1": "Wurzelbehandlung, in der Regel in einem Termin.",
+   "giris": "Eine Wurzelbehandlung ist der Weg, einen stark kariösen oder schmerzenden Zahn zu erhalten, statt ihn zu ziehen. In unserer Praxis ist sie in der Regel in einer einzigen Sitzung abgeschlossen.",
+   "konu": "eine Wurzelbehandlung",
+   "ozet": [
+    [
+     "Sitzungen",
+     "In der Regel eine"
+    ],
+    [
+     "Zeit auf dem Behandlungsstuhl",
+     "10 bis 60 Minuten, je nach Wurzelkanälen"
+    ],
+    [
+     "Essen",
+     "Sobald die Betäubung nachgelassen hat"
+    ],
+    [
+     "Schwangerschaft und Stillzeit",
+     "Die Behandlung ist möglich"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Wann Sie eine brauchen",
+     "p": [
+      "Leichte Empfindlichkeit bedeutet meist, dass die Karies dem Nerv nahe kommt. Bleibt sie unbehandelt, kann daraus später ein Fall für eine Wurzelbehandlung werden; wie bald, hängt davon ab, wie tief die Karies ist. Sobald Schmerzen eingesetzt haben, warten Sie nicht. Wir empfehlen keine Hausmittel gegen Zahnschmerzen: Ein Schmerzmittel kann den Schmerz eine Zeit lang dämpfen, aber die Karies dringt weiter in die Tiefe."
+     ]
+    },
+    {
+     "h": "Wie lange sie dauert",
+     "p": [
+      "In unserer Praxis dauert eine Wurzelbehandlung zwischen 10 Minuten und einer Stunde und ist in einer Sitzung abgeschlossen. Seitenzähne mit mehreren oder gekrümmten Kanälen brauchen länger. Sie können essen, sobald die Betäubung nachgelassen hat. Eine gewisse Empfindlichkeit danach kann vorkommen, wenn viel vom Zahn zerstört war."
+     ]
+    },
+    {
+     "h": "Abszess und Schwellung",
+     "p": [
+      "Ein Zahn mit Abszess wird mit einer Wurzelbehandlung behandelt, die auch die Entzündung ableitet. Antibiotika allein lösen das Problem nicht, und wir verschreiben sie nur, wenn das Röntgenbild einen Grund zeigt. Kann der Zahn nicht gerettet werden, wird er entfernt; diese Entscheidung treffen wir nach der Untersuchung. Eine Schwellung, die sich bis zum Auge oder zum Hals ausbreitet, oder Atem- oder Schluckbeschwerden erfordern sofort ein Krankenhaus."
+     ]
+    },
+    {
+     "h": "Nach der Wurzelbehandlung",
+     "p": [
+      "Hat der Zahn viel Substanz verloren, wird er nach der Wurzelbehandlung mit einer Krone versorgt, in dieser Reihenfolge. Eine Wurzelbehandlung, die nicht gehalten hat, kann erneut behandelt werden. Manche Zähne lassen sich beim zweiten Mal nicht retten; das hängt vom Zahn und vom Knochen um ihn herum ab, und wir sagen Ihnen, was zutrifft."
+     ]
+    },
+    {
+     "h": "Ein Beispiel aus der Praxis",
+     "p": [
+      "Ein Patient kam nach einem Schlag auf einen Frontzahn zu uns. Die Wurzelbehandlung war in zwei Sitzungen abgeschlossen. Der Zahn hatte sich verdunkelt, deshalb wurde er in einigen weiteren Terminen von innen aufgehellt, ohne das Aussehen des Lächelns zu verändern."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Wie viele Termine braucht eine Wurzelbehandlung?",
+     "c": "In der Regel einen. Sie dauert je nach Wurzelkanälen zwischen 10 Minuten und einer Stunde."
+    },
+    {
+     "s": "Wann kann ich nach einer Wurzelbehandlung essen?",
+     "c": "Wenn die Betäubung nachgelassen hat."
+    },
+    {
+     "s": "Kann eine Wurzelbehandlung während der Schwangerschaft durchgeführt werden?",
+     "c": "Ja. Wurzelbehandlungen und Füllungen können in der Schwangerschaft und Stillzeit durchgeführt werden."
+    },
+    {
+     "s": "Kann eine Wurzelbehandlung, die nicht gehalten hat, erneut behandelt werden?",
+     "c": "Ja, eine Revision ist möglich. Manche Zähne lassen sich nicht retten; wir sagen es Ihnen nach der Untersuchung und dem Röntgenbild."
+    }
+   ],
+   "ilgili": [
+    "zirconia-crowns",
+    "wisdom-tooth-removal"
+   ]
+  },
+  {
+   "id": "wisdom-tooth-removal",
+   "slug": "weisheitszahn-entfernen",
+   "ad": "Weisheitszahn entfernen",
+   "sorun": "Ein Weisheitszahn, der Beschwerden macht",
+   "kisa": "Der Zahn, der schmerzt, wird entfernt. Der Zahn, der keine Beschwerden macht, bleibt.",
+   "baslik": "Weisheitszahn entfernen in Şişli, Istanbul | Dt. Ekin Sipahi",
+   "aciklama": "Weisheitszahn entfernen in Şişli, Istanbul. Schmerzende Weisheitszähne werden entfernt, ruhige bleiben. Täglich geöffnet 07:00–23:00, auch sonntags.",
+   "h1": "Weisheitszähne: Der, der schmerzt, wird entfernt, der ruhige bleibt.",
+   "giris": "Ein Weisheitszahn, der schmerzt, muss entfernt werden; nichts anderes beruhigt ihn. Ein Weisheitszahn, der keine Beschwerden macht, muss nicht angefasst werden.",
+   "konu": "einen Weisheitszahn",
+   "ozet": [
+    [
+     "Dauer der Entfernung",
+     "1 bis 20 Minuten, je nach Lage des Zahns"
+    ],
+    [
+     "Betäubung",
+     "Lässt nach etwa zwei Stunden nach"
+    ],
+    [
+     "Nähte",
+     "Nur nach schwierigen Entfernungen"
+    ],
+    [
+     "Sport",
+     "Nach 48 Stunden"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Entfernen oder lassen?",
+     "p": [
+      "Schmerzen von einem Weisheitszahn strahlen ins Ohr, in den Hals und in die ganze Gesichtshälfte aus. Dann wird der Zahn entfernt. Wenn Ihr Weisheitszahn keine Schmerzen und keinen Schaden verursacht, entfernen wir ihn nicht, nur weil er da ist."
+     ]
+    },
+    {
+     "h": "Wie schwierig die Entfernung ist",
+     "p": [
+      "Eine Entfernung dauert zwischen einer Minute und zwanzig Minuten. Je mehr der Zahn gekippt ist, desto schwieriger ist sie; am schwierigsten sind Zähne, deren Krone nach hinten gedreht ist, und Zähne, die quer liegen. Welche Art Ihr Zahn ist, sagen wir Ihnen nach dem Röntgenbild."
+     ]
+    },
+    {
+     "h": "Die ersten Tage danach",
+     "liste": [
+      "Nicht ausspucken. Leichtes Sickern wird geschluckt. Ausspucken ist ein häufiger Grund für Blutungen, die nicht aufhören.",
+      "Nichts sehr Heißes oder sehr Kaltes. Kein Tee und kein Alkohol.",
+      "So wenig wie möglich rauchen, am ersten Tag mindestens gar nicht.",
+      "Nicht auf dieser Seite kauen. Putzen Sie die Zähne wie gewohnt und halten Sie die Stelle sauber.",
+      "Nach einer schwierigen Entfernung kühlen Sie mit Eis, damit die Schwellung gering bleibt.",
+      "Die Schmerzen dauern einige Tage; nach einer chirurgischen Entfernung können sie bis zu einer Woche anhalten.",
+      "Bei starker Blutung oder wenn die Betäubung nach zwei Stunden nicht nachgelassen hat, nehmen Sie Kontakt mit uns auf."
+     ]
+    },
+    {
+     "h": "Schmerzen, die einige Tage später beginnen",
+     "p": [
+      "Schmerzen, die ein bis drei Tage nach der Entfernung beginnen und bei denen die Zahnlücke leer aussieht, deuten auf eine Alveolitis (trockene Alveole) hin. Ausspucken, starkes Rauchen und Trinken mit einem Strohhalm sind die üblichen Ursachen. Kommen Sie wieder, dann behandeln wir es."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Sollte jeder Weisheitszahn entfernt werden?",
+     "c": "Nein. Ein Weisheitszahn, der schmerzt, wird entfernt. Einer, der keine Beschwerden macht, bleibt."
+    },
+    {
+     "s": "Wie lange dauert das Entfernen eines Weisheitszahns?",
+     "c": "Von einer Minute bis etwa zwanzig, je nach Lage des Zahns."
+    },
+    {
+     "s": "Kann ich mir sonntags einen Weisheitszahn entfernen lassen?",
+     "c": "Ja. Die Praxis ist täglich von 07:00 bis 23:00 Uhr geöffnet, und sonntags kommen die meisten unserer Patienten wegen Schmerzen."
+    },
+    {
+     "s": "Wann kann ich nach der Entfernung wieder Sport treiben?",
+     "c": "Nach 48 Stunden."
+    }
+   ],
+   "ilgili": [
+    "root-canal-treatment",
+    "dental-implants"
+   ]
+  },
+  {
+   "id": "teeth-whitening",
+   "slug": "zahnaufhellung",
+   "ad": "Zahnaufhellung",
+   "sorun": "Zähne, die nachgedunkelt sind",
+   "kisa": "Aufhellung in der Praxis, in einer Sitzung von etwa einer Stunde.",
+   "baslik": "Zahnaufhellung (Bleaching) in der Praxis, Şişli Istanbul | Dt. Ekin Sipahi",
+   "aciklama": "Zahnaufhellung in der Praxis in einer Sitzung von etwa einer Stunde, in Şişli, Istanbul. Für wen sie geeignet ist, wie lange sie hält und was danach zu vermeiden ist.",
+   "h1": "Zahnaufhellung (Bleaching), in der Praxis in etwa einer Stunde.",
+   "giris": "Wir hellen Zähne in der Praxis auf, in einer einzigen Sitzung. Aufhellungsschienen für zu Hause geben wir nicht aus.",
+   "konu": "eine Zahnaufhellung",
+   "ozet": [
+    [
+     "Wo",
+     "In der Praxis"
+    ],
+    [
+     "Sitzung",
+     "Eine, etwa eine Stunde"
+    ],
+    [
+     "Material",
+     "Biowhiten"
+    ],
+    [
+     "Danach",
+     "Eine Woche lang färbende Speisen und Getränke meiden"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Schadet das Bleichen?",
+     "p": [
+      "Eine fachgerecht durchgeführte Aufhellung schadet den Zähnen nicht. Die Empfindlichkeit danach hängt stark vom verwendeten Material ab. Wir verwenden Biowhiten."
+     ]
+    },
+    {
+     "h": "Wer warten sollte",
+     "p": [
+      "Zähne, die schon sehr empfindlich sind, hellen wir nicht auf. Zuerst wird die Ursache der Empfindlichkeit behandelt, zum Beispiel mit Füllungen oder einem kleinen Eingriff am Zahnfleisch, und danach kann eine Aufhellung möglich werden."
+     ]
+    },
+    {
+     "h": "Wie lange sie hält",
+     "p": [
+      "Das ist von Mensch zu Mensch verschieden: Es können drei Monate oder ein Jahr sein, im Durchschnitt ein bis zwei Jahre. Rauchen, wie viel Tee und Kaffee Sie trinken, und Zahnstein verkürzen die Haltbarkeit. Die Aufhellung kann wiederholt werden."
+     ]
+    },
+    {
+     "h": "Nach der Sitzung",
+     "p": [
+      "Meiden Sie eine Woche lang alles, was färbt, zum Beispiel Rotwein. Wenn Sie neben einer helleren Farbe auch eine andere Form wünschen, sind Komposit-Veneers möglicherweise die bessere Antwort, und das sagen wir Ihnen dann."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Wie lange dauert die Aufhellung?",
+     "c": "Eine Sitzung von etwa einer Stunde, in der Praxis."
+    },
+    {
+     "s": "Geben Sie Aufhellungsschienen für zu Hause aus?",
+     "c": "Nein. Wir hellen nur in der Praxis auf."
+    },
+    {
+     "s": "Wie lange hält das Ergebnis?",
+     "c": "Im Durchschnitt ein bis zwei Jahre. Rauchen, Tee, Kaffee und Zahnstein verkürzen es."
+    },
+    {
+     "s": "Meine Zähne sind sehr empfindlich. Kann ich sie aufhellen lassen?",
+     "c": "Nicht sofort. Zuerst wird die Ursache der Empfindlichkeit behandelt; danach ist eine Aufhellung möglicherweise möglich."
+    }
+   ],
+   "ilgili": [
+    "composite-veneers",
+    "zirconia-crowns"
+   ]
+  }
+ ],
+ "vakalar": {
+  "zirkonyum": [
+   {
+    "baslik": "Alte Kronen, erneuert",
+    "metin": "Vorher: abgenutzte obere Kronen und verfärbte untere Zähne. Nachher: beide in monolithischem Zirkon erneuert.",
+    "once": "/img/zirkonyum-once.webp",
+    "sonra": "/img/zirkonyum-sonra.webp"
+   },
+   {
+    "baslik": "Abgenutzte und verfärbte Zähne",
+    "metin": "Vorher: Verfärbungen, Abnutzung und abgesplitterte Kanten. Nachher: das Lächeln in monolithischem Zirkon neu aufgebaut, mit natürlich gehaltener Zahnfarbe.",
+    "once": "/img/zirkonyum-2-once.webp",
+    "sonra": "/img/zirkonyum-2-sonra.webp"
+   }
+  ],
+  "kompozit": [
+   {
+    "baslik": "Ein neues Lächeln, ohne die Zähne zu beschleifen",
+    "metin": "Die Zähne wurden überhaupt nicht beschliffen. Es wurde nur Komposit verwendet.",
+    "once": "/img/kompozit-once.webp",
+    "sonra": "/img/kompozit-sonra.webp"
+   }
+  ],
+  "kanal": [
+   {
+    "baslik": "Ein Frontzahn, nach einem Schlag nachgedunkelt",
+    "metin": "Wurzelbehandlung in zwei Sitzungen, danach wurde der Zahn in einigen weiteren Terminen von innen aufgehellt.",
+    "once": "/img/kanal-once.webp",
+    "sonra": "/img/kanal-sonra.webp"
+   }
+  ]
+ }
+}

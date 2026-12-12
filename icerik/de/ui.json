@@ -1,0 +1,308 @@
+{
+ "meta": {
+  "kod": "de",
+  "html": "de",
+  "ogLocale": "de_DE",
+  "ad": "Deutsch",
+  "onek": "/de",
+  "seg": {
+   "tedaviler": "behandlungen",
+   "bolge": "zahnarzt",
+   "hekimler": "zahnaerzte",
+   "iletisim": "kontakt"
+  }
+ },
+ "ortak": {
+  "anaSayfa": "Startseite",
+  "ara": "Anrufen {tel}",
+  "waYaz": "Schreiben Sie uns auf WhatsApp",
+  "waSor": "Auf WhatsApp fragen",
+  "harita": "In Google Maps öffnen",
+  "devami": "Weiterlesen",
+  "oku": "Lesen",
+  "saat": "Öffnungszeiten",
+  "herGun": "Täglich, {a} bis {k} Uhr",
+  "once": "Vorher",
+  "sonra": "Nachher",
+  "onceSonraAria": "Zwischen vorher und nachher wechseln",
+  "atla": "Zum Inhalt springen",
+  "kirintiAria": "Brotkrumennavigation",
+  "dilSec": "Sprache"
+ },
+ "wa": {
+  "genel": "Guten Tag, ich schreibe Ihnen von ekinsipahi.com.tr.",
+  "konulu": "Guten Tag, ich schreibe Ihnen von ekinsipahi.com.tr. Es geht um {konu}."
+ },
+ "bas": {
+  "ust": "Täglich geöffnet, {a} bis {k} Uhr",
+  "adres": "Abide-i Hürriyet Caddesi, Şişli, Istanbul",
+  "logoAlt": "Zahnarztpraxis · Şişli",
+  "logoAria": "Dt. Ekin Sipahi, Startseite",
+  "menuAria": "Hauptmenü",
+  "menuDugme": "Menü",
+  "menu": {
+   "tedaviler": "Behandlungen",
+   "hekimler": "Zahnärzte",
+   "acil": "Zahnschmerzen",
+   "yurtdisi": "Aus dem Ausland",
+   "iletisim": "Kontakt"
+  }
+ },
+ "alt": {
+  "hakkinda": "Dt. Ekin Sipahi arbeitet in der Zahnarztpraxis Dr. Dt. Devrim Biriken Sipahi, gemeinsam mit Dr. Dt. Devrim Biriken Sipahi.",
+  "tedaviler": "Behandlungen",
+  "ihtiyac": "Wenn Sie uns brauchen",
+  "hekimler": "Die Zahnärzte",
+  "iletisim": "Kontakt",
+  "adres": "Abide-i Hürriyet Cd. No:148, 4. Etage, Şişli, Istanbul",
+  "saat": "Täglich {a} bis {k} Uhr",
+  "yakin": "In Ihrer Nähe",
+  "uyari": "Die Informationen auf dieser Website ersetzen keine Untersuchung."
+ },
+ "sabit": {
+  "ara": "Praxis anrufen"
+ },
+ "kapanis": {
+  "etiket": "Kontakt",
+  "baslik": "Zeigen Sie uns das Problem. Wir sagen Ihnen, was möglich ist.",
+  "metin": "Schicken Sie ein Foto oder ein Röntgenbild per WhatsApp. Einer der beiden Zahnärzte liest es und antwortet Ihnen persönlich. Die Praxis ist täglich von {a} bis {k} Uhr geöffnet."
+ },
+ "aile": {
+  "fotoAlt": "Dr. Dt. Devrim Biriken Sipahi und Dt. Ekin Sipahi behandeln gemeinsam einen Patienten",
+  "etiket": "Eine Familienpraxis",
+  "baslik": "Hier kümmern sich eine Mutter und ihr Sohn um Sie.",
+  "metin": "Dr. Dt. Devrim Biriken Sipahi hat 35 Jahre Berufserfahrung am Behandlungsstuhl. Ihr Sohn, Dt. Ekin Sipahi, bringt Implantologie und digitale Zahnmedizin mit. Ihren Behandlungsplan erstellen beide gemeinsam, und Sie erfahren offen, was Sie brauchen und was nicht.",
+  "r1": "Jahre Erfahrung",
+  "r2": "Zahnärzte bei jedem Fall",
+  "r3": "digitale Planung",
+  "bag": "Die beiden Zahnärzte kennenlernen"
+ },
+ "icerik": {
+  "klinik": "Die Praxis",
+  "kart": "Zwei Zahnärzte, 35 Jahre Erfahrung, ein Plan für Sie.",
+  "nerede": "Wo",
+  "neredeD": "Şişli, Istanbul",
+  "dil": "Sprache",
+  "dilD": "Wir sprechen Englisch",
+  "google": "Google",
+  "googleD": "{puan} aus {sayi} Bewertungen",
+  "sonuclar": "Ergebnisse",
+  "sonuclarB": "Von unseren eigenen Patienten.",
+  "sorular": "Fragen",
+  "sorularB": "Was Patienten fragen.",
+  "ilgiliTedavi": "Verwandte Behandlungen",
+  "ilgiliNiyet": "Auch nützlich",
+  "ilgiliBolge": "In der Nähe"
+ },
+ "ana": {
+  "baslik": "Dt. Ekin Sipahi | Zahnarzt in Şişli, Istanbul: Familienpraxis",
+  "aciklama": "35 Jahre Erfahrung, verbunden mit digitaler Implantologie. Dt. Ekin Sipahi und Dr. Dt. Devrim Biriken Sipahi planen jeden Fall gemeinsam, in Şişli, Istanbul. Täglich geöffnet 07:00–23:00.",
+  "etiket": "Eine Familienpraxis, zwei Generationen",
+  "h1": "Fünfunddreißig Jahre Erfahrung, verbunden mit digitaler Implantologie.",
+  "giris": "Ganz gleich, in welchem Zustand Ihre Zähne sind: Kommen Sie, wir schauen sie uns an. Dr. Dt. Devrim Biriken Sipahi und Dt. Ekin Sipahi planen jeden Fall gemeinsam, und fast immer gibt es einen Weg nach vorn.",
+  "waRontgen": "Röntgenbild per WhatsApp senden",
+  "guven": "{puan} bei Google aus {sayi} Bewertungen · Wir sprechen Englisch · Täglich geöffnet {a}–{k}",
+  "fotoAlt": "Dr. Dt. Devrim Biriken Sipahi und Dt. Ekin Sipahi behandeln gemeinsam einen Patienten",
+  "fotoYazi": "Mutter und Sohn bei der Arbeit in der Praxis in Şişli.",
+  "guc": [
+   {
+    "rakam": "35",
+    "h": "Jahre in der Praxis",
+    "p": "Dr. Dt. Devrim Biriken Sipahi behandelt seit 35 Jahren Patienten. Erfahrung zeigt uns, welche Behandlung ein Zahn braucht und welche nicht."
+   },
+   {
+    "rakam": "3D",
+    "h": "digitale Zahnmedizin",
+    "p": "Der Abdruck wird mit einem intraoralen 3D-Scanner genommen. Implantate und Kronen werden am Scan geplant, bevor in Ihrem Mund etwas geschieht."
+   },
+   {
+    "rakam": "Implantat",
+    "h": "Implantologie",
+    "p": "Dt. Ekin Sipahi hat sich in oraler Implantologie weitergebildet. Während der Einheilzeit tragen Sie provisorische Zähne, sodass keine Lücke bleibt."
+   }
+  ],
+  "tedaviEtiket": "Was wir behandeln",
+  "tedaviH": "Sie bringen das Problem mit. Wir haben die Mittel, es zu lösen.",
+  "tedaviP": "Chirurgie, Zahnersatz und Ästhetik werden in derselben Praxis von denselben zwei Zahnärzten durchgeführt. Ein Kieferorthopäde, ein Chirurg und ein Parodontologe arbeiten ebenfalls mit uns zusammen.",
+  "acilH": "Schmerzen, die nicht warten können",
+  "acilP": "Die Praxis ist täglich von {a} bis {k} Uhr geöffnet, auch sonntags.",
+  "acilBag": "Heute geöffnet",
+  "sonucEtiket": "Ergebnisse",
+  "sonucH": "Die Arbeit spricht für sich.",
+  "sonucSekme": {
+   "zirkonyum": "Zirkonkronen",
+   "kompozit": "Komposit-Veneers",
+   "kanal": "Wurzelbehandlung"
+  },
+  "sonucIpucu": "Ziehen Sie die Linie über das Foto.",
+  "hekimEtiket": "Die Zahnärzte",
+  "hekimH": "Zwei Generationen schauen sich jeden Fall an.",
+  "devrimUnvan": "Zahnärztin, 35 Jahre in der Praxis",
+  "devrimP": "Die Praxis trägt ihren Namen und arbeitet nach ihrem Grundsatz: nur die Behandlung durchführen, die der Zahn braucht. Zahnersatz, Komposit-Veneers, Wurzelbehandlungen und schwierige Zahnentfernungen sind ihre tägliche Arbeit.",
+  "ekinUnvan": "Zahnarzt, orale Implantologie",
+  "ekinP": "Implantate, chirurgische Eingriffe und Zähne in einem vollständig digitalen Arbeitsablauf. Er spricht Englisch und redet mit Patienten aus dem Ausland selbst.",
+  "hekimBag": "Mehr über die beiden Zahnärzte",
+  "saatEtiket": "Wenn Sie uns brauchen",
+  "saatH": "Täglich geöffnet von {a} bis {k} Uhr.",
+  "saatP": "Abends, samstags, sonntags und an Feiertagen gelten dieselben Zeiten. Nachts, von {k} bis {a} Uhr, ist die Praxis geschlossen.",
+  "saatKart": {
+   "emergency-dentist-istanbul": {
+    "ad": "Zahnschmerzen heute",
+    "kisa": "Rufen Sie zuerst an oder schreiben Sie uns. Wir sagen Ihnen, wann Sie kommen können."
+   },
+   "dentist-open-late-istanbul": {
+    "ad": "Bis 23:00 geöffnet",
+    "kisa": "Jede Behandlung wird auch abends durchgeführt."
+   },
+   "weekend-dentist-istanbul": {
+    "ad": "Samstag und Sonntag",
+    "kisa": "Beide Zahnärzte sind da. Das Labor arbeitet ebenfalls."
+   },
+   "dentist-open-sunday-istanbul": {
+    "ad": "Sonntags",
+    "kisa": "Die meisten Patienten am Sonntag kommen mit Schmerzen."
+   }
+  },
+  "yorumEtiket": "Was Patienten sagen",
+  "yorumP": "Durchschnitt aus {sayi} Google-Bewertungen unserer Praxis.",
+  "yorumBag": "Bei Google lesen",
+  "yorumKaynak": "Google-Bewertung",
+  "salonAlt": "Wartebereich der Praxis",
+  "ziyaretEtiket": "Besuch",
+  "ziyaretH": "Im Zentrum von Şişli, fünf Minuten von der Metro.",
+  "ziyaret": [
+   [
+    "Öffnungszeiten",
+    "Täglich, {a} bis {k} Uhr"
+   ],
+   [
+    "Adresse",
+    "Abide-i Hürriyet Cd. No:148, 4. Etage, Şişli"
+   ],
+   [
+    "Metro",
+    "M2, Şişli-Mecidiyeköy. Zwei Stationen von Taksim."
+   ],
+   [
+    "Mit dem Auto",
+    "Parkmöglichkeit vor dem Gebäude. Aufzug im Haus."
+   ]
+  ],
+  "yolSor": "Nach dem Weg fragen",
+  "yolSorKonu": "den Weg zur Praxis",
+  "ziyaretFotoAlt": "Dr. Dt. Devrim Biriken Sipahi untersucht einen Patienten in der Praxis",
+  "yakinEtiket": "In Istanbul",
+  "yakinH": "Ein Zahnarzt in der Nähe Ihrer Unterkunft, der Englisch spricht.",
+  "yurtEtiket": "Aus dem Ausland",
+  "yurtH": "Für eine Behandlung nach Istanbul reisen.",
+  "yurtP": "Patienten kommen aus Kanada, dem Vereinigten Königreich, Russland und Frankreich zu uns. Wir sehen uns zuerst Ihr Röntgenbild an, damit Sie wissen, wofür der Besuch gedacht ist, bevor Sie einen Flug buchen.",
+  "yurtWa": "Röntgenbild senden",
+  "yurtKonu": "eine Behandlung für einen Patienten aus dem Ausland",
+  "yurtBag": "So funktioniert es",
+  "sssEtiket": "Fragen",
+  "sssH": "Täglich gestellt.",
+  "sorular": [
+   {
+    "s": "Mein Fall ist schwierig. Soll ich trotzdem kommen?",
+    "c": "Ja. Schwierige Fälle schauen sich beide Zahnärzte an, und der Plan wird an einem digitalen Scan erstellt. Schicken Sie uns gern vorab Ihr Röntgenbild."
+   },
+   {
+    "s": "Bin ich ohne Zähne, während ein Implantat einheilt?",
+    "c": "Nein. Während der Einheilzeit tragen Sie provisorische Zähne."
+   },
+   {
+    "s": "Haben Sie sonntags und abends geöffnet?",
+    "c": "Ja. Die Praxis ist täglich von 07:00 bis 23:00 Uhr geöffnet, auch sonntags."
+   },
+   {
+    "s": "Sprechen die Zahnärzte Englisch?",
+    "c": "Ja. Dt. Ekin Sipahi spricht Englisch und redet direkt mit Ihnen, ohne Dolmetscher."
+   },
+   {
+    "s": "Ich lebe im Ausland. Wie fangen wir an?",
+    "c": "Auf WhatsApp. Schicken Sie Ihr Röntgenbild, und wir sagen Ihnen, wofür der Besuch gedacht wäre."
+   }
+  ]
+ },
+ "hekimler": {
+  "baslik": "Die Zahnärzte: Dt. Ekin Sipahi und Dr. Dt. Devrim Biriken Sipahi",
+  "aciklama": "Mutter und Sohn praktizieren gemeinsam in Şişli, Istanbul: 35 Jahre klinische Erfahrung und ein Zahnarzt mit Ausbildung in oraler Implantologie und digitaler Zahnmedizin.",
+  "kirinti": "Die Zahnärzte",
+  "h1": "Zwei Generationen schauen sich jeden Fall an.",
+  "giris": "Sie werden von einer Mutter und ihrem Sohn behandelt. Die eine bringt 35 Jahre am Behandlungsstuhl mit, der andere Implantologie und einen digitalen Arbeitsablauf. Den Plan für einen schwierigen Fall erstellen beide gemeinsam.",
+  "devrimUnvan": "Zahnärztin, 35 Jahre in der Praxis",
+  "devrimP": [
+   "Sie hat an der Zahnmedizinischen Fakultät der Universität Ankara studiert und behandelt seit 35 Jahren Patienten. Die Praxis trägt ihren Namen und arbeitet nach ihrem Grundsatz: nur die Behandlung durchführen, die der Zahn braucht.",
+   "Ihre tägliche Arbeit sind Zahnersatz, Komposit-Veneers, Wurzelbehandlungen, das Beschleifen von Zähnen und schwierige oder chirurgische Zahnentfernungen."
+  ],
+  "devrimKunye": [
+   [
+    "In der Praxis",
+    "Auch samstags und sonntags"
+   ],
+   [
+    "Haltung",
+    "Minimalinvasiv. Nur das, was nötig ist."
+   ]
+  ],
+  "ekinUnvan": "Zahnarzt, orale Implantologie",
+  "ekinP": [
+   "Er hat 2025 sein Studium an der Zahnmedizinischen Fakultät der Istanbul Kent Universität abgeschlossen und danach an derselben Universität ein Masterprogramm in oraler Implantologie begonnen.",
+   "Er arbeitet mit Implantaten, Weichgewebeeingriffen und anderen chirurgischen Verfahren sowie mit Zähnen, die in einem digitalen Arbeitsablauf mit einem 3D-Scanner entstehen. Er führt außerdem Wurzelbehandlungen, Veneers und Zahnentfernungen durch. Er spricht Englisch und redet mit Patienten aus dem Ausland selbst."
+  ],
+  "diller": "Sprachen",
+  "dillerD": "Türkisch, Englisch",
+  "sicil": "Registriernummer",
+  "birlikteAlt": "Die beiden Zahnärzte behandeln gemeinsam einen Patienten",
+  "birlikteEtiket": "Gemeinsam arbeiten",
+  "birlikteH": "Was das für Sie bedeutet.",
+  "birlikte": [
+   "Beide Zahnärzte sind samstags und sonntags in der Praxis.",
+   "Wir beschleifen keine Zähne ohne Grund. Wenn Sie sich ein schöneres Lächeln wünschen, kommen zuerst Komposit-Veneers in Frage.",
+   "Vor einem Implantat prüfen wir, ob Ihr eigener Zahn erhalten werden kann.",
+   "Zähne werden in einer natürlichen Farbe gefertigt. Wir machen keine Zähne, die wie weiße Fliesen aussehen.",
+   "Ein Kieferorthopäde, ein Chirurg und ein Parodontologe arbeiten mit der Praxis zusammen."
+  ]
+ },
+ "iletisim": {
+  "baslik": "Kontakt und Anfahrt | Dt. Ekin Sipahi, Şişli Istanbul",
+  "aciklama": "WhatsApp, Telefon und Anfahrt zur Praxis in der Abide-i Hürriyet Caddesi, Şişli, Istanbul. Fünf Minuten zu Fuß von der Metro. Täglich geöffnet 07:00–23:00.",
+  "kirinti": "Kontakt",
+  "h1": "Schreiben, anrufen oder vorbeikommen.",
+  "giris": "Am schnellsten geht es über WhatsApp. Beschreiben Sie das Problem und schicken Sie ein Foto oder ein Röntgenbild, falls Sie eines haben. Ein Zahnarzt liest es und antwortet.",
+  "klinikEtiket": "Die Praxis",
+  "klinikAd": "Zahnarztpraxis Dr. Dt. Devrim Biriken Sipahi",
+  "adres": "Adresse",
+  "adresD": "Merkez Mah., Abide-i Hürriyet Cd. No:148 D:11, 4. Etage, Şişli, Istanbul",
+  "kapali": "Geschlossen",
+  "kapaliD": "{k} bis {a} Uhr",
+  "telefon": "Telefon",
+  "yolEtiket": "Anfahrt",
+  "yolH": "Fünf Minuten zu Fuß von der Metro.",
+  "yol": [
+   "Metro: M2 bis Şişli-Mecidiyeköy. Von Taksim aus ist es die zweite Station in Richtung Hacıosman.",
+   "Metrobüs: ebenfalls etwa fünf Minuten zu Fuß.",
+   "Mit dem Auto: Parkmöglichkeit vor dem Gebäude. Patienten parken auch auf der gegenüberliegenden Straße und in der Seitenstraße.",
+   "Die Praxis liegt in der vierten Etage. Das Gebäude hat einen Aufzug."
+  ],
+  "salonAlt": "Wartebereich der Praxis"
+ },
+ "tedavilerSayfa": {
+  "baslik": "Zahnbehandlung in Şişli, Istanbul | Dt. Ekin Sipahi",
+  "aciklama": "Zahnimplantate, monolithische Zirkonkronen, Komposit-Veneers, Wurzelbehandlung, Weisheitszähne und Zahnaufhellung in einer Familienpraxis in Şişli, Istanbul.",
+  "kirinti": "Behandlungen",
+  "h1": "Sie bringen das Problem mit. Wir haben die Mittel, es zu lösen.",
+  "giris": "Jede der folgenden Behandlungen wird von zwei Zahnärzten gemeinsam geplant: einer mit 35 Jahren Praxis, einer mit Ausbildung in oraler Implantologie und digitaler Zahnmedizin. Wenn ein Zahn erhalten werden kann, erhalten wir ihn.",
+  "wa": "Fragen, welche Behandlung Sie brauchen",
+  "digerEtiket": "Auch in der Praxis",
+  "digerP": "Zahnfarbene Komposit-Füllungen, Zahnsteinentfernung, Aufbissschienen bei Zähneknirschen und Zusammenbeißen, Behandlung von Zahnfleischrückgang, Kieferorthopädie mit Zahnspange oder durchsichtigen Alignern und Zahnmedizin für Kinder ab zwei Jahren. Schreiben Sie uns, und wir sagen Ihnen, wie es bei Ihnen ablaufen würde.",
+  "kapanis": "Sie sind nicht sicher, welche Behandlung Sie brauchen? Fragen Sie einen Zahnarzt."
+ },
+ "hata": {
+  "baslik": "Seite nicht gefunden | Dt. Ekin Sipahi",
+  "yok": "Seite nicht gefunden",
+  "sorun": "Etwas ist schiefgelaufen",
+  "h1": "Diese Seite gibt es nicht.",
+  "ana": "Zur Startseite"
+ }
+}

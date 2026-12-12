@@ -1,4 +1,4 @@
-// Bütün içerik sayfalarının (tedavi, semt, niyet) ortak biçimi.
+// İçerik biçimleri. Metinlerin tamamı icerik/<dil>/*.json dosyalarındadır; burada yalnızca tipler durur.
 export interface Bolum {
   h: string
   p?: string[]
@@ -10,8 +10,10 @@ export interface Soru {
   c: string
 }
 
+/** Tedavi, niyet ve bölge sayfalarının ortak biçimi. */
 export interface Sayfa {
-  slug: string
+  id?: string           // dilden bağımsız kimlik (İngilizce slug)
+  slug?: string         // o dildeki adres parçası
   ad: string            // kısa ad (menü, kart, kırıntı)
   baslik: string        // <title>
   aciklama: string      // meta description
@@ -35,36 +37,39 @@ export interface Vaka {
   sonra: string
 }
 
-// Öncesi / sonrası fotoğrafları kliniğin kendi hastalarıdır; metinler yalnızca fotoğrafta görüleni anlatır.
-export const vakalar: Record<string, Vaka[]> = {
-  zirkonyum: [
-    {
-      baslik: 'Old crowns, renewed',
-      metin: 'Before: worn upper crowns and stained lower teeth. After: both renewed in monolithic zirconia.',
-      once: '/img/zirkonyum-once.webp',
-      sonra: '/img/zirkonyum-sonra.webp',
-    },
-    {
-      baslik: 'Worn and stained teeth',
-      metin: 'Before: staining, wear and chipped edges. After: the smile rebuilt in monolithic zirconia, with the shade kept natural.',
-      once: '/img/zirkonyum-2-once.webp',
-      sonra: '/img/zirkonyum-2-sonra.webp',
-    },
-  ],
-  kompozit: [
-    {
-      baslik: 'A new smile, no teeth cut',
-      metin: 'The teeth were not cut at all. Only composite was used.',
-      once: '/img/kompozit-once.webp',
-      sonra: '/img/kompozit-sonra.webp',
-    },
-  ],
-  kanal: [
-    {
-      baslik: 'A front tooth darkened after a blow',
-      metin: 'Root canal treatment in two sessions, then the tooth was lightened from the inside over a few more visits.',
-      once: '/img/kanal-once.webp',
-      sonra: '/img/kanal-sonra.webp',
-    },
-  ],
+export interface Yer { ad: string, yol: string, kisa: string }
+
+export interface BolgeSablon {
+  baslik: string
+  aciklama: string
+  kirinti: string
+  h1: string
+  giris: string
+  konu: string
+  ozet: [string, string][]
+  semtNot: string
+  bolumler: Bolum[]
+  sorular: Soru[]
 }
+
+export interface Meta {
+  kod: string
+  html: string
+  ogLocale: string
+  ad: string
+  onek: string
+  seg: { tedaviler: string, bolge: string, hekimler: string, iletisim: string }
+}
+
+export interface Icerik {
+  dil: string
+  meta: Meta
+  ui: any
+  tedaviler: Sayfa[]
+  vakalar: Record<string, Vaka[]>
+  niyetler: Sayfa[]
+  bolge: { sablon: BolgeSablon, yer: Record<string, Yer>, ozel: Record<string, Sayfa> }
+  haftasonu: null | { seg: string, haric: string[], sablon: BolgeSablon }
+}
+
+export interface RotaKaydi { u: string, d: string, t: string, i: string }

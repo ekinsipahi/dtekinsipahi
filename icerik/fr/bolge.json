@@ -1,0 +1,688 @@
+{
+ "sablon": {
+  "baslik": "Dentiste près de {ad}, Istanbul | Dt. Ekin Sipahi",
+  "aciklama": "Un cabinet dentaire familial à Şişli, à environ {km} km depuis {ad}. Deux dentistes planifient chaque cas ensemble : 35 ans d'expérience et implantologie numérique. Ouvert tous les jours de 07:00 à 23:00.",
+  "kirinti": "Dentiste près de {ad}",
+  "h1": "Un dentiste de famille pour les patients qui viennent depuis {ad}.",
+  "giris": "Notre cabinet ne se trouve pas à {ad}. Il est à Şişli Merkez, à environ {km} km à vol d'oiseau. Ici, une mère et son fils prennent soin de vous : Dr. Dt. Devrim Biriken Sipahi, avec 35 ans de pratique, et Dt. Ekin Sipahi.",
+  "konu": "une visite depuis {ad}",
+  "ozet": [
+   [
+    "Cabinet",
+    "Şişli Merkez, Istanbul"
+   ],
+   [
+    "Depuis {ad}",
+    "Environ {km} km"
+   ],
+   [
+    "Horaires",
+    "Tous les jours, de 07:00 à 23:00"
+   ],
+   [
+    "Dentistes",
+    "Deux, sur chaque cas"
+   ]
+  ],
+  "semtNot": "{ad} est un quartier de l'arrondissement « {ilce} ».",
+  "bolumler": [
+   {
+    "h": "Comment nous rejoindre depuis {ad}",
+    "p": [
+     "{yol}",
+     "Depuis la station de métro Şişli-Mecidiyeköy et depuis l'arrêt de metrobüs de Mecidiyeköy, le cabinet est à environ cinq minutes à pied. Il est au quatrième étage et l'immeuble a un ascenseur. Si vous venez en voiture, il y a un stationnement devant l'immeuble."
+    ]
+   },
+   {
+    "h": "Deux dentistes examinent votre cas",
+    "p": [
+     "Ici, vous avez deux avis en une seule visite. Dr. Dt. Devrim Biriken Sipahi est dentiste depuis 35 ans. Son fils, Dt. Ekin Sipahi, travaille avec les implants et un flux de travail numérique. Ils examinent votre cas ensemble, et vous entendez clairement quel soin est nécessaire et lequel ne l'est pas.",
+     "Nous gardons une dent chaque fois qu'elle peut être gardée. Avant un implant, nous regardons si un traitement de canal ou une restauration peut sauver votre propre dent."
+    ]
+   },
+   {
+    "h": "Ce que nous faisons au cabinet",
+    "liste": [
+     "Implants dentaires, planifiés sur un scan numérique, avec des dents provisoires pendant la cicatrisation",
+     "Couronnes en zircone monolithique, dans la plupart des cas posées un jour après le scan",
+     "Facettes en composite, sans tailler les dents",
+     "Traitement de canal, généralement en une seule séance",
+     "Extraction de dent de sagesse",
+     "Blanchiment des dents au cabinet, en une heure environ"
+    ],
+    "p": [
+     "Un orthodontiste, un chirurgien et un parodontologue travaillent aussi avec nous, de sorte que la plupart des soins se terminent dans le même cabinet."
+    ]
+   },
+   {
+    "h": "Le soir, le samedi et le dimanche",
+    "p": [
+     "Le cabinet est ouvert tous les jours de 07:00 à 23:00, week-ends et jours fériés compris : vous pouvez venir après le travail ou un dimanche. Nous sommes fermés la nuit. Écrivez ou appelez avant de partir et nous vous indiquons l'heure qui convient ce jour-là."
+    ]
+   }
+  ],
+  "sorular": [
+   {
+    "s": "Votre cabinet est-il à {ad} ?",
+    "c": "Non. Il est à Şişli Merkez, à environ {km} km à vol d'oiseau depuis {ad}."
+   },
+   {
+    "s": "Comment venir au cabinet depuis {ad} ?",
+    "c": "{kisa}"
+   },
+   {
+    "s": "Êtes-vous ouverts le soir et le week-end ?",
+    "c": "Oui. Tous les jours de 07:00 à 23:00, samedi et dimanche compris."
+   },
+   {
+    "s": "Faut-il prendre rendez-vous ?",
+    "c": "Écrivez ou appelez d'abord et nous convenons d'une heure. Vous pouvez souvent être reçu le jour même."
+   }
+  ]
+ },
+ "yer": {
+  "kagithane": {
+   "ad": "Kağıthane",
+   "yol": "Depuis Kağıthane, le métro M7 va directement à Mecidiyeköy. Çağlayan est à une station et la station Kağıthane à deux ; depuis Nurtepe, c'est à trois stations.",
+   "kisa": "Prenez le métro M7 jusqu'à Mecidiyeköy. C'est à deux stations de la station Kağıthane, sans changer de ligne."
+  },
+  "beyoglu": {
+   "ad": "Beyoğlu",
+   "yol": "Depuis Beyoğlu, prenez le métro M2 en direction de Hacıosman. Şişli-Mecidiyeköy est la deuxième station après Taksim et la troisième après Şişhane.",
+   "kisa": "Métro M2 en direction de Hacıosman. Şişli-Mecidiyeköy est à deux stations de Taksim."
+  },
+  "besiktas": {
+   "ad": "Beşiktaş",
+   "yol": "Depuis le côté Levent et Gayrettepe de Beşiktaş, le métro M2 est direct : Şişli-Mecidiyeköy est à une station de Gayrettepe et à deux de Levent. Depuis Etiler, prenez le M6 jusqu'à Levent et changez pour le M2. Depuis le centre de Beşiktaş, les bus en direction de Mecidiyeköy et de Şişli vous amènent près du cabinet.",
+   "kisa": "Depuis Levent ou Gayrettepe, le métro M2 est direct jusqu'à Şişli-Mecidiyeköy. Depuis le centre de Beşiktaş, prenez un bus en direction de Mecidiyeköy."
+  },
+  "eyupsultan": {
+   "ad": "Eyüpsultan",
+   "yol": "Depuis Alibeyköy, le métro M7 va à Mecidiyeköy en quatre stations, sans changer de ligne. Depuis le centre d'Eyüpsultan, le tramway T5 vous amène à Alibeyköy, où vous changez pour le M7.",
+   "kisa": "Métro M7 d'Alibeyköy à Mecidiyeköy, quatre stations sans changement. Depuis le centre d'Eyüpsultan, prenez d'abord le tramway T5 jusqu'à Alibeyköy."
+  },
+  "sariyer": {
+   "ad": "Sarıyer",
+   "yol": "Depuis Sarıyer, le métro M2 va de Hacıosman à Şişli-Mecidiyeköy en direction de Yenikapı, sans changer de ligne. La même ligne dessert Maslak par les stations İTÜ-Ayazağa et Atatürk Oto Sanayi.",
+   "kisa": "Métro M2 depuis Hacıosman en direction de Yenikapı, direct jusqu'à Şişli-Mecidiyeköy."
+  },
+  "fatih": {
+   "ad": "Fatih",
+   "yol": "Depuis Fatih, le métro M2 est direct. Montez à Yenikapı, Vezneciler ou Haliç en direction de Hacıosman et descendez à Şişli-Mecidiyeköy. Depuis Aksaray, le métro M1 rejoint Yenikapı en une station. Depuis Sultanahmet, le tramway T1 jusqu'à Laleli-Üniversite vous laisse à quelques pas de la station Vezneciler.",
+   "kisa": "Métro M2 depuis Yenikapı, Vezneciler ou Haliç en direction de Hacıosman, direct jusqu'à Şişli-Mecidiyeköy."
+  },
+  "gaziosmanpasa": {
+   "ad": "Gaziosmanpaşa",
+   "yol": "Depuis Gaziosmanpaşa, le métro M7 va à Mecidiyeköy sans changer de ligne. Vous pouvez monter aux stations Karadeniz Mahallesi, Yenimahalle ou Kazım Karabekir.",
+   "kisa": "Métro M7 depuis Karadeniz Mahallesi, Yenimahalle ou Kazım Karabekir jusqu'à Mecidiyeköy, sans changement."
+  },
+  "bayrampasa": {
+   "ad": "Bayrampaşa",
+   "yol": "Depuis Bayrampaşa, le metrobüs de l'arrêt Bayrampaşa-Maltepe va directement à Mecidiyeköy. En métro, prenez le M1 à Bayrampaşa-Maltepe, Sağmalcılar ou Kocatepe jusqu'à Yenikapı et changez pour le M2 en direction de Hacıosman.",
+   "kisa": "Metrobüs de Bayrampaşa-Maltepe à Mecidiyeköy, ou métro M1 jusqu'à Yenikapı puis M2 jusqu'à Şişli-Mecidiyeköy."
+  },
+  "zeytinburnu": {
+   "ad": "Zeytinburnu",
+   "yol": "Depuis Zeytinburnu, le metrobüs de l'arrêt Zeytinburnu va directement à Mecidiyeköy. Vous pouvez aussi prendre le Marmaray à Kazlıçeşme ou à Zeytinburnu jusqu'à Yenikapı et changer pour le métro M2 en direction de Hacıosman.",
+   "kisa": "Metrobüs de Zeytinburnu à Mecidiyeköy, ou Marmaray jusqu'à Yenikapı puis M2 jusqu'à Şişli-Mecidiyeköy."
+  },
+  "gungoren": {
+   "ad": "Güngören",
+   "yol": "Depuis Güngören, le trajet le plus simple est le metrobüs de l'arrêt Merter, qui va directement à Mecidiyeköy. En métro, prenez le M1 de Merter à Yenikapı et changez pour le M2 en direction de Hacıosman.",
+   "kisa": "Metrobüs de Merter à Mecidiyeköy, ou métro M1 jusqu'à Yenikapı puis M2 jusqu'à Şişli-Mecidiyeköy."
+  },
+  "esenler": {
+   "ad": "Esenler",
+   "yol": "Depuis le nord d'Esenler, le métro M7 depuis Tekstilkent-Giyimkent ou Oruç Reis va à Mecidiyeköy sans changer de ligne. Depuis le centre d'Esenler, prenez le métro M1 jusqu'à Yenikapı et changez pour le M2 en direction de Hacıosman.",
+   "kisa": "Métro M7 depuis Tekstilkent-Giyimkent ou Oruç Reis jusqu'à Mecidiyeköy, ou M1 jusqu'à Yenikapı puis M2."
+  },
+  "bakirkoy": {
+   "ad": "Bakırköy",
+   "yol": "Depuis Bakırköy, le metrobüs de l'arrêt İncirli va directement à Mecidiyeköy. Vous pouvez aussi prendre le Marmaray à Bakırköy ou à Ataköy jusqu'à Yenikapı et changer pour le métro M2 en direction de Hacıosman.",
+   "kisa": "Metrobüs d'İncirli à Mecidiyeköy, ou Marmaray jusqu'à Yenikapı puis M2 jusqu'à Şişli-Mecidiyeköy."
+  },
+  "bahcelievler": {
+   "ad": "Bahçelievler",
+   "yol": "Depuis Bahçelievler, le metrobüs va directement à Mecidiyeköy. Vous pouvez monter aux arrêts Bahçelievler, Şirinevler ou Yenibosna.",
+   "kisa": "Metrobüs depuis Bahçelievler, Şirinevler ou Yenibosna jusqu'à Mecidiyeköy, sans changement."
+  },
+  "uskudar": {
+   "ad": "Üsküdar",
+   "yol": "Depuis Üsküdar, prenez le Marmaray sous le Bosphore jusqu'à Yenikapı et changez pour le métro M2 en direction de Hacıosman. Depuis Altunizade, le metrobüs franchit le pont et atteint Mecidiyeköy en quelques arrêts.",
+   "kisa": "Marmaray d'Üsküdar à Yenikapı, puis M2 jusqu'à Şişli-Mecidiyeköy. Depuis Altunizade, le metrobüs va à Mecidiyeköy."
+  },
+  "kadikoy": {
+   "ad": "Kadıköy",
+   "yol": "Depuis Kadıköy, le metrobüs de Söğütlüçeşme va directement à Mecidiyeköy. Vous pouvez aussi prendre le Marmaray à Söğütlüçeşme ou à Ayrılık Çeşmesi jusqu'à Yenikapı et changer pour le métro M2 en direction de Hacıosman.",
+   "kisa": "Metrobüs de Söğütlüçeşme à Mecidiyeköy, ou Marmaray jusqu'à Yenikapı puis M2 jusqu'à Şişli-Mecidiyeköy."
+  },
+  "ferikoy": {
+   "ad": "Feriköy",
+   "yol": "Feriköy est voisin de Şişli Merkez : le cabinet est à pied ou à quelques minutes en taxi. En métro, Osmanbey est la station M2 la plus proche, et Şişli-Mecidiyeköy est la suivante en direction de Hacıosman.",
+   "kisa": "À pied ou en taxi pour un court trajet. En métro, c'est une station sur le M2, d'Osmanbey à Şişli-Mecidiyeköy."
+  },
+  "fulya": {
+   "ad": "Fulya",
+   "yol": "Depuis Fulya, le métro M7 rejoint Mecidiyeköy en une station. Le cabinet est aussi à quelques minutes en taxi.",
+   "kisa": "Métro M7 de Fulya à Mecidiyeköy, une station."
+  },
+  "bomonti": {
+   "ad": "Bomonti",
+   "yol": "Bomonti est voisin de Şişli Merkez : le cabinet est à pied ou à quelques minutes en taxi. En métro, Osmanbey est la station M2 la plus proche, et Şişli-Mecidiyeköy est la suivante en direction de Hacıosman.",
+   "kisa": "À pied ou en taxi pour un court trajet. En métro, c'est une station sur le M2, d'Osmanbey à Şişli-Mecidiyeköy."
+  },
+  "kurtulus": {
+   "ad": "Kurtuluş",
+   "yol": "Depuis Kurtuluş, marchez jusqu'à la station Osmanbey et prenez le métro M2 pendant une station en direction de Hacıosman, jusqu'à Şişli-Mecidiyeköy.",
+   "kisa": "Métro M2 depuis Osmanbey, une station jusqu'à Şişli-Mecidiyeköy."
+  },
+  "harbiye": {
+   "ad": "Harbiye",
+   "yol": "Depuis Harbiye, Osmanbey est la station M2 la plus proche. Şişli-Mecidiyeköy est la suivante en direction de Hacıosman.",
+   "kisa": "Métro M2 depuis Osmanbey, une station jusqu'à Şişli-Mecidiyeköy."
+  },
+  "gayrettepe": {
+   "ad": "Gayrettepe",
+   "yol": "Depuis Gayrettepe, le métro M2 rejoint Şişli-Mecidiyeköy en une station, en direction de Yenikapı.",
+   "kisa": "Métro M2 depuis Gayrettepe, une station jusqu'à Şişli-Mecidiyeköy."
+  },
+  "etiler": {
+   "ad": "Etiler",
+   "yol": "Depuis Etiler, prenez le métro M6 jusqu'à Levent et changez pour le M2 en direction de Yenikapı. Şişli-Mecidiyeköy est à deux stations de Levent.",
+   "kisa": "Métro M6 jusqu'à Levent, puis M2 sur deux stations jusqu'à Şişli-Mecidiyeköy."
+  },
+  "galata": {
+   "ad": "Galata et Karaköy",
+   "yol": "Depuis Galata et Karaköy, Şişhane est la station M2 la plus proche. Şişli-Mecidiyeköy est à trois stations en direction de Hacıosman.",
+   "kisa": "Métro M2 depuis Şişhane, trois stations jusqu'à Şişli-Mecidiyeköy."
+  },
+  "caglayan": {
+   "ad": "Çağlayan",
+   "yol": "Depuis Çağlayan, le métro M7 rejoint Mecidiyeköy en une station. Le metrobüs de l'arrêt Çağlayan est aussi à une station.",
+   "kisa": "Métro M7 ou metrobüs de Çağlayan à Mecidiyeköy, une station."
+  },
+  "nurtepe": {
+   "ad": "Nurtepe",
+   "yol": "Depuis Nurtepe, le métro M7 rejoint Mecidiyeköy en trois stations, sans changer de ligne.",
+   "kisa": "Métro M7 de Nurtepe à Mecidiyeköy, trois stations."
+  },
+  "seyrantepe": {
+   "ad": "Seyrantepe",
+   "yol": "Depuis Seyrantepe, prenez le métro M2 et changez à Sanayi Mahallesi pour la direction de Yenikapı. Şişli-Mecidiyeköy est sur la même ligne.",
+   "kisa": "Métro M2 depuis Seyrantepe, avec changement à Sanayi Mahallesi, jusqu'à Şişli-Mecidiyeköy."
+  },
+  "alibeykoy": {
+   "ad": "Alibeyköy",
+   "yol": "Depuis Alibeyköy, le métro M7 rejoint Mecidiyeköy en quatre stations, sans changer de ligne.",
+   "kisa": "Métro M7 d'Alibeyköy à Mecidiyeköy, quatre stations."
+  },
+  "aksaray": {
+   "ad": "Aksaray",
+   "yol": "Depuis Aksaray, prenez le métro M1 sur une station jusqu'à Yenikapı et changez pour le M2 en direction de Hacıosman. Il va jusqu'à Şişli-Mecidiyeköy sans autre changement.",
+   "kisa": "Métro M1 sur une station jusqu'à Yenikapı, puis M2 jusqu'à Şişli-Mecidiyeköy."
+  },
+  "sultanahmet": {
+   "ad": "Sultanahmet",
+   "yol": "Depuis Sultanahmet, prenez le tramway T1 jusqu'à Laleli-Üniversite et marchez jusqu'à la station Vezneciler. De là, le métro M2 va à Şişli-Mecidiyeköy sans changement, en direction de Hacıosman.",
+   "kisa": "Tramway T1 jusqu'à Laleli-Üniversite, quelques pas jusqu'à Vezneciler, puis métro M2 jusqu'à Şişli-Mecidiyeköy."
+  },
+  "karagumruk": {
+   "ad": "Karagümrük",
+   "yol": "Depuis Karagümrük, le metrobüs de l'arrêt Edirnekapı va directement à Mecidiyeköy.",
+   "kisa": "Metrobüs d'Edirnekapı à Mecidiyeköy, sans changement."
+  },
+  "beyazit": {
+   "ad": "Beyazıt",
+   "yol": "Depuis Beyazıt, marchez jusqu'à la station Vezneciler et prenez le métro M2 en direction de Hacıosman. Il va jusqu'à Şişli-Mecidiyeköy sans changement.",
+   "kisa": "Métro M2 depuis Vezneciler, direct jusqu'à Şişli-Mecidiyeköy."
+  },
+  "maslak": {
+   "ad": "Maslak",
+   "yol": "Depuis Maslak, prenez le métro M2 à İTÜ-Ayazağa ou à Atatürk Oto Sanayi en direction de Yenikapı. Il va jusqu'à Şişli-Mecidiyeköy sans changement.",
+   "kisa": "Métro M2 depuis İTÜ-Ayazağa ou Atatürk Oto Sanayi, direct jusqu'à Şişli-Mecidiyeköy."
+  },
+  "atakoy": {
+   "ad": "Ataköy",
+   "yol": "Depuis Ataköy, le metrobüs de l'arrêt Şirinevler va directement à Mecidiyeköy. Vous pouvez aussi prendre le Marmaray à Ataköy jusqu'à Yenikapı et changer pour le métro M2 en direction de Hacıosman.",
+   "kisa": "Metrobüs de Şirinevler à Mecidiyeköy, ou Marmaray jusqu'à Yenikapı puis M2."
+  },
+  "yenibosna": {
+   "ad": "Yenibosna",
+   "yol": "Depuis Yenibosna, le metrobüs de l'arrêt Yenibosna va directement à Mecidiyeköy.",
+   "kisa": "Metrobüs de Yenibosna à Mecidiyeköy, sans changement."
+  },
+  "sirinevler": {
+   "ad": "Şirinevler",
+   "yol": "Depuis Şirinevler, le metrobüs de l'arrêt Şirinevler va directement à Mecidiyeköy.",
+   "kisa": "Metrobüs de Şirinevler à Mecidiyeköy, sans changement."
+  },
+  "erenkoy": {
+   "ad": "Erenköy",
+   "yol": "Depuis Erenköy, prenez le Marmaray jusqu'à Yenikapı et changez pour le métro M2 en direction de Hacıosman.",
+   "kisa": "Marmaray d'Erenköy à Yenikapı, puis métro M2 jusqu'à Şişli-Mecidiyeköy."
+  },
+  "suadiye": {
+   "ad": "Suadiye",
+   "yol": "Depuis Suadiye, prenez le Marmaray jusqu'à Yenikapı et changez pour le métro M2 en direction de Hacıosman.",
+   "kisa": "Marmaray de Suadiye à Yenikapı, puis métro M2 jusqu'à Şişli-Mecidiyeköy."
+  },
+  "goztepe": {
+   "ad": "Göztepe",
+   "yol": "Depuis Göztepe, prenez le Marmaray jusqu'à Yenikapı et changez pour le métro M2 en direction de Hacıosman.",
+   "kisa": "Marmaray de Göztepe à Yenikapı, puis métro M2 jusqu'à Şişli-Mecidiyeköy."
+  },
+  "acibadem": {
+   "ad": "Acıbadem",
+   "yol": "Depuis Acıbadem, le metrobüs de l'arrêt Acıbadem franchit le pont et va directement à Mecidiyeköy.",
+   "kisa": "Metrobüs d'Acıbadem à Mecidiyeköy, sans changement."
+  },
+  "altunizade": {
+   "ad": "Altunizade",
+   "yol": "Depuis Altunizade, le metrobüs franchit le pont et atteint Mecidiyeköy en quelques arrêts.",
+   "kisa": "Metrobüs d'Altunizade à Mecidiyeköy, sans changement."
+  }
+ },
+ "ozel": {
+  "sisli": {
+   "ad": "Şişli",
+   "baslik": "Dentiste à Şişli, Istanbul : consultation en anglais | Dt. Ekin Sipahi",
+   "aciklama": "Dentiste à Şişli, Istanbul, consultation en anglais. Un cabinet familial sur Abide-i Hürriyet Caddesi, à cinq minutes à pied du métro. Ouvert tous les jours de 07:00 à 23:00.",
+   "h1": "Un dentiste au centre de Şişli : consultation en anglais.",
+   "giris": "Dentiste à Şişli : notre cabinet est à Şişli Merkez, tout au début de Abide-i Hürriyet Caddesi. Dt. Ekin Sipahi parle anglais et travaille ici avec Dr. Dt. Devrim Biriken Sipahi.",
+   "konu": "une visite au cabinet de Şişli",
+   "ozet": [
+    [
+     "Adresse",
+     "Abide-i Hürriyet Cd. No:148, 4e étage, Şişli"
+    ],
+    [
+     "Métro et metrobüs",
+     "Tous deux à cinq minutes à pied"
+    ],
+    [
+     "En voiture",
+     "Stationnement devant l'immeuble"
+    ],
+    [
+     "Ascenseur",
+     "Oui"
+    ]
+   ],
+   "foto": {
+    "src": "/img/bekleme-salonu.webp",
+    "alt": "Salle d'attente du cabinet de Şişli"
+   },
+   "bolumler": [
+    {
+     "h": "Où nous sommes",
+     "p": [
+      "Le cabinet est à cette adresse depuis 2021. Il est au quatrième étage, et l'immeuble a un ascenseur. Le métro et le metrobüs sont chacun à environ cinq minutes à pied, et c'est ainsi que la plupart de nos patients nous rejoignent.",
+      "Si vous venez en voiture, il y a un stationnement devant l'immeuble. Des patients laissent aussi leur voiture sur la route d'en face ou dans la rue latérale."
+     ]
+    },
+    {
+     "h": "À quoi ressemble la première visite",
+     "p": [
+      "Le premier examen dure de 10 à 15 minutes. Nous regardons l'état général de vos dents, nous faisons une radiographie si elle est nécessaire, puis nous vous disons ce qu'il faut faire et où se trouve le problème. Vous entendez quel soin est nécessaire et lequel ne l'est pas, et c'est vous qui décidez."
+     ]
+    },
+    {
+     "h": "Deux dentistes, deux fauteuils",
+     "p": [
+      "Le cabinet a deux salles de soins. Vous êtes reçu par Dr. Dt. Devrim Biriken Sipahi, dentiste depuis 35 ans, et par son fils Dt. Ekin Sipahi. Un orthodontiste, un chirurgien et un parodontologue travaillent aussi avec nous, de sorte que la plupart des soins se terminent ici."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Le cabinet est-il facile d'accès en transports en commun ?",
+     "c": "Oui. Le métro et le metrobüs sont chacun à environ cinq minutes à pied."
+    },
+    {
+     "s": "Faut-il prendre rendez-vous ?",
+     "c": "Écrivez ou appelez d'abord et nous convenons d'une heure. Vous pouvez souvent être reçu le jour même."
+    },
+    {
+     "s": "Y a-t-il un ascenseur dans l'immeuble ?",
+     "c": "Oui. Le cabinet est au quatrième étage et l'immeuble a un ascenseur."
+    }
+   ]
+  },
+  "nisantasi": {
+   "ad": "Nişantaşı",
+   "baslik": "Dentiste près de Nişantaşı : consultation en anglais | Dt. Ekin Sipahi",
+   "aciklama": "Dentiste près de Nişantaşı, à distance de marche, consultation en anglais. Facettes en composite sans tailler les dents, obturations et implants dans un cabinet familial de Şişli.",
+   "h1": "Un dentiste à distance de marche de Nişantaşı : consultation en anglais.",
+   "giris": "Dentiste près de Nişantaşı : notre cabinet n'est pas à Nişantaşı même. Il est à Şişli Merkez, assez près pour y aller à pied. Les patients de Nişantaşı et de Teşvikiye viennent chez nous pour tous les types de soins.",
+   "konu": "une visite depuis Nişantaşı",
+   "foto": {
+    "src": "/img/devrim-muayene.webp",
+    "alt": "Dr. Dt. Devrim Biriken Sipahi examine un patient"
+   },
+   "bolumler": [
+    {
+     "h": "Pourquoi viennent les patients de Nişantaşı",
+     "p": [
+      "La première visite est le plus souvent pour une obturation ou pour des facettes en composite. La plupart des personnes qui nous parlent d'un nouveau sourire veulent un sourire plus net sans faire tailler leurs dents, et c'est exactement ce qu'est une facette en composite : elle est modelée sur la dent, et la dent n'est pas limée.",
+      "Nous utilisons les composites Tokuyama Estelite Asteria et 3M. Les obturations des dents de devant sont aussi faites en composite couleur dent."
+     ]
+    },
+    {
+     "h": "Vous voyez le résultat d'abord",
+     "p": [
+      "Un projet de sourire commence par un essai dans votre propre bouche. Vous voyez le projet sur vos dents avant tout geste définitif, et rien n'avance sans votre accord. Le travail est généralement terminé en deux séances."
+     ]
+    },
+    {
+     "h": "Si vous pensez à la céramique",
+     "p": [
+      "Les facettes en céramique et en e.max demandent d'enlever 0,5 à 1 mm de dent ; une facette en céramique qui laisse la dent intacte n'existe pas. Nous ne trouvons pas juste de tailler les dents de jeunes patients seulement pour améliorer l'apparence, et nous vous le dirons."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Votre cabinet est-il à Nişantaşı ?",
+     "c": "Non. Il est à Şişli Merkez, à distance de marche de Nişantaşı."
+    },
+    {
+     "s": "Mes dents seront-elles taillées pour des facettes ?",
+     "c": "Pas pour des facettes en composite. Les facettes en céramique et en e.max demandent une réduction de 0,5 à 1 mm."
+    },
+    {
+     "s": "Combien de séances demande un projet de sourire ?",
+     "c": "Généralement deux. Le projet est d'abord essayé dans votre bouche."
+    }
+   ]
+  },
+  "tesvikiye": {
+   "ad": "Teşvikiye",
+   "baslik": "Dentiste près de Teşvikiye : consultation en anglais | Dt. Ekin Sipahi",
+   "aciklama": "Dentiste près de Teşvikiye, Istanbul, consultation en anglais. Ce que comprend le premier examen, comment les implants sont planifiés, et quand les facettes en céramique ont du sens.",
+   "h1": "Un dentiste près de Teşvikiye : consultation en anglais.",
+   "giris": "Dentiste près de Teşvikiye : les patients de Teşvikiye commencent généralement par une question : que se passe-t-il à la première visite ? Voici la réponse, étape par étape.",
+   "konu": "une visite depuis Teşvikiye",
+   "foto": {
+    "src": "/img/tedavi-odasi.webp",
+    "alt": "Salle de soins du cabinet"
+   },
+   "bolumler": [
+    {
+     "h": "Le premier examen",
+     "liste": [
+      "Vous vous asseyez au fauteuil et nous examinons votre bouche.",
+      "Une radiographie est faite au cabinet.",
+      "Vous vous rasseyez, nous passons en revue ce que nous avons trouvé, et nous décidons ensemble de ce qu'il faut faire."
+     ]
+    },
+    {
+     "h": "Combien de temps cela dure",
+     "p": [
+      "L'examen lui-même dure environ dix minutes. Vous repartez en sachant ce qui est nécessaire et ce qui ne l'est pas."
+     ]
+    },
+    {
+     "h": "Un cas d'implants",
+     "p": [
+      "Une patiente de 65 ans avait perdu les dents du fond de la mâchoire inférieure droite. Nous avons posé trois implants et planifié un bridge. L'empreinte a été prise avec un scanner numérique, et après environ trois mois, le bridge en zircone a été préparé et posé en une journée."
+     ]
+    },
+    {
+     "h": "Facettes en céramique, honnêtement",
+     "p": [
+      "La céramique est envisagée plutôt chez des patients plus âgés avec peu de chevauchement, et nous regardons des habitudes comme le serrement des dents avant de choisir. Pour les patients qui ne veulent pas que leurs dents soient taillées, nous proposons des facettes en composite ; avec de bons soins, elles durent des années."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Combien de temps dure le premier examen ?",
+     "c": "Environ dix minutes : un examen, une radiographie, et un échange sur le plan."
+    },
+    {
+     "s": "Quelle quantité de dent est enlevée pour une facette en céramique ?",
+     "c": "Entre 0,5 et 1 mm. Si vous ne voulez pas que vos dents soient taillées, une facette en composite est le choix le plus adapté."
+    },
+    {
+     "s": "La radiographie est-elle faite au cabinet ?",
+     "c": "Oui. La radio panoramique est faite au cabinet."
+    }
+   ]
+  },
+  "osmanbey": {
+   "ad": "Osmanbey",
+   "baslik": "Dentiste près d'Osmanbey : consultation en anglais | Dt. Ekin Sipahi",
+   "aciklama": "Dentiste à une station de métro d'Osmanbey, Istanbul, consultation en anglais. Ouvert de 07:00 à 23:00 tous les jours, vous pouvez donc venir avant ou après le travail.",
+   "h1": "Un dentiste à une station de métro d'Osmanbey : consultation en anglais.",
+   "giris": "Dentiste près d'Osmanbey : depuis Osmanbey, la station M2 suivante en direction de Hacıosman est Şişli-Mecidiyeköy. Notre cabinet est à environ cinq minutes à pied de là.",
+   "konu": "une visite depuis Osmanbey",
+   "foto": {
+    "src": "/img/devrim-masa.webp",
+    "alt": "Dr. Dt. Devrim Biriken Sipahi au cabinet"
+   },
+   "bolumler": [
+    {
+     "h": "Pour venir",
+     "p": [
+      "Prenez le métro M2 à Osmanbey en direction de Hacıosman et descendez à la station suivante, Şişli-Mecidiyeköy. Il n'y a pas de changement de ligne. Le cabinet est sur Abide-i Hürriyet Caddesi, au quatrième étage d'un immeuble avec ascenseur."
+     ]
+    },
+    {
+     "h": "Avant le travail ou après",
+     "p": [
+      "Les personnes qui travaillent autour d'Osmanbey et de Mecidiyeköy viennent rarement à l'heure du déjeuner. La plupart préfèrent tôt le matin, avant le travail, ou le soir en rentrant. C'est la raison pour laquelle le cabinet ouvre à 07:00 et reste ouvert jusqu'à 23:00, tous les jours de la semaine."
+     ]
+    },
+    {
+     "h": "Ce que nous vous dirons",
+     "p": [
+      "À l'examen, nous parlons d'abord de la façon de garder la dent. Ensuite nous séparons le soin dont vous avez besoin de celui dont vous n'avez pas besoin. Si une obturation suffit, nous ne proposons pas de couronne."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Comment venir au cabinet depuis Osmanbey ?",
+     "c": "Métro M2 en direction de Hacıosman, une station, jusqu'à Şişli-Mecidiyeköy. Puis environ cinq minutes à pied."
+    },
+    {
+     "s": "Puis-je venir après le travail ?",
+     "c": "Oui. Le cabinet est ouvert jusqu'à 23:00 tous les jours."
+    },
+    {
+     "s": "Êtes-vous ouverts le week-end ?",
+     "c": "Oui. Le samedi et le dimanche ont les mêmes horaires, de 07:00 à 23:00."
+    }
+   ]
+  },
+  "mecidiyekoy": {
+   "ad": "Mecidiyeköy",
+   "baslik": "Dentiste près de Mecidiyeköy : consultation en anglais | Dt. Ekin Sipahi",
+   "aciklama": "Dentiste à cinq minutes à pied du métro Şişli-Mecidiyeköy, consultation en anglais. Rendez-vous tôt le matin et tard le soir, tous les jours de 07:00 à 23:00.",
+   "h1": "Un dentiste à cinq minutes du métro de Mecidiyeköy : consultation en anglais.",
+   "giris": "Dentiste près de Mecidiyeköy : si vous travaillez à Mecidiyeköy, le cabinet est à quelques pas de la station de métro Şişli-Mecidiyeköy, et il est ouvert avant le début de votre journée de travail et bien après sa fin.",
+   "konu": "une visite depuis Mecidiyeköy",
+   "foto": {
+    "src": "/img/devrim-calisirken.webp",
+    "alt": "Dr. Dt. Devrim Biriken Sipahi soigne un patient"
+   },
+   "bolumler": [
+    {
+     "h": "Tôt ou tard",
+     "p": [
+      "Nos patients des bureaux autour de Mecidiyeköy demandent surtout l'une de ces deux choses : une heure tôt le matin avant le travail, ou une heure tard le soir. Les deux sont possibles. Nous ouvrons à 07:00 et fermons à 23:00, et le mieux est de convenir de l'heure sur WhatsApp au préalable."
+     ]
+    },
+    {
+     "h": "Si vous serrez les dents",
+     "p": [
+      "Pour les patients qui grincent des dents ou serrent fortement la mâchoire, nous faisons une gouttière nocturne. Une fois l'empreinte prise, elle est prête le lendemain."
+     ]
+    },
+    {
+     "h": "Visites courtes",
+     "p": [
+      "Beaucoup de soins tiennent en une seule visite. Une obturation en composite prend de 10 à 15 minutes. Un traitement de canal est généralement terminé en une séance de 10 minutes à une heure, et un détartrage prend de 5 à 15 minutes."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Puis-je venir avant le travail ?",
+     "c": "Oui. Nous ouvrons à 07:00 tous les jours. Convenez d'abord de l'heure sur WhatsApp."
+    },
+    {
+     "s": "Jusqu'à quelle heure êtes-vous ouverts ?",
+     "c": "Jusqu'à 23:00 tous les jours. Nous sommes fermés de 23:00 à 07:00."
+    },
+    {
+     "s": "En combien de temps une gouttière nocturne est-elle prête ?",
+     "c": "Le lendemain de l'empreinte."
+    }
+   ]
+  },
+  "taksim": {
+   "ad": "Taksim",
+   "baslik": "Dentiste près de Taksim : consultation en anglais, deux stations de métro | Dt. Ekin Sipahi",
+   "aciklama": "Dentiste à deux stations de métro de Taksim, Istanbul, consultation en anglais. M2 jusqu'à Şişli-Mecidiyeköy, puis cinq minutes à pied. Ouvert tous les jours de 07:00 à 23:00.",
+   "h1": "Un dentiste à deux stations de métro de Taksim : consultation en anglais.",
+   "giris": "Dentiste près de Taksim : notre cabinet n'est pas à Taksim. Il est à Şişli Merkez, et depuis Taksim vous le rejoignez avec le métro M2 sans changer de ligne.",
+   "konu": "une visite depuis Taksim",
+   "foto": {
+    "src": "/img/bekleme-salonu.webp",
+    "alt": "Salle d'attente du cabinet"
+   },
+   "bolumler": [
+    {
+     "h": "L'itinéraire depuis Taksim",
+     "liste": [
+      "À la station Taksim, prenez le M2 en direction de Hacıosman.",
+      "Passez Osmanbey et descendez à la deuxième station, Şişli-Mecidiyeköy.",
+      "Le cabinet est à environ cinq minutes à pied de la station."
+     ]
+    },
+    {
+     "h": "Si vous séjournez près de Taksim ou d'İstiklal",
+     "p": [
+      "Si vous visitez Istanbul et qu'une dent vous donne des soucis, envoyez d'abord un message sur WhatsApp, avec une photo si possible, et nous vous disons quand venir. Le cabinet est ouvert de 07:00 à 23:00, samedi et dimanche compris."
+     ]
+    },
+    {
+     "h": "Si vous y travaillez",
+     "p": [
+      "Vous pouvez venir avant le travail, dès 07:00, ou après, jusqu'à 23:00. À l'examen, nous parlons d'abord de la façon de garder la dent et nous expliquons quel soin est nécessaire et lequel ne l'est pas."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "À combien de stations le cabinet est-il de Taksim ?",
+     "c": "À deux stations sur le M2 : Taksim, Osmanbey, Şişli-Mecidiyeköy. Sans changement de ligne."
+    },
+    {
+     "s": "Le cabinet est-il ouvert le soir ?",
+     "c": "Oui, jusqu'à 23:00 tous les jours."
+    },
+    {
+     "s": "Je suis touriste et j'ai mal aux dents. Pouvez-vous me recevoir aujourd'hui ?",
+     "c": "Écrivez ou appelez d'abord. Nous sommes ouverts tous les jours de 07:00 à 23:00 et nous vous disons quand venir."
+    }
+   ]
+  },
+  "cihangir": {
+   "ad": "Cihangir",
+   "baslik": "Dentiste pour expatriés à Cihangir : consultation en anglais | Dt. Ekin Sipahi",
+   "aciklama": "Dentiste pour les étrangers qui vivent à Cihangir, Istanbul, consultation en anglais. Nous commençons sur WhatsApp, en anglais. Cabinet familial à Şişli, ouvert tous les jours de 07:00 à 23:00.",
+   "h1": "Un dentiste pour les personnes qui vivent à Cihangir : consultation en anglais.",
+   "giris": "Dentiste pour étrangers à Cihangir : la plupart de nos patients étrangers vivent autour de Cihangir et de Şişli. Avec presque tous, le premier contact est un message WhatsApp.",
+   "konu": "une visite depuis Cihangir",
+   "foto": {
+    "src": "/img/ekin-sipahi.webp",
+    "alt": "Dt. Ekin Sipahi"
+   },
+   "bolumler": [
+    {
+     "h": "Comment nous nous parlons",
+     "p": [
+      "Dt. Ekin Sipahi parle anglais et s'adresse directement à vous. Pour les autres langues, nous échangeons d'abord sur WhatsApp et nous organisons un interprète si nécessaire. Nos patients étrangers viennent surtout du Canada, du Royaume-Uni et de Russie ; nous avons aussi soigné des patients venus de France et du Mexique."
+     ]
+    },
+    {
+     "h": "Commencez par un message",
+     "p": [
+      "Écrivez-nous sur WhatsApp et décrivez le problème. Une photo aide, et une radiographie aide davantage si vous en avez une. Nous vous disons à quoi servirait la visite et nous convenons d'une heure."
+     ]
+    },
+    {
+     "h": "Pour venir depuis Cihangir",
+     "p": [
+      "Depuis la station Taksim, le cabinet est à deux stations sur le métro M2 : prenez le train en direction de Hacıosman et descendez à Şişli-Mecidiyeköy. Depuis la station, c'est à environ cinq minutes à pied."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Je suis étranger et je vis à Cihangir. Puis-je devenir votre patient ?",
+     "c": "Oui. La plupart de nos patients étrangers vivent autour de Cihangir et de Şişli. Un message WhatsApp suffit pour commencer."
+    },
+    {
+     "s": "Dois-je parler turc ?",
+     "c": "Non. Dt. Ekin Sipahi parle anglais. Pour les autres langues, nous échangeons d'abord sur WhatsApp et nous organisons un interprète si nécessaire."
+    },
+    {
+     "s": "Puis-je envoyer une radiographie avant de venir ?",
+     "c": "Oui. Envoyez-la sur WhatsApp et nous vous disons ce que nous voyons."
+    }
+   ]
+  },
+  "levent": {
+   "ad": "Levent",
+   "baslik": "Dentiste près de Levent : consultation en anglais, deux stations de métro | Dt. Ekin Sipahi",
+   "aciklama": "Dentiste à deux stations de métro de Levent, Istanbul, consultation en anglais. M2 jusqu'à Şişli-Mecidiyeköy sans changer de ligne. Ouvert tous les jours de 07:00 à 23:00.",
+   "h1": "Un dentiste à deux stations de métro de Levent : consultation en anglais.",
+   "giris": "Dentiste près de Levent : depuis Levent, vous rejoignez notre cabinet avec le métro M2 sans changer de ligne : deux stations, puis environ cinq minutes à pied.",
+   "konu": "une visite depuis Levent",
+   "foto": {
+    "src": "/img/devrim-tedavi.webp",
+    "alt": "Dr. Dt. Devrim Biriken Sipahi soigne un patient"
+   },
+   "bolumler": [
+    {
+     "h": "L'itinéraire",
+     "liste": [
+      "Depuis Levent : M2 en direction de Yenikapı, deux stations, descendez à Şişli-Mecidiyeköy.",
+      "Depuis 4. Levent : la même ligne, trois stations. Vous passez Levent et Gayrettepe.",
+      "Depuis Etiler : M6 jusqu'à Levent, puis le M2.",
+      "En voiture : par Büyükdere Caddesi en direction de Mecidiyeköy."
+     ]
+    },
+    {
+     "h": "Avant ou après le bureau",
+     "p": [
+      "Si vous travaillez à Levent, vous pouvez venir avant le travail, dès 07:00, ou en rentrant, jusqu'à 23:00. Les horaires sont les mêmes le week-end."
+     ]
+    },
+    {
+     "h": "Qui vient de ce côté de la ville",
+     "p": [
+      "Nous avons des patients de Beşiktaş, d'Etiler, de Levent et d'Ortaköy pour tous les types de soins, traitement de canal compris. Ce que nous pouvons leur dire est simple : le trajet est direct, le cabinet est ouvert tous les jours, et nous essayons de garder une dent avant de penser à l'extraire."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Comment venir au cabinet depuis Levent ?",
+     "c": "Métro M2, deux stations, jusqu'à Şişli-Mecidiyeköy. Sans changement de ligne, puis environ cinq minutes à pied."
+    },
+    {
+     "s": "Puis-je venir après le travail ?",
+     "c": "Oui. Le cabinet est ouvert jusqu'à 23:00 tous les jours."
+    },
+    {
+     "s": "Comment venir depuis Etiler ?",
+     "c": "Prenez le M6 jusqu'à Levent et changez pour le M2 là-bas."
+    }
+   ]
+  }
+ }
+}

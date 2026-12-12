@@ -1,0 +1,461 @@
+{
+ "sayfalar": [
+  {
+   "id": "emergency-dentist-istanbul",
+   "slug": "zahnschmerzen-zahnarzt-istanbul",
+   "ad": "Zahnarzt bei akuten Schmerzen",
+   "baslik": "Zahnschmerzen in Istanbul: Zahnarzt heute erreichbar, täglich 07:00–23:00 | Dt. Ekin Sipahi",
+   "aciklama": "Zahnschmerzen, Schwellung oder ein abgebrochener Zahn in Istanbul? Unsere Praxis in Şişli ist täglich von 07:00 bis 23:00 Uhr geöffnet. Rufen Sie zuerst an oder schreiben Sie uns, dann sagen wir Ihnen, wann Sie kommen können.",
+   "h1": "Zahnschmerzen in Istanbul? Wir sind täglich von 07:00 bis 23:00 Uhr da.",
+   "giris": "Wenn Sie Schmerzen haben, rufen Sie uns an oder schreiben Sie uns, bevor Sie sich auf den Weg machen. Wir sind eine Zahnarztpraxis, kein Krankenhaus, und wir haben nachts nicht geöffnet; aber zwischen 07:00 und 23:00 Uhr, sieben Tage die Woche, sind wir für Sie da.",
+   "konu": "ein dringendes Zahnproblem",
+   "ozet": [
+    [
+     "Geöffnet",
+     "Täglich, 07:00 bis 23:00 Uhr"
+    ],
+    [
+     "Geschlossen",
+     "23:00 bis 07:00 Uhr"
+    ],
+    [
+     "Bevor Sie kommen",
+     "Anrufen oder eine WhatsApp-Nachricht senden"
+    ],
+    [
+     "Sprache",
+     "Wir sprechen Englisch"
+    ]
+   ],
+   "foto": {
+    "src": "/img/devrim-tedavi.webp",
+    "alt": "Dr. Dt. Devrim Biriken Sipahi behandelt einen Patienten"
+   },
+   "bolumler": [
+    {
+     "h": "Was wir bei einem schmerzenden Zahn tun",
+     "p": [
+      "Die meisten, die mit Schmerzen zu uns kommen, brauchen eines von zwei Dingen: eine Wurzelbehandlung, die in der Regel in einer Sitzung abgeschlossen ist, oder die Entfernung eines Weisheitszahns. Ein Zahn mit Abszess wird mit einer Wurzelbehandlung behandelt, die auch die Entzündung ableitet. Kann der Zahn nicht gerettet werden, wird er entfernt, und das entscheiden wir nach der Untersuchung und dem Röntgenbild."
+     ]
+    },
+    {
+     "h": "Was Sie zu Hause nicht tun sollten",
+     "p": [
+      "Wir empfehlen keine Hausmittel. Legen Sie weder Aspirin noch Gewürznelke auf den Zahn und wenden Sie keine Wärme an. Ein Schmerzmittel, das Sie ohnehin zu Hause haben, kann den Schmerz eine Zeit lang dämpfen, hindert die Karies aber nicht daran, tiefer zu gehen. Nehmen Sie nicht auf eigene Faust übrig gebliebene Antibiotika ein."
+     ]
+    },
+    {
+     "h": "Wann Sie stattdessen ins Krankenhaus müssen",
+     "p": [
+      "Eine Schwellung, die sich zum Auge oder zum Hals hin ausbreitet, oder Atem- oder Schluckbeschwerden sind Gründe, sofort und zu jeder Uhrzeit die Notaufnahme eines Krankenhauses aufzusuchen. Das gilt auch zwischen 23:00 und 07:00 Uhr, wenn unsere Praxis geschlossen ist."
+     ]
+    },
+    {
+     "h": "So erreichen Sie uns schnell",
+     "p": [
+      "Schicken Sie eine WhatsApp-Nachricht oder rufen Sie an. Sagen Sie uns, wo es wehtut und seit wann; ein Foto hilft. Wir sagen Ihnen, zu welcher Uhrzeit Sie am selben Tag kommen können."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Haben Sie auch nachts geöffnet?",
+     "c": "Nein. Die Praxis ist täglich von 07:00 bis 23:00 Uhr geöffnet und von 23:00 bis 07:00 Uhr geschlossen."
+    },
+    {
+     "s": "Kann ich heute ohne Termin kommen?",
+     "c": "In der Regel ja, aber bitte rufen Sie vorher an oder schreiben Sie uns, damit wir Ihnen die passende Uhrzeit sagen können."
+    },
+    {
+     "s": "Behandeln Sie Touristen und Besucher?",
+     "c": "Ja. Dt. Ekin Sipahi spricht Englisch und redet direkt mit Ihnen."
+    },
+    {
+     "s": "Mein Gesicht ist geschwollen. Was soll ich tun?",
+     "c": "Nehmen Sie sofort Kontakt mit uns auf. Breitet sich die Schwellung zum Auge oder zum Hals aus oder haben Sie Atem- oder Schluckbeschwerden, gehen Sie in die Notaufnahme eines Krankenhauses."
+    }
+   ],
+   "ilgili": [
+    "dentist-open-late-istanbul",
+    "dentist-open-sunday-istanbul"
+   ]
+  },
+  {
+   "id": "dentist-open-late-istanbul",
+   "slug": "zahnarzt-abends-geoeffnet-istanbul",
+   "ad": "Zahnarzt abends geöffnet",
+   "baslik": "Zahnarzt abends geöffnet in Istanbul, jeden Abend bis 23:00 | Dt. Ekin Sipahi",
+   "aciklama": "Ein Zahnarzt in Istanbul, abends geöffnet bis 23:00 Uhr, an jedem Tag der Woche. Familienpraxis in Şişli, fünf Minuten von der Metro. Wir sprechen Englisch.",
+   "h1": "Ein Zahnarzt in Istanbul, jeden Abend bis 23:00 Uhr geöffnet.",
+   "giris": "Unsere Praxis in Şişli hat sieben Tage die Woche bis 23:00 Uhr geöffnet. Am Abend wird jede Art von Behandlung durchgeführt, nicht nur dringende Fälle.",
+   "konu": "einen Abendtermin",
+   "ozet": [
+    [
+     "Abendzeiten",
+     "Täglich bis 23:00 Uhr"
+    ],
+    [
+     "Nachts",
+     "Geschlossen von 23:00 bis 07:00 Uhr"
+    ],
+    [
+     "Behandlungen am Abend",
+     "Alle, auch Wurzelbehandlungen"
+    ],
+    [
+     "Metro",
+     "M2 Şişli-Mecidiyeköy, fünf Minuten zu Fuß"
+    ]
+   ],
+   "foto": {
+    "src": "/img/bekleme-salonu.webp",
+    "alt": "Wartebereich der Praxis"
+   },
+   "bolumler": [
+    {
+     "h": "Warum wir lange geöffnet haben",
+     "p": [
+      "Viele unserer Patienten arbeiten in den Büros rund um Mecidiyeköy und Osmanbey und kommen selten in der Mittagspause. Sie kommen vor der Arbeit oder danach. Deshalb öffnet die Praxis um 07:00 Uhr und schließt erst um 23:00 Uhr."
+     ]
+    },
+    {
+     "h": "Was am Abend möglich ist",
+     "p": [
+      "Zwischen 20:00 und 23:00 Uhr wird alles durchgeführt: Untersuchungen, Füllungen, Wurzelbehandlungen, Zahnentfernungen und Schmerzfälle. Sie können in der Regel am selben Tag kommen, aber es ist besser, vorher mit uns zu sprechen, damit wir Ihnen eine Uhrzeit nennen können."
+     ]
+    },
+    {
+     "h": "Nach 23:00 Uhr",
+     "p": [
+      "Nachts sind wir geschlossen, und wir sind kein Bereitschaftsdienst. Bei einer Schwellung, die sich zum Auge oder zum Hals ausbreitet, oder bei Atem- oder Schluckbeschwerden gehen Sie in die Notaufnahme eines Krankenhauses."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Um wie viel Uhr schließen Sie?",
+     "c": "Um 23:00 Uhr, an jedem Tag der Woche."
+    },
+    {
+     "s": "Kann ich abends eine Wurzelbehandlung bekommen?",
+     "c": "Ja. Jede Behandlung wird auch in den Abendstunden durchgeführt."
+    },
+    {
+     "s": "Haben Sie nach Mitternacht geöffnet?",
+     "c": "Nein. Von 23:00 bis 07:00 Uhr sind wir geschlossen."
+    }
+   ],
+   "ilgili": [
+    "emergency-dentist-istanbul",
+    "weekend-dentist-istanbul"
+   ]
+  },
+  {
+   "id": "weekend-dentist-istanbul",
+   "slug": "zahnarzt-wochenende-istanbul",
+   "ad": "Zahnarzt am Wochenende",
+   "baslik": "Zahnarzt am Wochenende in Istanbul, Samstag und Sonntag 07:00–23:00 | Dt. Ekin Sipahi",
+   "aciklama": "Ein Zahnarzt in Istanbul, samstags und sonntags von 07:00 bis 23:00 Uhr geöffnet. Beide Zahnärzte sind am Wochenende in der Praxis, und das Labor arbeitet ebenfalls.",
+   "h1": "Ein Zahnarzt in Istanbul, das ganze Wochenende geöffnet.",
+   "giris": "Samstag und Sonntag sind für uns normale Arbeitstage. Die Zeiten sind dieselben wie unter der Woche, 07:00 bis 23:00 Uhr, und beide Zahnärzte sind in der Praxis.",
+   "konu": "einen Wochenendtermin",
+   "ozet": [
+    [
+     "Samstag",
+     "07:00 bis 23:00 Uhr"
+    ],
+    [
+     "Sonntag",
+     "07:00 bis 23:00 Uhr"
+    ],
+    [
+     "Wer da ist",
+     "Beide Zahnärzte"
+    ],
+    [
+     "Labor",
+     "Arbeitet auch am Wochenende"
+    ]
+   ],
+   "foto": {
+    "src": "/img/iki-hekim.webp",
+    "alt": "Dt. Ekin Sipahi und Dr. Dt. Devrim Biriken Sipahi behandeln gemeinsam einen Patienten"
+   },
+   "bolumler": [
+    {
+     "h": "Kein eingeschränkter Betrieb",
+     "p": [
+      "Am Wochenende sind Dr. Dt. Devrim Biriken Sipahi und Dt. Ekin Sipahi beide hier, und jede Behandlung wird durchgeführt. Am häufigsten kommen am Wochenende Wurzelbehandlungen, Zahnentfernungen, Füllungen und Menschen mit Schmerzen."
+     ]
+    },
+    {
+     "h": "Kronen und Implantatzähne am Wochenende",
+     "p": [
+      "Arbeiten, die vom Labor abhängen, wie Zirkonkronen und die Zähne auf Implantaten, müssen nicht bis Montag warten. Der Abdruck wird digital mit einem 3D-Scanner genommen, unser Labor arbeitet auch am Wochenende, und in den meisten Fällen werden die Kronen an einem Tag eingesetzt."
+     ]
+    },
+    {
+     "h": "So vereinbaren Sie einen Termin",
+     "p": [
+      "Rufen Sie uns am Tag selbst an oder schreiben Sie uns. Wir sagen Ihnen, welche Uhrzeit passt, je nachdem, wie viel in der Praxis los ist."
+     ]
+    },
+    {
+     "h": "Feiertage",
+     "p": [
+      "Wir haben auch an gesetzlichen und religiösen Feiertagen geöffnet. Rufen Sie zuerst an, dann finden wir eine passende Zeit."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Haben Sie samstags geöffnet?",
+     "c": "Ja, von 07:00 bis 23:00 Uhr."
+    },
+    {
+     "s": "Sind am Wochenende beide Zahnärzte da?",
+     "c": "Ja. Beide Zahnärzte arbeiten samstags und sonntags."
+    },
+    {
+     "s": "Kann am Wochenende eine Krone angefertigt werden?",
+     "c": "In den meisten Fällen ja. Der Abdruck ist digital, und unser Labor arbeitet am Wochenende."
+    }
+   ],
+   "ilgili": [
+    "dentist-open-sunday-istanbul",
+    "dentist-open-late-istanbul"
+   ]
+  },
+  {
+   "id": "dentist-open-sunday-istanbul",
+   "slug": "zahnarzt-sonntag-istanbul",
+   "ad": "Zahnarzt sonntags geöffnet",
+   "baslik": "Zahnarzt Sonntag geöffnet in Istanbul, 07:00–23:00 | Dt. Ekin Sipahi",
+   "aciklama": "Ein Zahnarzt, sonntags geöffnet in Istanbul, von 07:00 bis 23:00 Uhr. Die meisten Patienten am Sonntag kommen mit Schmerzen: Ein Weisheitszahn wird entfernt oder eine Wurzelbehandlung am selben Tag durchgeführt.",
+   "h1": "Ein Zahnarzt in Istanbul, sonntags geöffnet.",
+   "giris": "Unsere Praxis in Şişli ist sonntags von 07:00 bis 23:00 Uhr geöffnet. Die meisten Patienten, die wir an einem Sonntag sehen, kommen wegen Schmerzen.",
+   "konu": "einen Sonntagstermin",
+   "ozet": [
+    [
+     "Zeiten am Sonntag",
+     "07:00 bis 23:00 Uhr"
+    ],
+    [
+     "Am häufigsten",
+     "Weisheitszahn entfernen, Wurzelbehandlung"
+    ],
+    [
+     "Wer da ist",
+     "Beide Zahnärzte"
+    ],
+    [
+     "Bevor Sie kommen",
+     "Anrufen oder eine WhatsApp-Nachricht senden"
+    ]
+   ],
+   "foto": {
+    "src": "/img/devrim-calisirken.webp",
+    "alt": "Dr. Dt. Devrim Biriken Sipahi behandelt einen Patienten"
+   },
+   "bolumler": [
+    {
+     "h": "Wie ein Sonntag in der Praxis aussieht",
+     "p": [
+      "Sonntags haben fast alle, die kommen, Schmerzen. Die Behandlung ist meist eine von zwei: Ein Weisheitszahn wird entfernt, oder es wird eine Wurzelbehandlung durchgeführt. Eine Wurzelbehandlung ist in der Regel in einer einzigen Sitzung abgeschlossen, Sie müssen also nicht bis Montag warten, um schmerzfrei zu sein."
+     ]
+    },
+    {
+     "h": "Alles andere ist auch möglich",
+     "p": [
+      "Der Sonntag ist nicht nur für Schmerzen da. Beide Zahnärzte sind in der Praxis, und jede Behandlung wird durchgeführt. Unser Labor arbeitet auch sonntags, sodass Kronen und Implantatzähne vorankommen können."
+     ]
+    },
+    {
+     "h": "Rufen Sie zuerst an",
+     "p": [
+      "Schreiben Sie uns oder rufen Sie an, bevor Sie kommen. Wir nennen Ihnen die Uhrzeit, die an diesem Tag passt."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Haben Sie wirklich sonntags geöffnet?",
+     "c": "Ja. Jeden Sonntag von 07:00 bis 23:00 Uhr."
+    },
+    {
+     "s": "Kann an einem Sonntag ein Zahn gezogen werden?",
+     "c": "Ja. Das Entfernen von Weisheitszähnen gehört zu den häufigsten Behandlungen am Sonntag."
+    },
+    {
+     "s": "Arbeitet das Labor sonntags?",
+     "c": "Ja. Unser Labor arbeitet auch sonntags."
+    }
+   ],
+   "ilgili": [
+    "weekend-dentist-istanbul",
+    "emergency-dentist-istanbul"
+   ]
+  },
+  {
+   "id": "english-speaking-dentist-istanbul",
+   "slug": "zahnarzt-istanbul-englisch",
+   "ad": "Zahnarzt für Ausländer",
+   "baslik": "Zahnarzt in Istanbul für Ausländer: Behandlung auf Englisch (Şişli) | Dt. Ekin Sipahi",
+   "aciklama": "Zahnarzt in Istanbul für Ausländer. Dt. Ekin Sipahi spricht Englisch und redet direkt mit Ihnen, ohne Dolmetscher, in einer Familienpraxis in Şişli, täglich geöffnet 07:00–23:00.",
+   "h1": "Zahnarzt in Istanbul für Ausländer: Behandlung auf Englisch.",
+   "giris": "Dt. Ekin Sipahi spricht Englisch und erklärt Ihnen Ihre Behandlung selbst. Er arbeitet in einer Familienpraxis in Şişli gemeinsam mit Dr. Dt. Devrim Biriken Sipahi, die seit 35 Jahren Zahnärztin ist.",
+   "konu": "einen Termin auf Englisch",
+   "ozet": [
+    [
+     "Sprache",
+     "Englisch, direkt mit dem Zahnarzt"
+    ],
+    [
+     "Andere Sprachen",
+     "Zuerst WhatsApp; bei Bedarf wird ein Dolmetscher organisiert"
+    ],
+    [
+     "Erster Kontakt",
+     "WhatsApp"
+    ],
+    [
+     "Erste Untersuchung",
+     "10 bis 15 Minuten"
+    ]
+   ],
+   "foto": {
+    "src": "/img/ekin-sipahi.webp",
+    "alt": "Dt. Ekin Sipahi"
+   },
+   "bolumler": [
+    {
+     "h": "Warum das wichtig ist",
+     "p": [
+      "Ein Behandlungsplan gehört Ihnen nur, wenn Sie ihn verstehen. Bei der ersten Untersuchung sehen wir uns den allgemeinen Zustand Ihrer Zähne an und sagen Ihnen dann, was getan werden muss und wo das Problem liegt, in einfachem Englisch. Sie hören, welche Behandlung notwendig ist und welche nicht."
+     ]
+    },
+    {
+     "h": "Wer zu uns kommt",
+     "p": [
+      "Die meisten unserer ausländischen Patienten leben in Istanbul, rund um Cihangir und Şişli. Sie kommen überwiegend aus Kanada, dem Vereinigten Königreich und Russland, und wir haben auch Patienten aus Frankreich und Mexiko behandelt."
+     ]
+    },
+    {
+     "h": "Wie wir arbeiten",
+     "p": [
+      "Wir führen nur die Behandlung durch, die nötig ist. Wir beschleifen keine gesunden Zähne für ein schnelleres Ergebnis: Wenn Sie sich ein schöneres Lächeln wünschen, prüfen wir zuerst Komposit-Veneers, denn sie werden gesetzt, ohne die Zähne abzuschleifen. Und vor einem Implantat prüfen wir, ob Ihr eigener Zahn erhalten werden kann."
+     ]
+    },
+    {
+     "h": "Der Anfang",
+     "p": [
+      "Schreiben Sie uns auf Englisch per WhatsApp. Beschreiben Sie das Problem und schicken Sie ein Foto oder ein Röntgenbild, falls Sie eines haben. Wir antworten und vereinbaren einen Termin."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Spreche ich direkt mit dem Zahnarzt?",
+     "c": "Ja. Dt. Ekin Sipahi spricht Englisch und redet selbst mit Ihnen."
+    },
+    {
+     "s": "Kann ich Ihnen auf Englisch per WhatsApp schreiben?",
+     "c": "Ja. So fangen die meisten unserer ausländischen Patienten an."
+    },
+    {
+     "s": "Was, wenn ich eine andere Sprache spreche?",
+     "c": "In der Praxis sprechen wir Türkisch und Englisch. In anderen Sprachen schreiben wir zuerst über WhatsApp und organisieren bei Bedarf einen Dolmetscher."
+    }
+   ],
+   "ilgili": [
+    "dental-treatment-in-istanbul",
+    "emergency-dentist-istanbul"
+   ]
+  },
+  {
+   "id": "dental-treatment-in-istanbul",
+   "slug": "zahnbehandlung-in-istanbul",
+   "ad": "Aus dem Ausland",
+   "baslik": "Zahnbehandlung in Istanbul für Patienten aus dem Ausland | Dt. Ekin Sipahi",
+   "aciklama": "Sie reisen für eine Zahnbehandlung nach Istanbul? Schicken Sie zuerst Ihr Röntgenbild. Eine Familienpraxis in Şişli, die digital plant und nur die Behandlung durchführt, die Sie brauchen.",
+   "h1": "Für eine Zahnbehandlung nach Istanbul reisen.",
+   "giris": "Bevor Sie einen Flug buchen, schicken Sie uns Ihr Röntgenbild. Wir sagen Ihnen, wofür der Besuch gedacht wäre, wie viele Abschnitte er hat und ob Sie ihn überhaupt brauchen.",
+   "konu": "eine Behandlung für einen Patienten aus dem Ausland",
+   "ozet": [
+    [
+     "Erster Schritt",
+     "Ihr Röntgenbild per WhatsApp"
+    ],
+    [
+     "Zirkonkronen",
+     "In den meisten Fällen einen Tag nach dem digitalen Scan eingesetzt"
+    ],
+    [
+     "Implantate",
+     "Zwei Abschnitte, etwa drei Monate auseinander"
+    ],
+    [
+     "Sprache",
+     "Wir sprechen Englisch"
+    ]
+   ],
+   "foto": {
+    "src": "/img/tedavi-odasi.webp",
+    "alt": "Behandlungsraum der Praxis"
+   },
+   "bolumler": [
+    {
+     "h": "Was für eine Praxis wir sind",
+     "p": [
+      "Wir sind eine Familienpraxis: eine Mutter mit 35 Jahren in der Zahnmedizin und ihr Sohn, der sich in oraler Implantologie weitergebildet hat. Wir führen nur die Behandlung durch, die nötig ist, und wir beschleifen keine gesunden Zähne, um ein Lächeln schnell fertigzustellen. Zähne werden in einer natürlichen Farbe gefertigt, für jeden Patienten individuell gewählt."
+     ]
+    },
+    {
+     "h": "Wie lange Sie bleiben müssen",
+     "liste": [
+      "Zirkonkronen: Der Abdruck ist digital, und in den meisten Fällen werden die Kronen einen Tag nach dem Scan eingesetzt.",
+      "Komposit-Veneers: in der Regel zwei Sitzungen.",
+      "Implantate: zwei Abschnitte. Die Operation und, etwa drei Monate später, die endgültigen Zähne. Dazwischen tragen Sie provisorische Zähne.",
+      "Zahnaufhellung: eine Sitzung von etwa einer Stunde.",
+      "Wurzelbehandlung: in der Regel eine Sitzung."
+     ]
+    },
+    {
+     "h": "Digitale Planung",
+     "p": [
+      "Abdrücke werden mit einem intraoralen 3D-Scanner genommen. Implantate werden am Panorama-Röntgenbild geplant, mit einer Tomographie, wenn der Knochen dreidimensional beurteilt werden muss. Unser Labor arbeitet auch am Wochenende."
+     ]
+    },
+    {
+     "h": "Vor der Reise",
+     "p": [
+      "Schicken Sie das Röntgenbild und einige Fotos per WhatsApp. Wenn uns die Behandlung, die man Ihnen als nötig genannt hat, überflüssig erscheint, sagen wir es Ihnen. Danach vereinbaren wir die Termine gemeinsam. Die Praxis ist täglich von 07:00 bis 23:00 Uhr geöffnet, sodass sich die Besuche gut in einen kurzen Aufenthalt einfügen lassen."
+     ]
+    }
+   ],
+   "vaka": "zirkonyum",
+   "sorular": [
+    {
+     "s": "Können Sie mir vor der Reise sagen, was ich brauche?",
+     "c": "Wir können Ihnen sagen, was wir auf Ihrem Röntgenbild und Ihren Fotos sehen. Der endgültige Plan entsteht nach der Untersuchung in der Praxis."
+    },
+    {
+     "s": "Wie viele Reisen brauchen Implantate?",
+     "c": "Zwei. Die Operation und, etwa drei Monate später, die endgültigen Zähne."
+    },
+    {
+     "s": "Sprechen Sie Englisch?",
+     "c": "Ja. Dt. Ekin Sipahi spricht Englisch und redet direkt mit Ihnen."
+    },
+    {
+     "s": "Haben Sie am Wochenende geöffnet?",
+     "c": "Ja. Täglich von 07:00 bis 23:00 Uhr, samstags und sonntags eingeschlossen."
+    }
+   ],
+   "ilgili": [
+    "english-speaking-dentist-istanbul",
+    "weekend-dentist-istanbul"
+   ]
+  }
+ ]
+}

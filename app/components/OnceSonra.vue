@@ -1,18 +1,19 @@
 <script setup lang="ts">
 // Öncesi / sonrası: fotoğrafın üstündeki çizgi sürüklenir (dokunmatik ve klavye de çalışır).
 const props = defineProps<{ once: string, sonra: string, aciklama: string }>()
+const { ui } = useIc()
 const konum = ref(50)
 </script>
 
 <template>
   <div class="os" :style="{ '--p': konum + '%' }">
-    <img :src="props.sonra" :alt="'After: ' + props.aciklama" loading="lazy">
-    <div class="kirp"><img :src="props.once" :alt="'Before: ' + props.aciklama" loading="lazy"></div>
-    <span class="ad sol">Before</span>
-    <span class="ad sag">After</span>
+    <img :src="props.sonra" :alt="`${ui.ortak.sonra}: ${props.aciklama}`" loading="lazy">
+    <div class="kirp"><img :src="props.once" :alt="`${ui.ortak.once}: ${props.aciklama}`" loading="lazy"></div>
+    <span class="ad sol">{{ ui.ortak.once }}</span>
+    <span class="ad sag">{{ ui.ortak.sonra }}</span>
     <div class="cizgi" />
     <div class="tutamak" aria-hidden="true">↔</div>
-    <input v-model="konum" type="range" min="0" max="100" aria-label="Move between before and after">
+    <input v-model="konum" type="range" min="0" max="100" :aria-label="ui.ortak.onceSonraAria">
   </div>
 </template>
 

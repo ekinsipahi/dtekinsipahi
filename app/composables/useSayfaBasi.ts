@@ -1,13 +1,24 @@
-// Her sayfanın <head> bölümü: başlık, açıklama, canonical, paylaşım etiketleri ve yapısal veri (JSON-LD).
+// Her sayfanın <head> bölümü: başlık, açıklama, canonical, hreflang, paylaşım etiketleri ve yapısal veri (JSON-LD).
 import { site, tamAdres } from '~/data/site'
 import type { Soru } from '~/data/tip'
 
-export function useSayfaBasi(o: { baslik: string, aciklama: string, yol: string, sema?: object[], gorsel?: string }) {
-  const adres = tamAdres(o.yol)
+export function useSayfaBasi(o: { baslik: string, aciklama: string, tur: string, id?: string, sema?: object[], gorsel?: string }) {
+  const { ic, yol } = useIc()
+  const adres = tamAdres(yol(o.tur, o.id ?? '') ?? '/')
   const gorsel = site.alan + (o.gorsel ?? '/img/paylasim.jpg')
+  const diger = ceviriler(o.tur, o.id ?? '')
+  const varsayilan = diger.find(r => r.d === 'en') ?? diger[0]
   useHead({
     title: o.baslik,
-    link: [{ rel: 'canonical', href: adres }],
+    link: [
+      { rel: 'canonical', href: adres },
+      ...(diger.length > 1
+        ? [
+            ...diger.map(r => ({ rel: 'alternate', hreflang: r.d, href: site.alan + r.u })),
+            { rel: 'alternate', hreflang: 'x-default', href: site.alan + varsayilan!.u },
+          ]
+        : []),
+    ],
     meta: [
       { name: 'description', content: o.aciklama },
       { property: 'og:type', content: 'website' },
@@ -16,7 +27,7 @@ export function useSayfaBasi(o: { baslik: string, aciklama: string, yol: string,
       { property: 'og:description', content: o.aciklama },
       { property: 'og:url', content: adres },
       { property: 'og:image', content: gorsel },
-      { property: 'og:locale', content: 'en_GB' },
+      { property: 'og:locale', content: ic.meta.ogLocale },
       { name: 'twitter:card', content: 'summary_large_image' },
     ],
     script: (o.sema ?? []).map(s => ({ type: 'application/ld+json', innerHTML: JSON.stringify(s) })),
@@ -68,14 +79,14 @@ export function hekimSema() {
   }
 }
 
-export function siteSema() {
+export function siteSema(dil: string) {
   return {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
     '@id': site.alan + '/#website',
     'url': site.alan + '/',
     'name': site.ad,
-    'inLanguage': 'en',
+    'inLanguage': dil,
     'publisher': { '@id': HEKIM_ID },
   }
 }

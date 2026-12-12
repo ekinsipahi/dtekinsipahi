@@ -1,11 +1,10 @@
-// Sitenin tek gerçek kaynağı: iletişim, saatler, hekim bilgileri.
+// Sitenin tek gerçek kaynağı: iletişim, saatler, hekim bilgileri (dilden bağımsız).
 // "eksik" altındaki boş alanlar hekimden beklenen bilgilerdir (bkz. EKSIKLER.md).
 // Boş kaldıkları sürece sayfada HİÇBİR ŞEY görünmez; doldurulunca ilgili satır kendiliğinden çıkar.
 
 export const site = {
   ad: 'Dt. Ekin Sipahi',
   alan: 'https://ekinsipahi.com.tr',
-  klinik: 'Dr. Dt. Devrim Biriken Sipahi Dental Clinic',
   klinikTr: 'Dr. Dt. Devrim Biriken Sipahi',
   telefonGorunen: '+90 505 577 18 83',
   telefon: '+905055771883',
@@ -28,17 +27,9 @@ export const site = {
     devrimPortre: '',       // Devrim Hanım'ın tek başına fotoğrafı: /img/... yolu
     ekinPortre: '',         // profesyonel portre: /img/... yolu (boşken mevcut fotoğraf kullanılır)
     yorumlar: [] as { metin: string, ad: string }[], // gerçek Google yorumları, kelimesi kelimesine
-    zirkonyumVaka: '',      // "kaç diş, kaç gün" (soru 241)
-    kompozitVaka: '',       // "kaç diş, kaç seans" (soru 242)
   },
-}
-
-/** Doğrudan WhatsApp sohbeti (ara sayfa yok). `konu` verilirse hazır mesaja eklenir. */
-export function waBag(konu?: string): string {
-  const metin = konu
-    ? `Hello, I am writing from ekinsipahi.com.tr about ${konu}.`
-    : 'Hello, I am writing from ekinsipahi.com.tr.'
-  return `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(metin)}`
+  // Merkezi ziyaret takibi (dentaltourism.tr /api/t/): site kodu ve uç adresi
+  takip: { site: 'eks', api: 'https://dentaltourism.tr' },
 }
 
 export const telBag = `tel:${site.telefon}`

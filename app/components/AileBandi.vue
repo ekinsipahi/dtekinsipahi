@@ -1,23 +1,24 @@
 <script setup lang="ts">
-// Her tedavi, semt ve niyet sayfasında duran güven bölümü: iki hekim, 35 yıl, aile kliniği.
+// Her tedavi, bölge ve niyet sayfasında duran güven bölümü: iki hekim, 35 yıl, aile kliniği.
+const { ui, yol } = useIc()
 </script>
 
 <template>
   <section class="z-mavi">
     <div class="w bolum iki ic">
       <div class="cerceve">
-        <img src="/img/iki-hekim.webp" alt="Dr. Dt. Devrim Biriken Sipahi and Dt. Ekin Sipahi treating a patient together" width="1161" height="978" loading="lazy">
+        <img src="/img/iki-hekim.webp" :alt="ui.aile.fotoAlt" width="1161" height="978" loading="lazy">
       </div>
       <div class="yigin a28">
-        <p class="etiket">A family clinic</p>
-        <h2 class="b2">A mother and her son look after you here.</h2>
-        <p class="giris soluk">Dr. Dt. Devrim Biriken Sipahi has 35 years in the chair. Her son, Dt. Ekin Sipahi, brings implantology and digital dentistry. Your plan is made by both of them, and you are told plainly what you need and what you do not.</p>
+        <p class="etiket">{{ ui.aile.etiket }}</p>
+        <h2 class="b2">{{ ui.aile.baslik }}</h2>
+        <p class="giris soluk">{{ ui.aile.metin }}</p>
         <div class="uclu">
-          <div><p class="srf rakam">35</p><p>years of experience</p></div>
-          <div><p class="srf rakam">2</p><p>dentists on every case</p></div>
-          <div><p class="srf rakam">3D</p><p>digital planning</p></div>
+          <div><p class="srf rakam">35</p><p>{{ ui.aile.r1 }}</p></div>
+          <div><p class="srf rakam">2</p><p>{{ ui.aile.r2 }}</p></div>
+          <div><p class="srf rakam">3D</p><p>{{ ui.aile.r3 }}</p></div>
         </div>
-        <p><NuxtLink to="/dentists/" class="alt-cizgi">Meet the two dentists</NuxtLink></p>
+        <p><NuxtLink :to="yol('hekimler')!" class="alt-cizgi">{{ ui.aile.bag }}</NuxtLink></p>
       </div>
     </div>
   </section>

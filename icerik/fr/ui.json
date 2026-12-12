@@ -1,0 +1,308 @@
+{
+ "meta": {
+  "kod": "fr",
+  "html": "fr",
+  "ogLocale": "fr_FR",
+  "ad": "Français",
+  "onek": "/fr",
+  "seg": {
+   "tedaviler": "soins",
+   "bolge": "dentiste",
+   "hekimler": "dentistes",
+   "iletisim": "contact"
+  }
+ },
+ "ortak": {
+  "anaSayfa": "Accueil",
+  "ara": "Appeler le {tel}",
+  "waYaz": "Écrivez-nous sur WhatsApp",
+  "waSor": "Poser une question sur WhatsApp",
+  "harita": "Ouvrir dans Google Maps",
+  "devami": "En savoir plus",
+  "oku": "Lire",
+  "saat": "Horaires",
+  "herGun": "Tous les jours, de {a} à {k}",
+  "once": "Avant",
+  "sonra": "Après",
+  "onceSonraAria": "Passer de l'avant à l'après",
+  "atla": "Aller au contenu",
+  "kirintiAria": "Fil d'Ariane",
+  "dilSec": "Langue"
+ },
+ "wa": {
+  "genel": "Bonjour, je vous écris depuis ekinsipahi.com.tr.",
+  "konulu": "Bonjour, je vous écris depuis ekinsipahi.com.tr au sujet de : {konu}."
+ },
+ "bas": {
+  "ust": "Ouvert tous les jours, de {a} à {k}",
+  "adres": "Abide-i Hürriyet Caddesi, Şişli, Istanbul",
+  "logoAlt": "Cabinet dentaire · Şişli",
+  "logoAria": "Dt. Ekin Sipahi, accueil",
+  "menuAria": "Principal",
+  "menuDugme": "Menu",
+  "menu": {
+   "tedaviler": "Soins",
+   "hekimler": "Dentistes",
+   "acil": "Mal de dents",
+   "yurtdisi": "Depuis l'étranger",
+   "iletisim": "Contact"
+  }
+ },
+ "alt": {
+  "hakkinda": "Dt. Ekin Sipahi exerce au cabinet dentaire Dr. Dt. Devrim Biriken Sipahi, avec Dr. Dt. Devrim Biriken Sipahi.",
+  "tedaviler": "Soins",
+  "ihtiyac": "Quand vous avez besoin de nous",
+  "hekimler": "Les dentistes",
+  "iletisim": "Contact",
+  "adres": "Abide-i Hürriyet Cd. No:148, 4e étage, Şişli, Istanbul",
+  "saat": "Tous les jours, de {a} à {k}",
+  "yakin": "Près de chez vous",
+  "uyari": "Les informations de ce site ne remplacent pas un examen."
+ },
+ "sabit": {
+  "ara": "Appeler le cabinet"
+ },
+ "kapanis": {
+  "etiket": "Contact",
+  "baslik": "Montrez-nous le problème. Nous vous dirons ce qui peut être fait.",
+  "metin": "Envoyez une photo ou une radiographie sur WhatsApp. L'un des deux dentistes la regarde et vous répond personnellement. Le cabinet est ouvert tous les jours de {a} à {k}."
+ },
+ "aile": {
+  "fotoAlt": "Dr. Dt. Devrim Biriken Sipahi et Dt. Ekin Sipahi soignent ensemble un patient",
+  "etiket": "Un cabinet familial",
+  "baslik": "Une mère et son fils prennent soin de vous.",
+  "metin": "Dr. Dt. Devrim Biriken Sipahi compte 35 ans de pratique. Son fils, Dt. Ekin Sipahi, apporte l'implantologie et la dentisterie numérique. Votre plan de soins est établi par les deux, et l'on vous dit simplement ce dont vous avez besoin et ce dont vous n'avez pas besoin.",
+  "r1": "ans d'expérience",
+  "r2": "dentistes sur chaque cas",
+  "r3": "planification numérique",
+  "bag": "Faire connaissance avec les deux dentistes"
+ },
+ "icerik": {
+  "klinik": "Le cabinet",
+  "kart": "Deux dentistes, 35 ans d'expérience, un seul plan pour vous.",
+  "nerede": "Où",
+  "neredeD": "Şişli, Istanbul",
+  "dil": "Langue",
+  "dilD": "Nous parlons anglais",
+  "google": "Google",
+  "googleD": "{puan} sur {sayi} avis",
+  "sonuclar": "Résultats",
+  "sonuclarB": "Obtenus chez nos propres patients.",
+  "sorular": "Questions",
+  "sorularB": "Ce que demandent les patients.",
+  "ilgiliTedavi": "Soins liés",
+  "ilgiliNiyet": "Peut aussi vous aider",
+  "ilgiliBolge": "À proximité"
+ },
+ "ana": {
+  "baslik": "Dt. Ekin Sipahi | Cabinet dentaire familial à Şişli, Istanbul",
+  "aciklama": "35 ans d'expérience associés à l'implantologie numérique. Dt. Ekin Sipahi et Dr. Dt. Devrim Biriken Sipahi planifient ensemble chaque cas à Şişli, Istanbul. Ouvert tous les jours de 07:00 à 23:00.",
+  "etiket": "Un cabinet familial, deux générations",
+  "h1": "Trente-cinq ans d'expérience, associés à l'implantologie numérique.",
+  "giris": "Quel que soit l'état de vos dents, venez nous les montrer. Dr. Dt. Devrim Biriken Sipahi et Dt. Ekin Sipahi planifient ensemble chaque cas, et presque toujours, il existe une solution.",
+  "waRontgen": "Envoyez-nous votre radiographie sur WhatsApp",
+  "guven": "{puan} sur Google pour {sayi} avis · Nous parlons anglais · Ouvert tous les jours, {a}–{k}",
+  "fotoAlt": "Dr. Dt. Devrim Biriken Sipahi et Dt. Ekin Sipahi soignent ensemble un patient",
+  "fotoYazi": "La mère et le fils au travail au cabinet de Şişli.",
+  "guc": [
+   {
+    "rakam": "35",
+    "h": "ans de pratique",
+    "p": "Dr. Dt. Devrim Biriken Sipahi soigne des patients depuis 35 ans. C'est l'expérience qui nous dit de quel soin une dent a besoin, et de quel soin elle n'a pas besoin."
+   },
+   {
+    "rakam": "3D",
+    "h": "dentisterie numérique",
+    "p": "Les empreintes sont prises avec un scanner intra-oral 3D. Les implants et les couronnes sont planifiés sur le scan avant tout geste dans votre bouche."
+   },
+   {
+    "rakam": "Implant",
+    "h": "implantologie",
+    "p": "Dt. Ekin Sipahi s'est formé plus avant en implantologie orale. Pendant la cicatrisation, vous portez des dents provisoires : vous ne restez pas avec un vide."
+   }
+  ],
+  "tedaviEtiket": "Ce que nous soignons",
+  "tedaviH": "Vous apportez le problème. Nous avons les moyens de le résoudre.",
+  "tedaviP": "La chirurgie, la restauration et l'esthétique se font dans le même cabinet, par les deux mêmes dentistes. Un orthodontiste, un chirurgien et un parodontologue travaillent aussi avec nous.",
+  "acilH": "Une douleur qui ne peut pas attendre",
+  "acilP": "Le cabinet est ouvert tous les jours de {a} à {k}, dimanche compris.",
+  "acilBag": "Ouvert aujourd'hui",
+  "sonucEtiket": "Résultats",
+  "sonucH": "Le travail parle de lui-même.",
+  "sonucSekme": {
+   "zirkonyum": "Couronnes en zircone",
+   "kompozit": "Facettes en composite",
+   "kanal": "Traitement de canal"
+  },
+  "sonucIpucu": "Faites glisser la ligne sur la photo.",
+  "hekimEtiket": "Les dentistes",
+  "hekimH": "Deux générations examinent chaque cas.",
+  "devrimUnvan": "Dentiste, 35 ans de pratique",
+  "devrimP": "Le cabinet porte son nom et suit sa règle : ne faire que le soin dont la dent a besoin. Prothèses, facettes en composite, traitement de canal et extractions difficiles font partie de son travail de tous les jours.",
+  "ekinUnvan": "Dentiste, implantologie orale",
+  "ekinP": "Implants, interventions chirurgicales et dents réalisées avec un flux de travail entièrement numérique. Il parle anglais et s'entretient lui-même avec les patients venus de l'étranger.",
+  "hekimBag": "En savoir plus sur les deux dentistes",
+  "saatEtiket": "Quand vous avez besoin de nous",
+  "saatH": "Ouvert de {a} à {k}, tous les jours.",
+  "saatP": "Le soir, le samedi, le dimanche et les jours fériés, les horaires sont les mêmes. Nous sommes fermés la nuit, de {k} à {a}.",
+  "saatKart": {
+   "emergency-dentist-istanbul": {
+    "ad": "Mal de dents aujourd'hui",
+    "kisa": "Appelez ou écrivez d'abord. Nous vous disons quand venir."
+   },
+   "dentist-open-late-istanbul": {
+    "ad": "Ouvert jusqu'à 23:00",
+    "kisa": "Tous les soins se font aussi le soir."
+   },
+   "weekend-dentist-istanbul": {
+    "ad": "Samedi et dimanche",
+    "kisa": "Les deux dentistes sont là. Le laboratoire travaille aussi."
+   },
+   "dentist-open-sunday-istanbul": {
+    "ad": "Le dimanche",
+    "kisa": "La plupart des patients du dimanche viennent avec une douleur."
+   }
+  },
+  "yorumEtiket": "Ce que disent les patients",
+  "yorumP": "Moyenne de {sayi} avis sur notre cabinet sur Google.",
+  "yorumBag": "Les lire sur Google",
+  "yorumKaynak": "Avis Google",
+  "salonAlt": "Salle d'attente du cabinet",
+  "ziyaretEtiket": "Venir",
+  "ziyaretH": "Au centre de Şişli, à cinq minutes du métro.",
+  "ziyaret": [
+   [
+    "Horaires",
+    "Tous les jours, de {a} à {k}"
+   ],
+   [
+    "Adresse",
+    "Abide-i Hürriyet Cd. No:148, 4e étage, Şişli"
+   ],
+   [
+    "Métro",
+    "M2, Şişli-Mecidiyeköy. À deux stations de Taksim."
+   ],
+   [
+    "En voiture",
+    "Stationnement devant l'immeuble. Ascenseur à l'intérieur."
+   ]
+  ],
+  "yolSor": "Demander l'itinéraire",
+  "yolSorKonu": "l'itinéraire pour venir au cabinet",
+  "ziyaretFotoAlt": "Dr. Dt. Devrim Biriken Sipahi examine un patient au cabinet",
+  "yakinEtiket": "À Istanbul",
+  "yakinH": "Un dentiste, consultation en anglais, près de votre lieu de séjour.",
+  "yurtEtiket": "Depuis l'étranger",
+  "yurtH": "Vous venez à Istanbul pour vous faire soigner.",
+  "yurtP": "Des patients viennent nous voir du Canada, du Royaume-Uni, de Russie et de France. Nous étudions d'abord votre radiographie, pour que vous sachiez à quoi servira la visite avant de réserver un vol.",
+  "yurtWa": "Envoyer votre radiographie",
+  "yurtKonu": "un soin pour un patient venant de l'étranger",
+  "yurtBag": "Comment cela se passe",
+  "sssEtiket": "Questions",
+  "sssH": "Posées tous les jours.",
+  "sorular": [
+   {
+    "s": "Mon cas est difficile. Dois-je venir quand même ?",
+    "c": "Oui. Les cas difficiles sont examinés par les deux dentistes, et le plan est établi sur un scan numérique. Si vous le souhaitez, envoyez-nous d'abord votre radiographie."
+   },
+   {
+    "s": "Resterai-je sans dents pendant la cicatrisation d'un implant ?",
+    "c": "Non. Vous portez des dents provisoires pendant la période de cicatrisation."
+   },
+   {
+    "s": "Êtes-vous ouverts le dimanche et le soir ?",
+    "c": "Oui. Le cabinet est ouvert tous les jours de 07:00 à 23:00, dimanche compris."
+   },
+   {
+    "s": "Les dentistes parlent-ils anglais ?",
+    "c": "Oui. Dt. Ekin Sipahi parle anglais et s'adresse directement à vous, sans interprète."
+   },
+   {
+    "s": "J'habite à l'étranger. Comment commencer ?",
+    "c": "Sur WhatsApp. Envoyez votre radiographie et nous vous disons à quoi servirait la visite."
+   }
+  ]
+ },
+ "hekimler": {
+  "baslik": "Les dentistes : Dt. Ekin Sipahi et Dr. Dt. Devrim Biriken Sipahi",
+  "aciklama": "Une mère et son fils exercent ensemble à Şişli, Istanbul : 35 ans d'expérience clinique et un dentiste formé à l'implantologie orale et à la dentisterie numérique.",
+  "kirinti": "Les dentistes",
+  "h1": "Deux générations examinent chaque cas.",
+  "giris": "Vous êtes soigné par une mère et son fils. L'une apporte 35 ans au fauteuil, l'autre l'implantologie et un flux de travail numérique. Le plan d'un cas difficile est établi par les deux.",
+  "devrimUnvan": "Dentiste, 35 ans de pratique",
+  "devrimP": [
+   "Diplômée de la faculté de médecine dentaire de l'université d'Ankara, elle soigne des patients depuis 35 ans. Le cabinet porte son nom et suit sa règle : ne faire que le soin dont la dent a besoin.",
+   "Son travail de tous les jours : prothèses, facettes en composite, traitement de canal, préparation des dents et extractions difficiles ou chirurgicales."
+  ],
+  "devrimKunye": [
+   [
+    "Au cabinet",
+    "Aussi le samedi et le dimanche"
+   ],
+   [
+    "Approche",
+    "Peu invasive. Seulement ce qui est nécessaire."
+   ]
+  ],
+  "ekinUnvan": "Dentiste, implantologie orale",
+  "ekinP": [
+   "Il est diplômé de la faculté de médecine dentaire de l'université Istanbul Kent en 2025, puis a suivi un master en implantologie orale dans la même université.",
+   "Son travail : implants, interventions sur les tissus mous et autres actes chirurgicaux, et dents réalisées avec un flux de travail numérique sur scanner 3D. Il fait aussi des traitements de canal, des facettes et des extractions. Il parle anglais et s'entretient lui-même avec les patients venus de l'étranger."
+  ],
+  "diller": "Langues",
+  "dillerD": "Turc, anglais",
+  "sicil": "N° d'enregistrement",
+  "birlikteAlt": "Les deux dentistes soignent ensemble un patient",
+  "birlikteEtiket": "Travailler ensemble",
+  "birlikteH": "Ce que cela change pour vous.",
+  "birlikte": [
+   "Les deux dentistes sont au cabinet le samedi et le dimanche.",
+   "Nous ne taillons pas les dents sans raison. Quand le souhait est un plus beau sourire, les facettes en composite passent en premier.",
+   "Avant un implant, nous regardons si votre dent peut être conservée.",
+   "Les dents sont réalisées dans une teinte naturelle. Nous ne faisons pas de dents qui ressemblent à des carreaux blancs.",
+   "Un orthodontiste, un chirurgien et un parodontologue travaillent avec le cabinet."
+  ]
+ },
+ "iletisim": {
+  "baslik": "Contact et accès | Dt. Ekin Sipahi, Şişli Istanbul",
+  "aciklama": "WhatsApp, téléphone et itinéraire pour le cabinet de Abide-i Hürriyet Caddesi, Şişli, Istanbul. À cinq minutes à pied du métro. Ouvert tous les jours de 07:00 à 23:00.",
+  "kirinti": "Contact",
+  "h1": "Écrivez, appelez ou passez nous voir.",
+  "giris": "Le plus rapide est WhatsApp. Décrivez le problème et envoyez une photo ou une radiographie si vous en avez une. Un dentiste la lit et vous répond.",
+  "klinikEtiket": "Le cabinet",
+  "klinikAd": "Cabinet dentaire Dr. Dt. Devrim Biriken Sipahi",
+  "adres": "Adresse",
+  "adresD": "Merkez Mah., Abide-i Hürriyet Cd. No:148 D:11, 4e étage, Şişli, Istanbul",
+  "kapali": "Fermé",
+  "kapaliD": "de {k} à {a}",
+  "telefon": "Téléphone",
+  "yolEtiket": "Pour venir",
+  "yolH": "À cinq minutes à pied du métro.",
+  "yol": [
+   "Métro : M2 jusqu'à Şişli-Mecidiyeköy. Depuis Taksim, c'est la deuxième station en direction de Hacıosman.",
+   "Metrobüs : également à environ cinq minutes à pied.",
+   "En voiture : stationnement devant l'immeuble. Les patients utilisent aussi la rue d'en face et la rue latérale.",
+   "Le cabinet est au quatrième étage. L'immeuble a un ascenseur."
+  ],
+  "salonAlt": "Salle d'attente du cabinet"
+ },
+ "tedavilerSayfa": {
+  "baslik": "Soins dentaires à Şişli, Istanbul | Dt. Ekin Sipahi",
+  "aciklama": "Implants dentaires, couronnes en zircone monolithique, facettes en composite, traitement de canal, dents de sagesse et blanchiment des dents dans un cabinet familial à Şişli, Istanbul.",
+  "kirinti": "Soins",
+  "h1": "Vous apportez le problème. Nous avons les moyens de le résoudre.",
+  "giris": "Chaque soin ci-dessous est planifié par deux dentistes ensemble : l'une avec 35 ans de pratique, l'autre formé à l'implantologie orale et à la dentisterie numérique. Si une dent peut être conservée, nous la conservons.",
+  "wa": "Demander quel soin vous convient",
+  "digerEtiket": "Également réalisé au cabinet",
+  "digerP": "Obturations en composite couleur dent, détartrage, gouttières nocturnes contre le bruxisme, traitement des récessions gingivales, orthodontie avec bagues ou aligneurs transparents, et soins dentaires pour les enfants dès l'âge de deux ans. Écrivez-nous et nous vous dirons comment cela se passerait pour vous.",
+  "kapanis": "Vous ne savez pas quel soin vous convient ? Demandez à un dentiste."
+ },
+ "hata": {
+  "baslik": "Page introuvable | Dt. Ekin Sipahi",
+  "yok": "Page introuvable",
+  "sorun": "Un problème est survenu",
+  "h1": "Cette page n'existe pas.",
+  "ana": "Aller à la page d'accueil"
+ }
+}

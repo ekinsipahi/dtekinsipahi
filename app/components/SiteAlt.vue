@@ -1,8 +1,9 @@
 <script setup lang="ts">
-import { site, telBag, waBag } from '~/data/site'
-import { tedaviler } from '~/data/tedaviler'
-import { semtler } from '~/data/semtler'
-import { niyetler } from '~/data/niyetler'
+import alanlar from '~~/icerik/alanlar.json'
+import { site, telBag } from '~/data/site'
+const { ic, ui, yol, wa, f } = useIc()
+// Alt bilgide yalnızca kliniğe en yakın yedi bölge durur (bütün bölgeler tek yerde listelenmez).
+const yakin = (alanlar.altBilgi as string[]).filter(s => yol('bolge', s)).map(s => ({ ad: alanAd(ic, s), yol: yol('bolge', s)! }))
 </script>
 
 <template>
@@ -10,33 +11,33 @@ import { niyetler } from '~/data/niyetler'
     <div class="w dort ic">
       <div class="yigin a12">
         <img src="/img/logo-acik.png" alt="Ekin Sipahi" width="672" height="414" class="logo" loading="lazy">
-        <p>{{ site.ad }} works at {{ site.klinik }}, together with Dr. Dt. Devrim Biriken Sipahi.</p>
+        <p>{{ ui.alt.hakkinda }}</p>
         <a :href="site.instagram" target="_blank" rel="noopener" data-track="instagram">Instagram: {{ site.instagramAd }}</a>
       </div>
       <div class="yigin a12">
-        <p class="etiket">Treatments</p>
-        <NuxtLink v-for="t in tedaviler" :key="t.slug" :to="`/treatments/${t.slug}/`">{{ t.ad }}</NuxtLink>
+        <p class="etiket">{{ ui.alt.tedaviler }}</p>
+        <NuxtLink v-for="t in ic.tedaviler" :key="t.id" :to="yol('tedavi', t.id)!">{{ t.ad }}</NuxtLink>
       </div>
       <div class="yigin a12">
-        <p class="etiket">When you need us</p>
-        <NuxtLink v-for="n in niyetler" :key="n.slug" :to="`/${n.slug}/`">{{ n.ad }}</NuxtLink>
-        <NuxtLink to="/dentists/">The dentists</NuxtLink>
+        <p class="etiket">{{ ui.alt.ihtiyac }}</p>
+        <NuxtLink v-for="n in ic.niyetler" :key="n.id" :to="yol('niyet', n.id)!">{{ n.ad }}</NuxtLink>
+        <NuxtLink :to="yol('hekimler')!">{{ ui.alt.hekimler }}</NuxtLink>
       </div>
       <div class="yigin a12">
-        <p class="etiket">Contact</p>
+        <p class="etiket">{{ ui.alt.iletisim }}</p>
         <a :href="telBag" data-track="telefon">{{ site.telefonGorunen }}</a>
-        <a :href="waBag()" target="_blank" rel="noopener" data-track="whatsapp">WhatsApp</a>
-        <a :href="site.harita" target="_blank" rel="noopener" data-track="harita">Abide-i Hürriyet Cd. No:148, 4th floor, Şişli, Istanbul</a>
-        <span>Every day {{ site.saat.acilis }} to {{ site.saat.kapanis }}</span>
+        <a :href="wa()" target="_blank" rel="noopener" data-track="whatsapp">WhatsApp</a>
+        <a :href="site.harita" target="_blank" rel="noopener" data-track="harita">{{ ui.alt.adres }}</a>
+        <span>{{ f(ui.alt.saat) }}</span>
       </div>
     </div>
     <div class="w yakin">
-      <span class="etiket">Near you</span>
-      <NuxtLink v-for="s in semtler.slice(0, 6)" :key="s.slug" :to="`/dentist/${s.slug}/`">{{ s.ad }}</NuxtLink>
+      <span class="etiket">{{ ui.alt.yakin }}</span>
+      <NuxtLink v-for="s in yakin" :key="s.yol" :to="s.yol">{{ s.ad }}</NuxtLink>
     </div>
     <div class="w son">
       <span>© {{ site.ad }}</span>
-      <span>The information on this site does not replace an examination.</span>
+      <span>{{ ui.alt.uyari }}</span>
     </div>
   </footer>
 </template>

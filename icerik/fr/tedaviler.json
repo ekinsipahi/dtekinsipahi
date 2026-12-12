@@ -1,0 +1,537 @@
+{
+ "sayfalar": [
+  {
+   "id": "dental-implants",
+   "slug": "implants-dentaires",
+   "ad": "Implants dentaires",
+   "sorun": "Dents manquantes",
+   "kisa": "Implants planifiés sur un scan numérique, avec des dents provisoires pendant la cicatrisation.",
+   "baslik": "Implants dentaires à Şişli, Istanbul | Dt. Ekin Sipahi",
+   "aciklama": "Implants dentaires planifiés sur une radio panoramique et un scan numérique à Şişli, Istanbul. Dents provisoires pendant la cicatrisation. Ouvert tous les jours de 07:00 à 23:00.",
+   "h1": "Implants dentaires, planifiés sur un scan numérique.",
+   "giris": "Avant de parler d'implant, nous regardons si votre propre dent peut être conservée. Quand ce n'est pas possible, l'implant est planifié sur une radiographie et un scan numérique, et vous portez des dents provisoires pendant la cicatrisation.",
+   "konu": "des implants dentaires",
+   "ozet": [
+    [
+     "Planification",
+     "Radio panoramique au cabinet, tomographie quand l'os demande à être vu en trois dimensions, empreinte numérique"
+    ],
+    [
+     "Dents définitives",
+     "Environ trois mois après la chirurgie"
+    ],
+    [
+     "Pendant la cicatrisation",
+     "Dents provisoires"
+    ],
+    [
+     "Système d'implant",
+     "SIN"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Première question : la dent peut-elle rester ?",
+     "p": [
+      "Un implant remplace une dent déjà perdue ou qui ne peut pas être sauvée. Nous ne trouvons pas juste d'arracher des dents encore utilisables pour poser des implants. La première étape est donc toujours la même : nous regardons si un traitement de canal ou une restauration peut garder la dent dans votre bouche."
+     ]
+    },
+    {
+     "h": "Comment se déroule le traitement",
+     "liste": [
+      "Évaluation. Nous vous examinons et nous faisons une radio panoramique au cabinet. Quand l'os doit être vu en trois dimensions, une tomographie s'y ajoute.",
+      "Chirurgie. L'implant est posé. Si la largeur et la densité de l'os sont bonnes, cela peut se faire dans la même séance que l'extraction.",
+      "Dents provisoires. Nous ne vous renvoyons pas chez vous avec un vide. Si l'os est bon, les dents provisoires peuvent être fixées tout de suite sur l'implant.",
+      "Dents définitives. Environ trois mois plus tard, une fois l'implant solidaire de l'os, l'empreinte est prise avec un scanner numérique et les dents définitives sont posées."
+     ]
+    },
+    {
+     "h": "Une dent seule ou une arcade complète",
+     "p": [
+      "Nous posons des implants isolés et nous restaurons des arcades complètes. Pour une arcade complète, nous utilisons en général des dents vissées ; les couronnes scellées sont réservées aux restaurations de quelques éléments. Quand il n'y a pas assez d'os, les implants courts font partie des options que nous étudions."
+     ]
+    },
+    {
+     "h": "Un exemple du cabinet",
+     "p": [
+      "Une patiente de 65 ans est venue avec les dents du fond de la mâchoire inférieure droite manquantes. Nous avons posé trois implants et planifié un bridge dessus. L'empreinte a été prise avec le scanner numérique. Après environ trois mois de cicatrisation, le bridge en zircone a été préparé et posé en une journée."
+     ]
+    },
+    {
+     "h": "Ce qui peut mal tourner, et ce que nous faisons alors",
+     "p": [
+      "Un implant peut échouer. Les causes habituelles sont une inflammation autour de l'implant, un tabagisme important et un brossage insuffisant. Un implant qui a échoué peut être refait, parfois à une autre position. Nous vous le disons avant le traitement, pas après."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Serai-je sans dents pendant la cicatrisation de l'implant ?",
+     "c": "Non. Vous portez des dents provisoires pendant la période de cicatrisation."
+    },
+    {
+     "s": "Combien de temps dure un traitement par implant ?",
+     "c": "Les dents définitives sont posées environ trois mois après la chirurgie, une fois l'implant solidaire de l'os."
+    },
+    {
+     "s": "L'implant peut-il être posé le jour de l'extraction ?",
+     "c": "Oui, quand la largeur et la densité de l'os sont bonnes. Nous décidons après l'examen et la radiographie."
+    },
+    {
+     "s": "Quel système d'implant utilisez-vous ?",
+     "c": "Nous utilisons le système d'implants SIN."
+    },
+    {
+     "s": "J'habite à l'étranger. Combien de fois dois-je venir ?",
+     "c": "Le traitement comporte deux étapes espacées d'environ trois mois : la chirurgie et les dents définitives. Envoyez-nous votre radiographie sur WhatsApp et nous vous dirons ce que votre cas demande."
+    }
+   ],
+   "ilgili": [
+    "zirconia-crowns",
+    "root-canal-treatment"
+   ]
+  },
+  {
+   "id": "zirconia-crowns",
+   "slug": "couronnes-zircone",
+   "ad": "Couronnes en zircone",
+   "sorun": "Couronnes anciennes ou usées",
+   "kisa": "Renouvelées en zircone monolithique, dans une teinte choisie pour vous.",
+   "baslik": "Couronnes en zircone monolithique à Şişli, Istanbul | Dt. Ekin Sipahi",
+   "aciklama": "Couronnes en zircone monolithique pour dents de devant et du fond à Şişli, Istanbul. Empreinte numérique, teinte choisie pour chaque patient. Ouvert tous les jours de 07:00 à 23:00.",
+   "h1": "Couronnes en zircone monolithique, dans une teinte qui va à votre visage.",
+   "giris": "Nous utilisons la zircone monolithique sur toutes les dents, y compris celles de devant. L'empreinte est numérique, la teinte est choisie pour vous, et nous ne faisons pas de dents qui ressemblent à des carreaux blancs.",
+   "konu": "des couronnes en zircone",
+   "ozet": [
+    [
+     "Matériau",
+     "Zircone monolithique, sur les dents de devant et du fond"
+    ],
+    [
+     "Empreinte",
+     "Numérique, avec un scanner intra-oral 3D"
+    ],
+    [
+     "Pose",
+     "Dans la plupart des cas, un jour après le scan"
+    ],
+    [
+     "Teinte",
+     "Choisie pour chaque patient"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Quand une couronne est la bonne réponse",
+     "p": [
+      "Une couronne est prévue pour une dent qui a perdu beaucoup de sa structure, par exemple après une grosse obturation ou un traitement de canal, et pour les anciennes couronnes à renouveler. Si la dent a besoin d'un traitement de canal, il passe en premier ; la couronne est faite ensuite. Nous ne taillons pas des dents saines sans raison : quand le souhait est seulement un plus beau sourire, nous regardons d'abord les facettes en composite."
+     ]
+    },
+    {
+     "h": "Pourquoi la zircone monolithique",
+     "p": [
+      "La zircone est dure et durable. Les céramiques vitreuses peuvent paraître un peu plus délicates, mais elles sont plus fragiles. Nous trouvons que la zircone monolithique est le matériau le plus adapté et nous l'utilisons sur toutes les dents, y compris à l'avant."
+     ]
+    },
+    {
+     "h": "Teinte et forme",
+     "p": [
+      "Il n'y a pas de teinte standard. La couleur est choisie pour chaque personne, et nous cherchons le résultat le plus naturel plutôt que le plus blanc. La forme des dents est choisie en tenant compte de votre visage."
+     ]
+    },
+    {
+     "h": "Combien de jours cela prend",
+     "p": [
+      "L'empreinte est prise de façon numérique avec un scanner 3D. Notre laboratoire travaille aussi le week-end, et dans la plupart des cas les couronnes sont posées un jour après le scan. D'ici là, vous portez des dents provisoires. Les dents provisoires ne servent qu'à l'apparence : ne mordez pas d'aliments durs avec elles."
+     ]
+    },
+    {
+     "h": "Prendre soin d'une couronne",
+     "p": [
+      "Une dent sous une couronne peut quand même se carier si elle n'est pas brossée, et cela peut aller jusqu'à la perte de la dent. Une mauvaise odeur sous une couronne vient d'un mauvais ajustement ou d'une carie en dessous ; avec une couronne bien ajustée, ce n'est généralement pas un problème."
+     ]
+    }
+   ],
+   "vaka": "zirkonyum",
+   "sorular": [
+    {
+     "s": "Utilisez-vous la zircone aussi sur les dents de devant ?",
+     "c": "Oui. Nous utilisons la zircone monolithique sur toutes les dents, y compris celles de devant."
+    },
+    {
+     "s": "Combien de temps attends-je mes couronnes ?",
+     "c": "L'empreinte est numérique et, dans la plupart des cas, les couronnes sont posées un jour après le scan. Entre les deux, vous portez des dents provisoires."
+    },
+    {
+     "s": "Mes dents auront-elles l'air trop blanches ?",
+     "c": "Non. La teinte est choisie pour chaque patient et nous cherchons un résultat naturel."
+    },
+    {
+     "s": "La dent sous une couronne peut-elle se carier ?",
+     "c": "Oui, si elle n'est pas brossée et entretenue. Une couronne ne remplace pas le brossage."
+    }
+   ],
+   "ilgili": [
+    "composite-veneers",
+    "dental-implants"
+   ]
+  },
+  {
+   "id": "composite-veneers",
+   "slug": "facettes-composite",
+   "ad": "Facettes en composite",
+   "sorun": "Un sourire que vous voulez changer",
+   "kisa": "Facettes en composite posées sans tailler les dents.",
+   "baslik": "Facettes en composite sans tailler les dents, Şişli Istanbul | Dt. Ekin Sipahi",
+   "aciklama": "Facettes en composite (bonding) posées sans tailler les dents, à Şişli, Istanbul. Le projet est essayé dans votre bouche avant tout geste définitif.",
+   "h1": "Facettes en composite, posées sans tailler vos dents.",
+   "giris": "La plupart des personnes qui nous demandent un nouveau sourire veulent des dents plus droites et plus belles sans les faire tailler. Les facettes en composite font exactement cela, et c'est le soin esthétique que nous réalisons le plus souvent.",
+   "konu": "des facettes en composite",
+   "ozet": [
+    [
+     "Réduction de la dent",
+     "Aucune"
+    ],
+    [
+     "Séances",
+     "Généralement deux"
+    ],
+    [
+     "Matériaux",
+     "Composites Tokuyama Estelite Asteria et 3M"
+    ],
+    [
+     "Avant tout geste définitif",
+     "Le projet est essayé dans votre bouche"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Ce qu'est une facette en composite",
+     "p": [
+      "Une facette en composite, aussi appelée bonding, est une fine couche de composite couleur dent modelée directement sur la dent. La dent n'est pas limée. Elle convient bien aux dents légèrement chevauchées, aux espaces et aux bords usés."
+     ]
+    },
+    {
+     "h": "Vous voyez avant de décider",
+     "p": [
+      "Nous commençons par un essai dans votre propre bouche. Vous voyez le projet sur vos dents, et rien de définitif n'est fait tant que vous ne l'avez pas approuvé. S'il y a quelque chose que vous n'aimez pas, nous le modifions ensemble. Le travail est généralement terminé en deux séances."
+     ]
+    },
+    {
+     "h": "Composite ou céramique ?",
+     "p": [
+      "Les facettes en céramique et en e.max demandent d'enlever 0,5 à 1 mm de dent. Il n'existe pas de facette en céramique qui laisse la dent complètement intacte. C'est pourquoi nous ne trouvons pas juste de tailler les dents de jeunes patients seulement pour améliorer l'apparence. La céramique est quelque chose que nous envisageons plutôt chez des patients plus âgés avec peu de chevauchement, et nous regardons aussi des habitudes comme le serrement des dents avant de choisir."
+     ]
+    },
+    {
+     "h": "Combien de temps elles durent",
+     "p": [
+      "Avec de bons soins et des visites de nettoyage régulières, un polissage est souvent tout ce dont une facette en composite a besoin. Certains patients reviennent après vingt ans seulement pour faire polir leurs facettes. Les taches de surface sont éliminées par polissage lors de la visite de nettoyage ; la couleur elle-même ne change pas de façon permanente."
+     ]
+    }
+   ],
+   "vaka": "kompozit",
+   "sorular": [
+    {
+     "s": "Mes dents sont-elles taillées pour des facettes en composite ?",
+     "c": "Non. Les facettes en composite sont posées sans tailler les dents."
+    },
+    {
+     "s": "Combien de visites demandent les facettes en composite ?",
+     "c": "Généralement deux séances. Le projet est d'abord essayé dans votre bouche."
+    },
+    {
+     "s": "Peut-on poser des facettes en céramique sans tailler ?",
+     "c": "Non. Les facettes en céramique et en e.max demandent une réduction de la dent de 0,5 à 1 mm. Si vous ne voulez pas que vos dents soient taillées, le composite est le choix le plus adapté."
+    },
+    {
+     "s": "Les facettes en composite se tachent-elles ?",
+     "c": "Des taches de surface peuvent se former, et elles sont éliminées par polissage lors de la visite de nettoyage."
+    }
+   ],
+   "ilgili": [
+    "teeth-whitening",
+    "zirconia-crowns"
+   ]
+  },
+  {
+   "id": "root-canal-treatment",
+   "slug": "traitement-de-canal",
+   "ad": "Traitement de canal (dévitalisation)",
+   "sorun": "Une dent que vous craignez de perdre",
+   "kisa": "Généralement terminé en une seule visite, pour que la dent reste dans votre bouche.",
+   "baslik": "Traitement de canal en une visite, Şişli Istanbul | Dt. Ekin Sipahi",
+   "aciklama": "Traitement de canal (dévitalisation) à Şişli, Istanbul, généralement terminé en une séance de 10 à 60 minutes. Le but est de garder votre propre dent. Ouvert tous les jours de 07:00 à 23:00.",
+   "h1": "Traitement de canal, généralement en une visite.",
+   "giris": "Le traitement de canal (dévitalisation) permet de garder une dent très cariée ou douloureuse au lieu de l'arracher. Dans notre cabinet, il est généralement terminé en une seule séance.",
+   "konu": "un traitement de canal",
+   "ozet": [
+    [
+     "Séances",
+     "Généralement une"
+    ],
+    [
+     "Temps au fauteuil",
+     "De 10 à 60 minutes, selon les canaux"
+    ],
+    [
+     "Manger",
+     "Une fois l'anesthésie dissipée"
+    ],
+    [
+     "Grossesse et allaitement",
+     "Le traitement peut être fait"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Quand vous en avez besoin",
+     "p": [
+      "Une légère sensibilité signifie généralement que la carie s'approche du nerf. Si on la laisse, elle peut devenir plus tard un cas de traitement de canal ; le délai dépend de la profondeur de la carie. Dès que la douleur a commencé, n'attendez pas. Nous ne conseillons pas de remèdes maison contre le mal de dents : un antalgique peut le calmer un moment, mais la carie continue de s'enfoncer."
+     ]
+    },
+    {
+     "h": "Combien de temps cela prend",
+     "p": [
+      "Dans notre cabinet, un traitement de canal dure entre 10 minutes et une heure et se termine en une séance. Les dents du fond avec plusieurs canaux ou des canaux courbes demandent plus de temps. Vous pouvez manger une fois l'anesthésie dissipée. Une certaine sensibilité après coup peut survenir quand une grande partie de la dent a été détruite."
+     ]
+    },
+    {
+     "h": "Abcès et gonflement",
+     "p": [
+      "Une dent avec un abcès est traitée par un traitement de canal qui draine aussi l'infection. Les antibiotiques seuls ne règlent pas le problème, et nous les prescrivons seulement quand la radiographie en montre la raison. Si la dent ne peut pas être sauvée, elle est extraite ; cette décision est prise après l'examen. Un gonflement qui gagne l'œil ou le cou, ou une difficulté à respirer ou à avaler, demande l'hôpital sans attendre."
+     ]
+    },
+    {
+     "h": "Après le traitement de canal",
+     "p": [
+      "Si la dent a perdu beaucoup de sa structure, elle est recouverte d'une couronne après le traitement de canal, dans cet ordre. Un traitement de canal qui a échoué peut être refait. Certaines dents ne peuvent pas être sauvées la deuxième fois ; cela dépend de la dent et de l'os autour, et nous vous disons ce qu'il en est."
+     ]
+    },
+    {
+     "h": "Un exemple du cabinet",
+     "p": [
+      "Un patient est venu nous voir après un coup sur une dent de devant. Le traitement de canal a été terminé en deux séances. La dent avait foncé, elle a donc été éclaircie de l'intérieur en quelques visites de plus, sans changer l'aspect du sourire."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Combien de visites demande un traitement de canal ?",
+     "c": "Généralement une. Il dure entre 10 minutes et une heure selon les canaux."
+    },
+    {
+     "s": "Quand puis-je manger après un traitement de canal ?",
+     "c": "Quand l'anesthésie est dissipée."
+    },
+    {
+     "s": "Un traitement de canal peut-il être fait pendant la grossesse ?",
+     "c": "Oui. Le traitement de canal et les obturations peuvent être faits pendant la grossesse et l'allaitement."
+    },
+    {
+     "s": "Un traitement de canal qui a échoué peut-il être refait ?",
+     "c": "Oui, un retraitement est possible. Certaines dents ne peuvent pas être sauvées ; nous vous le disons après l'examen et la radiographie."
+    }
+   ],
+   "ilgili": [
+    "zirconia-crowns",
+    "wisdom-tooth-removal"
+   ]
+  },
+  {
+   "id": "wisdom-tooth-removal",
+   "slug": "extraction-dent-de-sagesse",
+   "ad": "Extraction de dent de sagesse",
+   "sorun": "Une dent de sagesse qui gêne",
+   "kisa": "Celle qui fait mal est extraite. Celle qui ne gêne pas est laissée en place.",
+   "baslik": "Extraction de dent de sagesse à Şişli, Istanbul | Dt. Ekin Sipahi",
+   "aciklama": "Extraction de dent de sagesse à Şişli, Istanbul. Les dents de sagesse douloureuses sont extraites, celles qui ne gênent pas sont laissées. Ouvert tous les jours de 07:00 à 23:00, dimanche compris.",
+   "h1": "Dents de sagesse : celle qui fait mal est extraite, celle qui ne gêne pas reste.",
+   "giris": "Une dent de sagesse qui fait mal doit être extraite ; rien d'autre ne règle le problème. Une dent de sagesse qui ne gêne pas n'a pas besoin d'être touchée.",
+   "konu": "une dent de sagesse",
+   "ozet": [
+    [
+     "Durée de l'extraction",
+     "De 1 à 20 minutes, selon la position de la dent"
+    ],
+    [
+     "Anesthésie",
+     "Dissipée en environ deux heures"
+    ],
+    [
+     "Points de suture",
+     "Seulement après les extractions difficiles"
+    ],
+    [
+     "Sport",
+     "Après 48 heures"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "L'extraire ou la laisser ?",
+     "p": [
+      "La douleur d'une dent de sagesse irradie vers l'oreille, la gorge et tout un côté du visage. Dans ce cas, la dent est extraite. Si votre dent de sagesse ne provoque ni douleur ni dégât, nous ne l'extrayons pas simplement parce qu'elle est là."
+     ]
+    },
+    {
+     "h": "Difficulté de l'extraction",
+     "p": [
+      "Une extraction dure d'une minute à vingt minutes. Plus la dent est inclinée, plus elle est difficile ; les plus difficiles sont les dents dont la couronne est tournée vers l'arrière et les dents couchées sur le côté. Nous vous disons de quel type est la vôtre après la radiographie."
+     ]
+    },
+    {
+     "h": "Les premiers jours après",
+     "liste": [
+      "Ne crachez pas. Un léger suintement s'avale. Cracher est une cause fréquente de saignement qui ne s'arrête pas.",
+      "Rien de très chaud ni de très froid. Pas de thé et pas d'alcool.",
+      "Fumez le moins possible, et pas du tout pendant au moins le premier jour.",
+      "Ne mâchez pas de ce côté. Brossez-vous les dents comme d'habitude et gardez la zone propre.",
+      "Utilisez de la glace après une extraction difficile, pour limiter le gonflement.",
+      "La douleur dure quelques jours ; après une extraction chirurgicale, elle peut durer jusqu'à une semaine.",
+      "Si le saignement est important, ou si l'anesthésie ne s'est pas dissipée au bout de deux heures, contactez-nous."
+     ]
+    },
+    {
+     "h": "Une douleur qui commence quelques jours plus tard",
+     "p": [
+      "Une douleur qui commence un à trois jours après l'extraction, avec une alvéole d'aspect vide, est une alvéolite (« dry socket »). Cracher, fumer beaucoup et boire à la paille en sont les causes habituelles. Revenez et nous la traitons."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Faut-il extraire toutes les dents de sagesse ?",
+     "c": "Non. Une dent de sagesse qui fait mal est extraite. Une dent qui ne gêne pas est laissée en place."
+    },
+    {
+     "s": "Combien de temps dure l'extraction d'une dent de sagesse ?",
+     "c": "D'une minute à vingt minutes environ, selon la position de la dent."
+    },
+    {
+     "s": "Puis-je me faire extraire une dent de sagesse un dimanche ?",
+     "c": "Oui. Le cabinet est ouvert tous les jours de 07:00 à 23:00, et le dimanche, la plupart de nos patients viennent à cause d'une douleur."
+    },
+    {
+     "s": "Quand puis-je refaire du sport après l'extraction ?",
+     "c": "Après 48 heures."
+    }
+   ],
+   "ilgili": [
+    "root-canal-treatment",
+    "dental-implants"
+   ]
+  },
+  {
+   "id": "teeth-whitening",
+   "slug": "blanchiment-des-dents",
+   "ad": "Blanchiment des dents",
+   "sorun": "Des dents qui ont foncé",
+   "kisa": "Blanchiment réalisé au cabinet, en une séance d'environ une heure.",
+   "baslik": "Blanchiment des dents au cabinet à Şişli, Istanbul | Dt. Ekin Sipahi",
+   "aciklama": "Blanchiment des dents réalisé au cabinet en une séance d'environ une heure, à Şişli, Istanbul. À qui il convient, combien de temps il dure et ce qu'il faut éviter ensuite.",
+   "h1": "Blanchiment des dents, réalisé au cabinet en environ une heure.",
+   "giris": "Nous blanchissons les dents au cabinet, en une seule séance. Nous ne remettons pas de gouttières de blanchiment à utiliser à la maison.",
+   "konu": "un blanchiment des dents",
+   "ozet": [
+    [
+     "Où",
+     "Au cabinet"
+    ],
+    [
+     "Séance",
+     "Une, d'environ une heure"
+    ],
+    [
+     "Produit",
+     "Biowhiten"
+    ],
+    [
+     "Ensuite",
+     "Éviter pendant une semaine les aliments et boissons qui tachent"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Le blanchiment est-il nocif ?",
+     "p": [
+      "Un blanchiment bien fait n'abîme pas les dents. La sensibilité qui suit dépend beaucoup du produit utilisé. Nous utilisons Biowhiten."
+     ]
+    },
+    {
+     "h": "Qui doit attendre",
+     "p": [
+      "Nous ne blanchissons pas des dents déjà très sensibles. On traite d'abord la cause de la sensibilité, par exemple avec des obturations ou un petit geste sur la gencive, et le blanchiment peut devenir possible ensuite."
+     ]
+    },
+    {
+     "h": "Combien de temps il dure",
+     "p": [
+      "Cela varie d'une personne à l'autre : de trois mois à un an, et en moyenne un à deux ans. Le tabac, la quantité de thé et de café que vous buvez, et le tartre le raccourcissent. Le blanchiment peut être renouvelé."
+     ]
+    },
+    {
+     "h": "Après la séance",
+     "p": [
+      "Pendant une semaine, restez à l'écart de ce qui tache, comme le vin rouge. Si le but est aussi une autre forme et pas seulement une couleur plus claire, les facettes en composite peuvent être une meilleure réponse, et nous vous le disons."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Combien de temps dure le blanchiment ?",
+     "c": "Une séance d'environ une heure, au cabinet."
+    },
+    {
+     "s": "Remettez-vous des gouttières de blanchiment pour la maison ?",
+     "c": "Non. Nous blanchissons uniquement au cabinet."
+    },
+    {
+     "s": "Combien de temps le résultat dure-t-il ?",
+     "c": "En moyenne un à deux ans. Le tabac, le thé, le café et le tartre le raccourcissent."
+    },
+    {
+     "s": "Mes dents sont très sensibles. Puis-je les faire blanchir ?",
+     "c": "Pas tout de suite. La cause de la sensibilité est traitée d'abord ; le blanchiment peut être possible ensuite."
+    }
+   ],
+   "ilgili": [
+    "composite-veneers",
+    "zirconia-crowns"
+   ]
+  }
+ ],
+ "vakalar": {
+  "zirkonyum": [
+   {
+    "baslik": "Anciennes couronnes, renouvelées",
+    "metin": "Avant : couronnes supérieures usées et dents inférieures tachées. Après : les deux renouvelées en zircone monolithique.",
+    "once": "/img/zirkonyum-once.webp",
+    "sonra": "/img/zirkonyum-sonra.webp"
+   },
+   {
+    "baslik": "Dents usées et tachées",
+    "metin": "Avant : taches, usure et bords ébréchés. Après : le sourire reconstruit en zircone monolithique, avec une teinte restée naturelle.",
+    "once": "/img/zirkonyum-2-once.webp",
+    "sonra": "/img/zirkonyum-2-sonra.webp"
+   }
+  ],
+  "kompozit": [
+   {
+    "baslik": "Un nouveau sourire, sans dents taillées",
+    "metin": "Les dents n'ont pas du tout été taillées. Seul du composite a été utilisé.",
+    "once": "/img/kompozit-once.webp",
+    "sonra": "/img/kompozit-sonra.webp"
+   }
+  ],
+  "kanal": [
+   {
+    "baslik": "Une dent de devant foncée après un coup",
+    "metin": "Traitement de canal en deux séances, puis la dent a été éclaircie de l'intérieur en quelques visites de plus.",
+    "once": "/img/kanal-once.webp",
+    "sonra": "/img/kanal-sonra.webp"
+   }
+  ]
+ }
+}

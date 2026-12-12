@@ -1,0 +1,308 @@
+{
+ "meta": {
+  "kod": "en",
+  "html": "en",
+  "ogLocale": "en_GB",
+  "ad": "English",
+  "onek": "",
+  "seg": {
+   "tedaviler": "treatments",
+   "bolge": "dentist",
+   "hekimler": "dentists",
+   "iletisim": "contact"
+  }
+ },
+ "ortak": {
+  "anaSayfa": "Home",
+  "ara": "Call {tel}",
+  "waYaz": "Write to us on WhatsApp",
+  "waSor": "Ask on WhatsApp",
+  "harita": "Open in Google Maps",
+  "devami": "Read more",
+  "oku": "Read",
+  "saat": "Hours",
+  "herGun": "Every day, {a} to {k}",
+  "once": "Before",
+  "sonra": "After",
+  "onceSonraAria": "Move between before and after",
+  "atla": "Skip to content",
+  "kirintiAria": "Breadcrumb",
+  "dilSec": "Language"
+ },
+ "wa": {
+  "genel": "Hello, I am writing from ekinsipahi.com.tr.",
+  "konulu": "Hello, I am writing from ekinsipahi.com.tr about {konu}."
+ },
+ "bas": {
+  "ust": "Open every day, {a} to {k}",
+  "adres": "Abide-i Hürriyet Caddesi, Şişli, Istanbul",
+  "logoAlt": "Dental clinic · Şişli",
+  "logoAria": "Dt. Ekin Sipahi, home",
+  "menuAria": "Main",
+  "menuDugme": "Menu",
+  "menu": {
+   "tedaviler": "Treatments",
+   "hekimler": "Dentists",
+   "acil": "Tooth pain",
+   "yurtdisi": "From abroad",
+   "iletisim": "Contact"
+  }
+ },
+ "alt": {
+  "hakkinda": "Dt. Ekin Sipahi works at Dr. Dt. Devrim Biriken Sipahi Dental Clinic, together with Dr. Dt. Devrim Biriken Sipahi.",
+  "tedaviler": "Treatments",
+  "ihtiyac": "When you need us",
+  "hekimler": "The dentists",
+  "iletisim": "Contact",
+  "adres": "Abide-i Hürriyet Cd. No:148, 4th floor, Şişli, Istanbul",
+  "saat": "Every day {a} to {k}",
+  "yakin": "Near you",
+  "uyari": "The information on this site does not replace an examination."
+ },
+ "sabit": {
+  "ara": "Call the clinic"
+ },
+ "kapanis": {
+  "etiket": "Contact",
+  "baslik": "Show us the problem. We will tell you what can be done.",
+  "metin": "Send a photograph or an X-ray on WhatsApp. One of the two dentists reads it and answers you personally. The clinic is open every day from {a} to {k}."
+ },
+ "aile": {
+  "fotoAlt": "Dr. Dt. Devrim Biriken Sipahi and Dt. Ekin Sipahi treating a patient together",
+  "etiket": "A family clinic",
+  "baslik": "A mother and her son look after you here.",
+  "metin": "Dr. Dt. Devrim Biriken Sipahi has 35 years in the chair. Her son, Dt. Ekin Sipahi, brings implantology and digital dentistry. Your plan is made by both of them, and you are told plainly what you need and what you do not.",
+  "r1": "years of experience",
+  "r2": "dentists on every case",
+  "r3": "digital planning",
+  "bag": "Meet the two dentists"
+ },
+ "icerik": {
+  "klinik": "The clinic",
+  "kart": "Two dentists, 35 years of experience, one plan for you.",
+  "nerede": "Where",
+  "neredeD": "Şişli, Istanbul",
+  "dil": "Language",
+  "dilD": "English spoken",
+  "google": "Google",
+  "googleD": "{puan} from {sayi} reviews",
+  "sonuclar": "Results",
+  "sonuclarB": "From our own patients.",
+  "sorular": "Questions",
+  "sorularB": "What patients ask.",
+  "ilgiliTedavi": "Related treatments",
+  "ilgiliNiyet": "Also useful",
+  "ilgiliBolge": "Nearby"
+ },
+ "ana": {
+  "baslik": "Dt. Ekin Sipahi | Family Dental Clinic in Şişli, Istanbul",
+  "aciklama": "35 years of experience joined with digital implantology. Dt. Ekin Sipahi and Dr. Dt. Devrim Biriken Sipahi plan every case together in Şişli, Istanbul. Open every day 07:00–23:00.",
+  "etiket": "A family clinic, two generations",
+  "h1": "Thirty-five years of experience, joined with digital implantology.",
+  "giris": "Whatever state your teeth are in, come and let us look. Dr. Dt. Devrim Biriken Sipahi and Dt. Ekin Sipahi plan every case together, and for almost every case there is a way forward.",
+  "waRontgen": "Send us your X-ray on WhatsApp",
+  "guven": "{puan} on Google from {sayi} reviews · English spoken · Open every day {a}–{k}",
+  "fotoAlt": "Dr. Dt. Devrim Biriken Sipahi and Dt. Ekin Sipahi treating a patient together",
+  "fotoYazi": "Mother and son at work in the clinic in Şişli.",
+  "guc": [
+   {
+    "rakam": "35",
+    "h": "years in practice",
+    "p": "Dr. Dt. Devrim Biriken Sipahi has been treating patients for 35 years. Experience is what tells us which treatment a tooth needs, and which it does not."
+   },
+   {
+    "rakam": "3D",
+    "h": "digital dentistry",
+    "p": "Impressions are taken with an intraoral 3D scanner. Implants and crowns are planned on the scan before anything is done in your mouth."
+   },
+   {
+    "rakam": "Implant",
+    "h": "implantology",
+    "p": "Dt. Ekin Sipahi trained further in oral implantology. During healing you wear temporary teeth, so you are not left with a gap."
+   }
+  ],
+  "tedaviEtiket": "What we treat",
+  "tedaviH": "You bring the problem. We have the means to solve it.",
+  "tedaviP": "Surgery, restoration and aesthetics are done in the same clinic, by the same two dentists. An orthodontist, a surgeon and a periodontist work with us as well.",
+  "acilH": "Pain that cannot wait",
+  "acilP": "The clinic is open every day from {a} to {k}, Sundays included.",
+  "acilBag": "Open today",
+  "sonucEtiket": "Results",
+  "sonucH": "The work speaks for itself.",
+  "sonucSekme": {
+   "zirkonyum": "Zirconia crowns",
+   "kompozit": "Composite veneers",
+   "kanal": "Root canal"
+  },
+  "sonucIpucu": "Drag the line across the photograph.",
+  "hekimEtiket": "The dentists",
+  "hekimH": "Two generations look at every case.",
+  "devrimUnvan": "Dentist, 35 years in practice",
+  "devrimP": "The clinic carries her name and works by her rule: do only the treatment the tooth needs. Prosthetics, composite veneers, root canal treatment and difficult extractions are her daily work.",
+  "ekinUnvan": "Dentist, oral implantology",
+  "ekinP": "Implants, surgical procedures and teeth made with a fully digital workflow. He speaks English and talks to patients from abroad himself.",
+  "hekimBag": "More about the two dentists",
+  "saatEtiket": "When you need us",
+  "saatH": "Open from {a} to {k}, every day.",
+  "saatP": "Evenings, Saturdays, Sundays and public holidays have the same hours. We are closed overnight, from {k} to {a}.",
+  "saatKart": {
+   "emergency-dentist-istanbul": {
+    "ad": "Tooth pain today",
+    "kisa": "Call or write first. We tell you when to come."
+   },
+   "dentist-open-late-istanbul": {
+    "ad": "Open until 23:00",
+    "kisa": "Every treatment is done in the evening too."
+   },
+   "weekend-dentist-istanbul": {
+    "ad": "Saturday and Sunday",
+    "kisa": "Both dentists are in. The laboratory works as well."
+   },
+   "dentist-open-sunday-istanbul": {
+    "ad": "Sundays",
+    "kisa": "Most Sunday patients come with pain."
+   }
+  },
+  "yorumEtiket": "What patients say",
+  "yorumP": "Average of {sayi} reviews of our clinic on Google.",
+  "yorumBag": "Read them on Google",
+  "yorumKaynak": "Google review",
+  "salonAlt": "Waiting lounge of the clinic",
+  "ziyaretEtiket": "Visit",
+  "ziyaretH": "In the centre of Şişli, five minutes from the metro.",
+  "ziyaret": [
+   [
+    "Hours",
+    "Every day, {a} to {k}"
+   ],
+   [
+    "Address",
+    "Abide-i Hürriyet Cd. No:148, 4th floor, Şişli"
+   ],
+   [
+    "Metro",
+    "M2, Şişli-Mecidiyeköy. Two stops from Taksim."
+   ],
+   [
+    "By car",
+    "Parking in front of the building. Lift inside."
+   ]
+  ],
+  "yolSor": "Ask for directions",
+  "yolSorKonu": "directions to the clinic",
+  "ziyaretFotoAlt": "Dr. Dt. Devrim Biriken Sipahi examining a patient in the clinic",
+  "yakinEtiket": "In Istanbul",
+  "yakinH": "An English-speaking dentist close to where you are staying.",
+  "yurtEtiket": "From abroad",
+  "yurtH": "Travelling to Istanbul for treatment.",
+  "yurtP": "Patients come to us from Canada, the United Kingdom, Russia and France. We study your X-ray first, so you know what the visit is for before you book a flight.",
+  "yurtWa": "Send your X-ray",
+  "yurtKonu": "treatment for a patient coming from abroad",
+  "yurtBag": "How it works",
+  "sssEtiket": "Questions",
+  "sssH": "Asked every day.",
+  "sorular": [
+   {
+    "s": "My case is difficult. Should I still come?",
+    "c": "Yes. Difficult cases are looked at by both dentists, and the plan is made on a digital scan. Send us your X-ray first if you like."
+   },
+   {
+    "s": "Will I be without teeth while an implant heals?",
+    "c": "No. You wear temporary teeth during the healing period."
+   },
+   {
+    "s": "Are you open on Sundays and in the evening?",
+    "c": "Yes. The clinic is open every day from 07:00 to 23:00, Sundays included."
+   },
+   {
+    "s": "Do the dentists speak English?",
+    "c": "Yes. Dt. Ekin Sipahi speaks English and talks to you directly, without an interpreter."
+   },
+   {
+    "s": "I live abroad. How do we start?",
+    "c": "On WhatsApp. Send your X-ray and we tell you what the visit would be for."
+   }
+  ]
+ },
+ "hekimler": {
+  "baslik": "The Dentists: Dt. Ekin Sipahi and Dr. Dt. Devrim Biriken Sipahi",
+  "aciklama": "A mother and son practising together in Şişli, Istanbul: 35 years of clinical experience and a dentist trained in oral implantology and digital dentistry.",
+  "kirinti": "The dentists",
+  "h1": "Two generations look at every case.",
+  "giris": "You are treated by a mother and her son. One brings 35 years in the chair, the other brings implantology and a digital workflow. The plan for a difficult case is made by both.",
+  "devrimUnvan": "Dentist, 35 years in practice",
+  "devrimP": [
+   "A graduate of the Ankara University Faculty of Dentistry, she has been treating patients for 35 years. The clinic carries her name and works by her rule: do only the treatment the tooth needs.",
+   "Her daily work is prosthetics, composite veneers, root canal treatment, tooth preparation and difficult or surgical extractions."
+  ],
+  "devrimKunye": [
+   [
+    "In the clinic",
+    "Saturday and Sunday too"
+   ],
+   [
+    "Approach",
+    "Minimally invasive. Only what is needed."
+   ]
+  ],
+  "ekinUnvan": "Dentist, oral implantology",
+  "ekinP": [
+   "He graduated from the Istanbul Kent University Faculty of Dentistry in 2025 and went on to a master's programme in oral implantology at the same university.",
+   "His work is implants, soft-tissue operations and other surgical procedures, and teeth made with a digital workflow on a 3D scanner. He also does root canal treatment, veneers and extractions. He speaks English and talks to patients from abroad himself."
+  ],
+  "diller": "Languages",
+  "dillerD": "Turkish, English",
+  "sicil": "Registration no.",
+  "birlikteAlt": "The two dentists treating a patient together",
+  "birlikteEtiket": "Working together",
+  "birlikteH": "What that means for you.",
+  "birlikte": [
+   "Both dentists are in the clinic on Saturday and Sunday.",
+   "We do not cut teeth for no reason. When the wish is a nicer smile, composite veneers come first.",
+   "Before an implant, we check whether your own tooth can be kept.",
+   "Teeth are made in a natural shade. We do not make teeth that look like white tiles.",
+   "An orthodontist, a surgeon and a periodontist work with the clinic."
+  ]
+ },
+ "iletisim": {
+  "baslik": "Contact and Directions | Dt. Ekin Sipahi, Şişli Istanbul",
+  "aciklama": "WhatsApp, phone and directions for the clinic on Abide-i Hürriyet Caddesi, Şişli, Istanbul. Five minutes on foot from the metro. Open every day 07:00–23:00.",
+  "kirinti": "Contact",
+  "h1": "Write, call, or come by.",
+  "giris": "The quickest way is WhatsApp. Describe the problem and send a photograph or an X-ray if you have one. A dentist reads it and answers.",
+  "klinikEtiket": "The clinic",
+  "klinikAd": "Dr. Dt. Devrim Biriken Sipahi Dental Clinic",
+  "adres": "Address",
+  "adresD": "Merkez Mah., Abide-i Hürriyet Cd. No:148 D:11, 4th floor, Şişli, Istanbul",
+  "kapali": "Closed",
+  "kapaliD": "{k} to {a}",
+  "telefon": "Phone",
+  "yolEtiket": "Getting here",
+  "yolH": "Five minutes on foot from the metro.",
+  "yol": [
+   "Metro: M2 to Şişli-Mecidiyeköy. From Taksim it is the second stop in the direction of Hacıosman.",
+   "Metrobüs: also about five minutes on foot.",
+   "By car: parking in front of the building. Patients also use the road opposite and the side street.",
+   "The clinic is on the fourth floor. The building has a lift."
+  ],
+  "salonAlt": "Waiting lounge of the clinic"
+ },
+ "tedavilerSayfa": {
+  "baslik": "Dental Treatments in Şişli, Istanbul | Dt. Ekin Sipahi",
+  "aciklama": "Implants, monolithic zirconia crowns, composite veneers, root canal treatment, wisdom teeth and whitening in a family clinic in Şişli, Istanbul.",
+  "kirinti": "Treatments",
+  "h1": "You bring the problem. We have the means to solve it.",
+  "giris": "Every treatment below is planned by two dentists together: one with 35 years in practice, one trained in oral implantology and digital dentistry. If a tooth can be kept, we keep it.",
+  "wa": "Ask which treatment you need",
+  "digerEtiket": "Also done in the clinic",
+  "digerP": "Tooth-coloured composite fillings, tartar cleaning, night guards for clenching, treatment of gum recession, orthodontics with braces or clear aligners, and dentistry for children from the age of two. Write to us and we tell you how it would go for you.",
+  "kapanis": "Not sure which treatment you need? Ask a dentist."
+ },
+ "hata": {
+  "baslik": "Page not found | Dt. Ekin Sipahi",
+  "yok": "Page not found",
+  "sorun": "Something went wrong",
+  "h1": "This page does not exist.",
+  "ana": "Go to the home page"
+ }
+}

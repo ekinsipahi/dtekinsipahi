@@ -3,11 +3,13 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "build": "nuxt build",
-    "dev": "nuxt dev",
-    "generate": "nuxt generate",
+    "rota": "node scripts/rota.mjs",
+    "build": "node scripts/rota.mjs && nuxt build",
+    "dev": "node scripts/rota.mjs && nuxt dev",
+    "generate": "node scripts/rota.mjs && nuxt generate",
     "preview": "nuxt preview",
-    "postinstall": "nuxt prepare"
+    "postinstall": "node scripts/rota.mjs && nuxt prepare",
+    "denetle": "node scripts/icerik-denetle.mjs"
   },
   "dependencies": {
     "nuxt": "^4.4.5",

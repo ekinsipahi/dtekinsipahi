@@ -1,0 +1,688 @@
+{
+ "sablon": {
+  "baslik": "{ad} Diş Hekimi: İki Hekim, 35 Yıllık Deneyim | Dt. Ekin Sipahi",
+  "aciklama": "{ad} diş hekimi arayanlar için Şişli'de aile diş kliniği, yaklaşık {km} km uzaklıkta. İki hekim her vakayı birlikte planlar: 35 yıllık deneyim ve dijital implantoloji. Her gün 07:00–23:00 açık.",
+  "kirinti": "{ad} diş hekimi",
+  "h1": "{ad} tarafında diş hekimi arayanlar için: Şişli'de iki hekimli aile kliniği.",
+  "giris": "Kliniğimiz {ad} içinde değil; Şişli Merkez'de, düz hatla yaklaşık {km} km uzakta. {ad} diş hekimi arayan hastalarımızla burada bir anne ve oğlu ilgilenir: 35 yıllık hekimlik deneyimiyle Dr. Dt. Devrim Biriken Sipahi ve Dt. Ekin Sipahi.",
+  "konu": "{ad} bölgesinden ziyaret",
+  "ozet": [
+   [
+    "Klinik",
+    "Şişli Merkez, İstanbul"
+   ],
+   [
+    "{ad} bölgesine uzaklık",
+    "Yaklaşık {km} km"
+   ],
+   [
+    "Saatler",
+    "Her gün, 07:00 – 23:00"
+   ],
+   [
+    "Hekimler",
+    "İki, her vakada"
+   ]
+  ],
+  "semtNot": "{ad}, {ilce} ilçesine bağlı bir mahalledir.",
+  "bolumler": [
+   {
+    "h": "{ad} bölgesinden kliniğe ulaşım",
+    "p": [
+     "{yol}",
+     "Şişli-Mecidiyeköy metro istasyonundan ve Mecidiyeköy metrobüs durağından klinik yürüyerek yaklaşık beş dakikadır. Klinik dördüncü kattadır ve binada asansör var. Araçla gelirseniz binanın önünde park yeri var."
+    ]
+   },
+   {
+    "h": "Vakanıza iki hekim bakar",
+    "p": [
+     "Bir dişçi arıyorsanız, burada tek ziyarette iki görüş alırsınız. Dr. Dt. Devrim Biriken Sipahi 35 yıldır diş hekimliği yapıyor. Oğlu Dt. Ekin Sipahi implant ve dijital iş akışıyla çalışıyor. Vakanıza birlikte bakarlar; hangi tedavinin gerektiğini, hangisinin gerekmediğini açıkça duyarsınız.",
+     "Bir diş kurtarılabiliyorsa kurtarırız. İmplanttan önce, kanal tedavisi ya da bir onarımın kendi dişinizi kurtarıp kurtaramayacağına bakarız."
+    ]
+   },
+   {
+    "h": "Klinikte neler yapıyoruz",
+    "liste": [
+     "Dijital tarama üzerinde planlanan diş implantı, iyileşme süresince geçici dişlerle",
+     "Monolitik zirkonyum kaplama, çoğu durumda taramadan bir gün sonra takılır",
+     "Dişler kesilmeden kompozit lamina",
+     "Kanal tedavisi, genellikle tek seansta",
+     "20 yaş dişi çekimi",
+     "Klinikte yaklaşık bir saatte diş beyazlatma"
+    ],
+    "p": [
+     "Bir ortodontist, bir cerrah ve bir periodontolog da bizimle çalışır; bu yüzden çoğu tedavi aynı diş kliniğinde tamamlanır."
+    ]
+   },
+   {
+    "h": "Akşamlar, cumartesi ve pazar",
+    "p": [
+     "Klinik her gün 07:00 ile 23:00 arasında açıktır; hafta sonları ve resmî tatiller dahil. İşten sonra ya da pazar günü gelebilirsiniz. Geceleri kapalıyız. Yola çıkmadan önce yazın ya da arayın, o gün uygun olan saati söyleyelim."
+    ]
+   }
+  ],
+  "sorular": [
+   {
+    "s": "Diş kliniğiniz {ad} içinde mi?",
+    "c": "Hayır. Şişli Merkez'dedir; {ad} bölgesine düz hatla yaklaşık {km} km uzaklıktadır."
+   },
+   {
+    "s": "{ad} bölgesinden kliniğe nasıl gelirim?",
+    "c": "{kisa}"
+   },
+   {
+    "s": "Akşam ve hafta sonu açık mısınız?",
+    "c": "Evet. Her gün 07:00 ile 23:00 arasında, cumartesi ve pazar dahil."
+   },
+   {
+    "s": "Randevu gerekir mi?",
+    "c": "Önce yazın ya da arayın, bir saat ayarlayalım. Çoğu zaman aynı gün görülebilirsiniz."
+   }
+  ]
+ },
+ "yer": {
+  "kagithane": {
+   "ad": "Kağıthane",
+   "yol": "Kağıthane'den M7 metrosu doğrudan Mecidiyeköy'e gider. Çağlayan bir durak, Kağıthane istasyonu iki durak uzaktadır; Nurtepe'den üç duraktır.",
+   "kisa": "M7 metrosuyla Mecidiyeköy'e gelin. Kağıthane istasyonundan iki duraktır, hat değiştirmeniz gerekmez."
+  },
+  "beyoglu": {
+   "ad": "Beyoğlu",
+   "yol": "Beyoğlu'ndan M2 metrosuna binin, Hacıosman yönünde gidin. Şişli-Mecidiyeköy, Taksim'den sonra ikinci, Şişhane'den sonra üçüncü duraktır.",
+   "kisa": "Hacıosman yönünde M2 metrosu. Şişli-Mecidiyeköy, Taksim'den iki duraktır."
+  },
+  "besiktas": {
+   "ad": "Beşiktaş",
+   "yol": "Beşiktaş'ın Levent ve Gayrettepe tarafından M2 metrosu doğrudandır: Şişli-Mecidiyeköy, Gayrettepe'den bir, Levent'ten iki duraktır. Etiler'den M6 ile Levent'e gidip orada M2'ye aktarma yapın. Beşiktaş merkezden Mecidiyeköy ve Şişli yönüne giden otobüsler sizi kliniğe yaklaştırır.",
+   "kisa": "Levent ya da Gayrettepe'den M2 metrosu doğrudan Şişli-Mecidiyeköy'e gider. Beşiktaş merkezden Mecidiyeköy yönüne giden bir otobüse binin."
+  },
+  "eyupsultan": {
+   "ad": "Eyüpsultan",
+   "yol": "Alibeyköy'den M7 metrosu dört durakta, hat değiştirmeden Mecidiyeköy'e gider. Eyüpsultan merkezden T5 tramvayı sizi Alibeyköy'e götürür, orada M7'ye aktarma yaparsınız.",
+   "kisa": "Alibeyköy'den Mecidiyeköy'e M7 metrosu, aktarmasız dört durak. Eyüpsultan merkezden önce T5 tramvayıyla Alibeyköy'e gidin."
+  },
+  "sariyer": {
+   "ad": "Sarıyer",
+   "yol": "Sarıyer'den M2 metrosu Hacıosman'dan Şişli-Mecidiyeköy'e, Yenikapı yönünde, hat değiştirmeden gider. Aynı hat Maslak'a İTÜ-Ayazağa ve Atatürk Oto Sanayi istasyonlarıyla hizmet verir.",
+   "kisa": "Hacıosman'dan Yenikapı yönünde M2 metrosu, doğrudan Şişli-Mecidiyeköy'e."
+  },
+  "fatih": {
+   "ad": "Fatih",
+   "yol": "Fatih'ten M2 metrosu doğrudandır. Yenikapı, Vezneciler ya da Haliç'ten Hacıosman yönünde binin ve Şişli-Mecidiyeköy'de inin. Aksaray'dan M1 metrosu bir durakta Yenikapı'ya ulaşır. Sultanahmet'ten T1 tramvayıyla Laleli-Üniversite'ye gelirseniz Vezneciler istasyonuna kısa bir yürüyüş kalır.",
+   "kisa": "Yenikapı, Vezneciler ya da Haliç'ten Hacıosman yönünde M2 metrosu, doğrudan Şişli-Mecidiyeköy'e."
+  },
+  "gaziosmanpasa": {
+   "ad": "Gaziosmanpaşa",
+   "yol": "Gaziosmanpaşa'dan M7 metrosu hat değiştirmeden Mecidiyeköy'e gider. Karadeniz Mahallesi, Yenimahalle ya da Kazım Karabekir istasyonlarından binebilirsiniz.",
+   "kisa": "Karadeniz Mahallesi, Yenimahalle ya da Kazım Karabekir'den Mecidiyeköy'e M7 metrosu, aktarmasız."
+  },
+  "bayrampasa": {
+   "ad": "Bayrampaşa",
+   "yol": "Bayrampaşa'dan Bayrampaşa-Maltepe durağındaki metrobüs doğrudan Mecidiyeköy'e gider. Metroyla Bayrampaşa-Maltepe, Sağmalcılar ya da Kocatepe'den M1'e binip Yenikapı'ya gidin ve Hacıosman yönündeki M2'ye aktarma yapın.",
+   "kisa": "Bayrampaşa-Maltepe'den Mecidiyeköy'e metrobüs ya da M1 ile Yenikapı'ya, oradan M2 ile Şişli-Mecidiyeköy'e."
+  },
+  "zeytinburnu": {
+   "ad": "Zeytinburnu",
+   "yol": "Zeytinburnu'ndan Zeytinburnu durağındaki metrobüs doğrudan Mecidiyeköy'e gider. Kazlıçeşme ya da Zeytinburnu'ndan Marmaray ile Yenikapı'ya gidip Hacıosman yönündeki M2 metrosuna aktarma da yapabilirsiniz.",
+   "kisa": "Zeytinburnu'ndan Mecidiyeköy'e metrobüs ya da Marmaray ile Yenikapı'ya, oradan M2 ile Şişli-Mecidiyeköy'e."
+  },
+  "gungoren": {
+   "ad": "Güngören",
+   "yol": "Güngören'den en kolay yol, Merter durağındaki doğrudan Mecidiyeköy'e giden metrobüstür. Metroyla Merter'den M1 ile Yenikapı'ya gidin ve Hacıosman yönündeki M2'ye aktarma yapın.",
+   "kisa": "Merter'den Mecidiyeköy'e metrobüs ya da M1 metrosuyla Yenikapı'ya, oradan M2 ile Şişli-Mecidiyeköy'e."
+  },
+  "esenler": {
+   "ad": "Esenler",
+   "yol": "Esenler'in kuzeyinden Tekstilkent-Giyimkent ya da Oruç Reis'ten M7 metrosu hat değiştirmeden Mecidiyeköy'e gider. Esenler merkezden M1 metrosuyla Yenikapı'ya gidin ve Hacıosman yönündeki M2'ye aktarma yapın.",
+   "kisa": "Tekstilkent-Giyimkent ya da Oruç Reis'ten Mecidiyeköy'e M7 metrosu, ya da M1 ile Yenikapı'ya, oradan M2."
+  },
+  "bakirkoy": {
+   "ad": "Bakırköy",
+   "yol": "Bakırköy'den İncirli durağındaki metrobüs doğrudan Mecidiyeköy'e gider. Bakırköy ya da Ataköy'den Marmaray ile Yenikapı'ya gidip Hacıosman yönündeki M2 metrosuna aktarma da yapabilirsiniz.",
+   "kisa": "İncirli'den Mecidiyeköy'e metrobüs ya da Marmaray ile Yenikapı'ya, oradan M2 ile Şişli-Mecidiyeköy'e."
+  },
+  "bahcelievler": {
+   "ad": "Bahçelievler",
+   "yol": "Bahçelievler'den metrobüs doğrudan Mecidiyeköy'e gider. Bahçelievler, Şirinevler ya da Yenibosna duraklarından binebilirsiniz.",
+   "kisa": "Bahçelievler, Şirinevler ya da Yenibosna'dan Mecidiyeköy'e metrobüs, aktarmasız."
+  },
+  "uskudar": {
+   "ad": "Üsküdar",
+   "yol": "Üsküdar'dan Marmaray ile Boğaz'ın altından Yenikapı'ya gidin ve Hacıosman yönündeki M2 metrosuna aktarma yapın. Altunizade'den metrobüs köprüyü geçer ve birkaç durakta Mecidiyeköy'e ulaşır.",
+   "kisa": "Üsküdar'dan Marmaray ile Yenikapı'ya, oradan M2 ile Şişli-Mecidiyeköy'e. Altunizade'den metrobüs Mecidiyeköy'e gider."
+  },
+  "kadikoy": {
+   "ad": "Kadıköy",
+   "yol": "Kadıköy'den Söğütlüçeşme'deki metrobüs doğrudan Mecidiyeköy'e gider. Söğütlüçeşme ya da Ayrılık Çeşmesi'nden Marmaray ile Yenikapı'ya gidip Hacıosman yönündeki M2 metrosuna aktarma da yapabilirsiniz.",
+   "kisa": "Söğütlüçeşme'den Mecidiyeköy'e metrobüs ya da Marmaray ile Yenikapı'ya, oradan M2 ile Şişli-Mecidiyeköy'e."
+  },
+  "ferikoy": {
+   "ad": "Feriköy",
+   "yol": "Feriköy, Şişli Merkez ile komşudur; klinik yürüyerek ya da kısa bir taksi yolculuğuyla ulaşılacak mesafededir. Metroyla en yakın M2 istasyonu Osmanbey'dir; Hacıosman yönünde bir sonraki durak Şişli-Mecidiyeköy'dür.",
+   "kisa": "Yürüyerek ya da kısa bir taksiyle. Metroyla M2'de Osmanbey'den Şişli-Mecidiyeköy'e bir durak."
+  },
+  "fulya": {
+   "ad": "Fulya",
+   "yol": "Fulya'dan M7 metrosu bir durakta Mecidiyeköy'e ulaşır. Klinik kısa bir taksi yolculuğu mesafesindedir de.",
+   "kisa": "Fulya'dan Mecidiyeköy'e M7 metrosu, bir durak."
+  },
+  "bomonti": {
+   "ad": "Bomonti",
+   "yol": "Bomonti, Şişli Merkez'in yanındadır; klinik yürüyerek ya da kısa bir taksi yolculuğuyla ulaşılacak mesafededir. Metroyla en yakın M2 istasyonu Osmanbey'dir; Hacıosman yönünde bir sonraki durak Şişli-Mecidiyeköy'dür.",
+   "kisa": "Yürüyerek ya da kısa bir taksiyle. Metroyla M2'de Osmanbey'den Şişli-Mecidiyeköy'e bir durak."
+  },
+  "kurtulus": {
+   "ad": "Kurtuluş",
+   "yol": "Kurtuluş'tan Osmanbey istasyonuna yürüyün ve M2 metrosuyla Hacıosman yönünde bir durak, Şişli-Mecidiyeköy'e gidin.",
+   "kisa": "Osmanbey'den M2 metrosu, Şişli-Mecidiyeköy'e bir durak."
+  },
+  "harbiye": {
+   "ad": "Harbiye",
+   "yol": "Harbiye'den en yakın M2 istasyonu Osmanbey'dir. Hacıosman yönünde bir sonraki durak Şişli-Mecidiyeköy'dür.",
+   "kisa": "Osmanbey'den M2 metrosu, Şişli-Mecidiyeköy'e bir durak."
+  },
+  "gayrettepe": {
+   "ad": "Gayrettepe",
+   "yol": "Gayrettepe'den M2 metrosu, Yenikapı yönünde bir durakta Şişli-Mecidiyeköy'e ulaşır.",
+   "kisa": "Gayrettepe'den M2 metrosu, Şişli-Mecidiyeköy'e bir durak."
+  },
+  "etiler": {
+   "ad": "Etiler",
+   "yol": "Etiler'den M6 metrosuyla Levent'e gidin ve Yenikapı yönündeki M2'ye aktarma yapın. Şişli-Mecidiyeköy, Levent'ten iki duraktır.",
+   "kisa": "M6 metrosuyla Levent'e, oradan M2 ile iki durak, Şişli-Mecidiyeköy'e."
+  },
+  "galata": {
+   "ad": "Galata ve Karaköy",
+   "yol": "Galata ve Karaköy'den en yakın M2 istasyonu Şişhane'dir. Şişli-Mecidiyeköy, Hacıosman yönünde üç durak uzaktadır.",
+   "kisa": "Şişhane'den M2 metrosu, Şişli-Mecidiyeköy'e üç durak."
+  },
+  "caglayan": {
+   "ad": "Çağlayan",
+   "yol": "Çağlayan'dan M7 metrosu bir durakta Mecidiyeköy'e ulaşır. Çağlayan durağındaki metrobüs de bir durak uzaktadır.",
+   "kisa": "Çağlayan'dan Mecidiyeköy'e M7 metrosu ya da metrobüs, bir durak."
+  },
+  "nurtepe": {
+   "ad": "Nurtepe",
+   "yol": "Nurtepe'den M7 metrosu üç durakta, hat değiştirmeden Mecidiyeköy'e ulaşır.",
+   "kisa": "Nurtepe'den Mecidiyeköy'e M7 metrosu, üç durak."
+  },
+  "seyrantepe": {
+   "ad": "Seyrantepe",
+   "yol": "Seyrantepe'den M2 metrosuna binin ve Yenikapı yönü için Sanayi Mahallesi'nde aktarma yapın. Şişli-Mecidiyeköy aynı hattadır.",
+   "kisa": "Seyrantepe'den M2 metrosu, Sanayi Mahallesi'nde aktarmayla, Şişli-Mecidiyeköy'e."
+  },
+  "alibeykoy": {
+   "ad": "Alibeyköy",
+   "yol": "Alibeyköy'den M7 metrosu dört durakta, hat değiştirmeden Mecidiyeköy'e ulaşır.",
+   "kisa": "Alibeyköy'den Mecidiyeköy'e M7 metrosu, dört durak."
+  },
+  "aksaray": {
+   "ad": "Aksaray",
+   "yol": "Aksaray'dan M1 metrosuyla bir durak, Yenikapı'ya gidin ve Hacıosman yönündeki M2'ye aktarma yapın. Şişli-Mecidiyeköy'e başka aktarma olmadan gider.",
+   "kisa": "M1 metrosuyla bir durak Yenikapı'ya, oradan M2 ile Şişli-Mecidiyeköy'e."
+  },
+  "sultanahmet": {
+   "ad": "Sultanahmet",
+   "yol": "Sultanahmet'ten T1 tramvayıyla Laleli-Üniversite'ye gidin ve Vezneciler istasyonuna yürüyün. Oradan M2 metrosu, Hacıosman yönünde, aktarmasız Şişli-Mecidiyeköy'e gider.",
+   "kisa": "T1 tramvayıyla Laleli-Üniversite'ye, Vezneciler'e kısa bir yürüyüş, sonra M2 metrosuyla Şişli-Mecidiyeköy'e."
+  },
+  "karagumruk": {
+   "ad": "Karagümrük",
+   "yol": "Karagümrük'ten Edirnekapı durağındaki metrobüs doğrudan Mecidiyeköy'e gider.",
+   "kisa": "Edirnekapı'dan Mecidiyeköy'e metrobüs, aktarmasız."
+  },
+  "beyazit": {
+   "ad": "Beyazıt",
+   "yol": "Beyazıt'tan Vezneciler istasyonuna yürüyün ve Hacıosman yönünde M2 metrosuna binin. Aktarmasız Şişli-Mecidiyeköy'e gider.",
+   "kisa": "Vezneciler'den M2 metrosu, doğrudan Şişli-Mecidiyeköy'e."
+  },
+  "maslak": {
+   "ad": "Maslak",
+   "yol": "Maslak'ta İTÜ-Ayazağa ya da Atatürk Oto Sanayi'den Yenikapı yönünde M2 metrosuna binin. Aktarmasız Şişli-Mecidiyeköy'e gider.",
+   "kisa": "İTÜ-Ayazağa ya da Atatürk Oto Sanayi'den M2 metrosu, doğrudan Şişli-Mecidiyeköy'e."
+  },
+  "atakoy": {
+   "ad": "Ataköy",
+   "yol": "Ataköy'den Şirinevler durağındaki metrobüs doğrudan Mecidiyeköy'e gider. Ataköy'den Marmaray ile Yenikapı'ya gidip Hacıosman yönündeki M2 metrosuna aktarma da yapabilirsiniz.",
+   "kisa": "Şirinevler'den Mecidiyeköy'e metrobüs ya da Marmaray ile Yenikapı'ya, oradan M2."
+  },
+  "yenibosna": {
+   "ad": "Yenibosna",
+   "yol": "Yenibosna'dan Yenibosna durağındaki metrobüs doğrudan Mecidiyeköy'e gider.",
+   "kisa": "Yenibosna'dan Mecidiyeköy'e metrobüs, aktarmasız."
+  },
+  "sirinevler": {
+   "ad": "Şirinevler",
+   "yol": "Şirinevler'den Şirinevler durağındaki metrobüs doğrudan Mecidiyeköy'e gider.",
+   "kisa": "Şirinevler'den Mecidiyeköy'e metrobüs, aktarmasız."
+  },
+  "erenkoy": {
+   "ad": "Erenköy",
+   "yol": "Erenköy'den Marmaray ile Yenikapı'ya gidin ve Hacıosman yönündeki M2 metrosuna aktarma yapın.",
+   "kisa": "Erenköy'den Marmaray ile Yenikapı'ya, oradan M2 metrosuyla Şişli-Mecidiyeköy'e."
+  },
+  "suadiye": {
+   "ad": "Suadiye",
+   "yol": "Suadiye'den Marmaray ile Yenikapı'ya gidin ve Hacıosman yönündeki M2 metrosuna aktarma yapın.",
+   "kisa": "Suadiye'den Marmaray ile Yenikapı'ya, oradan M2 metrosuyla Şişli-Mecidiyeköy'e."
+  },
+  "goztepe": {
+   "ad": "Göztepe",
+   "yol": "Göztepe'den Marmaray ile Yenikapı'ya gidin ve Hacıosman yönündeki M2 metrosuna aktarma yapın.",
+   "kisa": "Göztepe'den Marmaray ile Yenikapı'ya, oradan M2 metrosuyla Şişli-Mecidiyeköy'e."
+  },
+  "acibadem": {
+   "ad": "Acıbadem",
+   "yol": "Acıbadem'den Acıbadem durağındaki metrobüs köprüyü geçer ve doğrudan Mecidiyeköy'e gider.",
+   "kisa": "Acıbadem'den Mecidiyeköy'e metrobüs, aktarmasız."
+  },
+  "altunizade": {
+   "ad": "Altunizade",
+   "yol": "Altunizade'den metrobüs köprüyü geçer ve birkaç durakta Mecidiyeköy'e ulaşır.",
+   "kisa": "Altunizade'den Mecidiyeköy'e metrobüs, aktarmasız."
+  }
+ },
+ "ozel": {
+  "sisli": {
+   "ad": "Şişli",
+   "baslik": "Şişli Diş Hekimi | Dt. Ekin Sipahi",
+   "aciklama": "Şişli diş hekimi: Abide-i Hürriyet Caddesi'nde, metroya yürüyerek beş dakika uzaklıkta aile diş kliniği. Her gün 07:00–23:00 açık.",
+   "h1": "Şişli merkezde diş hekimi.",
+   "giris": "Şişli diş hekimi arıyorsanız, diş kliniğimiz Şişli Merkez'de, Abide-i Hürriyet Caddesi'nin hemen başında. Dt. Ekin Sipahi, Dr. Dt. Devrim Biriken Sipahi ile birlikte burada çalışır ve İngilizce konuşur.",
+   "konu": "Şişli'deki kliniğe bir ziyaret",
+   "ozet": [
+    [
+     "Adres",
+     "Abide-i Hürriyet Cd. No:148, 4. kat, Şişli"
+    ],
+    [
+     "Metro ve metrobüs",
+     "İkisi de yürüyerek beş dakika"
+    ],
+    [
+     "Araçla",
+     "Binanın önünde park yeri"
+    ],
+    [
+     "Asansör",
+     "Var"
+    ]
+   ],
+   "foto": {
+    "src": "/img/bekleme-salonu.webp",
+    "alt": "Şişli'deki kliniğin bekleme salonu"
+   },
+   "bolumler": [
+    {
+     "h": "Neredeyiz",
+     "p": [
+      "Klinik 2021'den beri bu adrestedir. Dördüncü kattadır ve binada asansör var. Metro ve metrobüs yürüyerek yaklaşık beşer dakika uzaklıktadır; Şişli'de dişçi arayan hastalarımızın çoğu bize böyle ulaşır.",
+      "Araçla gelirseniz binanın önünde park yeri var. Hastalarımız arabalarını karşıdaki yola ya da yan sokağa da bırakır."
+     ]
+    },
+    {
+     "h": "İlk ziyaret nasıl geçer",
+     "p": [
+      "İlk muayene 10 ile 15 dakika sürer. Dişlerinizin genel durumuna bakarız, gerekiyorsa röntgen çekeriz, sonra neyin yapılması gerektiğini ve sorunun nerede olduğunu söyleriz. Hangi tedavinin gerekli, hangisinin gereksiz olduğunu duyarsınız ve karar sizindir."
+     ]
+    },
+    {
+     "h": "İki hekim, iki koltuk",
+     "p": [
+      "Klinikte iki tedavi odası var. Sizi 35 yıldır diş hekimliği yapan Dr. Dt. Devrim Biriken Sipahi ve oğlu Dt. Ekin Sipahi görür. Bir ortodontist, bir cerrah ve bir periodontolog da bizimle çalışır; bu yüzden çoğu tedavi burada tamamlanır."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Kliniğe toplu taşımayla ulaşmak kolay mı?",
+     "c": "Evet. Metro ve metrobüs yürüyerek yaklaşık beşer dakikadır."
+    },
+    {
+     "s": "Randevu gerekir mi?",
+     "c": "Önce yazın ya da arayın, bir saat ayarlayalım. Çoğu zaman aynı gün görülebilirsiniz."
+    },
+    {
+     "s": "Binada asansör var mı?",
+     "c": "Evet. Klinik dördüncü kattadır ve binada asansör var."
+    }
+   ]
+  },
+  "nisantasi": {
+   "ad": "Nişantaşı",
+   "baslik": "Nişantaşı Diş Hekimi, Yürüme Mesafesinde | Dt. Ekin Sipahi",
+   "aciklama": "Nişantaşı diş hekimi, yürüme mesafesinde. Şişli'de aile diş kliniğinde dişler kesilmeden kompozit lamina, dolgu ve implant.",
+   "h1": "Nişantaşı diş hekimi: yürüme mesafesinde bir aile kliniği.",
+   "giris": "Nişantaşı diş hekimi arıyorsanız: diş kliniğimiz Nişantaşı'nın içinde değil. Şişli Merkez'de, yürünebilecek kadar yakın. Nişantaşı ve Teşvikiye tarafından gelen hastalar her tür tedavi için bize gelir.",
+   "konu": "Nişantaşı tarafından yapılacak bir ziyaret",
+   "foto": {
+    "src": "/img/devrim-muayene.webp",
+    "alt": "Dr. Dt. Devrim Biriken Sipahi bir hastayı muayene ediyor"
+   },
+   "bolumler": [
+    {
+     "h": "Nişantaşı tarafından gelenler ne için geliyor",
+     "p": [
+      "İlk ziyaret çoğunlukla bir dolgu ya da kompozit lamina içindir. Gülüş tasarımını soran çoğu kişi dişleri kesilmeden daha düzgün bir gülüş ister; kompozit lamina tam olarak budur: dişin üzerinde şekillendirilir, diş aşındırılmaz.",
+      "Tokuyama Estelite Asteria ve 3M kompozitleri kullanıyoruz. Ön diş dolguları da diş renginde kompozitle yapılır."
+     ]
+    },
+    {
+     "h": "Sonucu önce görürsünüz",
+     "p": [
+      "Gülüş tasarımı kendi ağzınızda bir denemeyle başlar. Kalıcı bir şey yapılmadan önce tasarımı dişlerinizin üzerinde görürsünüz ve onayınız olmadan hiçbir şey yapılmaz. İş genellikle iki seansta biter."
+     ]
+    },
+    {
+     "h": "Porselen düşünüyorsanız",
+     "p": [
+      "Porselen ve e.max laminalarda dişten 0,5 ile 1 mm kaldırmak gerekir; dişe dokunmayan bir porselen lamina yoktur. Genç hastaların dişlerini yalnızca daha iyi görünsün diye kesmeyi doğru bulmuyoruz ve bunu size söyleriz."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Diş kliniğiniz Nişantaşı'nda mı?",
+     "c": "Hayır. Şişli Merkez'dedir, Nişantaşı'ndan yürüme mesafesindedir."
+    },
+    {
+     "s": "Lamina için dişlerim kesilir mi?",
+     "c": "Kompozit laminada hayır. Porselen ve e.max laminalarda 0,5 ile 1 mm kesim gerekir."
+    },
+    {
+     "s": "Gülüş tasarımı kaç seans sürer?",
+     "c": "Genellikle iki. Tasarım önce ağzınızda denenir."
+    }
+   ]
+  },
+  "tesvikiye": {
+   "ad": "Teşvikiye",
+   "baslik": "Teşvikiye Diş Hekimi | Dt. Ekin Sipahi",
+   "aciklama": "Teşvikiye diş hekimi, İstanbul. İlk muayenede neler olur, implant nasıl planlanır ve porselen lamina ne zaman mantıklıdır.",
+   "h1": "Teşvikiye diş hekimi: Şişli'deki aile kliniği.",
+   "giris": "Teşvikiye tarafından gelen hastalar genellikle tek bir soruyla başlar: ilk ziyarette ne olur? İşte yanıtı, adım adım.",
+   "konu": "Teşvikiye tarafından yapılacak bir ziyaret",
+   "foto": {
+    "src": "/img/tedavi-odasi.webp",
+    "alt": "Kliniğin tedavi odası"
+   },
+   "bolumler": [
+    {
+     "h": "İlk muayene",
+     "liste": [
+      "Koltuğa oturursunuz, ağzınızı muayene ederiz.",
+      "Klinikte röntgen çekilir.",
+      "Yeniden oturursunuz, bulduklarımızı birlikte gözden geçirir ve ne yapacağımıza birlikte karar veririz."
+     ]
+    },
+    {
+     "h": "Ne kadar sürer",
+     "p": [
+      "Muayenenin kendisi yaklaşık on dakika sürer. Neyin gerektiğini ve neyin gerekmediğini bilerek ayrılırsınız."
+     ]
+    },
+    {
+     "h": "Bir implant vakası",
+     "p": [
+      "65 yaşındaki bir hastanın sağ alt çenedeki arka dişleri eksikti. Üç implant yerleştirdik ve bir köprü planladık. Ölçü dijital tarayıcıyla alındı; yaklaşık üç ay sonra zirkonyum köprü hazırlandı ve bir günde takıldı."
+     ]
+    },
+    {
+     "h": "Porselen lamina, dürüstçe",
+     "p": [
+      "Porseleni daha çok çapraşıklığı az olan, yaşı ilerlemiş hastalar için düşünürüz; seçmeden önce diş sıkma gibi alışkanlıklara da bakarız. Dişlerinin kesilmesini istemeyen hastalara kompozit lamina öneririz; iyi bakımla yıllarca dayanır. Teşvikiye'de dişçi arayanlar için ilk ziyaretin bu kadar sade olmasını istiyoruz."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "İlk muayene ne kadar sürer?",
+     "c": "Yaklaşık on dakika: bir muayene, bir röntgen ve plan hakkında bir konuşma."
+    },
+    {
+     "s": "Porselen laminada ne kadar diş kaldırılır?",
+     "c": "0,5 ile 1 mm arasında. Dişlerinizin kesilmesini istemiyorsanız kompozit lamina daha doğru seçimdir."
+    },
+    {
+     "s": "Röntgen klinikte mi çekiliyor?",
+     "c": "Evet. Panoramik röntgen klinikte çekilir. Diş kliniğimiz Şişli Merkez'dedir."
+    }
+   ]
+  },
+  "osmanbey": {
+   "ad": "Osmanbey",
+   "baslik": "Osmanbey Diş Hekimi, Metroyla Bir Durak | Dt. Ekin Sipahi",
+   "aciklama": "Osmanbey diş hekimi, metroyla bir durak uzakta, İstanbul. Her gün 07:00 ile 23:00 arasında açık; işten önce ya da sonra gelebilirsiniz.",
+   "h1": "Osmanbey diş hekimi: metroyla bir durak.",
+   "giris": "Osmanbey'den Hacıosman yönünde bir sonraki M2 durağı Şişli-Mecidiyeköy'dür. Diş kliniğimiz oradan yürüyerek yaklaşık beş dakikadır.",
+   "konu": "Osmanbey tarafından yapılacak bir ziyaret",
+   "foto": {
+    "src": "/img/devrim-masa.webp",
+    "alt": "Dr. Dt. Devrim Biriken Sipahi klinikte"
+   },
+   "bolumler": [
+    {
+     "h": "Buraya nasıl gelinir",
+     "p": [
+      "Osmanbey'den Hacıosman yönünde M2 metrosuna binin ve bir sonraki durak olan Şişli-Mecidiyeköy'de inin. Hat değiştirmek gerekmez. Klinik, Abide-i Hürriyet Caddesi'nde, asansörlü bir binanın dördüncü katındadır."
+     ]
+    },
+    {
+     "h": "İşten önce ya da sonra",
+     "p": [
+      "Osmanbey ve Mecidiyeköy çevresinde çalışanlar öğle arasında nadiren gelir. Çoğu sabah erkenden, işe gitmeden önce ya da akşam eve dönerken gelmeyi tercih eder. Klinik bu yüzden 07:00'de açılır ve haftanın her günü 23:00'e kadar açık kalır."
+     ]
+    },
+    {
+     "h": "Size ne söyleyeceğiz",
+     "p": [
+      "Muayenede önce dişi nasıl koruyacağımızdan söz ederiz. Sonra ihtiyacınız olan tedaviyi, olmayandan ayırırız. Dolgu yetiyorsa kaplama önermeyiz. Osmanbey'de dişçi arıyorsanız, bu klinikte aradığınız şey açık bir konuşmadır."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Osmanbey'den diş kliniğine nasıl gelirim?",
+     "c": "Hacıosman yönünde M2 metrosu, bir durak, Şişli-Mecidiyeköy'e. Sonra yürüyerek yaklaşık beş dakika."
+    },
+    {
+     "s": "İşten sonra gelebilir miyim?",
+     "c": "Evet. Klinik her gün 23:00'e kadar açıktır."
+    },
+    {
+     "s": "Hafta sonu açık mısınız?",
+     "c": "Evet. Cumartesi ve pazar günleri de aynı saatlerde, 07:00 ile 23:00 arasında."
+    }
+   ]
+  },
+  "mecidiyekoy": {
+   "ad": "Mecidiyeköy",
+   "baslik": "Mecidiyeköy Diş Hekimi, Metroya Beş Dakika | Dt. Ekin Sipahi",
+   "aciklama": "Mecidiyeköy diş hekimi, Şişli-Mecidiyeköy metrosuna yürüyerek beş dakika. Sabah erken ve akşam geç randevular, her gün 07:00–23:00.",
+   "h1": "Mecidiyeköy diş hekimi: metroya beş dakika.",
+   "giris": "Mecidiyeköy'de çalışıyorsanız, diş kliniğimiz Şişli-Mecidiyeköy metro istasyonuna kısa bir yürüyüş mesafesindedir; mesainiz başlamadan önce açılır, bittikten çok sonra kapanır.",
+   "konu": "Mecidiyeköy tarafından yapılacak bir ziyaret",
+   "foto": {
+    "src": "/img/devrim-calisirken.webp",
+    "alt": "Dr. Dt. Devrim Biriken Sipahi bir hastayı tedavi ediyor"
+   },
+   "bolumler": [
+    {
+     "h": "Erken ya da geç",
+     "p": [
+      "Mecidiyeköy çevresindeki ofislerden gelen hastalarımız çoğunlukla iki şeyden birini ister: işten önce sabah erken bir saat ya da akşam geç bir saat. İkisi de mümkün. 07:00'de açılır, 23:00'te kapatırız; saati önceden WhatsApp'tan ayarlamanız yerinde olur."
+     ]
+    },
+    {
+     "h": "Dişlerinizi sıkıyorsanız",
+     "p": [
+      "Dişlerini gıcırdatan ya da çenesini sert sıkan hastalar için gece plağı yaparız. Ölçü alındıktan sonra ertesi gün hazırdır."
+     ]
+    },
+    {
+     "h": "Kısa ziyaretler",
+     "p": [
+      "Birçok tedavi tek ziyarete sığar. Kompozit dolgu 10 ile 15 dakika sürer. Kanal tedavisi genellikle 10 dakika ile bir saat arasında, tek seansta biter; diş taşı temizliği 5 ile 15 dakika sürer. Mecidiyeköy'de dişçi arayanlar için kısa bir mola yeterli olabilir."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "İşten önce gelebilir miyim?",
+     "c": "Evet. Her gün 07:00'de açılırız. Saati önce WhatsApp'tan ayarlayın."
+    },
+    {
+     "s": "Ne kadar geç saate kadar açıksınız?",
+     "c": "Her gün 23:00'e kadar. 23:00 ile 07:00 arasında kapalıyız."
+    },
+    {
+     "s": "Gece plağı ne kadar çabuk hazır olur?",
+     "c": "Ölçü alındıktan bir gün sonra. Diş kliniğimiz Şişli Merkez'dedir."
+    }
+   ]
+  },
+  "taksim": {
+   "ad": "Taksim",
+   "baslik": "Taksim Diş Hekimi, Metroyla İki Durak | Dt. Ekin Sipahi",
+   "aciklama": "Taksim diş hekimi, metroyla iki durak uzakta, İstanbul. M2 ile Şişli-Mecidiyeköy'e, sonra yürüyerek beş dakika. Her gün 07:00–23:00 açık.",
+   "h1": "Taksim diş hekimi: metroyla iki durak.",
+   "giris": "Diş kliniğimiz Taksim'de değil. Şişli Merkez'de; Taksim'den M2 metrosuyla hat değiştirmeden ulaşırsınız.",
+   "konu": "Taksim tarafından yapılacak bir ziyaret",
+   "foto": {
+    "src": "/img/bekleme-salonu.webp",
+    "alt": "Kliniğin bekleme salonu"
+   },
+   "bolumler": [
+    {
+     "h": "Taksim'den yol",
+     "liste": [
+      "Taksim istasyonunda M2'ye Hacıosman yönünde binin.",
+      "Osmanbey'i geçin ve ikinci durak olan Şişli-Mecidiyeköy'de inin.",
+      "Klinik istasyondan yürüyerek yaklaşık beş dakikadır."
+     ]
+    },
+    {
+     "h": "Taksim ya da İstiklal çevresinde kalıyorsanız",
+     "p": [
+      "İstanbul'u ziyaret ediyorsanız ve bir dişinizde sorun çıkarsa, önce WhatsApp'tan, mümkünse bir fotoğrafla yazın; ne zaman geleceğinizi söyleriz. Klinik 07:00 ile 23:00 arasında açıktır, cumartesi ve pazar dahil."
+     ]
+    },
+    {
+     "h": "Orada çalışıyorsanız",
+     "p": [
+      "İşten önce, 07:00'den itibaren ya da işten sonra, 23:00'e kadar gelebilirsiniz. Muayenede önce dişi nasıl koruyacağımızdan söz eder, hangi tedavinin gerekli, hangisinin gereksiz olduğunu anlatırız. Taksim'de dişçi arıyorsanız yolunuz kısadır."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Klinik Taksim'den kaç durak?",
+     "c": "M2'de iki durak: Taksim, Osmanbey, Şişli-Mecidiyeköy. Hat değiştirmek gerekmez. Diş kliniğimiz istasyondan yürüyerek yaklaşık beş dakikadır."
+    },
+    {
+     "s": "Klinik akşam açık mı?",
+     "c": "Evet, her gün 23:00'e kadar."
+    },
+    {
+     "s": "Turistim ve dişim ağrıyor. Bugün beni görebilir misiniz?",
+     "c": "Önce yazın ya da arayın. Her gün 07:00 ile 23:00 arasında açığız ve ne zaman geleceğinizi söyleriz."
+    }
+   ]
+  },
+  "cihangir": {
+   "ad": "Cihangir",
+   "baslik": "Cihangir Diş Hekimi | Dt. Ekin Sipahi",
+   "aciklama": "Cihangir diş hekimi, İstanbul. WhatsApp'tan başlarız. Şişli'de aile diş kliniği, her gün 07:00–23:00 açık. Yurt dışından gelenlere İngilizce.",
+   "h1": "Cihangir'de yaşayanlar için diş hekimi.",
+   "giris": "Cihangir diş hekimi arıyorsanız: yabancı hastalarımızın çoğu Cihangir ve Şişli çevresinde yaşıyor. Neredeyse hepsiyle ilk temas bir WhatsApp mesajıdır.",
+   "konu": "Cihangir tarafından yapılacak bir ziyaret",
+   "foto": {
+    "src": "/img/ekin-sipahi.webp",
+    "alt": "Dt. Ekin Sipahi"
+   },
+   "bolumler": [
+    {
+     "h": "Nasıl anlaşırız",
+     "p": [
+      "Dt. Ekin Sipahi İngilizce konuşur ve sizinle doğrudan görüşür. Başka diller için önce WhatsApp üzerinden yazışır, gerekirse tercüman ayarlarız. Yabancı hastalarımız çoğunlukla Kanada, Birleşik Krallık ve Rusya'dan geliyor; Fransa ve Meksika'dan gelen hastalarımız da oldu."
+     ]
+    },
+    {
+     "h": "Bir mesajla başlayın",
+     "p": [
+      "WhatsApp'tan yazın ve sorunu anlatın. Bir fotoğraf yardımcı olur, varsa röntgen daha da yardımcı olur. Ziyaretin ne için olacağını söyler ve bir saat ayarlarız."
+     ]
+    },
+    {
+     "h": "Cihangir'den buraya ulaşım",
+     "p": [
+      "Taksim istasyonundan klinik M2 metrosuyla iki duraktır: Hacıosman yönündeki trene binin ve Şişli-Mecidiyeköy'de inin. İstasyondan yürüyerek yaklaşık beş dakikadır. Cihangir'de dişçi ya da diş kliniği arayanlar için yol kısadır."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Cihangir'de yaşayan bir yabancıyım. Hastanız olabilir miyim?",
+     "c": "Evet. Yabancı hastalarımızın çoğu Cihangir ve Şişli çevresinde yaşıyor. Başlamak için bir WhatsApp mesajı yeter."
+    },
+    {
+     "s": "Türkçe bilmem gerekir mi?",
+     "c": "Hayır. Dt. Ekin Sipahi İngilizce konuşur. Başka diller için önce WhatsApp üzerinden yazışır, gerekirse tercüman ayarlarız."
+    },
+    {
+     "s": "Gelmeden önce röntgen gönderebilir miyim?",
+     "c": "Evet. WhatsApp'tan gönderin, ne gördüğümüzü söyleyelim."
+    }
+   ]
+  },
+  "levent": {
+   "ad": "Levent",
+   "baslik": "Levent Diş Hekimi, Metroyla İki Durak | Dt. Ekin Sipahi",
+   "aciklama": "Levent diş hekimi, metroyla iki durak uzakta, İstanbul. M2 ile hat değiştirmeden Şişli-Mecidiyeköy'e. Her gün 07:00–23:00 açık.",
+   "h1": "Levent diş hekimi: metroyla iki durak.",
+   "giris": "Levent'ten diş kliniğimize M2 metrosuyla hat değiştirmeden ulaşırsınız: iki durak, sonra yürüyerek yaklaşık beş dakika.",
+   "konu": "Levent tarafından yapılacak bir ziyaret",
+   "foto": {
+    "src": "/img/devrim-tedavi.webp",
+    "alt": "Dr. Dt. Devrim Biriken Sipahi bir hastayı tedavi ediyor"
+   },
+   "bolumler": [
+    {
+     "h": "Yol",
+     "liste": [
+      "Levent'ten: Yenikapı yönünde M2, iki durak, Şişli-Mecidiyeköy'de inin.",
+      "4. Levent'ten: aynı hat, üç durak. Levent ve Gayrettepe'yi geçersiniz.",
+      "Etiler'den: M6 ile Levent'e, sonra M2.",
+      "Araçla: Büyükdere Caddesi üzerinden Mecidiyeköy yönünde."
+     ]
+    },
+    {
+     "h": "Mesaiden önce ya da sonra",
+     "p": [
+      "Levent'te çalışıyorsanız işten önce, 07:00'den itibaren ya da eve dönerken, 23:00'e kadar gelebilirsiniz. Hafta sonu da saatler aynıdır."
+     ]
+    },
+    {
+     "h": "Şehrin bu yanından kimler geliyor",
+     "p": [
+      "Beşiktaş, Etiler, Levent ve Ortaköy tarafından, kanal tedavisi dahil her tür tedavi için gelen hastalarımız var. Onlara söyleyebileceğimiz şey basit: yol doğrudan, klinik her gün açık ve bir dişi çekmeyi düşünmeden önce onu korumaya çalışıyoruz. Levent'te dişçi arıyorsanız, diş kliniğimiz Şişli Merkez'dedir."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Levent'ten kliniğe nasıl gelirim?",
+     "c": "M2 metrosu, iki durak, Şişli-Mecidiyeköy'e. Hat değiştirmek gerekmez, sonra yürüyerek yaklaşık beş dakika."
+    },
+    {
+     "s": "İşten sonra gelebilir miyim?",
+     "c": "Evet. Klinik her gün 23:00'e kadar açıktır."
+    },
+    {
+     "s": "Etiler'den nasıl gelirim?",
+     "c": "M6 ile Levent'e gidin ve orada M2'ye aktarma yapın."
+    }
+   ]
+  }
+ }
+}

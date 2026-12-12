@@ -1,0 +1,461 @@
+{
+ "sayfalar": [
+  {
+   "id": "emergency-dentist-istanbul",
+   "slug": "urgence-dentaire-istanbul",
+   "ad": "Dentiste en cas d'urgence dentaire",
+   "baslik": "Urgence dentaire à Istanbul : ouvert tous les jours de 07:00 à 23:00 | Dt. Ekin Sipahi",
+   "aciklama": "Mal de dents, gonflement ou dent cassée à Istanbul ? Notre cabinet de Şişli est ouvert tous les jours de 07:00 à 23:00. Appelez ou écrivez d'abord, nous vous disons quand venir.",
+   "h1": "Mal de dents à Istanbul ? Nous sommes ouverts de 07:00 à 23:00, tous les jours.",
+   "giris": "Dentiste urgence Istanbul : si vous avez mal, appelez-nous ou écrivez-nous avant de partir. Nous sommes un cabinet dentaire, pas un hôpital, et nous ne sommes pas ouverts la nuit ; mais entre 07:00 et 23:00, sept jours sur sept, nous sommes là.",
+   "konu": "un problème dentaire urgent",
+   "ozet": [
+    [
+     "Ouvert",
+     "Tous les jours, de 07:00 à 23:00"
+    ],
+    [
+     "Fermé",
+     "De 23:00 à 07:00"
+    ],
+    [
+     "Avant de venir",
+     "Appelez ou envoyez un message WhatsApp"
+    ],
+    [
+     "Langue",
+     "Nous parlons anglais"
+    ]
+   ],
+   "foto": {
+    "src": "/img/devrim-tedavi.webp",
+    "alt": "Dr. Dt. Devrim Biriken Sipahi soigne un patient"
+   },
+   "bolumler": [
+    {
+     "h": "Ce que nous faisons pour une dent douloureuse",
+     "p": [
+      "La plupart des personnes qui viennent nous voir avec une douleur ont besoin de l'une de ces deux choses : un traitement de canal (dévitalisation), généralement terminé en une séance, ou l'extraction d'une dent de sagesse. Une dent avec un abcès est traitée par un traitement de canal qui draine aussi l'infection. Si la dent ne peut pas être sauvée, elle est extraite, et cela se décide après l'examen et la radiographie."
+     ]
+    },
+    {
+     "h": "Ce qu'il ne faut pas faire à la maison",
+     "p": [
+      "Nous ne recommandons pas les remèdes maison. Ne mettez pas d'aspirine ni de clou de girofle sur la dent et n'appliquez pas de chaleur. Un antalgique que vous avez déjà peut calmer la douleur un moment, mais il n'empêche pas la carie de s'enfoncer. Ne prenez pas d'antibiotiques restants de votre propre chef."
+     ]
+    },
+    {
+     "h": "Quand il faut plutôt aller à l'hôpital",
+     "p": [
+      "Un gonflement qui gagne l'œil ou le cou, ou une difficulté à respirer ou à avaler, sont des raisons d'aller tout de suite aux urgences d'un hôpital, à toute heure. Il en va de même entre 23:00 et 07:00, quand notre cabinet est fermé."
+     ]
+    },
+    {
+     "h": "Comment nous joindre rapidement",
+     "p": [
+      "Envoyez un message WhatsApp ou appelez. Dites-nous où vous avez mal et depuis quand ; une photo aide. Nous vous indiquons à quelle heure venir le jour même."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Êtes-vous ouverts la nuit ?",
+     "c": "Non. Le cabinet est ouvert tous les jours de 07:00 à 23:00 et fermé de 23:00 à 07:00."
+    },
+    {
+     "s": "Puis-je venir aujourd'hui sans rendez-vous ?",
+     "c": "Généralement oui, mais appelez ou écrivez-nous d'abord pour que nous vous indiquions la bonne heure."
+    },
+    {
+     "s": "Soignez-vous les touristes et les visiteurs ?",
+     "c": "Oui. Dt. Ekin Sipahi parle anglais et s'adresse directement à vous."
+    },
+    {
+     "s": "J'ai le visage gonflé. Que dois-je faire ?",
+     "c": "Contactez-nous tout de suite. Si le gonflement gagne l'œil ou le cou, ou si vous avez du mal à respirer ou à avaler, allez aux urgences d'un hôpital."
+    }
+   ],
+   "ilgili": [
+    "dentist-open-late-istanbul",
+    "dentist-open-sunday-istanbul"
+   ]
+  },
+  {
+   "id": "dentist-open-late-istanbul",
+   "slug": "dentiste-ouvert-le-soir-istanbul",
+   "ad": "Dentiste ouvert le soir",
+   "baslik": "Dentiste ouvert le soir à Istanbul, jusqu'à 23:00 | Dt. Ekin Sipahi",
+   "aciklama": "Un dentiste à Istanbul ouvert le soir jusqu'à 23:00, tous les jours de la semaine. Cabinet familial à Şişli, à cinq minutes du métro. Nous parlons anglais.",
+   "h1": "Un dentiste à Istanbul ouvert jusqu'à 23:00 tous les soirs.",
+   "giris": "Notre cabinet de Şişli reste ouvert jusqu'à 23:00, sept jours sur sept. Le soir, tous les types de soins sont réalisés, pas seulement les urgences.",
+   "konu": "un rendez-vous en soirée",
+   "ozet": [
+    [
+     "Horaires du soir",
+     "Jusqu'à 23:00, tous les jours"
+    ],
+    [
+     "La nuit",
+     "Fermé de 23:00 à 07:00"
+    ],
+    [
+     "Soins le soir",
+     "Tous, traitement de canal compris"
+    ],
+    [
+     "Métro",
+     "M2 Şişli-Mecidiyeköy, cinq minutes à pied"
+    ]
+   ],
+   "foto": {
+    "src": "/img/bekleme-salonu.webp",
+    "alt": "Salle d'attente du cabinet"
+   },
+   "bolumler": [
+    {
+     "h": "Pourquoi nous restons ouverts tard",
+     "p": [
+      "Beaucoup de nos patients travaillent dans les bureaux autour de Mecidiyeköy et d'Osmanbey et viennent rarement à l'heure du déjeuner. Ils viennent avant le travail ou après. C'est pourquoi le cabinet ouvre à 07:00 et ne ferme qu'à 23:00."
+     ]
+    },
+    {
+     "h": "Ce qui peut être fait le soir",
+     "p": [
+      "Entre 20:00 et 23:00, tout est possible : examens, obturations, traitement de canal, extractions et cas douloureux. Vous pouvez généralement venir le jour même, mais il vaut mieux nous parler d'abord pour que nous vous donnions une heure."
+     ]
+    },
+    {
+     "h": "Après 23:00",
+     "p": [
+      "Nous sommes fermés la nuit et nous ne sommes pas un service de garde. Pour un gonflement qui gagne l'œil ou le cou, ou une difficulté à respirer ou à avaler, allez aux urgences d'un hôpital."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "À quelle heure fermez-vous ?",
+     "c": "À 23:00, tous les jours de la semaine."
+    },
+    {
+     "s": "Puis-je avoir un traitement de canal le soir ?",
+     "c": "Oui. Tous les soins sont aussi réalisés aux heures du soir."
+    },
+    {
+     "s": "Êtes-vous ouverts après minuit ?",
+     "c": "Non. Nous sommes fermés de 23:00 à 07:00."
+    }
+   ],
+   "ilgili": [
+    "emergency-dentist-istanbul",
+    "weekend-dentist-istanbul"
+   ]
+  },
+  {
+   "id": "weekend-dentist-istanbul",
+   "slug": "dentiste-week-end-istanbul",
+   "ad": "Dentiste ouvert le week-end",
+   "baslik": "Dentiste ouvert le week-end à Istanbul, samedi et dimanche 07:00–23:00 | Dt. Ekin Sipahi",
+   "aciklama": "Un dentiste à Istanbul ouvert le samedi et le dimanche de 07:00 à 23:00. Les deux dentistes sont au cabinet le week-end, et le laboratoire travaille aussi.",
+   "h1": "Un dentiste à Istanbul ouvert tout le week-end.",
+   "giris": "Le samedi et le dimanche sont des jours de travail normaux pour nous. Les horaires sont les mêmes qu'en semaine, de 07:00 à 23:00, et les deux dentistes sont au cabinet.",
+   "konu": "un rendez-vous le week-end",
+   "ozet": [
+    [
+     "Samedi",
+     "De 07:00 à 23:00"
+    ],
+    [
+     "Dimanche",
+     "De 07:00 à 23:00"
+    ],
+    [
+     "Qui est là",
+     "Les deux dentistes"
+    ],
+    [
+     "Laboratoire",
+     "Travaille aussi le week-end"
+    ]
+   ],
+   "foto": {
+    "src": "/img/iki-hekim.webp",
+    "alt": "Dt. Ekin Sipahi et Dr. Dt. Devrim Biriken Sipahi soignent ensemble un patient"
+   },
+   "bolumler": [
+    {
+     "h": "Pas un service réduit",
+     "p": [
+      "Le week-end, Dr. Dt. Devrim Biriken Sipahi et Dt. Ekin Sipahi sont tous les deux là, et tous les soins sont réalisés. Les visites les plus fréquentes du week-end sont les traitements de canal, les extractions, les obturations et les personnes qui ont mal."
+     ]
+    },
+    {
+     "h": "Couronnes et dents sur implants le week-end",
+     "p": [
+      "Le travail qui dépend du laboratoire, comme les couronnes en zircone et les dents posées sur implants, n'a pas à attendre lundi. L'empreinte est prise de façon numérique avec un scanner 3D, notre laboratoire travaille aussi le week-end, et dans la plupart des cas les couronnes sont posées en une journée."
+     ]
+    },
+    {
+     "h": "Comment s'organiser",
+     "p": [
+      "Appelez-nous ou écrivez-nous le jour même. Nous vous disons quelle heure convient, selon l'affluence au cabinet."
+     ]
+    },
+    {
+     "h": "Jours fériés",
+     "p": [
+      "Nous sommes aussi ouverts les jours fériés civils et religieux. Appelez d'abord et nous trouvons une heure qui convient."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Êtes-vous ouverts le samedi ?",
+     "c": "Oui, de 07:00 à 23:00."
+    },
+    {
+     "s": "Les deux dentistes sont-ils là le week-end ?",
+     "c": "Oui. Les deux dentistes travaillent le samedi et le dimanche."
+    },
+    {
+     "s": "Une couronne peut-elle être réalisée le week-end ?",
+     "c": "Dans la plupart des cas, oui. L'empreinte est numérique et notre laboratoire travaille le week-end."
+    }
+   ],
+   "ilgili": [
+    "dentist-open-sunday-istanbul",
+    "dentist-open-late-istanbul"
+   ]
+  },
+  {
+   "id": "dentist-open-sunday-istanbul",
+   "slug": "dentiste-ouvert-dimanche-istanbul",
+   "ad": "Dentiste ouvert le dimanche",
+   "baslik": "Dentiste ouvert le dimanche à Istanbul, 07:00–23:00 | Dt. Ekin Sipahi",
+   "aciklama": "Un dentiste ouvert le dimanche à Istanbul, de 07:00 à 23:00. La plupart des patients du dimanche viennent avec une douleur : une dent de sagesse est extraite ou un traitement de canal est fait le jour même.",
+   "h1": "Un dentiste ouvert le dimanche à Istanbul.",
+   "giris": "Notre cabinet de Şişli est ouvert le dimanche de 07:00 à 23:00. La plupart des patients que nous recevons le dimanche viennent à cause d'une douleur.",
+   "konu": "un rendez-vous le dimanche",
+   "ozet": [
+    [
+     "Horaires du dimanche",
+     "De 07:00 à 23:00"
+    ],
+    [
+     "Le plus fréquent",
+     "Extraction de dent de sagesse, traitement de canal"
+    ],
+    [
+     "Qui est là",
+     "Les deux dentistes"
+    ],
+    [
+     "Avant de venir",
+     "Appelez ou envoyez un message WhatsApp"
+    ]
+   ],
+   "foto": {
+    "src": "/img/devrim-calisirken.webp",
+    "alt": "Dr. Dt. Devrim Biriken Sipahi soigne un patient"
+   },
+   "bolumler": [
+    {
+     "h": "À quoi ressemble un dimanche au cabinet",
+     "p": [
+      "Le dimanche, presque tous ceux qui viennent ont mal. Le soin est généralement l'un de ces deux : une dent de sagesse est extraite, ou un traitement de canal est fait. Un traitement de canal est généralement terminé en une seule séance, vous n'avez donc pas à attendre lundi pour ne plus avoir mal."
+     ]
+    },
+    {
+     "h": "Tout le reste est possible aussi",
+     "p": [
+      "Le dimanche n'est pas seulement pour la douleur. Les deux dentistes sont au cabinet et tous les soins sont réalisés. Notre laboratoire travaille aussi le dimanche, ce qui permet aux couronnes et aux dents sur implants d'avancer."
+     ]
+    },
+    {
+     "h": "Appelez d'abord",
+     "p": [
+      "Envoyez un message ou appelez avant de venir. Nous vous indiquons l'heure qui convient ce jour-là."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Êtes-vous vraiment ouverts le dimanche ?",
+     "c": "Oui. Tous les dimanches de 07:00 à 23:00."
+    },
+    {
+     "s": "Une dent peut-elle être extraite un dimanche ?",
+     "c": "Oui. L'extraction de dent de sagesse est l'un des soins les plus fréquents du dimanche."
+    },
+    {
+     "s": "Le laboratoire travaille-t-il le dimanche ?",
+     "c": "Oui. Notre laboratoire travaille aussi le dimanche."
+    }
+   ],
+   "ilgili": [
+    "weekend-dentist-istanbul",
+    "emergency-dentist-istanbul"
+   ]
+  },
+  {
+   "id": "english-speaking-dentist-istanbul",
+   "slug": "dentiste-istanbul-anglais",
+   "ad": "Dentiste à Istanbul pour les étrangers",
+   "baslik": "Dentiste à Istanbul pour les étrangers : consultation en anglais (Şişli) | Dt. Ekin Sipahi",
+   "aciklama": "Un dentiste à Istanbul pour les étrangers, avec consultation en anglais. Dt. Ekin Sipahi s'adresse directement à vous, sans interprète, dans un cabinet familial de Şişli ouvert tous les jours de 07:00 à 23:00.",
+   "h1": "Un dentiste à Istanbul pour les étrangers : consultation en anglais.",
+   "giris": "Dentiste à Istanbul pour les étrangers : Dt. Ekin Sipahi parle anglais et vous explique lui-même votre traitement. Il exerce dans un cabinet familial de Şişli avec Dr. Dt. Devrim Biriken Sipahi, dentiste depuis 35 ans.",
+   "konu": "un rendez-vous en anglais",
+   "ozet": [
+    [
+     "Langue",
+     "Anglais, directement avec le dentiste"
+    ],
+    [
+     "Autres langues",
+     "WhatsApp d'abord ; un interprète est organisé si nécessaire"
+    ],
+    [
+     "Premier contact",
+     "WhatsApp"
+    ],
+    [
+     "Premier examen",
+     "10 à 15 minutes"
+    ]
+   ],
+   "foto": {
+    "src": "/img/ekin-sipahi.webp",
+    "alt": "Dt. Ekin Sipahi"
+   },
+   "bolumler": [
+    {
+     "h": "Pourquoi c'est important",
+     "p": [
+      "Un plan de traitement n'est vraiment le vôtre que si vous le comprenez. Au premier examen, nous regardons l'état général de vos dents, puis nous vous disons ce qu'il faut faire et où se trouve le problème, en anglais simple. Vous entendez quel soin est nécessaire et lequel ne l'est pas."
+     ]
+    },
+    {
+     "h": "Qui vient chez nous",
+     "p": [
+      "La plupart de nos patients étrangers vivent à Istanbul, autour de Cihangir et de Şişli. Ils viennent surtout du Canada, du Royaume-Uni et de Russie, et nous avons aussi soigné des patients venus de France et du Mexique."
+     ]
+    },
+    {
+     "h": "Notre façon de travailler",
+     "p": [
+      "Nous ne faisons que le soin nécessaire. Nous ne taillons pas des dents saines pour aller plus vite : quand le souhait est un plus beau sourire, nous regardons d'abord les facettes en composite, parce qu'elles sont posées sans limer les dents. Et avant un implant, nous regardons si votre propre dent peut être conservée."
+     ]
+    },
+    {
+     "h": "Pour commencer",
+     "p": [
+      "Écrivez-nous sur WhatsApp en anglais. Décrivez le problème et envoyez une photo ou une radiographie si vous en avez une. Nous répondons et convenons d'une heure."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Parlerai-je directement au dentiste ?",
+     "c": "Oui. Dt. Ekin Sipahi parle anglais et s'adresse lui-même à vous."
+    },
+    {
+     "s": "Puis-je vous écrire en anglais sur WhatsApp ?",
+     "c": "Oui. C'est ainsi que commencent la plupart de nos patients étrangers."
+    },
+    {
+     "s": "Et si je parle une autre langue ?",
+     "c": "Au cabinet, nous parlons turc et anglais. Pour les autres langues, nous échangeons d'abord sur WhatsApp et nous organisons un interprète si nécessaire."
+    }
+   ],
+   "ilgili": [
+    "dental-treatment-in-istanbul",
+    "emergency-dentist-istanbul"
+   ]
+  },
+  {
+   "id": "dental-treatment-in-istanbul",
+   "slug": "soins-dentaires-a-istanbul",
+   "ad": "Venir de l'étranger",
+   "baslik": "Soins dentaires à Istanbul pour les patients venus de l'étranger | Dt. Ekin Sipahi",
+   "aciklama": "Vous venez à Istanbul pour des soins dentaires ? Envoyez d'abord votre radiographie. Un cabinet familial à Şişli qui planifie en numérique et ne fait que le soin dont vous avez besoin.",
+   "h1": "Vous venez à Istanbul pour des soins dentaires.",
+   "giris": "Avant de réserver un vol, envoyez-nous votre radiographie. Nous vous disons à quoi servirait la visite, en combien d'étapes elle se déroule, et si vous en avez besoin.",
+   "konu": "un soin pour un patient venant de l'étranger",
+   "ozet": [
+    [
+     "Première étape",
+     "Votre radiographie sur WhatsApp"
+    ],
+    [
+     "Couronnes en zircone",
+     "Dans la plupart des cas posées un jour après le scan numérique"
+    ],
+    [
+     "Implants",
+     "Deux étapes, espacées d'environ trois mois"
+    ],
+    [
+     "Langue",
+     "Nous parlons anglais"
+    ]
+   ],
+   "foto": {
+    "src": "/img/tedavi-odasi.webp",
+    "alt": "Salle de soins du cabinet"
+   },
+   "bolumler": [
+    {
+     "h": "Quel genre de cabinet nous sommes",
+     "p": [
+      "Nous sommes un cabinet familial : une mère avec 35 ans de dentisterie et son fils, qui s'est formé plus avant en implantologie orale. Nous ne faisons que le soin nécessaire, et nous ne taillons pas des dents saines pour finir un sourire vite. Les dents sont réalisées dans une teinte naturelle, choisie pour chaque patient."
+     ]
+    },
+    {
+     "h": "Combien de temps vous devez rester",
+     "liste": [
+      "Couronnes en zircone : l'empreinte est numérique et, dans la plupart des cas, les couronnes sont posées un jour après le scan.",
+      "Facettes en composite : généralement deux séances.",
+      "Implants : deux étapes. La chirurgie, puis les dents définitives environ trois mois plus tard. Vous portez des dents provisoires entre les deux.",
+      "Blanchiment : une séance d'environ une heure.",
+      "Traitement de canal : généralement une séance."
+     ]
+    },
+    {
+     "h": "Planification numérique",
+     "p": [
+      "Les empreintes sont prises avec un scanner intra-oral 3D. Les implants sont planifiés sur une radio panoramique, avec une tomographie quand l'os doit être vu en trois dimensions. Notre laboratoire travaille aussi le week-end."
+     ]
+    },
+    {
+     "h": "Avant de voyager",
+     "p": [
+      "Envoyez la radiographie et quelques photos sur WhatsApp. Si le soin qu'on vous a dit nécessaire nous paraît inutile, nous vous le disons. Ensuite nous fixons les dates ensemble. Le cabinet est ouvert tous les jours de 07:00 à 23:00, ce qui laisse de la place pour caser les visites dans un court séjour."
+     ]
+    }
+   ],
+   "vaka": "zirkonyum",
+   "sorular": [
+    {
+     "s": "Pouvez-vous me dire de quoi j'ai besoin avant que je voyage ?",
+     "c": "Nous pouvons vous dire ce que nous voyons sur votre radiographie et vos photos. Le plan définitif est établi après l'examen au cabinet."
+    },
+    {
+     "s": "Combien de voyages demandent les implants ?",
+     "c": "Deux. La chirurgie, puis environ trois mois plus tard les dents définitives."
+    },
+    {
+     "s": "Parlez-vous anglais ?",
+     "c": "Oui. Dt. Ekin Sipahi parle anglais et s'adresse directement à vous."
+    },
+    {
+     "s": "Êtes-vous ouverts le week-end ?",
+     "c": "Oui. Tous les jours de 07:00 à 23:00, samedi et dimanche compris."
+    }
+   ],
+   "ilgili": [
+    "english-speaking-dentist-istanbul",
+    "weekend-dentist-istanbul"
+   ]
+  }
+ ]
+}

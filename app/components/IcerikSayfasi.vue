@@ -1,25 +1,27 @@
 <script setup lang="ts">
-// Tedavi, semt ve niyet sayfalarının ortak görünümü. İçerik app/data altından gelir.
+// Tedavi, bölge ve niyet sayfalarının ortak görünümü. İçerik icerik/<dil>/ altından gelir.
 import { site, telBag } from '~/data/site'
-import { vakalar } from '~/data/tip'
 import type { Sayfa } from '~/data/tip'
 
 const props = defineProps<{
   sayfa: Sayfa
-  yol: string
+  tur: string
   kirinti: { ad: string, yol: string }[]
   ilgili: { ad: string, yol: string, kisa?: string }[]
   ilgiliBaslik: string
 }>()
 
+const { ic, ui, yol, f } = useIc()
 const s = props.sayfa
-const vakaListesi = s.vaka ? vakalar[s.vaka] : []
+const vakaListesi = s.vaka ? (ic.vakalar[s.vaka] ?? []) : []
+const ana = { ad: ui.ortak.anaSayfa, yol: yol('ana')! }
 
 useSayfaBasi({
   baslik: s.baslik,
   aciklama: s.aciklama,
-  yol: props.yol,
-  sema: [kirintiSema([{ ad: 'Home', yol: '/' }, ...props.kirinti]), sssSema(s.sorular)],
+  tur: props.tur,
+  id: s.id,
+  sema: [kirintiSema([ana, ...props.kirinti]), sssSema(s.sorular)],
 })
 </script>
 
@@ -27,8 +29,8 @@ useSayfaBasi({
   <div>
     <section class="z-mavi">
       <div class="w ust">
-        <nav class="kirinti" aria-label="Breadcrumb">
-          <NuxtLink to="/">Home</NuxtLink>
+        <nav class="kirinti" :aria-label="ui.ortak.kirintiAria">
+          <NuxtLink :to="ana.yol">{{ ana.ad }}</NuxtLink>
           <template v-for="(k, i) in props.kirinti" :key="k.yol">
             <span>/</span>
             <NuxtLink v-if="i < props.kirinti.length - 1" :to="k.yol">{{ k.ad }}</NuxtLink>
@@ -41,7 +43,7 @@ useSayfaBasi({
             <p class="giris soluk">{{ s.giris }}</p>
             <div class="dugmeler">
               <WaDugme :konu="s.konu" />
-              <a :href="telBag" class="btn btn-cizgi" data-track="telefon">Call {{ site.telefonGorunen }}</a>
+              <a :href="telBag" class="btn btn-cizgi" data-track="telefon">{{ f(ui.ortak.ara) }}</a>
             </div>
           </div>
           <div v-if="s.ozet" class="ozet">
@@ -65,16 +67,16 @@ useSayfaBasi({
       <aside class="yan">
         <img v-if="s.foto && s.ozet" :src="s.foto.src" :alt="s.foto.alt" loading="lazy" class="yan-foto">
         <div class="kart">
-          <p class="etiket">The clinic</p>
-          <p class="srf b4">Two dentists, 35 years of experience, one plan for you.</p>
+          <p class="etiket">{{ ui.icerik.klinik }}</p>
+          <p class="srf b4">{{ ui.icerik.kart }}</p>
           <div>
-            <div class="kunye"><span class="soluk">Hours</span><span>Every day, {{ site.saat.acilis }} to {{ site.saat.kapanis }}</span></div>
-            <div class="kunye"><span class="soluk">Where</span><span>Şişli, Istanbul</span></div>
-            <div class="kunye"><span class="soluk">Language</span><span>English spoken</span></div>
-            <div class="kunye son"><span class="soluk">Google</span><span>{{ site.puan.deger }} from {{ site.puan.sayi }} reviews</span></div>
+            <div class="kunye"><span class="soluk">{{ ui.ortak.saat }}</span><span>{{ f(ui.ortak.herGun) }}</span></div>
+            <div class="kunye"><span class="soluk">{{ ui.icerik.nerede }}</span><span>{{ ui.icerik.neredeD }}</span></div>
+            <div class="kunye"><span class="soluk">{{ ui.icerik.dil }}</span><span>{{ ui.icerik.dilD }}</span></div>
+            <div class="kunye son"><span class="soluk">{{ ui.icerik.google }}</span><span>{{ f(ui.icerik.googleD) }}</span></div>
           </div>
-          <WaDugme :konu="s.konu" etiket="Ask on WhatsApp" />
-          <a :href="site.harita" target="_blank" rel="noopener" class="alt-cizgi harita" data-track="harita">Open in Google Maps</a>
+          <WaDugme :konu="s.konu" :etiket="ui.ortak.waSor" />
+          <a :href="site.harita" target="_blank" rel="noopener" class="alt-cizgi harita" data-track="harita">{{ ui.ortak.harita }}</a>
         </div>
       </aside>
     </section>
@@ -84,8 +86,8 @@ useSayfaBasi({
     <section v-if="vakaListesi.length" class="z-lacivert">
       <div class="w bolum">
         <div class="yigin a20" style="margin-bottom: 44px">
-          <p class="etiket">Results</p>
-          <h2 class="b2">From our own patients.</h2>
+          <p class="etiket">{{ ui.icerik.sonuclar }}</p>
+          <h2 class="b2">{{ ui.icerik.sonuclarB }}</h2>
         </div>
         <div class="iki">
           <figure v-for="v in vakaListesi" :key="v.once" class="yigin a20">
@@ -99,8 +101,8 @@ useSayfaBasi({
     <section class="z-fildisi">
       <div class="w bolum bol-46">
         <div class="yigin a20">
-          <p class="etiket">Questions</p>
-          <h2 class="b2">What patients ask.</h2>
+          <p class="etiket">{{ ui.icerik.sorular }}</p>
+          <h2 class="b2">{{ ui.icerik.sorularB }}</h2>
         </div>
         <SoruListesi :sorular="s.sorular" />
       </div>
@@ -110,7 +112,7 @@ useSayfaBasi({
       <p class="etiket" style="margin-bottom: 8px">{{ props.ilgiliBaslik }}</p>
       <div class="ilgili">
         <NuxtLink v-for="i in props.ilgili" :key="i.yol" :to="i.yol" class="satir ilgili-satir">
-          <h3>{{ i.ad }}</h3><p>{{ i.kisa }}</p><span>Read</span>
+          <h3>{{ i.ad }}</h3><p>{{ i.kisa }}</p><span>{{ ui.ortak.oku }}</span>
         </NuxtLink>
       </div>
     </section>

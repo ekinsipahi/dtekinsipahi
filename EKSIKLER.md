@@ -1,6 +1,7 @@
 # Doldurulacak alanlar
 
 Aşağıdaki alanlar `app/data/site.ts` içindeki `eksik` bölümünde boş duruyor.
+Vaka anlatımları her dilin `icerik/<dil>/tedaviler.json` dosyasındadır.
 Boş olan alan sitede hiç görünmez; doldurulduğunda kendiliğinden çıkar.
 
 | Alan | Ne lazım | Nerede görünür |
@@ -17,3 +18,7 @@ Boş olan alan sitede hiç görünmez; doldurulduğunda kendiliğinden çıkar.
 - Logonun özgün dosyası (vektör ya da arka planı saydam PNG). Şu an gönderilen JPG'den çıkarılmış hali kullanılıyor.
 - Alan adı (ekinsipahi.com.tr) ve Netlify bağlantısı.
 - Search Console'a alan adının eklenmesi ve `sitemap.xml` gönderimi.
+- dentaltourism.tr yayına alındıktan sonra ilk ziyaretle takibin çalıştığı yönetim panelinden doğrulanacak (site: ekinsipahi.com.tr).
+- Rusça, Almanca ve Fransızca metinleri o dili bilen biri bir kez okumalı (makine denetiminden geçti, ana dili konuşan biri okumadı).
+- Bölge sayfalarındaki yol tarifleri (metro, metrobüs, Marmaray hatları) yayından önce hekim tarafından gözden geçirilmeli.
+- Ziyaret takibi için kısa bir aydınlatma (KVKK) metni istenirse eklenecek; şu an sitede yok.

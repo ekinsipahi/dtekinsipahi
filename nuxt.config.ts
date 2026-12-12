@@ -1,5 +1,6 @@
-// ekinsipahi.com.tr — Dt. Ekin Sipahi. Statik üretim (nuxt generate); bütün sayfalar app/data altındaki veriden çıkar.
-import { tumYollar } from './app/data/yollar'
+// ekinsipahi.com.tr — Dt. Ekin Sipahi. Statik üretim (nuxt generate); bütün sayfalar icerik/ altındaki veriden çıkar.
+// app/data/rota.json dosyasını scripts/rota.mjs üretir (npm run dev|build|generate öncesinde kendiliğinden çalışır).
+import rota from './app/data/rota.json'
 
 export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
@@ -28,7 +29,7 @@ export default defineNuxtConfig({
   nitro: {
     prerender: {
       crawlLinks: true,
-      routes: [...tumYollar().map(y => y.url), '/sitemap.xml'],
+      routes: [...rota.map(r => r.u), '/sitemap.xml'],
     },
   },
 })

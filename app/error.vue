@@ -1,6 +1,11 @@
 <script setup lang="ts">
 const props = defineProps<{ error: { statusCode?: number } }>()
-useHead({ title: 'Page not found | Dt. Ekin Sipahi', meta: [{ name: 'robots', content: 'noindex' }] })
+const route = useRoute()
+const ic = await icerikYukle(dilBul(route.path))
+provide(IC, ic)
+const h = ic.ui.hata
+const anaYol = rota.find(r => r.d === ic.dil && r.t === 'ana')!.u
+useHead({ title: h.baslik, htmlAttrs: { lang: ic.meta.html }, meta: [{ name: 'robots', content: 'noindex' }] })
 </script>
 
 <template>
@@ -8,10 +13,10 @@ useHead({ title: 'Page not found | Dt. Ekin Sipahi', meta: [{ name: 'robots', co
     <SiteBaslik />
     <main class="z-mavi">
       <div class="w bolum yigin a28" style="align-items: flex-start">
-        <p class="etiket">{{ props.error?.statusCode === 404 ? 'Page not found' : 'Something went wrong' }}</p>
-        <h1 class="b1">This page does not exist.</h1>
+        <p class="etiket">{{ props.error?.statusCode === 404 ? h.yok : h.sorun }}</p>
+        <h1 class="b1">{{ h.h1 }}</h1>
         <div class="dugmeler">
-          <a href="/" class="btn btn-acik">Go to the home page</a>
+          <a :href="anaYol" class="btn btn-acik">{{ h.ana }}</a>
           <WaDugme />
         </div>
       </div>

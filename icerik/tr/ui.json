@@ -1,0 +1,308 @@
+{
+ "meta": {
+  "kod": "tr",
+  "html": "tr",
+  "ogLocale": "tr_TR",
+  "ad": "Türkçe",
+  "onek": "/tr",
+  "seg": {
+   "tedaviler": "tedaviler",
+   "bolge": "dis-hekimi",
+   "hekimler": "hekimler",
+   "iletisim": "iletisim"
+  }
+ },
+ "ortak": {
+  "anaSayfa": "Ana sayfa",
+  "ara": "{tel} numarasını arayın",
+  "waYaz": "WhatsApp'tan yazın",
+  "waSor": "WhatsApp'tan sorun",
+  "harita": "Google Haritalar'da aç",
+  "devami": "Devamını oku",
+  "oku": "Oku",
+  "saat": "Saatler",
+  "herGun": "Her gün, {a} – {k}",
+  "once": "Önce",
+  "sonra": "Sonra",
+  "onceSonraAria": "Önce ve sonra görüntüleri arasında geçiş yapın",
+  "atla": "İçeriğe geç",
+  "kirintiAria": "Sayfa yolu",
+  "dilSec": "Dil"
+ },
+ "wa": {
+  "genel": "Merhaba, ekinsipahi.com.tr sitesinden yazıyorum.",
+  "konulu": "Merhaba, ekinsipahi.com.tr sitesinden yazıyorum. Konu: {konu}."
+ },
+ "bas": {
+  "ust": "Her gün {a} – {k} arası açığız",
+  "adres": "Abide-i Hürriyet Caddesi, Şişli, İstanbul",
+  "logoAlt": "Diş kliniği · Şişli",
+  "logoAria": "Dt. Ekin Sipahi, ana sayfa",
+  "menuAria": "Ana menü",
+  "menuDugme": "Menü",
+  "menu": {
+   "tedaviler": "Tedaviler",
+   "hekimler": "Hekimler",
+   "acil": "Diş ağrısı",
+   "yurtdisi": "Yurt dışından",
+   "iletisim": "İletişim"
+  }
+ },
+ "alt": {
+  "hakkinda": "Dt. Ekin Sipahi, Dr. Dt. Devrim Biriken Sipahi ile birlikte Dr. Dt. Devrim Biriken Sipahi Diş Kliniği'nde çalışır.",
+  "tedaviler": "Tedaviler",
+  "ihtiyac": "Bize ihtiyaç duyduğunuzda",
+  "hekimler": "Hekimler",
+  "iletisim": "İletişim",
+  "adres": "Abide-i Hürriyet Cd. No:148, 4. kat, Şişli, İstanbul",
+  "saat": "Her gün {a} – {k}",
+  "yakin": "Size yakın",
+  "uyari": "Bu sitedeki bilgiler muayenenin yerini tutmaz."
+ },
+ "sabit": {
+  "ara": "Kliniği arayın"
+ },
+ "kapanis": {
+  "etiket": "İletişim",
+  "baslik": "Sorunu bize gösterin. Neler yapılabileceğini söyleyelim.",
+  "metin": "WhatsApp'tan bir fotoğraf ya da röntgen gönderin. İki hekimden biri bakar ve size bizzat yanıt verir. Klinik her gün {a} ile {k} arasında açıktır."
+ },
+ "aile": {
+  "fotoAlt": "Dr. Dt. Devrim Biriken Sipahi ve Dt. Ekin Sipahi bir hastayı birlikte tedavi ediyor",
+  "etiket": "Bir aile kliniği",
+  "baslik": "Burada anne ve oğul sizinle ilgilenir.",
+  "metin": "Dr. Dt. Devrim Biriken Sipahi'nin 35 yıllık hekimlik deneyimi var. Oğlu Dt. Ekin Sipahi implantolojiyi ve dijital diş hekimliğini getiriyor. Planınızı ikisi birlikte yapar; neye ihtiyacınız olduğunu, neye olmadığını size açıkça söyleriz.",
+  "r1": "yıllık deneyim",
+  "r2": "her vakada iki hekim",
+  "r3": "dijital planlama",
+  "bag": "İki hekimle tanışın"
+ },
+ "icerik": {
+  "klinik": "Klinik",
+  "kart": "İki hekim, 35 yıllık deneyim, size özel tek bir plan.",
+  "nerede": "Nerede",
+  "neredeD": "Şişli, İstanbul",
+  "dil": "Dil",
+  "dilD": "İngilizce konuşulur",
+  "google": "Google",
+  "googleD": "{sayi} yorumda {puan}",
+  "sonuclar": "Sonuçlar",
+  "sonuclarB": "Kendi hastalarımızdan.",
+  "sorular": "Sorular",
+  "sorularB": "Hastaların sorduğu sorular.",
+  "ilgiliTedavi": "İlgili tedaviler",
+  "ilgiliNiyet": "Bunlar da işinize yarayabilir",
+  "ilgiliBolge": "Yakınlarda"
+ },
+ "ana": {
+  "baslik": "Dt. Ekin Sipahi | Şişli, İstanbul'da Aile Diş Kliniği",
+  "aciklama": "35 yıllık deneyim, dijital implantolojiyle bir arada. Dt. Ekin Sipahi ve Dr. Dt. Devrim Biriken Sipahi her vakayı Şişli, İstanbul'da birlikte planlar. Her gün 07:00–23:00 açık.",
+  "etiket": "Bir aile kliniği, iki kuşak",
+  "h1": "Otuz beş yıllık deneyim, dijital implantolojiyle bir arada.",
+  "giris": "Dişleriniz hangi durumda olursa olsun, gelin birlikte bakalım. Dr. Dt. Devrim Biriken Sipahi ve Dt. Ekin Sipahi her vakayı birlikte planlar; neredeyse her durumda ilerlemenin bir yolu vardır.",
+  "waRontgen": "Röntgeninizi WhatsApp'tan gönderin",
+  "guven": "Google'da {sayi} yorumda {puan} · İngilizce konuşulur · Her gün {a}–{k} açık",
+  "fotoAlt": "Dr. Dt. Devrim Biriken Sipahi ve Dt. Ekin Sipahi bir hastayı birlikte tedavi ediyor",
+  "fotoYazi": "Şişli'deki klinikte anne ve oğul iş başında.",
+  "guc": [
+   {
+    "rakam": "35",
+    "h": "yıllık hekimlik deneyimi",
+    "p": "Dr. Dt. Devrim Biriken Sipahi 35 yıldır hasta tedavi ediyor. Bir dişin hangi tedaviye ihtiyacı olduğunu, hangisine olmadığını bize deneyim söyler."
+   },
+   {
+    "rakam": "3D",
+    "h": "dijital diş hekimliği",
+    "p": "Ölçüler ağız içi 3D tarayıcıyla alınır. İmplantlar ve kaplamalar, ağzınızda herhangi bir işlem yapılmadan önce tarama üzerinde planlanır."
+   },
+   {
+    "rakam": "İmplant",
+    "h": "implantoloji",
+    "p": "Dt. Ekin Sipahi ağız implantolojisi alanında ek eğitim aldı. İyileşme süresince geçici diş takarsınız, yani dişsiz kalmazsınız."
+   }
+  ],
+  "tedaviEtiket": "Neleri tedavi ediyoruz",
+  "tedaviH": "Sorunu siz getirin. Çözmenin yolu bizde.",
+  "tedaviP": "Cerrahi, onarım ve estetik işlemler aynı klinikte, aynı iki hekim tarafından yapılır. Bir ortodontist, bir cerrah ve bir periodontolog da bizimle çalışır.",
+  "acilH": "Beklemeyen ağrı",
+  "acilP": "Klinik her gün {a} ile {k} arasında açıktır, pazar günleri de.",
+  "acilBag": "Bugün açığız",
+  "sonucEtiket": "Sonuçlar",
+  "sonucH": "İşimiz kendini gösterir.",
+  "sonucSekme": {
+   "zirkonyum": "Zirkonyum kaplama",
+   "kompozit": "Kompozit lamina",
+   "kanal": "Kanal tedavisi"
+  },
+  "sonucIpucu": "Çizgiyi fotoğrafın üzerinde sürükleyin.",
+  "hekimEtiket": "Hekimler",
+  "hekimH": "Her vakaya iki kuşak birlikte bakar.",
+  "devrimUnvan": "Diş hekimi, 35 yıllık hekimlik deneyimi",
+  "devrimP": "Klinik onun adını taşır ve onun kuralıyla çalışır: dişin ihtiyacı olan tedaviyi yapmak, fazlasını yapmamak. Protez, kompozit lamina, kanal tedavisi ve zor çekimler onun günlük işidir.",
+  "ekinUnvan": "Diş hekimi, ağız implantolojisi",
+  "ekinP": "İmplant, cerrahi işlemler ve tamamen dijital bir iş akışıyla yapılan dişler. İngilizce konuşur ve yurt dışından gelen hastalarla kendisi görüşür.",
+  "hekimBag": "İki hekim hakkında daha fazlası",
+  "saatEtiket": "Bize ihtiyaç duyduğunuzda",
+  "saatH": "Her gün {a} ile {k} arasında açığız.",
+  "saatP": "Akşamlar, cumartesi, pazar ve resmî tatiller aynı saatlerde çalışırız. Geceleri {k} ile {a} arasında kapalıyız.",
+  "saatKart": {
+   "emergency-dentist-istanbul": {
+    "ad": "Bugün diş ağrısı",
+    "kisa": "Önce arayın ya da yazın. Ne zaman geleceğinizi söyleriz."
+   },
+   "dentist-open-late-istanbul": {
+    "ad": "Saat 23:00'e kadar açık",
+    "kisa": "Her tedavi akşam saatlerinde de yapılır."
+   },
+   "weekend-dentist-istanbul": {
+    "ad": "Cumartesi ve pazar",
+    "kisa": "İki hekim de klinikte. Laboratuvar da çalışır."
+   },
+   "dentist-open-sunday-istanbul": {
+    "ad": "Pazar günleri",
+    "kisa": "Pazar günü gelenlerin çoğu ağrıyla gelir."
+   }
+  },
+  "yorumEtiket": "Hastalar ne diyor",
+  "yorumP": "Kliniğimizin Google'daki {sayi} yorumunun ortalaması.",
+  "yorumBag": "Google'da okuyun",
+  "yorumKaynak": "Google yorumu",
+  "salonAlt": "Kliniğin bekleme salonu",
+  "ziyaretEtiket": "Ziyaret",
+  "ziyaretH": "Şişli'nin merkezinde, metroya beş dakika.",
+  "ziyaret": [
+   [
+    "Saatler",
+    "Her gün, {a} – {k}"
+   ],
+   [
+    "Adres",
+    "Abide-i Hürriyet Cd. No:148, 4. kat, Şişli"
+   ],
+   [
+    "Metro",
+    "M2, Şişli-Mecidiyeköy. Taksim'den iki durak."
+   ],
+   [
+    "Araçla",
+    "Binanın önünde park yeri var. İçeride asansör var."
+   ]
+  ],
+  "yolSor": "Yol tarifi isteyin",
+  "yolSorKonu": "kliniğe ulaşım",
+  "ziyaretFotoAlt": "Dr. Dt. Devrim Biriken Sipahi kliniğde bir hastayı muayene ediyor",
+  "yakinEtiket": "İstanbul'da",
+  "yakinH": "Size yakın bir diş hekimi.",
+  "yurtEtiket": "Yurt dışından",
+  "yurtH": "Tedavi için İstanbul'a geliyorsanız.",
+  "yurtP": "Bize Kanada, Birleşik Krallık, Rusya ve Fransa'dan hastalar gelir. Önce röntgeninize bakarız; böylece uçak bileti almadan önce ziyaretin ne için olduğunu bilirsiniz.",
+  "yurtWa": "Röntgeninizi gönderin",
+  "yurtKonu": "yurt dışından gelecek bir hasta için tedavi",
+  "yurtBag": "Nasıl işliyor",
+  "sssEtiket": "Sorular",
+  "sssH": "Her gün sorulanlar.",
+  "sorular": [
+   {
+    "s": "Benim durumum zor. Yine de gelmeli miyim?",
+    "c": "Evet. Zor vakalara iki hekim birlikte bakar ve plan dijital bir tarama üzerinde yapılır. İsterseniz önce röntgeninizi gönderin."
+   },
+   {
+    "s": "İmplant iyileşirken dişsiz mi kalacağım?",
+    "c": "Hayır. İyileşme süresince geçici diş takarsınız."
+   },
+   {
+    "s": "Pazar günleri ve akşamları açık mısınız?",
+    "c": "Evet. Klinik her gün 07:00 ile 23:00 arasında açıktır, pazar günleri de."
+   },
+   {
+    "s": "Hekimler İngilizce konuşuyor mu?",
+    "c": "Evet. Dt. Ekin Sipahi İngilizce konuşur ve tercüman olmadan sizinle doğrudan görüşür."
+   },
+   {
+    "s": "Yurt dışında yaşıyorum. Nasıl başlarız?",
+    "c": "WhatsApp'tan. Röntgeninizi gönderin, ziyaretin ne için olacağını size söyleyelim."
+   }
+  ]
+ },
+ "hekimler": {
+  "baslik": "Hekimler: Dt. Ekin Sipahi ve Dr. Dt. Devrim Biriken Sipahi",
+  "aciklama": "Şişli, İstanbul'da birlikte çalışan anne ve oğul: 35 yıllık klinik deneyim ve ağız implantolojisi ile dijital diş hekimliği eğitimi almış bir hekim.",
+  "kirinti": "Hekimler",
+  "h1": "Her vakaya iki kuşak birlikte bakar.",
+  "giris": "Sizi bir anne ve oğlu tedavi eder. Biri 35 yıllık hekimlik deneyimini, öbürü implantolojiyi ve dijital bir iş akışını getiriyor. Zor bir vakanın planını ikisi birlikte yapar.",
+  "devrimUnvan": "Diş hekimi, 35 yıllık hekimlik deneyimi",
+  "devrimP": [
+   "Ankara Üniversitesi Diş Hekimliği Fakültesi mezunu olan Dr. Dt. Devrim Biriken Sipahi 35 yıldır hasta tedavi ediyor. Klinik onun adını taşır ve onun kuralıyla çalışır: dişin ihtiyacı olan tedaviyi yapmak.",
+   "Günlük işi protez, kompozit lamina, kanal tedavisi, diş kesimi ile zor ya da cerrahi çekimlerdir."
+  ],
+  "devrimKunye": [
+   [
+    "Klinikte",
+    "Cumartesi ve pazar da"
+   ],
+   [
+    "Yaklaşım",
+    "Minimal invaziv. Yalnızca gereken."
+   ]
+  ],
+  "ekinUnvan": "Diş hekimi, ağız implantolojisi",
+  "ekinP": [
+   "2025'te İstanbul Kent Üniversitesi Diş Hekimliği Fakültesi'nden mezun oldu ve aynı üniversitede ağız implantolojisi yüksek lisansına devam etti.",
+   "İşi implant, yumuşak doku operasyonları ve diğer cerrahi işlemler ile 3D tarayıcıyla dijital iş akışında yapılan dişlerdir. Kanal tedavisi, lamina ve çekim de yapar. İngilizce konuşur ve yurt dışından gelen hastalarla kendisi görüşür."
+  ],
+  "diller": "Diller",
+  "dillerD": "Türkçe, İngilizce",
+  "sicil": "Sicil no",
+  "birlikteAlt": "İki hekim bir hastayı birlikte tedavi ediyor",
+  "birlikteEtiket": "Birlikte çalışmak",
+  "birlikteH": "Bu sizin için ne demek.",
+  "birlikte": [
+   "İki hekim de cumartesi ve pazar günü klinikte.",
+   "Dişleri sebepsiz yere kesmeyiz. İstek daha güzel bir gülüşse, önce kompozit lamina düşünülür.",
+   "İmplanttan önce kendi dişinizin kurtarılıp kurtarılamayacağına bakarız.",
+   "Dişler doğal bir tonda yapılır. Beyaz çinilere benzeyen dişler yapmayız.",
+   "Bir ortodontist, bir cerrah ve bir periodontolog klinikle birlikte çalışır."
+  ]
+ },
+ "iletisim": {
+  "baslik": "İletişim ve Yol Tarifi | Dt. Ekin Sipahi, Şişli İstanbul",
+  "aciklama": "Abide-i Hürriyet Caddesi'ndeki Şişli, İstanbul kliniği için WhatsApp, telefon ve yol tarifi. Metroya beş dakika yürüme mesafesi. Her gün 07:00–23:00 açık.",
+  "kirinti": "İletişim",
+  "h1": "Yazın, arayın ya da uğrayın.",
+  "giris": "En hızlı yol WhatsApp. Sorunu anlatın, varsa bir fotoğraf ya da röntgen gönderin. Bir hekim bakar ve yanıtlar.",
+  "klinikEtiket": "Klinik",
+  "klinikAd": "Dr. Dt. Devrim Biriken Sipahi Diş Kliniği",
+  "adres": "Adres",
+  "adresD": "Merkez Mah., Abide-i Hürriyet Cd. No:148 D:11, 4. kat, Şişli, İstanbul",
+  "kapali": "Kapalı",
+  "kapaliD": "{k} – {a}",
+  "telefon": "Telefon",
+  "yolEtiket": "Buraya nasıl gelinir",
+  "yolH": "Metrodan beş dakika yürüme mesafesi.",
+  "yol": [
+   "Metro: M2 ile Şişli-Mecidiyeköy'e gelin. Taksim'den Hacıosman yönünde ikinci duraktır.",
+   "Metrobüs: o da yaklaşık beş dakika yürüme mesafesinde.",
+   "Araçla: binanın önünde park yeri var. Hastalarımız karşı yolu ve yan sokağı da kullanır.",
+   "Klinik dördüncü kattadır. Binada asansör var."
+  ],
+  "salonAlt": "Kliniğin bekleme salonu"
+ },
+ "tedavilerSayfa": {
+  "baslik": "Şişli, İstanbul'da Diş Tedavileri | Dt. Ekin Sipahi",
+  "aciklama": "Şişli, İstanbul'da aile kliniğinde implant, monolitik zirkonyum kaplama, kompozit lamina, kanal tedavisi, 20 yaş dişi çekimi ve diş beyazlatma.",
+  "kirinti": "Tedaviler",
+  "h1": "Sorunu siz getirin. Çözmenin yolu bizde.",
+  "giris": "Aşağıdaki her tedaviyi iki hekim birlikte planlar: biri 35 yıllık hekimlik deneyimiyle, öbürü ağız implantolojisi ve dijital diş hekimliği eğitimiyle. Bir diş kurtarılabiliyorsa kurtarırız.",
+  "wa": "Hangi tedaviye ihtiyacınız olduğunu sorun",
+  "digerEtiket": "Klinikte yapılan diğer işlemler",
+  "digerP": "Diş renginde kompozit dolgu, diş taşı temizliği, diş sıkanlar için gece plağı, diş eti çekilmesi tedavisi, tel ya da şeffaf plakla ortodonti ve iki yaşından itibaren çocuk diş hekimliği. Bize yazın, sizin için nasıl olacağını söyleyelim.",
+  "kapanis": "Hangi tedaviye ihtiyacınız olduğundan emin değil misiniz? Bir hekime sorun."
+ },
+ "hata": {
+  "baslik": "Sayfa bulunamadı | Dt. Ekin Sipahi",
+  "yok": "Sayfa bulunamadı",
+  "sorun": "Bir şeyler ters gitti",
+  "h1": "Bu sayfa yok.",
+  "ana": "Ana sayfaya git"
+ }
+}

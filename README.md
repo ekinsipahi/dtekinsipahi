@@ -8,6 +8,7 @@ Dt. Ekin Sipahi'nin sitesi. Nuxt 4, statik üretim (her sayfa derleme anında HT
 npm install
 npm run dev        # yerelde geliştirme, http://localhost:3000
 npm run generate   # yayına hazır statik site: .output/public
+npm run denetle    # çevirilerin yapı ve yasak sözcük denetimi
 ```
 
 Node 22 gerekir.
@@ -19,24 +20,49 @@ Netlify'da bu depoyu bağlamak ve alan adını (ekinsipahi.com.tr) eklemek yeter
 
 ## İçerik nerede
 
-Sayfaların hepsi veri dosyalarından üretilir. Metin değiştirmek için bileşenlere dokunmak gerekmez.
+Bütün metin `icerik/` klasöründedir; bileşenlerde metin yoktur. Her dilin kendi klasörü vardır.
 
 | Dosya | Ne tutar |
 | --- | --- |
-| `app/data/site.ts` | Telefon, WhatsApp, adres, saatler, Google puanı, Instagram, eksik alanlar |
-| `app/data/tedaviler.ts` | Tedavi sayfaları (`/treatments/<slug>/`) |
-| `app/data/semtler.ts` | Semt sayfaları (`/dentist/<slug>/`) |
-| `app/data/niyetler.ts` | Acil, gece, hafta sonu, pazar, İngilizce konuşan hekim, yurt dışından gelenler |
-| `app/data/tip.ts` | Sayfa tipi ve önce/sonra vakaları |
-| `app/data/yollar.ts` | Site haritasına giren bütün adresler |
+| `icerik/alanlar.json` | Dilden bağımsız veri: yayındaki diller, ilçeler, semtler, koordinatlar, komşuluklar |
+| `icerik/<dil>/ui.json` | Menü, düğmeler, ana sayfa, hekimler, iletişim metinleri; dilin adres parçaları (`meta.seg`) |
+| `icerik/<dil>/tedaviler.json` | Tedavi sayfaları ve önce/sonra vakaları |
+| `icerik/<dil>/niyetler.json` | Diş ağrısı, akşam, hafta sonu, pazar, İngilizce konuşan hekim, yurt dışından gelenler |
+| `icerik/<dil>/bolge.json` | Bölge sayfaları: `sablon` (ortak metin), `yer` (her yerin adı ve yol tarifi), `ozel` (elle yazılmış sayfalar) |
+| `icerik/tr/haftasonu.json` | Yalnızca Türkçe: "hafta sonu açık dişçi" × ilçe ailesi |
+| `app/data/site.ts` | Telefon, WhatsApp, adres, saatler, Google puanı, takip ayarı, eksik alanlar |
+| `app/data/rota.json` | Üretilir (`npm run rota`): bütün adresler. Elle düzenlenmez |
 
-Yeni sayfa eklemek: ilgili veri dosyasına bir kayıt eklenir, `yollar.ts` onu kendiliğinden alır.
+### Diller
+
+Yayındaki diller `icerik/alanlar.json` içindeki `diller` satırındadır: `["en", "tr", "ru", "de", "fr"]`.
+İngilizce kökte durur, diğerleri `/tr/`, `/ru/`, `/de/`, `/fr/` altında, adresleri de o dilde.
+Bir dili kapatmak için kodunu bu listeden çıkarmak yeterli; sayfaları, site haritası ve hreflang kendiliğinden güncellenir.
+
+Yeni dil eklemek: `icerik/en/` klasörü kopyalanıp çevrilir, kod `diller` listesine eklenir, `npm run denetle` çalıştırılır.
+Denetim yapıyı, yer tutucuları (`{ad}`, `{km}` …), adres biçimini ve yasak sözcükleri kontrol eder.
+
+### Bölge sayfaları
+
+- 16 ilçe: Şişli ve çevresi, bir adım ötesi (Fatih, Bayrampaşa, Zeytinburnu, Bakırköy …), Üsküdar ve Kadıköy.
+- 32 semt. `genis: true` olan 11 semt bütün dillerde, diğerleri yalnızca Türkçe ve İngilizce yayınlanır.
+- Uzaklık (`{km}`) koordinatlardan hesaplanır. Her sayfa kliniğin o yerde olmadığını açıkça söyler.
+- Yeni yer eklemek: `alanlar.json`'a kayıt (koordinat, ilçe/komşu) + her dilin `bolge.json > yer` bölümüne ad ve yol tarifi.
+  Yol tarifi yazılmayan yer o dilde yayınlanmaz.
+
+## Ziyaret takibi
+
+Site, dentaltourism.tr'deki merkezi takibe `eks` koduyla bağlıdır (`app/plugins/dt-tracker.ts`).
+Çerez yazılmaz. Betik yalnızca ekinsipahi.com.tr alan adında yüklenir; önizleme ve yerel adreslerde çalışmaz.
+Ziyaretçiye persona mesajı gösterilmez; yalnızca gözlem yapılır. Kayıtlar dentaltourism.tr yönetim panelinde, site filtresi "ekinsipahi.com.tr".
 
 ## Kurallar
 
 - Fiyat, "garanti", "en iyi", "24 saat", "nöbetçi", "ücretsiz muayene" yazılmaz.
 - Klinik bilgi yalnızca hekimin verdiği bilgilerden yazılır.
-- Semt sayfaları kliniğin Şişli Merkez'de olduğunu açıkça söyler.
-- Bir sayfada bütün semtler listelenmez; yalnızca komşu semtler gösterilir.
+- Bölge sayfaları kliniğin Şişli Merkez'de olduğunu açıkça söyler.
+- Bir sayfada bütün bölgeler listelenmez; yalnızca kendi çevresi gösterilir.
+- Klinikte konuşulan diller Türkçe ve İngilizcedir. Diğer dillerdeki sayfalar "önce WhatsApp, gerekirse tercüman" der; o dilin klinikte konuşulduğunu söylemez.
+- Uzak ilçeler (Pendik, Tuzla, Silivri, Esenyurt …) eklenmez.
 
 Doldurulacak alanlar için `EKSIKLER.md` dosyasına bakın.

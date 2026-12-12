@@ -1,6 +1,20 @@
+<script setup lang="ts">
+// Dil adresten bulunur; o dilin içeriği bir kez yüklenir ve bütün bileşenlere verilir.
+const route = useRoute()
+const ic = await icerikYukle(dilBul(route.path))
+provide(IC, ic)
+useHead({
+  htmlAttrs: { lang: ic.meta.html },
+  // Fraunces'ta Kiril yok: Rusça başlıklar Kiril destekli serif ile yazılır.
+  link: ic.dil === 'ru'
+    ? [{ rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap' }]
+    : [],
+})
+</script>
+
 <template>
   <div>
-    <a href="#icerik" class="atla">Skip to content</a>
+    <a href="#icerik" class="atla">{{ ic.ui.ortak.atla }}</a>
     <SiteBaslik />
     <main id="icerik">
       <NuxtPage />
@@ -9,8 +23,3 @@
     <SabitIletisim />
   </div>
 </template>
-
-<style>
-.atla { position: absolute; left: -9999px; top: 0; background: #fff; color: var(--lacivert); padding: 12px 16px; z-index: 100; }
-.atla:focus { left: 8px; top: 8px; }
-</style>

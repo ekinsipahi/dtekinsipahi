@@ -1,15 +1,16 @@
 <script setup lang="ts">
 // Her sayfada sabit duran iletişim: masaüstünde sağ altta WhatsApp düğmesi, telefonda alt çubuk (WhatsApp + ara).
-import { waBag, telBag } from '~/data/site'
+import { telBag } from '~/data/site'
+const { ui, wa } = useIc()
 </script>
 
 <template>
-  <a :href="waBag()" class="yuzen" target="_blank" rel="noopener" aria-label="Write to us on WhatsApp" data-track="whatsapp">
+  <a :href="wa()" class="yuzen" target="_blank" rel="noopener" :aria-label="ui.ortak.waYaz" data-track="whatsapp">
     <WaIkon /><span>WhatsApp</span>
   </a>
   <div class="cubuk">
-    <a :href="waBag()" class="c-wa" target="_blank" rel="noopener" data-track="whatsapp"><WaIkon />WhatsApp</a>
-    <a :href="telBag" class="c-tel" data-track="telefon">Call the clinic</a>
+    <a :href="wa()" class="c-wa" target="_blank" rel="noopener" data-track="whatsapp"><WaIkon />WhatsApp</a>
+    <a :href="telBag" class="c-tel" data-track="telefon">{{ ui.sabit.ara }}</a>
   </div>
 </template>
 

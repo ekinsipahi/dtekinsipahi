@@ -1,0 +1,537 @@
+{
+ "sayfalar": [
+  {
+   "id": "dental-implants",
+   "slug": "implant-tedavisi",
+   "ad": "Diş implantı",
+   "sorun": "Eksik dişler",
+   "kisa": "Dijital tarama üzerinde planlanan implant; iyileşme süresince geçici dişler.",
+   "baslik": "Şişli, İstanbul'da İmplant Tedavisi | Dt. Ekin Sipahi",
+   "aciklama": "Şişli, İstanbul'da panoramik röntgen ve dijital tarama üzerinde planlanan diş implantı. İyileşme süresince geçici diş. Her gün 07:00–23:00 açık.",
+   "h1": "İmplant tedavisi, dijital tarama üzerinde planlanır.",
+   "giris": "İmplanttan söz etmeden önce kendi dişinizin kurtarılıp kurtarılamayacağına bakarız. Kurtarılamıyorsa implant röntgen ve dijital tarama üzerinde planlanır; iyileşirken geçici diş takarsınız.",
+   "konu": "implant tedavisi",
+   "ozet": [
+    [
+     "Planlama",
+     "Klinikte panoramik röntgen, kemiğin üç boyutlu görülmesi gerektiğinde tomografi, dijital ölçü"
+    ],
+    [
+     "Kalıcı dişler",
+     "Cerrahiden yaklaşık üç ay sonra"
+    ],
+    [
+     "İyileşme sırasında",
+     "Geçici diş"
+    ],
+    [
+     "İmplant sistemi",
+     "SIN"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "İlk soru: diş kalabilir mi?",
+     "p": [
+      "İmplant, kaybedilmiş ya da kurtarılamayan bir dişin yerine konur. Kullanılabilir dişleri implant yapmak için çekmeyi doğru bulmuyoruz. Bu yüzden ilk adım hep aynıdır: kanal tedavisi ya da bir onarımla dişin ağzınızda kalıp kalamayacağına bakarız."
+     ]
+    },
+    {
+     "h": "Tedavi nasıl ilerler",
+     "liste": [
+      "Değerlendirme. Sizi muayene eder, klinikte panoramik röntgen çekeriz. Kemiğin üç boyutlu görülmesi gerekirse tomografi eklenir.",
+      "Cerrahi. İmplant yerleştirilir. Kemiğin genişliği ve yoğunluğu iyiyse bu, çekimle aynı seansta yapılabilir.",
+      "Geçici dişler. Sizi dişsiz göndermeyiz. Kemik iyiyse geçici dişler hemen implanta sabitlenebilir.",
+      "Kalıcı dişler. Yaklaşık üç ay sonra, implant kemikle kaynaştığında ölçü dijital tarayıcıyla alınır ve kalıcı dişler takılır."
+     ]
+    },
+    {
+     "h": "Tek diş ya da tam çene",
+     "p": [
+      "Tek implant yaparız, tam çene restorasyonu da yaparız. Tam çenede genellikle vidalı dişler kullanırız; simante kaplamalar birkaç dişlik restorasyonlar içindir. Kemik yetersizse kısa implantlar baktığımız seçeneklerden biridir."
+     ]
+    },
+    {
+     "h": "Klinikten bir örnek",
+     "p": [
+      "65 yaşındaki bir hasta sağ alt çenedeki arka dişleri eksik olarak geldi. Üç implant yerleştirdik ve üzerine bir köprü planladık. Ölçü dijital tarayıcıyla alındı. Yaklaşık üç aylık iyileşmeden sonra zirkonyum köprü hazırlandı ve bir günde takıldı."
+     ]
+    },
+    {
+     "h": "Ne ters gidebilir, o zaman ne yaparız",
+     "p": [
+      "Bir implant tutmayabilir. Nedenler genellikle implant çevresindeki iltihap, yoğun sigara kullanımı ve yetersiz fırçalamadır. Tutmayan implant yeniden yapılabilir, bazen farklı bir konumda. Bunu tedaviden sonra değil, önce söyleriz."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "İmplant iyileşirken dişsiz mi kalacağım?",
+     "c": "Hayır. İyileşme süresince geçici diş takarsınız."
+    },
+    {
+     "s": "İmplant tedavisi ne kadar sürer?",
+     "c": "Kalıcı dişler, implant kemikle kaynaştıktan sonra, cerrahiden yaklaşık üç ay sonra takılır."
+    },
+    {
+     "s": "İmplant, çekimle aynı gün yerleştirilebilir mi?",
+     "c": "Evet, kemiğin genişliği ve yoğunluğu iyiyse. Muayene ve röntgenden sonra karar veririz."
+    },
+    {
+     "s": "Hangi implant sistemini kullanıyorsunuz?",
+     "c": "SIN implant sistemini kullanıyoruz."
+    },
+    {
+     "s": "Yurt dışında yaşıyorum. Kaç kez gelmem gerekir?",
+     "c": "Tedavinin yaklaşık üç ay arayla iki aşaması vardır: cerrahi ve kalıcı dişler. Röntgeninizi WhatsApp'tan gönderin, vakanızın neye ihtiyacı olduğunu söyleyelim."
+    }
+   ],
+   "ilgili": [
+    "zirconia-crowns",
+    "root-canal-treatment"
+   ]
+  },
+  {
+   "id": "zirconia-crowns",
+   "slug": "zirkonyum-kaplama",
+   "ad": "Zirkonyum kaplama",
+   "sorun": "Eski ya da aşınmış kaplamalar",
+   "kisa": "Monolitik zirkonyumla yenilenir, sizin için seçilen bir tonda.",
+   "baslik": "Şişli, İstanbul'da Monolitik Zirkonyum Kaplama | Dt. Ekin Sipahi",
+   "aciklama": "Şişli, İstanbul'da ön ve arka dişler için monolitik zirkonyum kaplama. Dijital ölçü, her hastaya göre seçilen ton. Her gün 07:00–23:00 açık.",
+   "h1": "Monolitik zirkonyum kaplama, yüzünüze yakışan tonda.",
+   "giris": "Ön dişler dahil bütün dişlerde monolitik zirkonyum kullanıyoruz. Ölçü dijitaldir, ton sizin için seçilir ve beyaz çini gibi duran dişler yapmayız.",
+   "konu": "zirkonyum kaplama",
+   "ozet": [
+    [
+     "Malzeme",
+     "Monolitik zirkonyum, ön ve arka dişlerde"
+    ],
+    [
+     "Ölçü",
+     "Dijital, ağız içi 3D tarayıcıyla"
+    ],
+    [
+     "Takma",
+     "Çoğu durumda taramadan bir gün sonra"
+    ],
+    [
+     "Ton",
+     "Her hastaya göre seçilir"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Kaplama ne zaman doğru çözümdür",
+     "p": [
+      "Kaplama, yapısının büyük bölümünü kaybetmiş bir diş için, örneğin büyük bir dolgudan ya da kanal tedavisinden sonra, ve yenilenmesi gereken eski kaplamalar için yapılır. Dişin kanal tedavisi gerekiyorsa o önce yapılır; kaplama sonra hazırlanır. Sağlıklı dişleri sebepsiz yere kesmeyiz: istek yalnızca daha güzel bir gülüşse önce kompozit laminaya bakarız."
+     ]
+    },
+    {
+     "h": "Neden monolitik zirkonyum",
+     "p": [
+      "Zirkonyum sert ve dayanıklıdır. Cam seramikler biraz daha zarif görünebilir ama daha kırılgandır. Monolitik zirkonyumu daha doğru malzeme buluyor ve ön dişler dahil her dişte kullanıyoruz."
+     ]
+    },
+    {
+     "h": "Ton ve biçim",
+     "p": [
+      "Standart bir ton yoktur. Renk her kişi için ayrı seçilir; en beyaz sonucu değil, en doğal sonucu hedefleriz. Dişlerin biçimi de yüzünüz düşünülerek seçilir."
+     ]
+    },
+    {
+     "h": "Kaç gün sürer",
+     "p": [
+      "Ölçü 3D tarayıcıyla dijital olarak alınır. Laboratuvarımız hafta sonları da çalışır ve çoğu durumda kaplamalar taramadan bir gün sonra takılır. O zamana kadar geçici diş takarsınız. Geçici dişler yalnızca görünüş içindir: onlarla sert yiyecek ısırmayın."
+     ]
+    },
+    {
+     "h": "Kaplamaya bakım",
+     "p": [
+      "Kaplamanın altındaki diş fırçalanmazsa yine çürüyebilir ve bu, dişin kaybına kadar gidebilir. Kaplama altındaki koku, uyumsuz bir kaplamadan ya da altındaki çürükten gelir; iyi oturan bir kaplamada genellikle sorun olmaz."
+     ]
+    }
+   ],
+   "vaka": "zirkonyum",
+   "sorular": [
+    {
+     "s": "Zirkonyumu ön dişlerde de kullanıyor musunuz?",
+     "c": "Evet. Ön dişler dahil bütün dişlerde monolitik zirkonyum kullanıyoruz."
+    },
+    {
+     "s": "Kaplamalarım için ne kadar beklerim?",
+     "c": "Ölçü dijitaldir ve çoğu durumda kaplamalar taramadan bir gün sonra takılır. Arada geçici diş takarsınız."
+    },
+    {
+     "s": "Dişlerim fazla beyaz görünür mü?",
+     "c": "Hayır. Ton her hastaya göre seçilir ve doğal bir sonuç hedefleriz."
+    },
+    {
+     "s": "Kaplamanın altındaki diş çürüyebilir mi?",
+     "c": "Evet, fırçalanmaz ve bakılmazsa. Kaplama fırçalamanın yerini tutmaz."
+    }
+   ],
+   "ilgili": [
+    "composite-veneers",
+    "dental-implants"
+   ]
+  },
+  {
+   "id": "composite-veneers",
+   "slug": "kompozit-lamina",
+   "ad": "Kompozit lamina",
+   "sorun": "Değiştirmek istediğiniz bir gülüş",
+   "kisa": "Dişler kesilmeden yapılan kompozit lamina.",
+   "baslik": "Diş Kesmeden Kompozit Lamina (Bonding), Şişli İstanbul | Dt. Ekin Sipahi",
+   "aciklama": "Şişli, İstanbul'da dişler kesilmeden yapılan kompozit lamina (bonding). Kalıcı bir şey yapılmadan önce tasarım ağzınızda denenir.",
+   "h1": "Kompozit lamina, dişleriniz kesilmeden yapılır.",
+   "giris": "Gülüş tasarımı için bize gelenlerin çoğu, dişleri kesilmeden daha düzgün ve daha güzel dişler istiyor. Kompozit lamina tam olarak bunu yapar ve en sık yaptığımız estetik tedavidir.",
+   "konu": "kompozit lamina",
+   "ozet": [
+    [
+     "Diş kesimi",
+     "Yok"
+    ],
+    [
+     "Seans",
+     "Genellikle iki"
+    ],
+    [
+     "Malzemeler",
+     "Tokuyama Estelite Asteria ve 3M kompozitler"
+    ],
+    [
+     "Kalıcı bir şey yapılmadan önce",
+     "Tasarım ağzınızda denenir"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Kompozit lamina nedir",
+     "p": [
+      "Kompozit lamina, bonding olarak da bilinir; diş renginde ince bir kompozit tabakadır ve doğrudan dişin üzerinde şekillendirilir. Dişe aşındırma yapılmaz. Hafif çapraşık dişlere, aralıklara ve aşınmış kenarlara uygundur."
+     ]
+    },
+    {
+     "h": "Karar vermeden önce görürsünüz",
+     "p": [
+      "Kendi ağzınızda bir denemeyle başlarız. Tasarımı dişlerinizin üzerinde görürsünüz ve siz onaylamadan kalıcı hiçbir şey yapılmaz. Beğenmediğiniz bir yer varsa birlikte değiştiririz. İş genellikle iki seansta biter."
+     ]
+    },
+    {
+     "h": "Kompozit mi, porselen mi?",
+     "p": [
+      "Porselen ve e.max laminalarda dişten 0,5 ile 1 mm kaldırmak gerekir. Dişe hiç dokunmayan bir porselen lamina yoktur. Bu nedenle genç hastaların dişlerini yalnızca daha iyi görünsün diye kesmeyi doğru bulmuyoruz. Porseleni daha çok çapraşıklığı az olan, yaşı ilerlemiş hastalar için düşünürüz; seçmeden önce diş sıkma gibi alışkanlıklara da bakarız."
+     ]
+    },
+    {
+     "h": "Ne kadar dayanır",
+     "p": [
+      "İyi bakım ve düzenli temizlik ziyaretleriyle bir kompozit laminanın çoğu zaman tek ihtiyacı cilalanmaktır. Yirmi yıl sonra yalnızca laminalarını cilalatmak için gelen hastalarımız var. Yüzeydeki lekeler temizlik ziyaretinde cilalanarak giderilir; rengin kendisi kalıcı olarak değişmez."
+     ]
+    }
+   ],
+   "vaka": "kompozit",
+   "sorular": [
+    {
+     "s": "Kompozit lamina için dişlerim kesilir mi?",
+     "c": "Hayır. Kompozit lamina dişler kesilmeden yapılır."
+    },
+    {
+     "s": "Kompozit lamina kaç seans sürer?",
+     "c": "Genellikle iki seans. Tasarım önce ağzınızda denenir."
+    },
+    {
+     "s": "Porselen lamina kesmeden yapılabilir mi?",
+     "c": "Hayır. Porselen ve e.max laminalarda 0,5 ile 1 mm diş kesimi gerekir. Dişlerinizin kesilmesini istemiyorsanız kompozit daha doğru seçimdir."
+    },
+    {
+     "s": "Kompozit lamina lekelenir mi?",
+     "c": "Yüzeyde leke oluşabilir; temizlik ziyaretinde cilalanarak giderilir."
+    }
+   ],
+   "ilgili": [
+    "teeth-whitening",
+    "zirconia-crowns"
+   ]
+  },
+  {
+   "id": "root-canal-treatment",
+   "slug": "kanal-tedavisi",
+   "ad": "Kanal tedavisi",
+   "sorun": "Kaybetmekten korktuğunuz bir diş",
+   "kisa": "Genellikle tek seansta biter, diş ağzınızda kalır.",
+   "baslik": "Tek Seansta Kanal Tedavisi, Şişli İstanbul | Dt. Ekin Sipahi",
+   "aciklama": "Şişli, İstanbul'da genellikle 10 ile 60 dakikalık tek seansta biten kanal tedavisi. Amaç kendi dişinizi korumak. Her gün 07:00–23:00 açık.",
+   "h1": "Kanal tedavisi, genellikle tek seansta.",
+   "giris": "Kanal tedavisi, çok çürümüş ya da ağrıyan bir dişin çekilmek yerine korunmasının yoludur. Kliniğimizde genellikle tek seansta biter.",
+   "konu": "kanal tedavisi",
+   "ozet": [
+    [
+     "Seans",
+     "Genellikle bir"
+    ],
+    [
+     "Koltukta geçen süre",
+     "Kanallara bağlı olarak 10 ile 60 dakika"
+    ],
+    [
+     "Yemek yemek",
+     "Uyuşukluk geçtikten sonra"
+    ],
+    [
+     "Hamilelik ve emzirme",
+     "Tedavi yapılabilir"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Ne zaman gerekir",
+     "p": [
+      "Hafif hassasiyet genellikle çürüğün sinire yaklaştığını gösterir. Bırakılırsa ileride kanal tedavisi gerektirebilir; ne kadar çabuk olacağı çürüğün derinliğine bağlıdır. Ağrı başladıysa beklemeyin. Diş ağrısı için ev çözümleri önermiyoruz: bir ağrı kesici ağrıyı bir süre susturabilir ama çürük derinleşmeye devam eder."
+     ]
+    },
+    {
+     "h": "Ne kadar sürer",
+     "p": [
+      "Kliniğimizde kanal tedavisi 10 dakika ile bir saat arasında sürer ve tek seansta biter. Birden çok ya da kıvrımlı kanalı olan arka dişler daha uzun sürer. Uyuşukluk geçince yemek yiyebilirsiniz. Dişin büyük bölümü yıkılmışsa sonrasında bir miktar hassasiyet olabilir."
+     ]
+    },
+    {
+     "h": "Apse ve şişlik",
+     "p": [
+      "Apseli bir diş, enfeksiyonu da boşaltan bir kanal tedavisiyle tedavi edilir. Yalnızca antibiyotik sorunu çözmez; biz de antibiyotiği ancak röntgen bir neden gösteriyorsa yazarız. Diş kurtarılamayacak durumdaysa çekilir; bu karar muayeneden sonra verilir. Göze ya da boyna yayılan şişlik ya da nefes alma veya yutma güçlüğü için hemen bir hastaneye gidilmesi gerekir."
+     ]
+    },
+    {
+     "h": "Kanal tedavisinden sonra",
+     "p": [
+      "Diş yapısının büyük bölümünü kaybetmişse, kanal tedavisinden sonra, bu sırayla, bir kaplamayla kapatılır. Başarısız olmuş bir kanal tedavisi yeniden yapılabilir. Bazı dişler ikinci kez kurtarılamaz; bu dişe ve çevresindeki kemiğe bağlıdır, hangisi olduğunu size söyleriz."
+     ]
+    },
+    {
+     "h": "Klinikten bir örnek",
+     "p": [
+      "Bir hasta ön dişine darbe aldıktan sonra bize geldi. Kanal tedavisi iki seansta bitti. Diş kararmıştı; birkaç ziyarette daha içeriden açıldı ve gülüşün görünümü değişmedi."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Kanal tedavisi kaç seans sürer?",
+     "c": "Genellikle bir. Kanallara göre 10 dakika ile bir saat arasında sürer."
+    },
+    {
+     "s": "Kanal tedavisinden sonra ne zaman yemek yiyebilirim?",
+     "c": "Uyuşukluk geçtiğinde."
+    },
+    {
+     "s": "Hamilelikte kanal tedavisi yapılabilir mi?",
+     "c": "Evet. Hamilelikte ve emzirme döneminde kanal tedavisi ve dolgu yapılabilir."
+    },
+    {
+     "s": "Başarısız olmuş bir kanal tedavisi yeniden yapılabilir mi?",
+     "c": "Evet, yeniden tedavi mümkündür. Bazı dişler kurtarılamaz; muayene ve röntgenden sonra size söyleriz."
+    }
+   ],
+   "ilgili": [
+    "zirconia-crowns",
+    "wisdom-tooth-removal"
+   ]
+  },
+  {
+   "id": "wisdom-tooth-removal",
+   "slug": "20-yas-disi-cekimi",
+   "ad": "20 yaş dişi çekimi",
+   "sorun": "Sorun çıkaran bir 20 yaş dişi",
+   "kisa": "Ağrıyan çekilir. Sorun çıkarmayana dokunulmaz.",
+   "baslik": "Şişli, İstanbul'da 20 Yaş Dişi Çekimi | Dt. Ekin Sipahi",
+   "aciklama": "Şişli, İstanbul'da 20 yaş dişi çekimi. Ağrıyan 20 yaş dişleri çekilir, sessiz olanlara dokunulmaz. Her gün 07:00–23:00 açık, pazar günleri de.",
+   "h1": "20 yaş dişi: ağrıyan çekilir, sessiz olan kalır.",
+   "giris": "Ağrıyan bir 20 yaş dişinin çekilmesi gerekir; başka hiçbir şey ağrıyı geçirmez. Sorun çıkarmayan bir 20 yaş dişine dokunmak gerekmez.",
+   "konu": "20 yaş dişi",
+   "ozet": [
+    [
+     "Çekim süresi",
+     "Dişin konumuna göre 1 ile 20 dakika"
+    ],
+    [
+     "Uyuşukluk",
+     "Yaklaşık iki saat içinde geçer"
+    ],
+    [
+     "Dikiş",
+     "Yalnızca zor çekimlerden sonra"
+    ],
+    [
+     "Spor",
+     "48 saat sonra"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Çekilsin mi, kalsın mı?",
+     "p": [
+      "20 yaş dişinin ağrısı kulağa, boğaza ve yüzün bütün o tarafına yayılır. Böyle olduğunda diş çekilir. 20 yaş dişiniz ağrıya ya da zarara yol açmıyorsa, sırf orada diye çekmeyiz."
+     ]
+    },
+    {
+     "h": "Çekim ne kadar zor",
+     "p": [
+      "Bir çekim bir dakikadan yirmi dakikaya kadar sürer. Diş ne kadar yatıksa o kadar zordur; en zoru kuronu arkaya dönük olan ve yan yatan dişlerdir. Hangisi olduğunu röntgenden sonra size söyleriz."
+     ]
+    },
+    {
+     "h": "Sonrasındaki ilk günler",
+     "liste": [
+      "Tükürmeyin. Hafif sızıntı yutulur. Tükürmek, durmayan kanamanın sık görülen nedenlerindendir.",
+      "Çok sıcak ya da çok soğuk bir şey yemeyin. Çay ve alkol de olmasın.",
+      "Mümkün olduğunca az sigara için; en az ilk gün hiç içmeyin.",
+      "O taraftan çiğnemeyin. Her zamanki gibi fırçalayın ve bölgeyi temiz tutun.",
+      "Zor bir çekimden sonra şişliği azaltmak için buz kullanın.",
+      "Ağrı birkaç gün sürer; cerrahi çekimden sonra bir haftaya kadar sürebilir.",
+      "Kanama fazlaysa ya da uyuşukluk iki saat sonra geçmediyse bizimle iletişime geçin."
+     ]
+    },
+    {
+     "h": "Birkaç gün sonra başlayan ağrı",
+     "p": [
+      "Çekimden bir ile üç gün sonra başlayan ve çekim yeri boş görünen ağrı, kuru yuvadır. Tükürmek, yoğun sigara ve pipetle içmek bunun olağan nedenleridir. Geri gelin, tedavi ederiz."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Her 20 yaş dişi çekilmeli mi?",
+     "c": "Hayır. Ağrıyan 20 yaş dişi çekilir. Sorun çıkarmayana dokunulmaz."
+    },
+    {
+     "s": "20 yaş dişi çekimi ne kadar sürer?",
+     "c": "Dişin konumuna göre bir dakikadan yaklaşık yirmi dakikaya kadar."
+    },
+    {
+     "s": "Pazar günü 20 yaş dişi çektirebilir miyim?",
+     "c": "Evet. Klinik her gün 07:00 ile 23:00 arasında açıktır ve pazar günleri hastalarımızın çoğu ağrı nedeniyle gelir."
+    },
+    {
+     "s": "Çekimden sonra ne zaman spor yapabilirim?",
+     "c": "48 saat sonra."
+    }
+   ],
+   "ilgili": [
+    "root-canal-treatment",
+    "dental-implants"
+   ]
+  },
+  {
+   "id": "teeth-whitening",
+   "slug": "dis-beyazlatma",
+   "ad": "Diş beyazlatma",
+   "sorun": "Kararmış dişler",
+   "kisa": "Klinikte yaklaşık bir saatlik tek seansta beyazlatma.",
+   "baslik": "Şişli, İstanbul'da Klinikte Diş Beyazlatma | Dt. Ekin Sipahi",
+   "aciklama": "Şişli, İstanbul'da klinikte yaklaşık bir saatlik tek seansta diş beyazlatma. Kime uygun, ne kadar sürer ve sonrasında nelerden kaçınılır.",
+   "h1": "Diş beyazlatma, klinikte yaklaşık bir saatte.",
+   "giris": "Dişleri klinikte, tek seansta beyazlatıyoruz. Evde kullanılacak beyazlatma plağı vermiyoruz.",
+   "konu": "diş beyazlatma",
+   "ozet": [
+    [
+     "Nerede",
+     "Klinikte"
+    ],
+    [
+     "Seans",
+     "Bir, yaklaşık bir saat"
+    ],
+    [
+     "Malzeme",
+     "Biowhiten"
+    ],
+    [
+     "Sonrasında",
+     "Bir hafta boyunca renk bırakan yiyecek ve içeceklerden uzak durun"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Beyazlatma zararlı mı?",
+     "p": [
+      "Doğru yapılan beyazlatma dişlere zarar vermez. Sonrasındaki hassasiyet büyük ölçüde kullanılan malzemeye bağlıdır. Biz Biowhiten kullanıyoruz."
+     ]
+    },
+    {
+     "h": "Kim beklemeli",
+     "p": [
+      "Zaten çok hassas olan dişleri beyazlatmayız. Önce hassasiyetin nedeni, örneğin dolgularla ya da küçük bir diş eti işlemiyle tedavi edilir; ondan sonra beyazlatma mümkün olabilir."
+     ]
+    },
+    {
+     "h": "Ne kadar sürer",
+     "p": [
+      "Kişiden kişiye değişir: üç ay da olabilir, bir yıl da; ortalama bir ile iki yıldır. Sigara, içtiğiniz çay ve kahve miktarı ve diş taşı süreyi kısaltır. Beyazlatma tekrarlanabilir."
+     ]
+    },
+    {
+     "h": "Seanstan sonra",
+     "p": [
+      "Bir hafta boyunca kırmızı şarap gibi renk bırakan şeylerden uzak durun. Amaç daha açık bir renkle birlikte farklı bir biçimse, kompozit lamina daha doğru çözüm olabilir ve bunu size söyleriz."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Beyazlatma ne kadar sürer?",
+     "c": "Klinikte yaklaşık bir saatlik tek seans."
+    },
+    {
+     "s": "Evde beyazlatma plağı veriyor musunuz?",
+     "c": "Hayır. Yalnızca klinikte beyazlatıyoruz."
+    },
+    {
+     "s": "Sonuç ne kadar kalır?",
+     "c": "Ortalama bir ile iki yıl. Sigara, çay, kahve ve diş taşı süreyi kısaltır."
+    },
+    {
+     "s": "Dişlerim çok hassas. Beyazlatma yaptırabilir miyim?",
+     "c": "Hemen değil. Önce hassasiyetin nedeni tedavi edilir; sonrasında beyazlatma mümkün olabilir."
+    }
+   ],
+   "ilgili": [
+    "composite-veneers",
+    "zirconia-crowns"
+   ]
+  }
+ ],
+ "vakalar": {
+  "zirkonyum": [
+   {
+    "baslik": "Eski kaplamalar yenilendi",
+    "metin": "Önce: aşınmış üst kaplamalar ve lekeli alt dişler. Sonra: ikisi de monolitik zirkonyumla yenilendi.",
+    "once": "/img/zirkonyum-once.webp",
+    "sonra": "/img/zirkonyum-sonra.webp"
+   },
+   {
+    "baslik": "Aşınmış ve lekeli dişler",
+    "metin": "Önce: lekelenme, aşınma ve kırık kenarlar. Sonra: ton doğal tutularak gülüş monolitik zirkonyumla yeniden kuruldu.",
+    "once": "/img/zirkonyum-2-once.webp",
+    "sonra": "/img/zirkonyum-2-sonra.webp"
+   }
+  ],
+  "kompozit": [
+   {
+    "baslik": "Yeni bir gülüş, diş kesilmeden",
+    "metin": "Dişler hiç kesilmedi. Yalnızca kompozit kullanıldı.",
+    "once": "/img/kompozit-once.webp",
+    "sonra": "/img/kompozit-sonra.webp"
+   }
+  ],
+  "kanal": [
+   {
+    "baslik": "Darbeden sonra kararan bir ön diş",
+    "metin": "İki seansta kanal tedavisi, ardından diş birkaç ziyarette içeriden açıldı.",
+    "once": "/img/kanal-once.webp",
+    "sonra": "/img/kanal-sonra.webp"
+   }
+  ]
+ }
+}
