@@ -118,17 +118,17 @@
   },
   "bayrampasa": {
    "ad": "Bayrampaşa",
-   "yol": "Von Bayrampaşa fährt das Metrobüs ab der Haltestelle Bayrampaşa-Maltepe direkt nach Mecidiyeköy. Mit der Metro nehmen Sie die M1 ab Bayrampaşa-Maltepe, Sağmalcılar oder Kocatepe bis Yenikapı und steigen in die M2 in Richtung Hacıosman um.",
+   "yol": "Von Bayrampaşa fährt der Metrobüs ab der Haltestelle Bayrampaşa-Maltepe direkt nach Mecidiyeköy. Mit der Metro nehmen Sie die M1 ab Bayrampaşa-Maltepe, Sağmalcılar oder Kocatepe bis Yenikapı und steigen in die M2 in Richtung Hacıosman um.",
    "kisa": "Metrobüs ab Bayrampaşa-Maltepe nach Mecidiyeköy, oder die Metro M1 bis Yenikapı und dann die M2 nach Şişli-Mecidiyeköy."
   },
   "zeytinburnu": {
    "ad": "Zeytinburnu",
-   "yol": "Von Zeytinburnu fährt das Metrobüs ab der Haltestelle Zeytinburnu direkt nach Mecidiyeköy. Sie können auch die Marmaray ab Kazlıçeşme oder Zeytinburnu bis Yenikapı nehmen und in die Metro M2 in Richtung Hacıosman umsteigen.",
+   "yol": "Von Zeytinburnu fährt der Metrobüs ab der Haltestelle Zeytinburnu direkt nach Mecidiyeköy. Sie können auch die Marmaray ab Kazlıçeşme oder Zeytinburnu bis Yenikapı nehmen und in die Metro M2 in Richtung Hacıosman umsteigen.",
    "kisa": "Metrobüs ab Zeytinburnu nach Mecidiyeköy, oder die Marmaray bis Yenikapı und dann die M2 nach Şişli-Mecidiyeköy."
   },
   "gungoren": {
    "ad": "Güngören",
-   "yol": "Von Güngören ist der einfachste Weg das Metrobüs ab der Haltestelle Merter, das direkt nach Mecidiyeköy fährt. Mit der Metro nehmen Sie die M1 ab Merter bis Yenikapı und steigen in die M2 in Richtung Hacıosman um.",
+   "yol": "Von Güngören ist der einfachste Weg der Metrobüs ab der Haltestelle Merter, der direkt nach Mecidiyeköy fährt. Mit der Metro nehmen Sie die M1 ab Merter bis Yenikapı und steigen in die M2 in Richtung Hacıosman um.",
    "kisa": "Metrobüs ab Merter nach Mecidiyeköy, oder die Metro M1 bis Yenikapı und dann die M2 nach Şişli-Mecidiyeköy."
   },
   "esenler": {
@@ -138,22 +138,22 @@
   },
   "bakirkoy": {
    "ad": "Bakırköy",
-   "yol": "Von Bakırköy fährt das Metrobüs ab der Haltestelle İncirli direkt nach Mecidiyeköy. Sie können auch die Marmaray ab Bakırköy oder Ataköy bis Yenikapı nehmen und in die Metro M2 in Richtung Hacıosman umsteigen.",
+   "yol": "Von Bakırköy fährt der Metrobüs ab der Haltestelle İncirli direkt nach Mecidiyeköy. Sie können auch die Marmaray ab Bakırköy oder Ataköy bis Yenikapı nehmen und in die Metro M2 in Richtung Hacıosman umsteigen.",
    "kisa": "Metrobüs ab İncirli nach Mecidiyeköy, oder die Marmaray bis Yenikapı und dann die M2 nach Şişli-Mecidiyeköy."
   },
   "bahcelievler": {
    "ad": "Bahçelievler",
-   "yol": "Von Bahçelievler fährt das Metrobüs direkt nach Mecidiyeköy. Sie können an den Haltestellen Bahçelievler, Şirinevler oder Yenibosna einsteigen.",
+   "yol": "Von Bahçelievler fährt der Metrobüs direkt nach Mecidiyeköy. Sie können an den Haltestellen Bahçelievler, Şirinevler oder Yenibosna einsteigen.",
    "kisa": "Metrobüs ab Bahçelievler, Şirinevler oder Yenibosna nach Mecidiyeköy, ohne Umsteigen."
   },
   "uskudar": {
    "ad": "Üsküdar",
-   "yol": "Von Üsküdar nehmen Sie die Marmaray unter dem Bosporus hindurch bis Yenikapı und steigen in die Metro M2 in Richtung Hacıosman um. Ab Altunizade überquert das Metrobüs die Brücke und erreicht Mecidiyeköy in wenigen Stationen.",
-   "kisa": "Marmaray ab Üsküdar bis Yenikapı, dann die M2 nach Şişli-Mecidiyeköy. Ab Altunizade fährt das Metrobüs nach Mecidiyeköy."
+   "yol": "Von Üsküdar nehmen Sie die Marmaray unter dem Bosporus hindurch bis Yenikapı und steigen in die Metro M2 in Richtung Hacıosman um. Ab Altunizade überquert der Metrobüs die Brücke und erreicht Mecidiyeköy in wenigen Stationen.",
+   "kisa": "Marmaray ab Üsküdar bis Yenikapı, dann die M2 nach Şişli-Mecidiyeköy. Ab Altunizade fährt der Metrobüs nach Mecidiyeköy."
   },
   "kadikoy": {
    "ad": "Kadıköy",
-   "yol": "Von Kadıköy fährt das Metrobüs ab Söğütlüçeşme direkt nach Mecidiyeköy. Sie können auch die Marmaray ab Söğütlüçeşme oder Ayrılık Çeşmesi bis Yenikapı nehmen und in die Metro M2 in Richtung Hacıosman umsteigen.",
+   "yol": "Von Kadıköy fährt der Metrobüs ab Söğütlüçeşme direkt nach Mecidiyeköy. Sie können auch die Marmaray ab Söğütlüçeşme oder Ayrılık Çeşmesi bis Yenikapı nehmen und in die Metro M2 in Richtung Hacıosman umsteigen.",
    "kisa": "Metrobüs ab Söğütlüçeşme nach Mecidiyeköy, oder die Marmaray bis Yenikapı und dann die M2 nach Şişli-Mecidiyeköy."
   },
   "ferikoy": {
@@ -198,7 +198,7 @@
   },
   "caglayan": {
    "ad": "Çağlayan",
-   "yol": "Von Çağlayan erreicht die Metro M7 Mecidiyeköy in einer Station. Auch das Metrobüs ab der Haltestelle Çağlayan ist eine Station entfernt.",
+   "yol": "Von Çağlayan erreicht die Metro M7 Mecidiyeköy in einer Station. Auch der Metrobüs ab der Haltestelle Çağlayan ist eine Station entfernt.",
    "kisa": "Metro M7 oder Metrobüs ab Çağlayan nach Mecidiyeköy, eine Station."
   },
   "nurtepe": {
@@ -228,7 +228,7 @@
   },
   "karagumruk": {
    "ad": "Karagümrük",
-   "yol": "Von Karagümrük fährt das Metrobüs ab der Haltestelle Edirnekapı direkt nach Mecidiyeköy.",
+   "yol": "Von Karagümrük fährt der Metrobüs ab der Haltestelle Edirnekapı direkt nach Mecidiyeköy.",
    "kisa": "Metrobüs ab Edirnekapı nach Mecidiyeköy, ohne Umsteigen."
   },
   "beyazit": {
@@ -243,17 +243,17 @@
   },
   "atakoy": {
    "ad": "Ataköy",
-   "yol": "Von Ataköy fährt das Metrobüs ab der Haltestelle Şirinevler direkt nach Mecidiyeköy. Sie können auch die Marmaray ab Ataköy bis Yenikapı nehmen und in die Metro M2 in Richtung Hacıosman umsteigen.",
+   "yol": "Von Ataköy fährt der Metrobüs ab der Haltestelle Şirinevler direkt nach Mecidiyeköy. Sie können auch die Marmaray ab Ataköy bis Yenikapı nehmen und in die Metro M2 in Richtung Hacıosman umsteigen.",
    "kisa": "Metrobüs ab Şirinevler nach Mecidiyeköy, oder die Marmaray bis Yenikapı und dann die M2."
   },
   "yenibosna": {
    "ad": "Yenibosna",
-   "yol": "Von Yenibosna fährt das Metrobüs ab der Haltestelle Yenibosna direkt nach Mecidiyeköy.",
+   "yol": "Von Yenibosna fährt der Metrobüs ab der Haltestelle Yenibosna direkt nach Mecidiyeköy.",
    "kisa": "Metrobüs ab Yenibosna nach Mecidiyeköy, ohne Umsteigen."
   },
   "sirinevler": {
    "ad": "Şirinevler",
-   "yol": "Von Şirinevler fährt das Metrobüs ab der Haltestelle Şirinevler direkt nach Mecidiyeköy.",
+   "yol": "Von Şirinevler fährt der Metrobüs ab der Haltestelle Şirinevler direkt nach Mecidiyeköy.",
    "kisa": "Metrobüs ab Şirinevler nach Mecidiyeköy, ohne Umsteigen."
   },
   "erenkoy": {
@@ -273,12 +273,12 @@
   },
   "acibadem": {
    "ad": "Acıbadem",
-   "yol": "Von Acıbadem fährt das Metrobüs ab der Haltestelle Acıbadem über die Brücke direkt nach Mecidiyeköy.",
+   "yol": "Von Acıbadem fährt der Metrobüs ab der Haltestelle Acıbadem über die Brücke direkt nach Mecidiyeköy.",
    "kisa": "Metrobüs ab Acıbadem nach Mecidiyeköy, ohne Umsteigen."
   },
   "altunizade": {
    "ad": "Altunizade",
-   "yol": "Von Altunizade überquert das Metrobüs die Brücke und erreicht Mecidiyeköy in wenigen Stationen.",
+   "yol": "Von Altunizade überquert der Metrobüs die Brücke und erreicht Mecidiyeköy in wenigen Stationen.",
    "kisa": "Metrobüs ab Altunizade nach Mecidiyeköy, ohne Umsteigen."
   }
  },
@@ -316,7 +316,7 @@
     {
      "h": "Wo wir sind",
      "p": [
-      "Die Praxis befindet sich seit 2021 an dieser Adresse. Sie liegt in der vierten Etage, und das Gebäude hat einen Aufzug. Die Metro und das Metrobüs sind jeweils etwa fünf Minuten zu Fuß entfernt, so erreichen uns die meisten Patienten.",
+      "Die Praxis befindet sich seit 2021 an dieser Adresse. Sie liegt in der vierten Etage, und das Gebäude hat einen Aufzug. Die Metro und der Metrobüs sind jeweils etwa fünf Minuten zu Fuß entfernt, so erreichen uns die meisten Patienten.",
       "Wenn Sie mit dem Auto kommen, gibt es Parkmöglichkeiten vor dem Gebäude. Patienten stellen ihr Auto auch auf der gegenüberliegenden Straße oder in der Seitenstraße ab."
      ]
     },
@@ -336,7 +336,7 @@
    "sorular": [
     {
      "s": "Ist die Praxis mit öffentlichen Verkehrsmitteln gut zu erreichen?",
-     "c": "Ja. Die Metro und das Metrobüs sind jeweils etwa fünf Minuten zu Fuß entfernt."
+     "c": "Ja. Die Metro und der Metrobüs sind jeweils etwa fünf Minuten zu Fuß entfernt."
     },
     {
      "s": "Brauche ich einen Termin?",
