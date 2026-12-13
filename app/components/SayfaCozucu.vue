@@ -31,11 +31,10 @@ else if (t === 'bolge' || t === 'haftasonu') {
   const sablon = t === 'bolge' ? ic.bolge.sablon : ic.haftasonu!.sablon
   const baslikAd = (slug: string) => f(sablon.kirinti, { ad: alanAd(ic, slug) })
   kirinti = [{ ad: baslikAd(i), yol: kayit.u }]
-  // Yalnızca kendi çevresi: bütün bölgeler tek sayfada listelenmez.
-  ilgili = bolgeKomsulari(i).filter(s => yol(t, s)).map(s => ({
-    ad: baslikAd(s), yol: yol(t, s)!, kisa: ic.bolge.yer[s]?.kisa ?? ic.bolge.ozel[s]?.giris,
-  }))
-  if (t === 'haftasonu' && yol('bolge', i)) ilgili.unshift({ ad: f(ic.bolge.sablon.kirinti, { ad: alanAd(ic, i) }), yol: yol('bolge', i)!, kisa: ic.bolge.yer[i]?.kisa })
+  // Bölge sayfaları birbirine bağlanmaz (klinik tek yerde, Şişli'de): altta tedaviler durur.
+  ilgili = ic.tedaviler.map(x => ({ ad: x.ad, yol: yol('tedavi', x.id)!, kisa: x.giris }))
+  const hs = niyet('weekend-dentist-istanbul')
+  if (t === 'haftasonu' && hs) ilgili.unshift({ ad: hs.ad, yol: yol('niyet', hs.id)!, kisa: hs.giris })
   ilgiliBaslik = ui.icerik.ilgiliBolge
 }
 if (['tedavi', 'niyet', 'bolge', 'haftasonu'].includes(t) && !sayfa) throw createError({ statusCode: 404, statusMessage: 'Page not found', fatal: true })

@@ -24,7 +24,7 @@ Bütün metin `icerik/` klasöründedir; bileşenlerde metin yoktur. Her dilin k
 
 | Dosya | Ne tutar |
 | --- | --- |
-| `icerik/alanlar.json` | Dilden bağımsız veri: yayındaki diller, ilçeler, semtler, koordinatlar, komşuluklar |
+| `icerik/alanlar.json` | Dilden bağımsız veri: yayındaki diller, ilçeler, semtler, koordinatlar |
 | `icerik/<dil>/ui.json` | Menü, düğmeler, ana sayfa, hekimler, iletişim metinleri; dilin adres parçaları (`meta.seg`) |
 | `icerik/<dil>/tedaviler.json` | Tedavi sayfaları ve önce/sonra vakaları |
 | `icerik/<dil>/niyetler.json` | Diş ağrısı, akşam, hafta sonu, pazar, İngilizce konuşan hekim, yurt dışından gelenler |
@@ -47,7 +47,7 @@ Denetim yapıyı, yer tutucuları (`{ad}`, `{km}` …), adres biçimini ve yasak
 - 16 ilçe: Şişli ve çevresi, bir adım ötesi (Fatih, Bayrampaşa, Zeytinburnu, Bakırköy …), Üsküdar ve Kadıköy.
 - 32 semt. `genis: true` olan 11 semt bütün dillerde, diğerleri yalnızca Türkçe ve İngilizce yayınlanır.
 - Uzaklık (`{km}`) koordinatlardan hesaplanır. Her sayfa kliniğin o yerde olmadığını açıkça söyler.
-- Yeni yer eklemek: `alanlar.json`'a kayıt (koordinat, ilçe/komşu) + her dilin `bolge.json > yer` bölümüne ad ve yol tarifi.
+- Yeni yer eklemek: `alanlar.json`'a kayıt (koordinat; semt ise bağlı olduğu ilçe) + her dilin `bolge.json > yer` bölümüne ad ve yol tarifi.
   Yol tarifi yazılmayan yer o dilde yayınlanmaz.
 
 ## Ziyaret takibi
@@ -61,7 +61,7 @@ Ziyaretçiye persona mesajı gösterilmez; yalnızca gözlem yapılır. Kayıtla
 - Fiyat, "garanti", "en iyi", "24 saat", "nöbetçi", "ücretsiz muayene" yazılmaz.
 - Klinik bilgi yalnızca hekimin verdiği bilgilerden yazılır.
 - Bölge sayfaları kliniğin Şişli Merkez'de olduğunu açıkça söyler.
-- Bir sayfada bütün bölgeler listelenmez; yalnızca kendi çevresi gösterilir.
+- Bölge (ilçe / semt) sayfaları birbirine bağlanmaz: klinik tek yerde, Şişli'de. Altlarında tedaviler durur; alt bilgideki yakın bölgeler satırı bu sayfalarda çıkmaz.
 - Klinikte konuşulan diller Türkçe ve İngilizcedir. Diğer dillerdeki sayfalar "önce WhatsApp, gerekirse tercüman" der; o dilin klinikte konuşulduğunu söylemez.
 - Uzak ilçeler (Pendik, Tuzla, Silivri, Esenyurt …) eklenmez.
 

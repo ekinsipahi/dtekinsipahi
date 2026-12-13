@@ -3,6 +3,9 @@ import alanlar from '~~/icerik/alanlar.json'
 import { site, telBag } from '~/data/site'
 const { ic, ui, yol, wa, f } = useIc()
 // Alt bilgide yalnızca kliniğe en yakın yedi bölge durur (bütün bölgeler tek yerde listelenmez).
+const route = useRoute()
+// Bölge sayfalarında bu satır çıkmaz: bölge sayfaları birbirine bağlanmaz.
+const bolgede = computed(() => ['bolge', 'haftasonu'].includes(rotaBul(route.path)?.t ?? ''))
 const yakin = (alanlar.altBilgi as string[]).filter(s => yol('bolge', s)).map(s => ({ ad: alanAd(ic, s), yol: yol('bolge', s)! }))
 </script>
 
@@ -31,7 +34,7 @@ const yakin = (alanlar.altBilgi as string[]).filter(s => yol('bolge', s)).map(s 
         <span>{{ f(ui.alt.saat) }}</span>
       </div>
     </div>
-    <div class="w yakin">
+    <div v-if="!bolgede" class="w yakin">
       <span class="etiket">{{ ui.alt.yakin }}</span>
       <NuxtLink v-for="s in yakin" :key="s.yol" :to="s.yol">{{ s.ad }}</NuxtLink>
     </div>

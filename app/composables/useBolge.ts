@@ -3,7 +3,7 @@
 import alanlar from '~~/icerik/alanlar.json'
 import type { Icerik, Sayfa, BolgeSablon } from '~/data/tip'
 
-interface Alan { slug: string, konum: number[], komsu?: string[], ilce?: string, genis?: boolean }
+interface Alan { slug: string, konum: number[], ilce?: string, genis?: boolean }
 const ilceler = alanlar.ilceler as Alan[]
 const semtler = alanlar.semtler as Alan[]
 const hepsi = new Map<string, Alan>([...ilceler, ...semtler].map(a => [a.slug, a]))
@@ -59,20 +59,4 @@ export function haftasonuSayfasi(ic: Icerik, slug: string): Sayfa | undefined {
   const yer = ic.bolge.yer[slug]
   if (!yer) return undefined
   return sablondan(ic, ic.haftasonu.sablon, a, [...hepsi.keys()].indexOf(slug) + 1)
-}
-
-/**
- * Bir bölge sayfasının altındaki bağlantılar: yalnızca kendi çevresi (bütün bölgeler tek sayfada listelenmez).
- * İlçe → kendi semtleri + komşu ilçeler; semt → ilçesi + aynı ilçedeki diğer semtler.
- */
-export function bolgeKomsulari(slug: string): string[] {
-  const a = hepsi.get(slug)
-  if (!a) return []
-  if (!a.ilce) {
-    const kendi = semtler.filter(s => s.ilce === slug).map(s => s.slug).slice(0, 4)
-    return [...kendi, ...(a.komsu ?? [])].slice(0, 7)
-  }
-  const kardes = semtler.filter(s => s.ilce === a.ilce && s.slug !== slug).map(s => s.slug).slice(0, 4)
-  const ust = hepsi.get(a.ilce)
-  return [a.ilce, ...kardes, ...(ust?.komsu ?? []).slice(0, 2)].slice(0, 6)
 }
