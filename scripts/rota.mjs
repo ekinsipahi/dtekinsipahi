@@ -19,10 +19,11 @@ for (const dil of alanlar.diller) {
   ekle(`${onek}/${seg.tedaviler}/`, 'tedaviler')
   for (const s of ted.sayfalar) ekle(`${onek}/${seg.tedaviler}/${s.slug}/`, 'tedavi', s.id)
   for (const s of niy.sayfalar) ekle(`${onek}/${s.slug}/`, 'niyet', s.id)
-  // Şablonla üretilen bölge sayfası (yer) yabancı dillerde yalnızca gerçek arama verisi olan yerler için yayınlanır
-  // (alanlar.kanitliBolgeler); elle yazılan sayfalar (ozel) her zaman. Kanıtsız sayfa = dolgu sayfa, yayınlanmaz.
+  // Bölge sayfası yalnızca arkasında gerçek arama verisi olan yerler için yayınlanır (alanlar.kanitliBolgeler):
+  // listesi olan dilde yalnızca listedeki yerler (elle yazılan sayfalar dahil), boş listede hiçbiri. Listesi olmayan
+  // dil (tr) kendi bolge.json kayıtlarının tamamını yayınlar. Kanıtsız sayfa = dolgu sayfa, yayınlanmaz.
   const kanit = alanlar.kanitliBolgeler?.[dil]
-  const yerVar = slug => !!(bol.ozel[slug] || (bol.yer[slug] && (!kanit || kanit.includes(slug))))
+  const yerVar = slug => !!((bol.ozel[slug] || bol.yer[slug]) && (!kanit || kanit.includes(slug)))
   for (const a of alanlar.ilceler) if (yerVar(a.slug)) ekle(`${onek}/${seg.bolge}/${a.slug}/`, 'bolge', a.slug)
   for (const a of alanlar.semtler) {
     if (!a.genis && !alanlar.semtDilleri.includes(dil)) continue

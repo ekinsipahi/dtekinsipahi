@@ -121,7 +121,7 @@
    "ad": "Gaziosmanpaşa",
    "yol": "Gaziosmanpaşa'dan M7 metrosu hat değiştirmeden Mecidiyeköy'e gider. Karadeniz Mahallesi, Yenimahalle ya da Kazım Karabekir istasyonlarından binebilirsiniz.",
    "kisa": "Karadeniz Mahallesi, Yenimahalle ya da Kazım Karabekir'den Mecidiyeköy'e M7 metrosu, aktarmasız.",
-   "terim": "dişçi"
+   "terim": "diş hekimi"
   },
   "bayrampasa": {
    "ad": "Bayrampaşa",
@@ -151,7 +151,7 @@
    "ad": "Bakırköy",
    "yol": "Bakırköy'den İncirli durağındaki metrobüs doğrudan Mecidiyeköy'e gider. Bakırköy ya da Ataköy'den Marmaray ile Yenikapı'ya gidip Hacıosman yönündeki M2 metrosuna aktarma da yapabilirsiniz.",
    "kisa": "İncirli'den Mecidiyeköy'e metrobüs ya da Marmaray ile Yenikapı'ya, oradan M2 ile Şişli-Mecidiyeköy'e.",
-   "terim": "dişçi"
+   "terim": "diş kliniği"
   },
   "bahcelievler": {
    "ad": "Bahçelievler",
@@ -169,12 +169,6 @@
    "ad": "Kadıköy",
    "yol": "Kadıköy'den Söğütlüçeşme'deki metrobüs doğrudan Mecidiyeköy'e gider. Söğütlüçeşme ya da Ayrılık Çeşmesi'nden Marmaray ile Yenikapı'ya gidip Hacıosman yönündeki M2 metrosuna aktarma da yapabilirsiniz.",
    "kisa": "Söğütlüçeşme'den Mecidiyeköy'e metrobüs ya da Marmaray ile Yenikapı'ya, oradan M2 ile Şişli-Mecidiyeköy'e.",
-   "terim": "dişçi"
-  },
-  "ferikoy": {
-   "ad": "Feriköy",
-   "yol": "Feriköy, Şişli Merkez ile komşudur; klinik yürüyerek ya da kısa bir taksi yolculuğuyla ulaşılacak mesafededir. Metroyla en yakın M2 istasyonu Osmanbey'dir; Hacıosman yönünde bir sonraki durak Şişli-Mecidiyeköy'dür.",
-   "kisa": "Yürüyerek ya da kısa bir taksiyle. Metroyla M2'de Osmanbey'den Şişli-Mecidiyeköy'e bir durak.",
    "terim": "diş kliniği"
   },
   "kurtulus": {
@@ -223,7 +217,7 @@
    "ad": "Karagümrük",
    "yol": "Karagümrük'ten Edirnekapı durağındaki metrobüs doğrudan Mecidiyeköy'e gider.",
    "kisa": "Edirnekapı'dan Mecidiyeköy'e metrobüs, aktarmasız.",
-   "terim": "diş kliniği"
+   "terim": "dişçi"
   },
   "maslak": {
    "ad": "Maslak",

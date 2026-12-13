@@ -181,8 +181,9 @@ useSayfaBasi({
     </section>
 
     <!-- Yakın semtler + yurt dışı -->
-    <section class="w bolum iki">
-      <div class="yigin a20">
+    <!-- Bölge sayfası olmayan dillerde (alanlar.kanitliBolgeler) yakın semtler sütunu çıkmaz -->
+    <section class="w bolum" :class="{ iki: yakin.length }">
+      <div v-if="yakin.length" class="yigin a20">
         <p class="etiket">{{ a.yakinEtiket }}</p>
         <h2 class="b3">{{ a.yakinH }}</h2>
         <p class="semtler">
@@ -198,6 +199,7 @@ useSayfaBasi({
           <WaDugme :etiket="a.yurtWa" :konu="a.yurtKonu" />
           <NuxtLink v-if="yurtYol" :to="yurtYol" class="btn btn-cizgi-koyu">{{ a.yurtBag }}</NuxtLink>
         </div>
+        <p v-if="!yakin.length && ingilizceYol"><NuxtLink :to="ingilizceYol" class="alt-cizgi">{{ ic.niyetler.find(n => n.id === 'english-speaking-dentist-istanbul')!.ad }}</NuxtLink></p>
       </div>
     </section>
 

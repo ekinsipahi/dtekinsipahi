@@ -34,7 +34,7 @@ const yakin = ((alanlar.darDiller as string[]).includes(dil) ? alanlar.darBolgel
         <span>{{ f(ui.alt.saat) }}</span>
       </div>
     </div>
-    <div v-if="!bolgede" class="w yakin">
+    <div v-if="!bolgede && yakin.length" class="w yakin">
       <span class="etiket">{{ ui.alt.yakin }}</span>
       <NuxtLink v-for="s in yakin" :key="s.yol" :to="s.yol">{{ s.ad }}</NuxtLink>
     </div>
