@@ -29,7 +29,7 @@ export const site = {
     yorumlar: [] as { metin: string, ad: string }[], // gerçek Google yorumları, kelimesi kelimesine
   },
   // Merkezi ziyaret takibi (dentaltourism.tr /api/t/): site kodu ve uç adresi
-  takip: { site: 'eks', api: 'https://dentaltourism.tr' },
+  takip: { site: 'eks', api: 'https://dentaltourism.tr', netlify: 'dtekinsipahi.netlify.app' },
 }
 
 export const telBag = `tel:${site.telefon}`

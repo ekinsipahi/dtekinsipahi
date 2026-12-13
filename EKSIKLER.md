@@ -60,3 +60,17 @@ Boş olan alan sitede hiç görünmez; doldurulduğunda kendiliğinden çıkar.
   Öteki dillerde bu yerlerin sayfası duruyor (yabancı dil verisi çok az; ayrı karar).
 - "Hafta sonu açık dişçi × ilçe" ailesi (15 sayfa) kalktı: ilçe adıyla hafta sonu araması iki sitede toplam 12 gösterim.
   Genel "pazar günü açık dişçi" / "hafta sonu açık dişçi" sayfaları duruyor (gerçek arama var).
+
+## 13.12.2026 — Yabancı dilde kanıtsız bölge sayfaları kalktı, Netlify adresinden takip
+
+- Hekim: "pSEO'lar aşırı spammy olmayacak". Ölçüm (aynı dildeki kardeş sayfalarla ortak olmayan metin payı): şablonla üretilen
+  bölge sayfalarında %5–15, elle yazılanlarda %32–41.
+- Search Console (drdevrim.com + devrimbirikensipahi.com.tr): Almanca, Fransızca, Rusça bölge adlı tek arama yok; İngilizcede
+  yalnızca Nişantaşı, Kadıköy, Cihangir, Ataköy, Fatih görülüyor.
+- Kural (`icerik/alanlar.json` → `kanitliBolgeler`, `scripts/rota.mjs`): bu dillerde şablon sayfası yalnızca listedeki yerler
+  için yayınlanır; elle yazılan sekiz sayfa (Şişli, Nişantaşı, Teşvikiye, Osmanbey, Mecidiyeköy, Taksim, Cihangir, Levent) durur.
+  Kalkan: İngilizce 37, Almanca / Fransızca / Rusça 19'ar sayfa. Metinleri `bolge.json` içinde duruyor; bir yeri listeye
+  eklemek sayfayı geri getirir. Site 414 → 320 sayfa, bölge sayfası 194 → 100.
+- Türkçe 33 şablon sayfasının hepsinin arkasında gerçek arama var; özgün metin payları düşük (%7–15). Bunu yükseltecek
+  bilgi (o bölgeden gelen hastalar, sık sorulanlar) hekimden gelmeli.
+- Takip betiği artık `dtekinsipahi.netlify.app` adresinde de yüklenir (alan adı bağlanana kadar); merkez bu adresi kabul eder.

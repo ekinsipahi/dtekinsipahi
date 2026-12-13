@@ -1,9 +1,10 @@
 {
-  "_not": "Bölge sayfalarının dilden bağımsız verisi. diller = yayındaki dil aileleri (bir dili kapatmak için listeden çıkarın). darDiller = yalnızca çekirdek sayfalar + darBolgeler yayınlanan diller (İstanbul'daki yabancılar için; bolge.json yalnızca o bölgeleri içerir). genis: true olan semtler bütün dillerde, diğer semtler yalnızca tr ve en dillerinde yayınlanır. İlçeler bütün dillerde yayınlanır.",
+  "_not": "Bölge sayfalarının dilden bağımsız verisi. diller = yayındaki dil aileleri (bir dili kapatmak için listeden çıkarın). darDiller = yalnızca çekirdek sayfalar + darBolgeler yayınlanan diller (İstanbul'daki yabancılar için; bolge.json yalnızca o bölgeleri içerir). genis: true olan semtler bütün dillerde, diğer semtler yalnızca tr ve en dillerinde yayınlanır. İlçeler bütün dillerde yayınlanır. kanitliBolgeler = bu dillerde şablonla üretilen (bolge.json → yer) bölge sayfası yalnızca listedeki yerler için yayınlanır: arkasında Search Console ya da Ubersuggest verisiyle görülmüş gerçek arama olanlar (13.12.2026: en → dentist kadikoy, dentist fatih, dental implant ataköy; de/fr/ru → bölge adıyla tek arama yok). Elle yazılan sayfalar (ozel) her zaman yayınlanır. Listede olmayan dil (tr) kendi yer kayıtlarının tamamını yayınlar.",
   "diller": ["en", "tr", "ru", "de", "fr", "it", "ro", "ar", "da", "nl", "sv", "pl", "bg"],
   "semtDilleri": ["tr", "en"],
   "darDiller": ["it", "ro", "ar", "da", "nl", "sv", "pl", "bg"],
   "darBolgeler": ["sisli", "taksim", "sultanahmet"],
+  "kanitliBolgeler": { "en": ["kadikoy", "fatih", "atakoy"], "de": [], "fr": [], "ru": [] },
   "sagdanSola": ["ar"],
   "dilAdlari": { "en": "English", "tr": "Türkçe", "ru": "Русский", "de": "Deutsch", "fr": "Français", "it": "Italiano", "ro": "Română", "ar": "العربية", "da": "Dansk", "nl": "Nederlands", "sv": "Svenska", "pl": "Polski", "bg": "Български" },
   "klinik": [41.066152, 28.986969],

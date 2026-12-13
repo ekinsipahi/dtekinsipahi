@@ -39,10 +39,11 @@ export default defineNuxtPlugin((nuxtApp) => {
 
   if (import.meta.server) return
 
-  // Merkez yalnızca yayındaki alan adından gelen bildirimi kabul eder; önizleme ve yerel adreslerde betik yüklenmez.
+  // Merkez yalnızca yayındaki alan adından ve Netlify'ın kendi adresinden (alan adı bağlanana kadar site oradan açılır)
+  // gelen bildirimi kabul eder; yerel adreste ve dal önizlemelerinde betik yüklenmez.
   const alan = new URL(site.alan).hostname
   const buAlan = window.location.hostname.replace(/^www\./, '')
-  if (buAlan !== alan) return
+  if (buAlan !== alan && buAlan !== site.takip.netlify) return
 
   const api = site.takip.api.replace(/\/$/, '')
   const s = document.createElement('script')
