@@ -74,3 +74,15 @@ Boş olan alan sitede hiç görünmez; doldurulduğunda kendiliğinden çıkar.
 - Türkçe 33 şablon sayfasının hepsinin arkasında gerçek arama var; özgün metin payları düşük (%7–15). Bunu yükseltecek
   bilgi (o bölgeden gelen hastalar, sık sorulanlar) hekimden gelmeli.
 - Takip betiği artık `dtekinsipahi.netlify.app` adresinde de yüklenir (alan adı bağlanana kadar); merkez bu adresi kabul eder.
+
+## 13.12.2026 gece — yalnızca gerçekten aranan konular (hekim kararları)
+
+- "Sadece gerçekten talep olan keywordler": bölge ve niyet sayfaları `icerik/alanlar.json` → `kanitliBolgeler` / `kanitliNiyetler`
+  listeleriyle yayınlanır (liste = yalnızca onlar, boş liste = yok). Metinler json dosyalarında durur, geri açmak tek satır.
+- Yabancı dillerde bölge ve niyet sayfası yok; her dil = ana sayfa ("<diş hekimi> İstanbul" araması), tedaviler, hekimler, iletişim.
+- Diller: en, tr, ru, de, fr, it, ro, ar, da, nl. İsveççe, Lehçe, Bulgarca kapalı ("<diş hekimi> istanbul" araması görülmedi).
+- İngilizce bölge: Şişli, Nişantaşı, Cihangir, Fatih. İngilizce niyet: acil, geç saate kadar açık, İngilizce konuşan hekim, yurt dışından gelen.
+- Türkçe: 31 bölge sayfası. Kapalı: Üsküdar, Ataköy, Altunizade, Eyüpsultan (arama yok), Kadıköy, Erenköy, Suadiye, Göztepe,
+  Acıbadem ("sonra bakarız"), Feriköy; "yurt dışından gelenler" niyet sayfası (arama yok).
+- Terimler veriye göre: Gaziosmanpaşa diş hekimi, Karagümrük dişçi, Bakırköy diş kliniği.
+- Site 414 → 153 sayfa.

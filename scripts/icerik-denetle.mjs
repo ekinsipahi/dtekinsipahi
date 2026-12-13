@@ -61,7 +61,7 @@ function karsilastir(en, x, yol, dil, say) {
   }
 }
 
-const diller = process.argv[2] ? [process.argv[2]] : fs.readdirSync(kok).filter(d => d !== 'en' && fs.statSync(path.join(kok, d)).isDirectory())
+const diller = process.argv[2] ? [process.argv[2]] : fs.readdirSync(kok).filter(d => d !== 'en' && fs.statSync(path.join(kok, d)).isDirectory() && alanlar.diller.includes(d)) // kapalı dillerin (alanlar.diller dışında) klasörü durur ama denetlenmez
 for (const dil of diller) {
   const say = { toplam: 0, ayni: 0 }
   const sluglar = new Map()

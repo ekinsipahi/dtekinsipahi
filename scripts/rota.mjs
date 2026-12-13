@@ -18,7 +18,8 @@ for (const dil of alanlar.diller) {
   ekle(`${onek}/`, 'ana')
   ekle(`${onek}/${seg.tedaviler}/`, 'tedaviler')
   for (const s of ted.sayfalar) ekle(`${onek}/${seg.tedaviler}/${s.slug}/`, 'tedavi', s.id)
-  for (const s of niy.sayfalar) ekle(`${onek}/${s.slug}/`, 'niyet', s.id)
+  const kanitNiyet = alanlar.kanitliNiyetler?.[dil]   // niyet sayfaları da yalnızca gerçek araması olanlar (bkz. alanlar._not)
+  for (const s of niy.sayfalar) if (!kanitNiyet || kanitNiyet.includes(s.id)) ekle(`${onek}/${s.slug}/`, 'niyet', s.id)
   // Bölge sayfası yalnızca arkasında gerçek arama verisi olan yerler için yayınlanır (alanlar.kanitliBolgeler):
   // listesi olan dilde yalnızca listedeki yerler (elle yazılan sayfalar dahil), boş listede hiçbiri. Listesi olmayan
   // dil (tr) kendi bolge.json kayıtlarının tamamını yayınlar. Kanıtsız sayfa = dolgu sayfa, yayınlanmaz.

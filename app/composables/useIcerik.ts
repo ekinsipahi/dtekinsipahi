@@ -42,7 +42,7 @@ export function icerikYukle(dil: string): Promise<Icerik> {
       return m ? ((await m()) as any).default : null
     }
     bellek.set(dil, Promise.all(['ui', 'tedaviler', 'niyetler', 'bolge', 'haftasonu'].map(al)).then(([ui, ted, niy, bol, hs]) => ({
-      dil, meta: ui.meta, ui, tedaviler: ted.sayfalar, vakalar: ted.vakalar, niyetler: niy.sayfalar, bolge: bol, haftasonu: hs,
+      dil, meta: ui.meta, ui, tedaviler: ted.sayfalar, vakalar: ted.vakalar, niyetler: niy.sayfalar.filter((s: { id: string }) => rota.some(k => k.d === dil && k.t === 'niyet' && k.i === s.id)), bolge: bol, haftasonu: hs,
     })))
   }
   return bellek.get(dil)!

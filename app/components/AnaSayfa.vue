@@ -133,7 +133,7 @@ useSayfaBasi({
           </div>
           <p class="soluk giris" style="max-width: 480px">{{ f(a.saatP) }}</p>
         </div>
-        <div class="dort">
+        <div v-if="saatler.length" class="dort">
           <NuxtLink v-for="s in saatler" :key="s.yol" :to="s.yol" class="saat">
             <h3 class="b4">{{ s.ad }}</h3>
             <p class="soluk">{{ s.kisa }}</p>
