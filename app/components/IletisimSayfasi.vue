@@ -33,7 +33,7 @@ useSayfaBasi({
           <h2 class="b3">{{ c.klinikAd }}</h2>
         </div>
         <div>
-          <div class="kunye"><span class="soluk">{{ c.adres }}</span><span>{{ c.adresD }}</span></div>
+          <div class="kunye"><span class="soluk">{{ c.adres }}</span><span><a :href="site.harita" target="_blank" rel="noopener" data-track="harita">{{ site.adres.tam }}</a></span></div>
           <div class="kunye"><span class="soluk">{{ ui.ortak.saat }}</span><span>{{ f(ui.ortak.herGun) }}</span></div>
           <div class="kunye"><span class="soluk">{{ c.kapali }}</span><span>{{ f(c.kapaliD) }}</span></div>
           <div class="kunye"><span class="soluk">{{ c.telefon }}</span><span><a :href="telBag" data-track="telefon" dir="ltr">{{ site.telefonGorunen }}</a></span></div>

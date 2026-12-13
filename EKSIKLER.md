@@ -86,3 +86,12 @@ Boş olan alan sitede hiç görünmez; doldurulduğunda kendiliğinden çıkar.
   Acıbadem ("sonra bakarız"), Feriköy; "yurt dışından gelenler" niyet sayfası (arama yok).
 - Terimler veriye göre: Gaziosmanpaşa diş hekimi, Karagümrük dişçi, Bakırköy diş kliniği.
 - Site 414 → 153 sayfa.
+
+## 13.12.2026 gece — adres, Google İşletme Profili, düğmeler
+
+- KVKK / gizlilik sayfası hekimin isteğiyle kaldırıldı (sayfa, 13 dildeki metni, alt bilgideki bağlantısı). Yeniden eklenmez.
+- Adres sitede tek yerden gelir: `app/data/site.ts` → `adres.tam` (Google İşletme Profili'ndeki yazımla aynı, posta kodlu).
+  Üst şerit, alt bilgi, ana sayfa, bölge sayfaları ve iletişim sayfası bu satırı kullanır.
+- Her sayfanın altında kliniğin profil bloğu var: ad, tam adres, saat, telefon, Google puanı, "Google Haritalar'da aç" ve
+  profilin gömülü haritası (`site.haritaGomme`).
+- Düğmeler büyütüldü (hekim: "CTA'lar cılız"): daha iri ve kalın yazı, gölge, telefon simgesi; telefonda tam genişlik.

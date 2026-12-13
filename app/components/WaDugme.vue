@@ -11,6 +11,6 @@ const { ui, wa } = useIc()
 </template>
 
 <style scoped>
-.buyuk { font-size: 17.5px; padding: 20px 32px; }
-.buyuk :deep(svg) { width: 23px; height: 23px; }
+.buyuk { font-size: 19.5px; padding: 23px 38px; min-height: 70px; }
+.buyuk :deep(svg) { width: 28px; height: 28px; }
 </style>

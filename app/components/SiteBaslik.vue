@@ -40,7 +40,7 @@ onMounted(() => {
     <div class="ust">
       <div class="w ust-ic">
         <span>{{ f(ui.bas.ust) }}</span>
-        <span class="gizle-m">{{ ui.bas.adres }}</span>
+        <a :href="site.harita" target="_blank" rel="noopener" class="gizle-m ust-adres" data-track="harita">{{ site.adres.tam }}</a>
         <span class="ust-sag">
           <details v-if="diller.length > 1" ref="dilKutu" class="dil-sec">
             <summary :aria-label="ui.ortak.dilSec">{{ diller.find(d => d.kod === dil)?.ad }}</summary>
@@ -77,6 +77,7 @@ onMounted(() => {
 .ust { border-bottom: 1px solid rgb(255 255 255 / 0.18); }
 .ust-ic { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 28px; padding-top: 10px; padding-bottom: 10px; font-size: 13.5px; letter-spacing: 0.03em; color: #E3F0FA; }
 .ust-ic a { text-decoration: none; font-weight: 600; }
+.ust-ic a.ust-adres { font-weight: 400; }
 .ust-sag { display: flex; align-items: center; gap: 22px; }
 .dil-sec { position: relative; border: 0; padding: 0; }
 .dil-sec summary { display: flex; align-items: center; gap: 7px; padding: 0; cursor: pointer; list-style: none; font-family: var(--govde); font-size: 13.5px; font-weight: 600; letter-spacing: 0.03em; line-height: inherit; color: inherit; }

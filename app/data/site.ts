@@ -13,13 +13,18 @@ export const site = {
   instagramAd: 'dt.ekinsipahi',
   harita: 'https://www.google.com/maps?cid=1419264768655628024', // kliniğin Google İşletme Profili
   adres: {
-    sokak: 'Merkez, Abide-i Hürriyet Cd. No:148 D:11, Kat 4',
+    sokak: 'Merkez, Abide-i Hürriyet Cd. No:148 D:11 Kat 4',
+    postaKodu: '34360',
+    // Google İşletme Profili'ndeki adresle aynı; sitede adres yazan her yerde bu satır kullanılır (çevrilmez)
+    tam: 'Merkez, Abide-i Hürriyet Cd. No:148 D:11 Kat 4, 34360 Şişli/İstanbul',
     ilce: 'Şişli',
     il: 'İstanbul',
     ulke: 'TR',
     enlem: 41.066152,
     boylam: 28.986969,
   },
+  // Profilin gömülü haritası (aynı işletme kaydı: cid 1419264768655628024); DIL yerine sayfanın dili yazılır
+  haritaGomme: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3008.1299508432708!2d28.986969!3d41.066151999999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14cab763e965bb4b%3A0x13b23dc999f216f8!2sDr.%20Dt.%20Devrim%20Biriken%20Sipahi!5e0!3m2!1sDIL!2str!4v1778795732072!5m2!1sDIL!2str',
   saat: { acilis: '07:00', kapanis: '23:00' },
   puan: { deger: '5.0', sayi: 82 }, // kliniğin Google yorumları
   eksik: {

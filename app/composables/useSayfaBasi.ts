@@ -47,6 +47,7 @@ export function klinikSema() {
     'address': {
       '@type': 'PostalAddress',
       'streetAddress': site.adres.sokak,
+      'postalCode': site.adres.postaKodu,
       'addressLocality': site.adres.ilce,
       'addressRegion': site.adres.il,
       'addressCountry': site.adres.ulke,

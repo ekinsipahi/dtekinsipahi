@@ -48,7 +48,7 @@ useSayfaBasi({
           </div>
           <div v-if="s.ozet" class="ozet">
             <div v-for="o in s.ozet" :key="o[0]" class="kunye">
-              <span class="soluk">{{ o[0] }}</span><span>{{ o[1] }}</span>
+              <span class="soluk">{{ o[0] }}</span><span>{{ o[1].includes('148') ? site.adres.tam : o[1] }}</span>
             </div>
           </div>
           <img v-else-if="s.foto" :src="s.foto.src" :alt="s.foto.alt" class="kahraman-foto">

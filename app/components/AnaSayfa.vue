@@ -169,7 +169,7 @@ useSayfaBasi({
           <p class="etiket">{{ a.ziyaretEtiket }}</p>
           <h2 class="b2">{{ a.ziyaretH }}</h2>
           <div style="border-bottom: 1px solid rgb(255 255 255 / 0.2)">
-            <div v-for="z in a.ziyaret" :key="z[0]" class="kunye"><span class="soluk">{{ z[0] }}</span><span>{{ f(z[1]) }}</span></div>
+            <div v-for="z in a.ziyaret" :key="z[0]" class="kunye"><span class="soluk">{{ z[0] }}</span><span>{{ z[1].includes('148') ? site.adres.tam : f(z[1]) }}</span></div>
           </div>
           <div class="dugmeler">
             <a :href="site.harita" target="_blank" rel="noopener" class="btn btn-acik" data-track="harita">{{ ui.ortak.harita }}</a>
