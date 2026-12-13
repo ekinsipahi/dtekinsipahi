@@ -46,5 +46,6 @@ if (['tedavi', 'niyet', 'bolge', 'haftasonu'].includes(t) && !sayfa) throw creat
   <TedavilerSayfasi v-else-if="t === 'tedaviler'" />
   <HekimlerSayfasi v-else-if="t === 'hekimler'" />
   <IletisimSayfasi v-else-if="t === 'iletisim'" />
+  <GizlilikSayfasi v-else-if="t === 'gizlilik'" />
   <IcerikSayfasi v-else :key="kayit.u" :sayfa="sayfa!" :tur="t" :kirinti="kirinti" :ilgili="ilgili" :ilgili-baslik="ilgiliBaslik" />
 </template>

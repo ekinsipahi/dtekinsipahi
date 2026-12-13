@@ -58,7 +58,7 @@ export interface Meta {
   ogLocale: string
   ad: string
   onek: string
-  seg: { tedaviler: string, bolge: string, hekimler: string, iletisim: string }
+  seg: { tedaviler: string, bolge: string, hekimler: string, iletisim: string, gizlilik: string }
 }
 
 export interface Icerik {

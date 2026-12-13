@@ -23,6 +23,7 @@ export function dtSayfaTuru(yol: string): string {
     case 'haftasonu': return 'pseo-area'
     case 'hekimler': return 'doctor'
     case 'iletisim': return 'contact'
+    case 'gizlilik': return 'page'
     case 'niyet': return NIYET_TURU[r.i] ?? 'pseo-area'
     default: return 'other'
   }

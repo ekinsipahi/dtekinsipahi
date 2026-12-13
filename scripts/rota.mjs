@@ -1,5 +1,5 @@
 // Sitedeki bütün adresleri icerik/ altındaki veriden üretir → app/data/rota.json
-// Her kayıt: u = adres, d = dil, t = tür (ana, tedaviler, tedavi, niyet, bolge, haftasonu, hekimler, iletisim), i = sayfa kimliği.
+// Her kayıt: u = adres, d = dil, t = tür (ana, tedaviler, tedavi, niyet, bolge, haftasonu, hekimler, iletisim, gizlilik), i = sayfa kimliği.
 // Aynı (t, i) çifti farklı dillerde aynı sayfanın çevirisidir (hreflang bunu kullanır).
 // `npm run dev|build|generate` bunu kendiliğinden çalıştırır.
 import fs from 'node:fs'
@@ -27,6 +27,7 @@ for (const dil of alanlar.diller) {
   }
   ekle(`${onek}/${seg.hekimler}/`, 'hekimler')
   ekle(`${onek}/${seg.iletisim}/`, 'iletisim')
+  if (seg.gizlilik) ekle(`${onek}/${seg.gizlilik}/`, 'gizlilik') // aydınlatma metni: dizine girmez, site haritasında yok
   const hsYol = path.join(kok, 'icerik', dil, 'haftasonu.json')
   if (fs.existsSync(hsYol)) {
     const hs = JSON.parse(fs.readFileSync(hsYol, 'utf8'))

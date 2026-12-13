@@ -38,6 +38,7 @@ const yakin = (alanlar.altBilgi as string[]).filter(s => yol('bolge', s)).map(s 
     <div class="w son">
       <span>© {{ site.ad }}</span>
       <span>{{ ui.alt.uyari }}</span>
+      <NuxtLink v-if="yol('gizlilik')" :to="yol('gizlilik')!" rel="nofollow">{{ ui.gizlilik.ad }}</NuxtLink>
     </div>
   </footer>
 </template>

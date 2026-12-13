@@ -9,7 +9,8 @@
    "tedaviler": "behandlungen",
    "bolge": "zahnarzt",
    "hekimler": "zahnaerzte",
-   "iletisim": "kontakt"
+   "iletisim": "kontakt",
+   "gizlilik": "datenschutz"
   }
  },
  "ortak": {
@@ -269,7 +270,7 @@
   "aciklama": "WhatsApp, Telefon und Anfahrt zur Praxis in der Abide-i Hürriyet Caddesi, Şişli, Istanbul. Fünf Minuten zu Fuß von der Metro. Täglich geöffnet 07:00–23:00.",
   "kirinti": "Kontakt",
   "h1": "Schreiben, anrufen oder vorbeikommen.",
-  "giris": "Am schnellsten geht es über WhatsApp. Beschreiben Sie das Problem und schicken Sie ein Foto oder ein Röntgenbild, falls Sie eines haben. Ein Zahnarzt liest es und antwortet.",
+  "giris": "Am schnellsten geht es über WhatsApp. Beschreiben Sie das Problem und schicken Sie ein Foto oder ein Röntgenbild, falls Sie eines haben. Ein Zahnarzt liest es und antwortet. Sie können auf Deutsch schreiben: Wir antworten mithilfe einer Übersetzung.",
   "klinikEtiket": "Die Praxis",
   "klinikAd": "Zahnarztpraxis Dr. Dt. Devrim Biriken Sipahi",
   "adres": "Adresse",
@@ -304,5 +305,52 @@
   "sorun": "Etwas ist schiefgelaufen",
   "h1": "Diese Seite gibt es nicht.",
   "ana": "Zur Startseite"
+ },
+ "gizlilik": {
+  "ad": "Datenschutz",
+  "baslik": "Datenschutzhinweis | Dt. Ekin Sipahi",
+  "aciklama": "Was diese Website bei Ihrem Besuch aufzeichnet, warum, und wie Sie uns dazu erreichen.",
+  "h1": "Datenschutzhinweis",
+  "giris": "Diese Seite erklärt in einfachen Worten, was bei Ihrem Besuch aufgezeichnet wird und was geschieht, wenn Sie uns schreiben.",
+  "bolumler": [
+   {
+    "h": "Wer verantwortlich ist",
+    "p": [
+     "Diese Website gehört Dt. Ekin Sipahi, der in der Zahnarztpraxis Dr. Dt. Devrim Biriken Sipahi arbeitet: Merkez Mah., Abide-i Hürriyet Cd. No:148 D:11, Şişli, Istanbul. Bei Fragen zu Ihren Daten rufen Sie uns an oder schreiben Sie uns unter {tel}."
+    ]
+   },
+   {
+    "h": "Was beim Besuch aufgezeichnet wird",
+    "p": [
+     "Die Website setzt keine Cookies. Um Besuche voneinander zu unterscheiden, wird im lokalen Speicher Ihres Browsers eine zufällige Kennung abgelegt. Zusammen damit zeichnen wir auf: die Seiten, die Sie öffnen, wie lange Sie bleiben und wie weit Sie scrollen, welche Kontaktschaltflächen Sie antippen (Telefon, WhatsApp, Karte), die Seite, von der Sie kommen, Gerätetyp, Bildschirmgröße und Browser, Ihre IP-Adresse mit dem daraus abgeleiteten Land und Ort sowie Werbe-Klickkennungen, falls der Link eine enthielt.",
+     "Aus diesen Aufzeichnungen schätzt das System, worum es bei einem Besuch geht, zum Beispiel akute Schmerzen oder die Information über eine Behandlung. Diese Einschätzung wird nicht mit Ihrem Namen verknüpft."
+    ]
+   },
+   {
+    "h": "Warum wir das aufzeichnen",
+    "p": [
+     "Wir nutzen diese Aufzeichnungen, um zu sehen, welche Seiten hilfreich sind, um die Website zu verbessern und um echte Besucher von automatischen Zugriffen zu unterscheiden. Wir verkaufen sie nicht und geben sie nicht an Werbetreibende weiter."
+    ]
+   },
+   {
+    "h": "Wo die Aufzeichnungen liegen",
+    "p": [
+     "Die Besuchsdaten werden an dentaltourism.tr gesendet, eine Website derselben Praxis, und auf Servern in Frankfurt, Deutschland, gespeichert. Die Schriften dieser Website werden von Google Fonts geladen; beim Öffnen einer Seite nimmt Ihr Browser deshalb auch Kontakt zu Google auf."
+    ]
+   },
+   {
+    "h": "Wenn Sie schreiben oder anrufen",
+    "p": [
+     "Wenn Sie uns per WhatsApp oder Telefon kontaktieren, verwenden wir Ihre Angaben, einschließlich der Fotos und Röntgenbilder, die Sie senden, nur, um Ihnen zu antworten und Ihren Termin zu vereinbaren. WhatsApp ist ein Dienst von Meta und hat eigene Datenschutzbestimmungen."
+    ]
+   },
+   {
+    "h": "Ihre Möglichkeiten",
+    "p": [
+     "Wenn Sie die Daten dieser Website in Ihrem Browser löschen, wird auch die Kennung entfernt. Unter {tel} können Sie Auskunft über diese Aufzeichnungen erhalten oder ihre Löschung verlangen. Wenn Sie sich in der Türkei befinden, regelt Artikel 11 des Gesetzes Nr. 6698 (KVKK) Ihre Rechte."
+    ]
+   }
+  ],
+  "tarih": "Letzte Aktualisierung: 14. Dezember 2026"
  }
 }

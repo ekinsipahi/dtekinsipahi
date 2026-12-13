@@ -9,7 +9,8 @@
    "tedaviler": "treatments",
    "bolge": "dentist",
    "hekimler": "dentists",
-   "iletisim": "contact"
+   "iletisim": "contact",
+   "gizlilik": "privacy"
   }
  },
  "ortak": {
@@ -304,5 +305,52 @@
   "sorun": "Something went wrong",
   "h1": "This page does not exist.",
   "ana": "Go to the home page"
+ },
+ "gizlilik": {
+  "ad": "Privacy",
+  "baslik": "Privacy Notice | Dt. Ekin Sipahi",
+  "aciklama": "What this site records when you visit, why, and how to reach us about it.",
+  "h1": "Privacy notice",
+  "giris": "This page explains in plain words what is recorded when you visit this site and what happens when you write to us.",
+  "bolumler": [
+   {
+    "h": "Who is responsible",
+    "p": [
+     "This site belongs to Dt. Ekin Sipahi, who works at Dr. Dt. Devrim Biriken Sipahi Dental Clinic, Merkez Mah., Abide-i Hürriyet Cd. No:148 D:11, Şişli, Istanbul. For any question about your data, call or write to {tel}."
+    ]
+   },
+   {
+    "h": "What is recorded when you browse",
+    "p": [
+     "The site does not set cookies. To tell visits apart, a random identifier is kept in your browser's local storage. Along with it we record the pages you open, how long you stay and how far you scroll, which contact buttons you press (phone, WhatsApp, map), the page you came from, your device type, screen size and browser, your IP address with the country and city derived from it, and advertising click identifiers if the link you followed carried one.",
+     "From these records the system estimates what a visit is about, for example urgent pain or research into a treatment. The estimate is not linked to your name."
+    ]
+   },
+   {
+    "h": "Why we record it",
+    "p": [
+     "We use these records to see which pages are useful, to improve the site, and to separate real visitors from automated traffic. We do not sell them and we do not pass them to advertisers."
+    ]
+   },
+   {
+    "h": "Where the records are kept",
+    "p": [
+     "Visit records are sent to dentaltourism.tr, a site run by the same clinic, and are stored on servers in Frankfurt, Germany. The fonts on this site are loaded from Google Fonts, so your browser also contacts Google when a page opens."
+    ]
+   },
+   {
+    "h": "When you write or call",
+    "p": [
+     "If you contact us by WhatsApp or by phone, we use what you tell us, including the photographs and X-rays you send, only to answer you and to arrange your visit. WhatsApp is a service of Meta and has its own privacy terms."
+    ]
+   },
+   {
+    "h": "Your choices",
+    "p": [
+     "Clearing this site's data in your browser removes the identifier. You can ask us about these records, or ask for them to be deleted, at {tel}. If you are in Türkiye, Article 11 of Law No. 6698 (KVKK) sets out your rights."
+    ]
+   }
+  ],
+  "tarih": "Last updated: 14 December 2026"
  }
 }

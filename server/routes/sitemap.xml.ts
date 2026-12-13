@@ -2,11 +2,12 @@
 import rota from '../../app/data/rota.json'
 import { site } from '../../app/data/site'
 
-const SON_DEGISIKLIK = '2026-12-13' // içerik değişince elle güncellenir (her derlemede değişmesin diye)
+const SON_DEGISIKLIK = '2026-12-14' // içerik değişince elle güncellenir (her derlemede değişmesin diye)
 const ONCELIK: Record<string, string> = { ana: '1.0', tedaviler: '0.9', tedavi: '0.9', niyet: '0.8', hekimler: '0.8', iletisim: '0.8', bolge: '0.7', haftasonu: '0.6' }
 
 export default defineEventHandler((event) => {
-  const satirlar = rota.map((r) => {
+  // Aydınlatma metni (gizlilik) dizine kapalıdır; site haritasına girmez.
+  const satirlar = rota.filter(r => r.t !== 'gizlilik').map((r) => {
     const es = rota.filter(x => x.t === r.t && x.i === r.i)
     const diller = es.length > 1
       ? es.map(x => `<xhtml:link rel="alternate" hreflang="${x.d}" href="${site.alan}${x.u}"/>`).join('')

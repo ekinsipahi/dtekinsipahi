@@ -9,7 +9,8 @@
    "tedaviler": "soins",
    "bolge": "dentiste",
    "hekimler": "dentistes",
-   "iletisim": "contact"
+   "iletisim": "contact",
+   "gizlilik": "confidentialite"
   }
  },
  "ortak": {
@@ -269,7 +270,7 @@
   "aciklama": "WhatsApp, téléphone et itinéraire pour le cabinet de Abide-i Hürriyet Caddesi, Şişli, Istanbul. À cinq minutes à pied du métro. Ouvert tous les jours de 07:00 à 23:00.",
   "kirinti": "Contact",
   "h1": "Écrivez, appelez ou passez nous voir.",
-  "giris": "Le plus rapide est WhatsApp. Décrivez le problème et envoyez une photo ou une radiographie si vous en avez une. Un dentiste la lit et vous répond.",
+  "giris": "Le plus rapide est WhatsApp. Décrivez le problème et envoyez une photo ou une radiographie si vous en avez une. Un dentiste la lit et vous répond. Vous pouvez écrire en français : nous répondons à l'aide d'une traduction.",
   "klinikEtiket": "Le cabinet",
   "klinikAd": "Cabinet dentaire Dr. Dt. Devrim Biriken Sipahi",
   "adres": "Adresse",
@@ -304,5 +305,52 @@
   "sorun": "Un problème est survenu",
   "h1": "Cette page n'existe pas.",
   "ana": "Aller à la page d'accueil"
+ },
+ "gizlilik": {
+  "ad": "Confidentialité",
+  "baslik": "Avis de confidentialité | Dt. Ekin Sipahi",
+  "aciklama": "Ce que ce site enregistre lors de votre visite, pourquoi, et comment nous joindre à ce sujet.",
+  "h1": "Avis de confidentialité",
+  "giris": "Cette page explique simplement ce qui est enregistré lorsque vous visitez ce site et ce qui se passe lorsque vous nous écrivez.",
+  "bolumler": [
+   {
+    "h": "Qui est responsable",
+    "p": [
+     "Ce site appartient à Dt. Ekin Sipahi, qui exerce au cabinet dentaire Dr. Dt. Devrim Biriken Sipahi : Merkez Mah., Abide-i Hürriyet Cd. No:148 D:11, Şişli, Istanbul. Pour toute question sur vos données, appelez-nous ou écrivez-nous au {tel}."
+    ]
+   },
+   {
+    "h": "Ce qui est enregistré pendant la visite",
+    "p": [
+     "Le site ne dépose pas de cookies. Pour distinguer les visites, un identifiant aléatoire est conservé dans le stockage local de votre navigateur. Nous enregistrons avec lui : les pages que vous ouvrez, le temps passé et la profondeur de défilement, les boutons de contact utilisés (téléphone, WhatsApp, carte), la page d'où vous venez, le type d'appareil, la taille de l'écran et le navigateur, votre adresse IP avec le pays et la ville qui en sont déduits, ainsi que les identifiants de clic publicitaire si le lien en contenait un.",
+     "À partir de ces enregistrements, le système estime l'objet de la visite, par exemple une douleur urgente ou la recherche d'informations sur un soin. Cette estimation n'est pas reliée à votre nom."
+    ]
+   },
+   {
+    "h": "Pourquoi nous enregistrons cela",
+    "p": [
+     "Nous utilisons ces enregistrements pour voir quelles pages sont utiles, améliorer le site et distinguer les vrais visiteurs du trafic automatisé. Nous ne les vendons pas et nous ne les transmettons pas à des annonceurs."
+    ]
+   },
+   {
+    "h": "Où les enregistrements sont conservés",
+    "p": [
+     "Les données de visite sont envoyées à dentaltourism.tr, un site géré par le même cabinet, et conservées sur des serveurs à Francfort, en Allemagne. Les polices de ce site sont chargées depuis Google Fonts ; votre navigateur contacte donc aussi Google à l'ouverture d'une page."
+    ]
+   },
+   {
+    "h": "Quand vous écrivez ou appelez",
+    "p": [
+     "Si vous nous contactez par WhatsApp ou par téléphone, nous utilisons ce que vous nous dites, y compris les photos et les radiographies envoyées, uniquement pour vous répondre et organiser votre visite. WhatsApp est un service de Meta et a ses propres conditions de confidentialité."
+    ]
+   },
+   {
+    "h": "Vos choix",
+    "p": [
+     "Effacer les données de ce site dans votre navigateur supprime l'identifiant. Vous pouvez nous demander des informations sur ces enregistrements, ou leur suppression, au {tel}. Si vous êtes en Turquie, l'article 11 de la loi n° 6698 (KVKK) définit vos droits."
+    ]
+   }
+  ],
+  "tarih": "Dernière mise à jour : 14 décembre 2026"
  }
 }
