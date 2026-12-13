@@ -26,7 +26,7 @@
     ],
     [
      "İmplant sistemi",
-     "SIN"
+     "SIN (Intra-Lock'un implantı)"
     ]
    ],
    "bolumler": [
@@ -79,7 +79,7 @@
     },
     {
      "s": "Hangi implant sistemini kullanıyorsunuz?",
-     "c": "SIN implant sistemini kullanıyoruz."
+     "c": "SIN kullanıyoruz: Intra-Lock'un implantı. Tedavi bitince implant kartınızı veririz. Röntgenleriniz klinikte saklanır; geldiğinizde birlikte bakarız."
     },
     {
      "s": "Yurt dışında yaşıyorum. Kaç kez gelmem gerekir?",
@@ -142,7 +142,7 @@
     {
      "h": "Kaç gün sürer",
      "p": [
-      "Ölçü 3D tarayıcıyla dijital olarak alınır. Laboratuvarımız hafta sonları da çalışır ve çoğu durumda kaplamalar taramadan bir gün sonra takılır. O zamana kadar geçici diş takarsınız. Geçici dişler yalnızca görünüş içindir: onlarla sert yiyecek ısırmayın."
+      "Ölçü 3D tarayıcıyla dijital olarak alınır. Anlaşmalı laboratuvarımız hafta sonları da çalışır ve çoğu durumda kaplamalar taramadan bir gün sonra takılır. O zamana kadar geçici diş takarsınız. Geçici dişler yalnızca görünüş içindir: onlarla sert yiyecek ısırmayın."
      ]
     },
     {

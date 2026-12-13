@@ -26,7 +26,7 @@
     ],
     [
      "Implantatsystem",
-     "SIN"
+     "SIN (das Implantat von Intra-Lock)"
     ]
    ],
    "bolumler": [
@@ -79,7 +79,7 @@
     },
     {
      "s": "Welches Implantatsystem verwenden Sie?",
-     "c": "Wir verwenden das Implantatsystem SIN."
+     "c": "Wir verwenden SIN, das Implantat von Intra-Lock. Nach Abschluss der Behandlung erhalten Sie Ihren Implantatpass. Ihre Röntgenbilder bleiben in der Praxis, und wir sehen sie gemeinsam an, wenn Sie kommen."
     },
     {
      "s": "Ich lebe im Ausland. Wie oft muss ich kommen?",
@@ -142,7 +142,7 @@
     {
      "h": "Wie viele Tage es dauert",
      "p": [
-      "Der Abdruck wird digital mit einem 3D-Scanner genommen. Unser Labor arbeitet auch am Wochenende, und in den meisten Fällen werden die Kronen einen Tag nach dem Scan eingesetzt. Bis dahin tragen Sie provisorische Zähne. Provisorische Zähne sind nur für das Aussehen gedacht: Beißen Sie damit nicht auf harte Speisen."
+      "Der Abdruck wird digital mit einem 3D-Scanner genommen. Unser Partnerlabor arbeitet auch am Wochenende, und in den meisten Fällen werden die Kronen einen Tag nach dem Scan eingesetzt. Bis dahin tragen Sie provisorische Zähne. Provisorische Zähne sind nur für das Aussehen gedacht: Beißen Sie damit nicht auf harte Speisen."
      ]
     },
     {

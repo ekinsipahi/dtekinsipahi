@@ -26,7 +26,7 @@
     ],
     [
      "Implant system",
-     "SIN"
+     "SIN (the Intra-Lock implant)"
     ]
    ],
    "bolumler": [
@@ -79,7 +79,7 @@
     },
     {
      "s": "Which implant system do you use?",
-     "c": "We use the SIN implant system."
+     "c": "We use SIN, the Intra-Lock implant. When treatment is finished you receive your implant card. Your X-rays are kept at the clinic and we look at them together when you come."
     },
     {
      "s": "I live abroad. How many times do I need to come?",
@@ -142,7 +142,7 @@
     {
      "h": "How many days it takes",
      "p": [
-      "The impression is taken digitally with a 3D scanner. Our laboratory also works at weekends, and in most cases the crowns are fitted one day after the scan. Until then you wear temporary teeth. Temporary teeth are only for appearance: do not bite hard food with them."
+      "The impression is taken digitally with a 3D scanner. Our partner laboratory also works at weekends, and in most cases the crowns are fitted one day after the scan. Until then you wear temporary teeth. Temporary teeth are only for appearance: do not bite hard food with them."
      ]
     },
     {

@@ -26,7 +26,7 @@
     ],
     [
      "Système d'implant",
-     "SIN"
+     "SIN (l'implant d'Intra-Lock)"
     ]
    ],
    "bolumler": [
@@ -79,7 +79,7 @@
     },
     {
      "s": "Quel système d'implant utilisez-vous ?",
-     "c": "Nous utilisons le système d'implants SIN."
+     "c": "Nous utilisons SIN, l'implant d'Intra-Lock. À la fin du traitement, vous recevez votre carte d'implant. Vos radios sont conservées au cabinet et nous les regardons ensemble quand vous venez."
     },
     {
      "s": "J'habite à l'étranger. Combien de fois dois-je venir ?",
@@ -142,7 +142,7 @@
     {
      "h": "Combien de jours cela prend",
      "p": [
-      "L'empreinte est prise de façon numérique avec un scanner 3D. Notre laboratoire travaille aussi le week-end, et dans la plupart des cas les couronnes sont posées un jour après le scan. D'ici là, vous portez des dents provisoires. Les dents provisoires ne servent qu'à l'apparence : ne mordez pas d'aliments durs avec elles."
+      "L'empreinte est prise de façon numérique avec un scanner 3D. Notre laboratoire partenaire travaille aussi le week-end, et dans la plupart des cas les couronnes sont posées un jour après le scan. D'ici là, vous portez des dents provisoires. Les dents provisoires ne servent qu'à l'apparence : ne mordez pas d'aliments durs avec elles."
      ]
     },
     {

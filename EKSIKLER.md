@@ -22,3 +22,12 @@ Boş olan alan sitede hiç görünmez; doldurulduğunda kendiliğinden çıkar.
 - Rusça, Almanca ve Fransızca metinleri o dili bilen biri bir kez okumalı (makine denetiminden geçti, ana dili konuşan biri okumadı).
 - Bölge sayfalarındaki yol tarifleri (metro, metrobüs, Marmaray hatları) yayından önce hekim tarafından gözden geçirilmeli.
 - Ziyaret takibi için kısa bir aydınlatma (KVKK) metni istenirse eklenecek; şu an sitede yok.
+
+## 13.12.2026 — hekimin E-E-A-T cevapları işlendi
+
+- Hekimler sayfası: mezuniyet ve staj, 2025'te hasta tedavisine başlama, yüksek lisans (2028), 200'den fazla implant, hangi vakada cerrahiyi kimin yaptığı.
+- İmplant sayfası: SIN (Intra-Lock'un implantı), implant kartı, röntgenlerin klinikte saklanması.
+- İletişim ve yurt dışı sayfası: röntgen / fotoğrafa bir gün içinde yanıt.
+- KVKK: veri sorumlusu Dt. Ekin Sipahi; klinik muayenehane olarak kayıtlı.
+- Laboratuvar kliniğin kendisinin değil: metinlerde "anlaşmalı laboratuvarımız".
+- Bekleyen: kurs / sertifika ve diploma fotoğrafları (hekim gönderecek); kompozit lamina seans sayısı (sitede "genellikle iki seans"; hekim "aynı gün" dedi, teyit bekliyor).
