@@ -1,0 +1,396 @@
+{
+ "_not": "Yer adıyla yapılan gerçek aramalar (Search Console, dbs + drd, 16 ay) o yerin kendi bölge sayfasında soru-cevap olarak geçer (13.12.2026 gece, hekim: \"<yer> açık dişçi, diş hekimi, diş doktoru, cumartesi açık gibi intentler bu yazılar içinde geçecek, varsa tabi\"; soru 323: \"24 saat açık dişçi değiliz deriz ama intentleri yakalar\"). Bir küme bir yere yalnızca o yerde bu aramalar 20+ gösterim aldıysa ve çekirdek ifade sayfada henüz yoksa eklenir; kanit = gösterim. cIc: kliniğin bulunduğu Şişli için cevap. 'Hayır.' ile başlayan cevapların sorusunda 24 saat / nöbetçi / 7/24 geçebilir (ret, iddia değil).",
+ "kumeler": {
+  "klinik": {
+   "s": "{ad} diş kliniği arıyorum; diş kliniğiniz nerede?",
+   "c": "{ad} diş klinikleri arasında bakıyorsanız: diş kliniğimiz {ad} içinde değil, Şişli Merkez'de, Abide-i Hürriyet Caddesi'nde; düz hatla yaklaşık {km} km uzakta. Yola çıkmadan önce WhatsApp'tan yazın ya da arayın, o gün uygun olan saati söyleyelim.",
+   "cIc": "Diş kliniğimiz Şişli Merkez'de, Abide-i Hürriyet Caddesi'nin hemen başında; metro ve metrobüs yürüyerek yaklaşık beşer dakika. Şişli diş klinikleri arasında bakıyorsanız, yola çıkmadan önce WhatsApp'tan yazın ya da arayın, o gün uygun olan saati söyleyelim."
+  },
+  "hekim": {
+   "s": "{ad} diş hekimi arıyorum; kliniğinizde kim bakıyor?",
+   "c": "Sizi iki hekim görür: 35 yıldır diş hekimliği yapan Dr. Dt. Devrim Biriken Sipahi ve oğlu Dt. Ekin Sipahi. Vakanıza birlikte bakar, hangi tedavinin gerektiğini ve hangisinin gerekmediğini açıkça söyleriz."
+  },
+  "muayene": {
+   "s": "{ad} diş hekimi muayene için randevu almam gerekir mi?",
+   "c": "Önce yazın ya da arayın, bir saat ayarlayalım; çoğu zaman aynı gün görülebilirsiniz. İlk muayene 10 ile 15 dakika sürer: dişlerinize bakarız, gerekiyorsa klinikte röntgen çekeriz ve neyin gerektiğini söyleriz."
+  },
+  "genel": {
+   "s": "{ad} genel diş hekimi olarak hangi tedavileri yapıyorsunuz?",
+   "c": "Muayene, dolgu, kanal tedavisi, diş çekimi, diş taşı temizliği, implant, zirkonyum kaplama, kompozit lamina ve klinikte diş beyazlatma. Bir ortodontist, bir cerrah ve bir periodontolog da bizimle çalışır; bu yüzden çoğu tedavi aynı klinikte tamamlanır."
+  },
+  "disci": {
+   "s": "{ad} dişçi arıyorum; aynı gün gelebilir miyim?",
+   "c": "Çoğu zaman evet. Önce WhatsApp'tan yazın ya da arayın; o gün hangi saatte gelebileceğinizi söyleyelim. Her gün 07:00 ile 23:00 arasında açığız, cumartesi ve pazar dahil."
+  },
+  "doktor": {
+   "s": "{ad} diş doktoru arıyorum; ilk muayene nasıl geçer?",
+   "c": "İlk muayene 10 ile 15 dakika sürer. Dişlerinizin genel durumuna bakarız, gerekiyorsa klinikte röntgen çekeriz, sonra neyin gerektiğini söyleriz; karar sizindir."
+  },
+  "poliklinik": {
+   "s": "{ad} diş polikliniği misiniz?",
+   "c": "Hayır. Poliklinik değil, iki hekimli bir aile diş kliniğiyiz. Bir ortodontist, bir cerrah ve bir periodontolog da bizimle çalışır; bu yüzden çoğu tedavi burada tamamlanır."
+  },
+  "hastane": {
+   "s": "{ad} diş hastanesi misiniz?",
+   "c": "Hayır. Hastane değil, iki hekimli bir aile diş kliniğiyiz. Göze ya da boyna yayılan şişlik, nefes alma veya yutma güçlüğü varsa hastanenin acil bölümüne gidin."
+  },
+  "acik": {
+   "s": "{ad} açık dişçi arıyorum; şu anda açık mısınız?",
+   "c": "Her gün 07:00 ile 23:00 arasında açığız; cumartesi, pazar ve bayramlar dahil. O gün ne zaman gelebileceğinizi WhatsApp'tan yazın ya da arayın, söyleyelim."
+  },
+  "estetik": {
+   "s": "{ad} estetik diş hekimi arıyorum; {ad} gülüş tasarımı nasıl yapılıyor?",
+   "c": "Gülüş tasarımı için gelenlerin çoğu dişleri kesilmeden daha düzgün dişler istiyor; bunun için kompozit lamina yaparız, dişe aşındırma yapılmaz. Tasarımı önce kendi ağzınızda görürsünüz, onaylamadan kalıcı hiçbir şey yapılmaz. İş genellikle aynı gün biter; cila için bir seans daha gelirsiniz."
+  },
+  "lamine": {
+   "s": "{ad} lamine diş ya da {ad} porselen lamine yaptırmak istiyorum; ne önerirsiniz?",
+   "c": "Porselen ve e.max laminalarda dişten 0,5 ile 1 mm kaldırmak gerekir; dişe hiç dokunmayan bir porselen lamina yoktur. Porseleni daha çok çapraşıklığı az olan, yaşı ilerlemiş hastalar için düşünürüz. Dişlerinizin kesilmesini istemiyorsanız kompozit lamina daha doğru seçimdir."
+  },
+  "beyazlatma": {
+   "s": "{ad} diş beyazlatma nasıl yapılıyor?",
+   "c": "Dişleri klinikte, yaklaşık bir saatlik tek seansta beyazlatıyoruz; Biowhiten kullanıyoruz ve evde kullanılacak beyazlatma plağı vermiyoruz. Zaten çok hassas olan dişleri hemen beyazlatmayız; önce hassasiyetin nedeni tedavi edilir."
+  },
+  "gece24": {
+   "s": "{ad} 24 saat açık dişçi var mı, {ad} nöbetçi dişçi misiniz?",
+   "c": "Hayır. 24 saat açık bir dişçi değiliz, 7/24 açık değiliz ve nöbet uygulamamız yok. {ad} dişçi 24 saat arayanlara dürüst cevabımız şu: kliniğimiz her gün 07:00 ile 23:00 arasında açık, 23:00 ile 07:00 arasında kapalı. Göze ya da boyna yayılan şişlik, nefes alma veya yutma güçlüğü varsa hastanenin acil bölümüne gidin."
+  }
+ },
+ "yerler": {
+  "sisli": [
+   "klinik",
+   "disci",
+   "doktor",
+   "hastane",
+   "acik",
+   "estetik",
+   "lamine",
+   "beyazlatma"
+  ],
+  "kagithane": [
+   "klinik",
+   "hekim",
+   "poliklinik",
+   "acik"
+  ],
+  "beyoglu": [
+   "hastane"
+  ],
+  "besiktas": [
+   "disci",
+   "hastane",
+   "estetik",
+   "lamine",
+   "beyazlatma"
+  ],
+  "sariyer": [
+   "klinik",
+   "acik"
+  ],
+  "fatih": [
+   "hekim"
+  ],
+  "gaziosmanpasa": [
+   "klinik",
+   "disci",
+   "acik"
+  ],
+  "bayrampasa": [
+   "klinik",
+   "poliklinik",
+   "hastane",
+   "acik"
+  ],
+  "zeytinburnu": [
+   "acik"
+  ],
+  "esenler": [
+   "acik"
+  ],
+  "bakirkoy": [
+   "disci",
+   "acik"
+  ],
+  "bahcelievler": [
+   "klinik",
+   "hekim",
+   "hastane",
+   "acik"
+  ],
+  "nisantasi": [
+   "klinik",
+   "muayene",
+   "genel",
+   "disci",
+   "doktor",
+   "estetik",
+   "lamine",
+   "beyazlatma"
+  ],
+  "tesvikiye": [
+   "klinik",
+   "muayene",
+   "estetik",
+   "lamine",
+   "beyazlatma"
+  ],
+  "osmanbey": [
+   "klinik"
+  ],
+  "mecidiyekoy": [
+   "hekim",
+   "disci",
+   "hastane"
+  ],
+  "taksim": [
+   "disci"
+  ],
+  "cihangir": [
+   "klinik",
+   "disci"
+  ],
+  "etiler": [
+   "klinik"
+  ],
+  "nurtepe": [
+   "klinik"
+  ],
+  "seyrantepe": [
+   "poliklinik"
+  ],
+  "alibeykoy": [
+   "hastane",
+   "acik"
+  ],
+  "karagumruk": [
+   "poliklinik"
+  ],
+  "maslak": [
+   "klinik"
+  ],
+  "yenibosna": [
+   "klinik",
+   "hekim",
+   "acik"
+  ],
+  "sirinevler": [
+   "hekim"
+  ],
+  "sultangazi": [
+   "klinik",
+   "poliklinik",
+   "hastane",
+   "acik"
+  ],
+  "bagcilar": [
+   "acik",
+   "gece24"
+  ],
+  "kucukcekmece": [
+   "acik"
+  ],
+  "basaksehir": [
+   "klinik",
+   "acik"
+  ],
+  "gultepe": [
+   "klinik"
+  ],
+  "ornektepe": [
+   "disci"
+  ],
+  "yildirim": [
+   "klinik",
+   "poliklinik"
+  ],
+  "soganli": [
+   "klinik"
+  ],
+  "cebeci": [
+   "klinik",
+   "poliklinik"
+  ],
+  "gunesli": [
+   "klinik",
+   "hekim",
+   "hastane"
+  ],
+  "halkali": [
+   "klinik",
+   "hekim",
+   "acik",
+   "beyazlatma"
+  ],
+  "ferikoy": [
+   "poliklinik"
+  ]
+ },
+ "kanit": {
+  "sisli": {
+   "klinik": 1758,
+   "disci": 1617,
+   "doktor": 69,
+   "hastane": 28,
+   "acik": 37,
+   "estetik": 1417,
+   "lamine": 374,
+   "beyazlatma": 842
+  },
+  "kagithane": {
+   "klinik": 234,
+   "hekim": 68,
+   "poliklinik": 185,
+   "acik": 222
+  },
+  "beyoglu": {
+   "hastane": 69
+  },
+  "besiktas": {
+   "disci": 61,
+   "hastane": 31,
+   "estetik": 603,
+   "lamine": 119,
+   "beyazlatma": 106
+  },
+  "sariyer": {
+   "klinik": 363,
+   "acik": 194
+  },
+  "fatih": {
+   "hekim": 45
+  },
+  "gaziosmanpasa": {
+   "klinik": 111,
+   "disci": 453,
+   "acik": 273
+  },
+  "bayrampasa": {
+   "klinik": 134,
+   "poliklinik": 42,
+   "hastane": 41,
+   "acik": 165
+  },
+  "zeytinburnu": {
+   "acik": 265
+  },
+  "esenler": {
+   "acik": 184
+  },
+  "bakirkoy": {
+   "disci": 264,
+   "acik": 209
+  },
+  "bahcelievler": {
+   "klinik": 41,
+   "hekim": 49,
+   "hastane": 21,
+   "acik": 44
+  },
+  "nisantasi": {
+   "klinik": 349,
+   "muayene": 414,
+   "genel": 326,
+   "disci": 84,
+   "doktor": 54,
+   "estetik": 410,
+   "lamine": 165,
+   "beyazlatma": 106
+  },
+  "tesvikiye": {
+   "klinik": 592,
+   "muayene": 594,
+   "estetik": 662,
+   "lamine": 232,
+   "beyazlatma": 394
+  },
+  "osmanbey": {
+   "klinik": 245
+  },
+  "mecidiyekoy": {
+   "hekim": 60,
+   "disci": 516,
+   "hastane": 43
+  },
+  "taksim": {
+   "disci": 27
+  },
+  "cihangir": {
+   "klinik": 66,
+   "disci": 134
+  },
+  "etiler": {
+   "klinik": 67
+  },
+  "nurtepe": {
+   "klinik": 255
+  },
+  "seyrantepe": {
+   "poliklinik": 50
+  },
+  "alibeykoy": {
+   "hastane": 87,
+   "acik": 38
+  },
+  "karagumruk": {
+   "poliklinik": 119
+  },
+  "maslak": {
+   "klinik": 51
+  },
+  "yenibosna": {
+   "klinik": 26,
+   "hekim": 81,
+   "acik": 211
+  },
+  "sirinevler": {
+   "hekim": 32
+  },
+  "sultangazi": {
+   "klinik": 112,
+   "poliklinik": 64,
+   "hastane": 26,
+   "acik": 682
+  },
+  "bagcilar": {
+   "acik": 84,
+   "gece24": 78
+  },
+  "kucukcekmece": {
+   "acik": 432
+  },
+  "basaksehir": {
+   "klinik": 48,
+   "acik": 682
+  },
+  "gultepe": {
+   "klinik": 107
+  },
+  "ornektepe": {
+   "disci": 76
+  },
+  "yildirim": {
+   "klinik": 23,
+   "poliklinik": 43
+  },
+  "soganli": {
+   "klinik": 27
+  },
+  "cebeci": {
+   "klinik": 78,
+   "poliklinik": 33
+  },
+  "gunesli": {
+   "klinik": 44,
+   "hekim": 22,
+   "hastane": 21
+  },
+  "halkali": {
+   "klinik": 145,
+   "hekim": 41,
+   "acik": 173,
+   "beyazlatma": 124
+  },
+  "ferikoy": {
+   "poliklinik": 66
+  }
+ }
+}

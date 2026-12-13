@@ -41,8 +41,8 @@ export function icerikYukle(dil: string): Promise<Icerik> {
       const m = dosyalar[`../../icerik/${dil}/${ad}.json`]
       return m ? ((await m()) as any).default : null
     }
-    bellek.set(dil, Promise.all(['ui', 'tedaviler', 'niyetler', 'bolge', 'haftasonu', 'yerkonu'].map(al)).then(([ui, ted, niy, bol, hs, yk]) => ({
-      dil, meta: ui.meta, ui, tedaviler: ted.sayfalar, vakalar: ted.vakalar, niyetler: niy.sayfalar.filter((s: { id: string }) => rota.some(k => k.d === dil && k.t === 'niyet' && k.i === s.id)), bolge: bol, haftasonu: hs, yerkonu: yk,
+    bellek.set(dil, Promise.all(['ui', 'tedaviler', 'niyetler', 'bolge', 'haftasonu', 'yerkonu', 'yerarama'].map(al)).then(([ui, ted, niy, bol, hs, yk, ya]) => ({
+      dil, meta: ui.meta, ui, tedaviler: ted.sayfalar, vakalar: ted.vakalar, niyetler: niy.sayfalar.filter((s: { id: string }) => rota.some(k => k.d === dil && k.t === 'niyet' && k.i === s.id)), bolge: bol, haftasonu: hs, yerkonu: yk, yerarama: ya,
     })))
   }
   return bellek.get(dil)!

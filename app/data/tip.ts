@@ -82,6 +82,7 @@ export interface Icerik {
   bolge: { sablon: BolgeSablon, yer: Record<string, Yer>, ozel: Record<string, Sayfa> }
   haftasonu: null | { seg: string, haric: string[], sablon: BolgeSablon }
   yerkonu: null | { aileler: YerKonuAile[] }
+  yerarama: null | { kumeler: Record<string, { s: string, c: string, cIc?: string }>, yerler: Record<string, string[]> }
 }
 
 export interface RotaKaydi { u: string, d: string, t: string, i: string }

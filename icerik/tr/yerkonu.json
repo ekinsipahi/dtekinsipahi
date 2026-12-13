@@ -225,8 +225,8 @@
      ],
      "sorular": [
       {
-       "s": "Şişli'de 24 saat açık ya da nöbetçi dişçi misiniz?",
-       "c": "Hayır. Klinik her gün 07:00 ile 23:00 arasında açıktır, 23:00 ile 07:00 arasında kapalıdır. Nöbetçi diş hekimi uygulamamız yok."
+       "s": "Şişli 24 saat açık dişçi var mı, nöbetçi dişçi Şişli'de var mı?",
+       "c": "Hayır. 24 saat açık bir dişçi değiliz, 7/24 açık değiliz ve nöbetçi dişçi değiliz. Şişli dişçi 24 saat arayanlara dürüst cevabımız şu: kliniğimiz her gün 07:00 ile 23:00 arasında açık, 23:00 ile 07:00 arasında kapalı."
       },
       {
        "s": "Bugün randevusuz gelebilir miyim?",
@@ -298,8 +298,8 @@
     ],
     "sorular": [
      {
-      "s": "{ad} tarafında 24 saat açık ya da nöbetçi dişçi misiniz?",
-      "c": "Hayır. Kliniğimiz Şişli Merkez'dedir; her gün 07:00 ile 23:00 arasında açıktır, 23:00 ile 07:00 arasında kapalıdır. Nöbetçi diş hekimi uygulamamız yok."
+      "s": "{ad} 24 saat açık dişçi var mı, {ad} nöbetçi dişçi misiniz?",
+      "c": "Hayır. 24 saat açık bir dişçi değiliz, 7/24 açık değiliz ve nöbet uygulamamız yok. {ad} dişçi 24 saat arayanlara dürüst cevabımız şu: kliniğimiz Şişli Merkez'de, her gün 07:00 ile 23:00 arasında açık, 23:00 ile 07:00 arasında kapalı."
      },
      {
       "s": "Bugün randevusuz gelebilir miyim?",
@@ -406,7 +406,15 @@
        "c": "Evet. Her pazar 07:00 ile 23:00 arasında. Bayramlarda da aynı saatlerde açığız."
       },
       {
-       "s": "Dişçiler cumartesi açık mı?",
+       "s": "Dişçiler pazar günü açık mı, özel dişçiler pazar günü açık mı?",
+       "c": "Kliniğe göre değişir; çoğu pazar günü kapalıdır. Biz özel bir aile diş kliniğiyiz ve her pazar 07:00 ile 23:00 arasında açığız. Pazar günü dişçi açık mı diye bakarken önce arayın ya da yazın, o gün uygun olan saati söyleyelim."
+      },
+      {
+       "s": "Pazar günü açık diş kliniği mi, pazar günü açık diş polikliniği mi arıyorsunuz?",
+       "c": "Biz poliklinik değil, iki hekimli bir aile diş kliniğiyiz. Pazar günü açık olan dişçiler arasındayız: her pazar 07:00 ile 23:00 arasında, iki hekim de klinikte."
+      },
+      {
+       "s": "Dişçiler cumartesi açık mı, cumartesi dişçiler açık mı?",
        "c": "Bizde evet. Cumartesi günü de 07:00 ile 23:00 arasında açığız; iki hekim de klinikte."
       },
       {
@@ -479,7 +487,15 @@
       "c": "Kliniğimiz Şişli Merkez'dedir; {ad} bölgesine düz hatla yaklaşık {km} km uzaklıktadır. Her pazar 07:00 ile 23:00 arasında açığız. Bayramlarda da aynı saatlerde açığız."
      },
      {
-      "s": "Dişçiler cumartesi açık mı?",
+      "s": "Dişçiler pazar günü açık mı, özel dişçiler pazar günü açık mı?",
+      "c": "Kliniğe göre değişir; çoğu pazar günü kapalıdır. Biz özel bir aile diş kliniğiyiz ve her pazar 07:00 ile 23:00 arasında açığız. Pazar günü dişçi açık mı diye bakarken önce arayın ya da yazın, o gün uygun olan saati söyleyelim."
+     },
+     {
+      "s": "Pazar günü açık diş kliniği mi, pazar günü açık diş polikliniği mi arıyorsunuz?",
+      "c": "Biz poliklinik değil, iki hekimli bir aile diş kliniğiyiz. Pazar günü açık olan dişçiler arasındayız: her pazar 07:00 ile 23:00 arasında, iki hekim de klinikte."
+     },
+     {
+      "s": "Dişçiler cumartesi açık mı, cumartesi dişçiler açık mı?",
       "c": "Bizde evet. Cumartesi günü de 07:00 ile 23:00 arasında açığız; iki hekim de klinikte."
      },
      {

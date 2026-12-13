@@ -135,6 +135,26 @@ for (const dil of diller) {
       gez(aile.sablon, `${ad}.sablon`, false); gez(aile.yerler, `${ad}.yerler`, false); gez(aile.ozel ?? {}, `${ad}.ozel`, false)
     }
   }
+  // Yer adlı arama soruları (yerarama.json): her soru kümesi tanımlı mı, yerin kanıtı 20+ mı, yer yayında mı, yasak ifade var mı.
+  const yaYol = path.join(kok, dil, 'yerarama.json')
+  if (fs.existsSync(yaYol)) {
+    const ya = JSON.parse(fs.readFileSync(yaYol, 'utf8'))
+    for (const [id, k] of Object.entries(ya.kumeler)) {
+      for (const [alan, v] of Object.entries(k)) {
+        say.toplam++
+        for (const t of v.match(/\{[a-z]+\}/gi) ?? []) if (!['{ad}', '{km}'].includes(t)) H(`yerarama.${id}.${alan}`, 'tanınmayan yer tutucu', t)
+        const ret = /^Hayır\./.test(k.c)
+        if (!ret && YASAK[dil]?.test(v)) H(`yerarama.${id}.${alan}`, 'yasak ifade:', v.match(YASAK[dil])[0])
+      }
+    }
+    for (const [slug, ids] of Object.entries(ya.yerler)) {
+      if (!(alanlar.kanitliBolgeler[dil] ?? []).includes(slug)) H(`yerarama.${slug}`, 'yerin bölge sayfası yayında değil')
+      for (const id of ids) {
+        if (!ya.kumeler[id]) H(`yerarama.${slug}`, 'tanımsız küme', id)
+        if (!(ya.kanit?.[slug]?.[id] >= 20)) H(`yerarama.${slug}.${id}`, 'kanıt yok ya da 20 gösterimin altında')
+      }
+    }
+  }
   console.log(`[${dil}] metin ${say.toplam}, İngilizce ile aynı kalan ${say.ayni}`)
 }
 console.log(hata ? `\n${hata} HATA, ${uyari} uyarı` : `\nYapı tamam. ${uyari} uyarı (uyarıları tek tek gözden geçirin).`)

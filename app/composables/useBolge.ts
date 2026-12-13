@@ -48,13 +48,24 @@ function sablondan(ic: Icerik, s: BolgeSablon, a: Alan, sira: number, yer: Yer =
   }
 }
 
+/** O yerde gerçekten aranan ifadeler için ek sorular (icerik/<dil>/yerarama.json; yalnızca verisi olan yerler). */
+function yerSorulari(ic: Icerik, a: Alan, ad: string) {
+  const ya = ic.yerarama
+  const km = String(alanKm(a)).replace('.', ic.dil === 'en' ? '.' : ',')
+  return (ya?.yerler[a.slug] ?? []).map((id) => {
+    const k = ya!.kumeler[id]!
+    return { s: doldur(k.s, { ad, km }), c: doldur(a.slug === 'sisli' && k.cIc ? k.cIc : k.c, { ad, km }) }
+  })
+}
+
 export function bolgeSayfasi(ic: Icerik, slug: string): Sayfa | undefined {
   const a = hepsi.get(slug)
   if (!a) return undefined
   const ozel = ic.bolge.ozel[slug]
-  if (ozel) return { ...ozel, id: slug, slug }
+  if (ozel) return { ...ozel, id: slug, slug, sorular: [...ozel.sorular, ...yerSorulari(ic, a, ozel.ad)] }
   if (!ic.bolge.yer[slug]) return undefined
-  return sablondan(ic, ic.bolge.sablon, a, [...hepsi.keys()].indexOf(slug))
+  const s = sablondan(ic, ic.bolge.sablon, a, [...hepsi.keys()].indexOf(slug))
+  return { ...s, sorular: [...s.sorular, ...yerSorulari(ic, a, s.ad)] }
 }
 
 /** "<aile>/<yer>" kimliğinden yer × konu ailesi ve yer. */
