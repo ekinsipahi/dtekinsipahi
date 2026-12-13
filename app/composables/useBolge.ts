@@ -31,7 +31,10 @@ function sablondan(ic: Icerik, s: BolgeSablon, a: Alan, sira: number): Sayfa {
   const km = String(alanKm(a)).replace('.', ic.dil === 'en' ? '.' : ',')
   // Dar dillerde ilçenin adı içerikte olmayabilir: o zaman semt notu yazılmaz (adres parçası metne düşmesin).
   const ilceAd = a.ilce ? (ic.bolge.ozel[a.ilce]?.ad ?? ic.bolge.yer[a.ilce]?.ad ?? '') : ''
-  const d = { ad: yer.ad, km, ilce: ilceAd, yol: yer.yol, kisa: yer.kisa }
+  // terim: o bölgede gerçekten aranan sözcük (Search Console verisi): "dişçi", "diş hekimi" ya da "diş kliniği".
+  const terim = yer.terim ?? ''
+  const Terim = terim.split(' ').map(w => w.charAt(0).toLocaleUpperCase(ic.dil) + w.slice(1)).join(' ')
+  const d = { ad: yer.ad, km, ilce: ilceAd, yol: yer.yol, kisa: yer.kisa, terim, Terim }
   const f = (m: string) => doldur(m, d)
   const bolumler = s.bolumler.map(b => ({ h: f(b.h), p: b.p?.map(f), liste: b.liste?.map(f) }))
   if (ilceAd && s.semtNot && bolumler[0]?.p) bolumler[0].p = [f(s.semtNot) + ' ' + bolumler[0].p[0], ...bolumler[0].p.slice(1)]

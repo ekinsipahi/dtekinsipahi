@@ -1,10 +1,10 @@
 {
  "sablon": {
-  "baslik": "{ad} Diş Hekimi: İki Hekim, 35 Yıllık Deneyim | Dt. Ekin Sipahi",
-  "aciklama": "{ad} diş hekimi arayanlar için Şişli'de aile diş kliniği, yaklaşık {km} km uzaklıkta. İki hekim her vakayı birlikte planlar: 35 yıllık deneyim ve dijital implantoloji. Her gün 07:00–23:00 açık.",
-  "kirinti": "{ad} diş hekimi",
+  "baslik": "{ad} {Terim}: İki Hekim, 35 Yıllık Deneyim | Dt. Ekin Sipahi",
+  "aciklama": "{ad} {terim} arayanlar için Şişli'de aile diş kliniği, yaklaşık {km} km uzaklıkta. İki hekim her vakayı birlikte planlar: 35 yıllık deneyim ve dijital implantoloji. Her gün 07:00–23:00 açık.",
+  "kirinti": "{ad} {terim}",
   "h1": "{ad} tarafında diş hekimi arayanlar için: Şişli'de iki hekimli aile kliniği.",
-  "giris": "Kliniğimiz {ad} içinde değil; Şişli Merkez'de, düz hatla yaklaşık {km} km uzakta. {ad} diş hekimi arayan hastalarımızla burada bir anne ve oğlu ilgilenir: 35 yıllık hekimlik deneyimiyle Dr. Dt. Devrim Biriken Sipahi ve Dt. Ekin Sipahi.",
+  "giris": "Kliniğimiz {ad} içinde değil; Şişli Merkez'de, düz hatla yaklaşık {km} km uzakta. {ad} {terim} arayan hastalarımızla burada bir anne ve oğlu ilgilenir: 35 yıllık hekimlik deneyimiyle Dr. Dt. Devrim Biriken Sipahi ve Dt. Ekin Sipahi.",
   "konu": "{ad} bölgesinden ziyaret",
   "ozet": [
    [
@@ -84,202 +84,200 @@
   "kagithane": {
    "ad": "Kağıthane",
    "yol": "Kağıthane'den M7 metrosu doğrudan Mecidiyeköy'e gider. Çağlayan bir durak, Kağıthane istasyonu iki durak uzaktadır; Nurtepe'den üç duraktır.",
-   "kisa": "M7 metrosuyla Mecidiyeköy'e gelin. Kağıthane istasyonundan iki duraktır, hat değiştirmeniz gerekmez."
+   "kisa": "M7 metrosuyla Mecidiyeköy'e gelin. Kağıthane istasyonundan iki duraktır, hat değiştirmeniz gerekmez.",
+   "terim": "dişçi"
   },
   "beyoglu": {
    "ad": "Beyoğlu",
    "yol": "Beyoğlu'ndan M2 metrosuna binin, Hacıosman yönünde gidin. Şişli-Mecidiyeköy, Taksim'den sonra ikinci, Şişhane'den sonra üçüncü duraktır.",
-   "kisa": "Hacıosman yönünde M2 metrosu. Şişli-Mecidiyeköy, Taksim'den iki duraktır."
+   "kisa": "Hacıosman yönünde M2 metrosu. Şişli-Mecidiyeköy, Taksim'den iki duraktır.",
+   "terim": "diş hekimi"
   },
   "besiktas": {
    "ad": "Beşiktaş",
    "yol": "Beşiktaş'ın Levent ve Gayrettepe tarafından M2 metrosu doğrudandır: Şişli-Mecidiyeköy, Gayrettepe'den bir, Levent'ten iki duraktır. Etiler'den M6 ile Levent'e gidip orada M2'ye aktarma yapın. Beşiktaş merkezden Mecidiyeköy ve Şişli yönüne giden otobüsler sizi kliniğe yaklaştırır.",
-   "kisa": "Levent ya da Gayrettepe'den M2 metrosu doğrudan Şişli-Mecidiyeköy'e gider. Beşiktaş merkezden Mecidiyeköy yönüne giden bir otobüse binin."
+   "kisa": "Levent ya da Gayrettepe'den M2 metrosu doğrudan Şişli-Mecidiyeköy'e gider. Beşiktaş merkezden Mecidiyeköy yönüne giden bir otobüse binin.",
+   "terim": "diş hekimi"
   },
   "eyupsultan": {
    "ad": "Eyüpsultan",
    "yol": "Alibeyköy'den M7 metrosu dört durakta, hat değiştirmeden Mecidiyeköy'e gider. Eyüpsultan merkezden T5 tramvayı sizi Alibeyköy'e götürür, orada M7'ye aktarma yaparsınız.",
-   "kisa": "Alibeyköy'den Mecidiyeköy'e M7 metrosu, aktarmasız dört durak. Eyüpsultan merkezden önce T5 tramvayıyla Alibeyköy'e gidin."
+   "kisa": "Alibeyköy'den Mecidiyeköy'e M7 metrosu, aktarmasız dört durak. Eyüpsultan merkezden önce T5 tramvayıyla Alibeyköy'e gidin.",
+   "terim": "dişçi"
   },
   "sariyer": {
    "ad": "Sarıyer",
    "yol": "Sarıyer'den M2 metrosu Hacıosman'dan Şişli-Mecidiyeköy'e, Yenikapı yönünde, hat değiştirmeden gider. Aynı hat Maslak'a İTÜ-Ayazağa ve Atatürk Oto Sanayi istasyonlarıyla hizmet verir.",
-   "kisa": "Hacıosman'dan Yenikapı yönünde M2 metrosu, doğrudan Şişli-Mecidiyeköy'e."
+   "kisa": "Hacıosman'dan Yenikapı yönünde M2 metrosu, doğrudan Şişli-Mecidiyeköy'e.",
+   "terim": "dişçi"
   },
   "fatih": {
    "ad": "Fatih",
    "yol": "Fatih'ten M2 metrosu doğrudandır. Yenikapı, Vezneciler ya da Haliç'ten Hacıosman yönünde binin ve Şişli-Mecidiyeköy'de inin. Aksaray'dan M1 metrosu bir durakta Yenikapı'ya ulaşır. Sultanahmet'ten T1 tramvayıyla Laleli-Üniversite'ye gelirseniz Vezneciler istasyonuna kısa bir yürüyüş kalır.",
-   "kisa": "Yenikapı, Vezneciler ya da Haliç'ten Hacıosman yönünde M2 metrosu, doğrudan Şişli-Mecidiyeköy'e."
+   "kisa": "Yenikapı, Vezneciler ya da Haliç'ten Hacıosman yönünde M2 metrosu, doğrudan Şişli-Mecidiyeköy'e.",
+   "terim": "dişçi"
   },
   "gaziosmanpasa": {
    "ad": "Gaziosmanpaşa",
    "yol": "Gaziosmanpaşa'dan M7 metrosu hat değiştirmeden Mecidiyeköy'e gider. Karadeniz Mahallesi, Yenimahalle ya da Kazım Karabekir istasyonlarından binebilirsiniz.",
-   "kisa": "Karadeniz Mahallesi, Yenimahalle ya da Kazım Karabekir'den Mecidiyeköy'e M7 metrosu, aktarmasız."
+   "kisa": "Karadeniz Mahallesi, Yenimahalle ya da Kazım Karabekir'den Mecidiyeköy'e M7 metrosu, aktarmasız.",
+   "terim": "dişçi"
   },
   "bayrampasa": {
    "ad": "Bayrampaşa",
    "yol": "Bayrampaşa'dan Bayrampaşa-Maltepe durağındaki metrobüs doğrudan Mecidiyeköy'e gider. Metroyla Bayrampaşa-Maltepe, Sağmalcılar ya da Kocatepe'den M1'e binip Yenikapı'ya gidin ve Hacıosman yönündeki M2'ye aktarma yapın.",
-   "kisa": "Bayrampaşa-Maltepe'den Mecidiyeköy'e metrobüs ya da M1 ile Yenikapı'ya, oradan M2 ile Şişli-Mecidiyeköy'e."
+   "kisa": "Bayrampaşa-Maltepe'den Mecidiyeköy'e metrobüs ya da M1 ile Yenikapı'ya, oradan M2 ile Şişli-Mecidiyeköy'e.",
+   "terim": "dişçi"
   },
   "zeytinburnu": {
    "ad": "Zeytinburnu",
    "yol": "Zeytinburnu'ndan Zeytinburnu durağındaki metrobüs doğrudan Mecidiyeköy'e gider. Kazlıçeşme ya da Zeytinburnu'ndan Marmaray ile Yenikapı'ya gidip Hacıosman yönündeki M2 metrosuna aktarma da yapabilirsiniz.",
-   "kisa": "Zeytinburnu'ndan Mecidiyeköy'e metrobüs ya da Marmaray ile Yenikapı'ya, oradan M2 ile Şişli-Mecidiyeköy'e."
+   "kisa": "Zeytinburnu'ndan Mecidiyeköy'e metrobüs ya da Marmaray ile Yenikapı'ya, oradan M2 ile Şişli-Mecidiyeköy'e.",
+   "terim": "dişçi"
   },
   "gungoren": {
    "ad": "Güngören",
    "yol": "Güngören'den en kolay yol, Merter durağındaki doğrudan Mecidiyeköy'e giden metrobüstür. Metroyla Merter'den M1 ile Yenikapı'ya gidin ve Hacıosman yönündeki M2'ye aktarma yapın.",
-   "kisa": "Merter'den Mecidiyeköy'e metrobüs ya da M1 metrosuyla Yenikapı'ya, oradan M2 ile Şişli-Mecidiyeköy'e."
+   "kisa": "Merter'den Mecidiyeköy'e metrobüs ya da M1 metrosuyla Yenikapı'ya, oradan M2 ile Şişli-Mecidiyeköy'e.",
+   "terim": "dişçi"
   },
   "esenler": {
    "ad": "Esenler",
    "yol": "Esenler'in kuzeyinden Tekstilkent-Giyimkent ya da Oruç Reis'ten M7 metrosu hat değiştirmeden Mecidiyeköy'e gider. Esenler merkezden M1 metrosuyla Yenikapı'ya gidin ve Hacıosman yönündeki M2'ye aktarma yapın.",
-   "kisa": "Tekstilkent-Giyimkent ya da Oruç Reis'ten Mecidiyeköy'e M7 metrosu, ya da M1 ile Yenikapı'ya, oradan M2."
+   "kisa": "Tekstilkent-Giyimkent ya da Oruç Reis'ten Mecidiyeköy'e M7 metrosu, ya da M1 ile Yenikapı'ya, oradan M2.",
+   "terim": "dişçi"
   },
   "bakirkoy": {
    "ad": "Bakırköy",
    "yol": "Bakırköy'den İncirli durağındaki metrobüs doğrudan Mecidiyeköy'e gider. Bakırköy ya da Ataköy'den Marmaray ile Yenikapı'ya gidip Hacıosman yönündeki M2 metrosuna aktarma da yapabilirsiniz.",
-   "kisa": "İncirli'den Mecidiyeköy'e metrobüs ya da Marmaray ile Yenikapı'ya, oradan M2 ile Şişli-Mecidiyeköy'e."
+   "kisa": "İncirli'den Mecidiyeköy'e metrobüs ya da Marmaray ile Yenikapı'ya, oradan M2 ile Şişli-Mecidiyeköy'e.",
+   "terim": "dişçi"
   },
   "bahcelievler": {
    "ad": "Bahçelievler",
    "yol": "Bahçelievler'den metrobüs doğrudan Mecidiyeköy'e gider. Bahçelievler, Şirinevler ya da Yenibosna duraklarından binebilirsiniz.",
-   "kisa": "Bahçelievler, Şirinevler ya da Yenibosna'dan Mecidiyeköy'e metrobüs, aktarmasız."
+   "kisa": "Bahçelievler, Şirinevler ya da Yenibosna'dan Mecidiyeköy'e metrobüs, aktarmasız.",
+   "terim": "dişçi"
   },
   "uskudar": {
    "ad": "Üsküdar",
    "yol": "Üsküdar'dan Marmaray ile Boğaz'ın altından Yenikapı'ya gidin ve Hacıosman yönündeki M2 metrosuna aktarma yapın. Altunizade'den metrobüs köprüyü geçer ve birkaç durakta Mecidiyeköy'e ulaşır.",
-   "kisa": "Üsküdar'dan Marmaray ile Yenikapı'ya, oradan M2 ile Şişli-Mecidiyeköy'e. Altunizade'den metrobüs Mecidiyeköy'e gider."
+   "kisa": "Üsküdar'dan Marmaray ile Yenikapı'ya, oradan M2 ile Şişli-Mecidiyeköy'e. Altunizade'den metrobüs Mecidiyeköy'e gider.",
+   "terim": "dişçi"
   },
   "kadikoy": {
    "ad": "Kadıköy",
    "yol": "Kadıköy'den Söğütlüçeşme'deki metrobüs doğrudan Mecidiyeköy'e gider. Söğütlüçeşme ya da Ayrılık Çeşmesi'nden Marmaray ile Yenikapı'ya gidip Hacıosman yönündeki M2 metrosuna aktarma da yapabilirsiniz.",
-   "kisa": "Söğütlüçeşme'den Mecidiyeköy'e metrobüs ya da Marmaray ile Yenikapı'ya, oradan M2 ile Şişli-Mecidiyeköy'e."
+   "kisa": "Söğütlüçeşme'den Mecidiyeköy'e metrobüs ya da Marmaray ile Yenikapı'ya, oradan M2 ile Şişli-Mecidiyeköy'e.",
+   "terim": "dişçi"
   },
   "ferikoy": {
    "ad": "Feriköy",
    "yol": "Feriköy, Şişli Merkez ile komşudur; klinik yürüyerek ya da kısa bir taksi yolculuğuyla ulaşılacak mesafededir. Metroyla en yakın M2 istasyonu Osmanbey'dir; Hacıosman yönünde bir sonraki durak Şişli-Mecidiyeköy'dür.",
-   "kisa": "Yürüyerek ya da kısa bir taksiyle. Metroyla M2'de Osmanbey'den Şişli-Mecidiyeköy'e bir durak."
-  },
-  "fulya": {
-   "ad": "Fulya",
-   "yol": "Fulya'dan M7 metrosu bir durakta Mecidiyeköy'e ulaşır. Klinik kısa bir taksi yolculuğu mesafesindedir de.",
-   "kisa": "Fulya'dan Mecidiyeköy'e M7 metrosu, bir durak."
-  },
-  "bomonti": {
-   "ad": "Bomonti",
-   "yol": "Bomonti, Şişli Merkez'in yanındadır; klinik yürüyerek ya da kısa bir taksi yolculuğuyla ulaşılacak mesafededir. Metroyla en yakın M2 istasyonu Osmanbey'dir; Hacıosman yönünde bir sonraki durak Şişli-Mecidiyeköy'dür.",
-   "kisa": "Yürüyerek ya da kısa bir taksiyle. Metroyla M2'de Osmanbey'den Şişli-Mecidiyeköy'e bir durak."
+   "kisa": "Yürüyerek ya da kısa bir taksiyle. Metroyla M2'de Osmanbey'den Şişli-Mecidiyeköy'e bir durak.",
+   "terim": "diş kliniği"
   },
   "kurtulus": {
    "ad": "Kurtuluş",
    "yol": "Kurtuluş'tan Osmanbey istasyonuna yürüyün ve M2 metrosuyla Hacıosman yönünde bir durak, Şişli-Mecidiyeköy'e gidin.",
-   "kisa": "Osmanbey'den M2 metrosu, Şişli-Mecidiyeköy'e bir durak."
-  },
-  "harbiye": {
-   "ad": "Harbiye",
-   "yol": "Harbiye'den en yakın M2 istasyonu Osmanbey'dir. Hacıosman yönünde bir sonraki durak Şişli-Mecidiyeköy'dür.",
-   "kisa": "Osmanbey'den M2 metrosu, Şişli-Mecidiyeköy'e bir durak."
-  },
-  "gayrettepe": {
-   "ad": "Gayrettepe",
-   "yol": "Gayrettepe'den M2 metrosu, Yenikapı yönünde bir durakta Şişli-Mecidiyeköy'e ulaşır.",
-   "kisa": "Gayrettepe'den M2 metrosu, Şişli-Mecidiyeköy'e bir durak."
+   "kisa": "Osmanbey'den M2 metrosu, Şişli-Mecidiyeköy'e bir durak.",
+   "terim": "dişçi"
   },
   "etiler": {
    "ad": "Etiler",
    "yol": "Etiler'den M6 metrosuyla Levent'e gidin ve Yenikapı yönündeki M2'ye aktarma yapın. Şişli-Mecidiyeköy, Levent'ten iki duraktır.",
-   "kisa": "M6 metrosuyla Levent'e, oradan M2 ile iki durak, Şişli-Mecidiyeköy'e."
-  },
-  "galata": {
-   "ad": "Galata ve Karaköy",
-   "yol": "Galata ve Karaköy'den en yakın M2 istasyonu Şişhane'dir. Şişli-Mecidiyeköy, Hacıosman yönünde üç durak uzaktadır.",
-   "kisa": "Şişhane'den M2 metrosu, Şişli-Mecidiyeköy'e üç durak."
+   "kisa": "M6 metrosuyla Levent'e, oradan M2 ile iki durak, Şişli-Mecidiyeköy'e.",
+   "terim": "diş hekimi"
   },
   "caglayan": {
    "ad": "Çağlayan",
    "yol": "Çağlayan'dan M7 metrosu bir durakta Mecidiyeköy'e ulaşır. Çağlayan durağındaki metrobüs de bir durak uzaktadır.",
-   "kisa": "Çağlayan'dan Mecidiyeköy'e M7 metrosu ya da metrobüs, bir durak."
+   "kisa": "Çağlayan'dan Mecidiyeköy'e M7 metrosu ya da metrobüs, bir durak.",
+   "terim": "dişçi"
   },
   "nurtepe": {
    "ad": "Nurtepe",
    "yol": "Nurtepe'den M7 metrosu üç durakta, hat değiştirmeden Mecidiyeköy'e ulaşır.",
-   "kisa": "Nurtepe'den Mecidiyeköy'e M7 metrosu, üç durak."
+   "kisa": "Nurtepe'den Mecidiyeköy'e M7 metrosu, üç durak.",
+   "terim": "dişçi"
   },
   "seyrantepe": {
    "ad": "Seyrantepe",
    "yol": "Seyrantepe'den M2 metrosuna binin ve Yenikapı yönü için Sanayi Mahallesi'nde aktarma yapın. Şişli-Mecidiyeköy aynı hattadır.",
-   "kisa": "Seyrantepe'den M2 metrosu, Sanayi Mahallesi'nde aktarmayla, Şişli-Mecidiyeköy'e."
+   "kisa": "Seyrantepe'den M2 metrosu, Sanayi Mahallesi'nde aktarmayla, Şişli-Mecidiyeköy'e.",
+   "terim": "dişçi"
   },
   "alibeykoy": {
    "ad": "Alibeyköy",
    "yol": "Alibeyköy'den M7 metrosu dört durakta, hat değiştirmeden Mecidiyeköy'e ulaşır.",
-   "kisa": "Alibeyköy'den Mecidiyeköy'e M7 metrosu, dört durak."
+   "kisa": "Alibeyköy'den Mecidiyeköy'e M7 metrosu, dört durak.",
+   "terim": "dişçi"
   },
   "aksaray": {
    "ad": "Aksaray",
    "yol": "Aksaray'dan M1 metrosuyla bir durak, Yenikapı'ya gidin ve Hacıosman yönündeki M2'ye aktarma yapın. Şişli-Mecidiyeköy'e başka aktarma olmadan gider.",
-   "kisa": "M1 metrosuyla bir durak Yenikapı'ya, oradan M2 ile Şişli-Mecidiyeköy'e."
-  },
-  "sultanahmet": {
-   "ad": "Sultanahmet",
-   "yol": "Sultanahmet'ten T1 tramvayıyla Laleli-Üniversite'ye gidin ve Vezneciler istasyonuna yürüyün. Oradan M2 metrosu, Hacıosman yönünde, aktarmasız Şişli-Mecidiyeköy'e gider.",
-   "kisa": "T1 tramvayıyla Laleli-Üniversite'ye, Vezneciler'e kısa bir yürüyüş, sonra M2 metrosuyla Şişli-Mecidiyeköy'e."
+   "kisa": "M1 metrosuyla bir durak Yenikapı'ya, oradan M2 ile Şişli-Mecidiyeköy'e.",
+   "terim": "dişçi"
   },
   "karagumruk": {
    "ad": "Karagümrük",
    "yol": "Karagümrük'ten Edirnekapı durağındaki metrobüs doğrudan Mecidiyeköy'e gider.",
-   "kisa": "Edirnekapı'dan Mecidiyeköy'e metrobüs, aktarmasız."
-  },
-  "beyazit": {
-   "ad": "Beyazıt",
-   "yol": "Beyazıt'tan Vezneciler istasyonuna yürüyün ve Hacıosman yönünde M2 metrosuna binin. Aktarmasız Şişli-Mecidiyeköy'e gider.",
-   "kisa": "Vezneciler'den M2 metrosu, doğrudan Şişli-Mecidiyeköy'e."
+   "kisa": "Edirnekapı'dan Mecidiyeköy'e metrobüs, aktarmasız.",
+   "terim": "diş kliniği"
   },
   "maslak": {
    "ad": "Maslak",
    "yol": "Maslak'ta İTÜ-Ayazağa ya da Atatürk Oto Sanayi'den Yenikapı yönünde M2 metrosuna binin. Aktarmasız Şişli-Mecidiyeköy'e gider.",
-   "kisa": "İTÜ-Ayazağa ya da Atatürk Oto Sanayi'den M2 metrosu, doğrudan Şişli-Mecidiyeköy'e."
+   "kisa": "İTÜ-Ayazağa ya da Atatürk Oto Sanayi'den M2 metrosu, doğrudan Şişli-Mecidiyeköy'e.",
+   "terim": "diş hekimi"
   },
   "atakoy": {
    "ad": "Ataköy",
    "yol": "Ataköy'den Şirinevler durağındaki metrobüs doğrudan Mecidiyeköy'e gider. Ataköy'den Marmaray ile Yenikapı'ya gidip Hacıosman yönündeki M2 metrosuna aktarma da yapabilirsiniz.",
-   "kisa": "Şirinevler'den Mecidiyeköy'e metrobüs ya da Marmaray ile Yenikapı'ya, oradan M2."
+   "kisa": "Şirinevler'den Mecidiyeköy'e metrobüs ya da Marmaray ile Yenikapı'ya, oradan M2.",
+   "terim": "diş kliniği"
   },
   "yenibosna": {
    "ad": "Yenibosna",
    "yol": "Yenibosna'dan Yenibosna durağındaki metrobüs doğrudan Mecidiyeköy'e gider.",
-   "kisa": "Yenibosna'dan Mecidiyeköy'e metrobüs, aktarmasız."
+   "kisa": "Yenibosna'dan Mecidiyeköy'e metrobüs, aktarmasız.",
+   "terim": "dişçi"
   },
   "sirinevler": {
    "ad": "Şirinevler",
    "yol": "Şirinevler'den Şirinevler durağındaki metrobüs doğrudan Mecidiyeköy'e gider.",
-   "kisa": "Şirinevler'den Mecidiyeköy'e metrobüs, aktarmasız."
+   "kisa": "Şirinevler'den Mecidiyeköy'e metrobüs, aktarmasız.",
+   "terim": "dişçi"
   },
   "erenkoy": {
    "ad": "Erenköy",
    "yol": "Erenköy'den Marmaray ile Yenikapı'ya gidin ve Hacıosman yönündeki M2 metrosuna aktarma yapın.",
-   "kisa": "Erenköy'den Marmaray ile Yenikapı'ya, oradan M2 metrosuyla Şişli-Mecidiyeköy'e."
+   "kisa": "Erenköy'den Marmaray ile Yenikapı'ya, oradan M2 metrosuyla Şişli-Mecidiyeköy'e.",
+   "terim": "diş kliniği"
   },
   "suadiye": {
    "ad": "Suadiye",
    "yol": "Suadiye'den Marmaray ile Yenikapı'ya gidin ve Hacıosman yönündeki M2 metrosuna aktarma yapın.",
-   "kisa": "Suadiye'den Marmaray ile Yenikapı'ya, oradan M2 metrosuyla Şişli-Mecidiyeköy'e."
+   "kisa": "Suadiye'den Marmaray ile Yenikapı'ya, oradan M2 metrosuyla Şişli-Mecidiyeköy'e.",
+   "terim": "diş kliniği"
   },
   "goztepe": {
    "ad": "Göztepe",
    "yol": "Göztepe'den Marmaray ile Yenikapı'ya gidin ve Hacıosman yönündeki M2 metrosuna aktarma yapın.",
-   "kisa": "Göztepe'den Marmaray ile Yenikapı'ya, oradan M2 metrosuyla Şişli-Mecidiyeköy'e."
+   "kisa": "Göztepe'den Marmaray ile Yenikapı'ya, oradan M2 metrosuyla Şişli-Mecidiyeköy'e.",
+   "terim": "diş kliniği"
   },
   "acibadem": {
    "ad": "Acıbadem",
    "yol": "Acıbadem'den Acıbadem durağındaki metrobüs köprüyü geçer ve doğrudan Mecidiyeköy'e gider.",
-   "kisa": "Acıbadem'den Mecidiyeköy'e metrobüs, aktarmasız."
+   "kisa": "Acıbadem'den Mecidiyeköy'e metrobüs, aktarmasız.",
+   "terim": "dişçi"
   },
   "altunizade": {
    "ad": "Altunizade",
    "yol": "Altunizade'den metrobüs köprüyü geçer ve birkaç durakta Mecidiyeköy'e ulaşır.",
-   "kisa": "Altunizade'den Mecidiyeköy'e metrobüs, aktarmasız."
+   "kisa": "Altunizade'den Mecidiyeköy'e metrobüs, aktarmasız.",
+   "terim": "diş kliniği"
   }
  },
  "ozel": {
@@ -451,9 +449,9 @@
   },
   "osmanbey": {
    "ad": "Osmanbey",
-   "baslik": "Osmanbey Diş Hekimi, Metroyla Bir Durak | Dt. Ekin Sipahi",
-   "aciklama": "Osmanbey diş hekimi, metroyla bir durak uzakta, İstanbul. Her gün 07:00 ile 23:00 arasında açık; işten önce ya da sonra gelebilirsiniz.",
-   "h1": "Osmanbey diş hekimi: metroyla bir durak.",
+   "baslik": "Osmanbey Dişçi, Metroyla Bir Durak | Dt. Ekin Sipahi",
+   "aciklama": "Osmanbey dişçi, metroyla bir durak uzakta, İstanbul. Her gün 07:00 ile 23:00 arasında açık; işten önce ya da sonra gelebilirsiniz.",
+   "h1": "Osmanbey dişçi: metroyla bir durak.",
    "giris": "Osmanbey'den Hacıosman yönünde bir sonraki M2 durağı Şişli-Mecidiyeköy'dür. Diş kliniğimiz oradan yürüyerek yaklaşık beş dakikadır.",
    "konu": "Osmanbey tarafından yapılacak bir ziyaret",
    "foto": {
@@ -497,9 +495,9 @@
   },
   "mecidiyekoy": {
    "ad": "Mecidiyeköy",
-   "baslik": "Mecidiyeköy Diş Hekimi, Metroya Beş Dakika | Dt. Ekin Sipahi",
-   "aciklama": "Mecidiyeköy diş hekimi, Şişli-Mecidiyeköy metrosuna yürüyerek beş dakika. Sabah erken ve akşam geç randevular, her gün 07:00–23:00.",
-   "h1": "Mecidiyeköy diş hekimi: metroya beş dakika.",
+   "baslik": "Mecidiyeköy Diş Kliniği, Metroya Beş Dakika | Dt. Ekin Sipahi",
+   "aciklama": "Mecidiyeköy diş kliniği, Şişli-Mecidiyeköy metrosuna yürüyerek beş dakika. Sabah erken ve akşam geç randevular, her gün 07:00–23:00.",
+   "h1": "Mecidiyeköy diş kliniği: metroya beş dakika.",
    "giris": "Mecidiyeköy'de çalışıyorsanız, diş kliniğimiz Şişli-Mecidiyeköy metro istasyonuna kısa bir yürüyüş mesafesindedir; mesainiz başlamadan önce açılır, bittikten çok sonra kapanır.",
    "konu": "Mecidiyeköy tarafından yapılacak bir ziyaret",
    "foto": {
@@ -543,9 +541,9 @@
   },
   "taksim": {
    "ad": "Taksim",
-   "baslik": "Taksim Diş Hekimi, Metroyla İki Durak | Dt. Ekin Sipahi",
-   "aciklama": "Taksim diş hekimi, metroyla iki durak uzakta, İstanbul. M2 ile Şişli-Mecidiyeköy'e, sonra yürüyerek beş dakika. Her gün 07:00–23:00 açık.",
-   "h1": "Taksim diş hekimi: metroyla iki durak.",
+   "baslik": "Taksim Diş Kliniği, Metroyla İki Durak | Dt. Ekin Sipahi",
+   "aciklama": "Taksim diş kliniği, metroyla iki durak uzakta, İstanbul. M2 ile Şişli-Mecidiyeköy'e, sonra yürüyerek beş dakika. Her gün 07:00–23:00 açık.",
+   "h1": "Taksim diş kliniği: metroyla iki durak.",
    "giris": "Diş kliniğimiz Taksim'de değil. Şişli Merkez'de; Taksim'den M2 metrosuyla hat değiştirmeden ulaşırsınız.",
    "konu": "Taksim tarafından yapılacak bir ziyaret",
    "foto": {
@@ -637,9 +635,9 @@
   },
   "levent": {
    "ad": "Levent",
-   "baslik": "Levent Diş Hekimi, Metroyla İki Durak | Dt. Ekin Sipahi",
-   "aciklama": "Levent diş hekimi, metroyla iki durak uzakta, İstanbul. M2 ile hat değiştirmeden Şişli-Mecidiyeköy'e. Her gün 07:00–23:00 açık.",
-   "h1": "Levent diş hekimi: metroyla iki durak.",
+   "baslik": "Levent Diş Kliniği, Metroyla İki Durak | Dt. Ekin Sipahi",
+   "aciklama": "Levent diş kliniği, metroyla iki durak uzakta, İstanbul. M2 ile hat değiştirmeden Şişli-Mecidiyeköy'e. Her gün 07:00–23:00 açık.",
+   "h1": "Levent diş kliniği: metroyla iki durak.",
    "giris": "Levent'ten diş kliniğimize M2 metrosuyla hat değiştirmeden ulaşırsınız: iki durak, sonra yürüyerek yaklaşık beş dakika.",
    "konu": "Levent tarafından yapılacak bir ziyaret",
    "foto": {

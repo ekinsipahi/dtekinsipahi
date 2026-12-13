@@ -49,3 +49,14 @@ Boş olan alan sitede hiç görünmez; doldurulduğunda kendiliğinden çıkar.
 - Hiçbir sayfa o dilin klinikte konuşulduğunu söylemez: "klinikte Türkçe ve İngilizce; kendi dilinizde yazın, çeviriyle yanıtlarız, gerekirse tercüman".
 - Arapça sağdan sola; telefon numarası soldan sağa yalıtılır. Dil seçici 13 dille açılır listeye döndü.
 - dentaltourism.tr tarafında yeni dillerin akşam / hafta sonu / pazar / İngilizce sayfa adresleri persona sinyallerine eklendi.
+
+## 13.12.2026 — Türkçe bölge sayfaları gerçek aramaya göre
+
+- Hekim: "gerçek olmayan keywordler bulunmasın sayfa içinde sırf doldurmak için". Kaynak: drdevrim.com ve
+  devrimbirikensipahi.com.tr Search Console sorguları (10.12 dışa aktarımı).
+- Her Türkçe bölge sayfasının başlık terimi o yerde en çok aranan sözcük oldu (`icerik/tr/bolge.json` → `yer.<slug>.terim`:
+  dişçi / diş hekimi / diş kliniği). Elle yazılmış dört sayfa da değişti: Osmanbey (dişçi), Mecidiyeköy, Taksim, Levent (diş kliniği).
+- Verisi olmayan yedi Türkçe bölge sayfası kalktı: Fulya, Bomonti, Harbiye, Gayrettepe, Galata, Sultanahmet, Beyazıt.
+  Öteki dillerde bu yerlerin sayfası duruyor (yabancı dil verisi çok az; ayrı karar).
+- "Hafta sonu açık dişçi × ilçe" ailesi (15 sayfa) kalktı: ilçe adıyla hafta sonu araması iki sitede toplam 12 gösterim.
+  Genel "pazar günü açık dişçi" / "hafta sonu açık dişçi" sayfaları duruyor (gerçek arama var).

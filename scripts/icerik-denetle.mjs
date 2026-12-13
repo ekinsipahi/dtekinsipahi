@@ -51,7 +51,7 @@ function karsilastir(en, x, yol, dil, say) {
       return
     }
     if (yol.startsWith('ui.meta')) return
-    if (tutucular(en) !== tutucular(x)) H(yol, `yer tutucular farklı: en {${tutucular(en)}} ≠ {${tutucular(x)}}`)
+    if (tutucular(en) !== tutucular(x.replace(/\s*\{terim\}/gi, ''))) H(yol, `yer tutucular farklı: en {${tutucular(en)}} ≠ {${tutucular(x)}}`)
     if (!x.trim()) H(yol, 'boş')
     if (anahtar === 'slug') { if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(x)) H(yol, `slug biçimi: ${x}`); return }
     say.toplam++
@@ -78,6 +78,14 @@ for (const dil of diller) {
       if (x.sayfalar?.some(s => s.id === at)) H('tr niyetler', at, 'Türkçede olmamalı')
     }
     if (f === 'bolge.json' && DAR.has(dil)) en = { ...en, yer: sec(en.yer, alanlar.darBolgeler), ozel: sec(en.ozel, alanlar.darBolgeler) }
+    if (f === 'bolge.json' && dil === 'tr') {
+      // Türkçede bölge sayfası yalnızca Search Console'da gerçekten aranan yerler için vardır (eksik yer = sayfa yok);
+      // "terim" o yerde aranan sözcüktür (dişçi / diş hekimi / diş kliniği) ve şablonda {terim} / {Terim} olarak kullanılır.
+      en = { ...en, yer: sec(en.yer, Object.keys(x.yer ?? {})) }
+      const TERIM = new Set(['dişçi', 'diş hekimi', 'diş kliniği'])
+      for (const [k, v] of Object.entries(x.yer ?? {})) if (!TERIM.has(v.terim)) H(`bolge.yer.${k}.terim`, 'dişçi / diş hekimi / diş kliniği olmalı')
+      x = { ...x, yer: Object.fromEntries(Object.entries(x.yer ?? {}).map(([k, { terim, ...v }]) => [k, v])) }
+    }
     if (f === 'niyetler.json' || f === 'tedaviler.json') {
       const enId = en.sayfalar.map(s => s.id).join(), xId = (x.sayfalar ?? []).map(s => s.id).join()
       if (enId !== xId) H(dil, f, `sayfa kimlikleri/sırası farklı: ${xId}`)

@@ -37,7 +37,7 @@ export interface Vaka {
   sonra: string
 }
 
-export interface Yer { ad: string, yol: string, kisa: string }
+export interface Yer { ad: string, yol: string, kisa: string, terim?: string }
 
 export interface BolgeSablon {
   baslik: string

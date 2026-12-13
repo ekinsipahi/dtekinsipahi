@@ -29,7 +29,6 @@ Bütün metin `icerik/` klasöründedir; bileşenlerde metin yoktur. Her dilin k
 | `icerik/<dil>/tedaviler.json` | Tedavi sayfaları ve önce/sonra vakaları |
 | `icerik/<dil>/niyetler.json` | Diş ağrısı, akşam, hafta sonu, pazar, İngilizce konuşan hekim, yurt dışından gelenler |
 | `icerik/<dil>/bolge.json` | Bölge sayfaları: `sablon` (ortak metin), `yer` (her yerin adı ve yol tarifi), `ozel` (elle yazılmış sayfalar) |
-| `icerik/tr/haftasonu.json` | Yalnızca Türkçe: "hafta sonu açık dişçi" × ilçe ailesi |
 | `app/data/site.ts` | Telefon, WhatsApp, adres, saatler, Google puanı, takip ayarı, eksik alanlar |
 | `app/data/rota.json` | Üretilir (`npm run rota`): bütün adresler. Elle düzenlenmez |
 

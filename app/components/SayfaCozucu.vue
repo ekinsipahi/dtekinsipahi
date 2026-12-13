@@ -29,7 +29,7 @@ else if (t === 'niyet') {
 else if (t === 'bolge' || t === 'haftasonu') {
   sayfa = t === 'bolge' ? bolgeSayfasi(ic, i) : haftasonuSayfasi(ic, i)
   const sablon = t === 'bolge' ? ic.bolge.sablon : ic.haftasonu!.sablon
-  const baslikAd = (slug: string) => f(sablon.kirinti, { ad: alanAd(ic, slug) })
+  const baslikAd = (slug: string) => f(sablon.kirinti, { ad: alanAd(ic, slug), terim: ic.bolge.yer[slug]?.terim ?? '' })
   kirinti = [{ ad: baslikAd(i), yol: kayit.u }]
   // Bölge sayfaları birbirine bağlanmaz (klinik tek yerde, Şişli'de): altta tedaviler durur.
   ilgili = ic.tedaviler.map(x => ({ ad: x.ad, yol: yol('tedavi', x.id)!, kisa: x.giris }))
