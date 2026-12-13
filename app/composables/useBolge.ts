@@ -29,10 +29,12 @@ const FOTO = ['/img/devrim-muayene.webp', '/img/bekleme-salonu.webp']
 function sablondan(ic: Icerik, s: BolgeSablon, a: Alan, sira: number): Sayfa {
   const yer = ic.bolge.yer[a.slug]!
   const km = String(alanKm(a)).replace('.', ic.dil === 'en' ? '.' : ',')
-  const d = { ad: yer.ad, km, ilce: a.ilce ? alanAd(ic, a.ilce) : '', yol: yer.yol, kisa: yer.kisa }
+  // Dar dillerde ilçenin adı içerikte olmayabilir: o zaman semt notu yazılmaz (adres parçası metne düşmesin).
+  const ilceAd = a.ilce ? (ic.bolge.ozel[a.ilce]?.ad ?? ic.bolge.yer[a.ilce]?.ad ?? '') : ''
+  const d = { ad: yer.ad, km, ilce: ilceAd, yol: yer.yol, kisa: yer.kisa }
   const f = (m: string) => doldur(m, d)
   const bolumler = s.bolumler.map(b => ({ h: f(b.h), p: b.p?.map(f), liste: b.liste?.map(f) }))
-  if (a.ilce && s.semtNot && bolumler[0]?.p) bolumler[0].p = [f(s.semtNot) + ' ' + bolumler[0].p[0], ...bolumler[0].p.slice(1)]
+  if (ilceAd && s.semtNot && bolumler[0]?.p) bolumler[0].p = [f(s.semtNot) + ' ' + bolumler[0].p[0], ...bolumler[0].p.slice(1)]
   const foto = FOTO[sira % FOTO.length]!
   return {
     id: a.slug, slug: a.slug, ad: yer.ad,

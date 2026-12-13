@@ -1,12 +1,12 @@
 <script setup lang="ts">
 import alanlar from '~~/icerik/alanlar.json'
 import { site, telBag } from '~/data/site'
-const { ic, ui, yol, wa, f } = useIc()
+const { ic, ui, dil, yol, wa, f } = useIc()
 // Alt bilgide yalnızca kliniğe en yakın yedi bölge durur (bütün bölgeler tek yerde listelenmez).
 const route = useRoute()
 // Bölge sayfalarında bu satır çıkmaz: bölge sayfaları birbirine bağlanmaz.
 const bolgede = computed(() => ['bolge', 'haftasonu'].includes(rotaBul(route.path)?.t ?? ''))
-const yakin = (alanlar.altBilgi as string[]).filter(s => yol('bolge', s)).map(s => ({ ad: alanAd(ic, s), yol: yol('bolge', s)! }))
+const yakin = ((alanlar.darDiller as string[]).includes(dil) ? alanlar.darBolgeler : alanlar.altBilgi as string[]).filter(s => yol('bolge', s)).map(s => ({ ad: alanAd(ic, s), yol: yol('bolge', s)! }))
 </script>
 
 <template>
@@ -28,7 +28,7 @@ const yakin = (alanlar.altBilgi as string[]).filter(s => yol('bolge', s)).map(s 
       </div>
       <div class="yigin a12">
         <p class="etiket">{{ ui.alt.iletisim }}</p>
-        <a :href="telBag" data-track="telefon">{{ site.telefonGorunen }}</a>
+        <a :href="telBag" data-track="telefon" dir="ltr">{{ site.telefonGorunen }}</a>
         <a :href="wa()" target="_blank" rel="noopener" data-track="whatsapp">WhatsApp</a>
         <a :href="site.harita" target="_blank" rel="noopener" data-track="harita">{{ ui.alt.adres }}</a>
         <span>{{ f(ui.alt.saat) }}</span>

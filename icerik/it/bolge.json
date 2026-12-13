@@ -1,0 +1,205 @@
+{
+ "sablon": {
+  "baslik": "Dentista vicino a {ad}, Istanbul | Dt. Ekin Sipahi",
+  "aciklama": "Uno studio dentistico di famiglia a Şişli, a circa {km} km da {ad}. Due dentisti pianificano ogni caso insieme: 35 anni di esperienza e implantologia digitale. Aperto ogni giorno 07:00–23:00.",
+  "kirinti": "Dentista vicino a {ad}",
+  "h1": "Un dentista di famiglia per chi viene da {ad}.",
+  "giris": "Il nostro studio non è a {ad}. È a Şişli Merkez, a circa {km} km in linea d'aria. Qui si prendono cura di lei una madre e suo figlio: Dr. Dt. Devrim Biriken Sipahi, con 35 anni di attività, e Dt. Ekin Sipahi.",
+  "konu": "una visita da {ad}",
+  "ozet": [
+   [
+    "Studio",
+    "Şişli Merkez, Istanbul"
+   ],
+   [
+    "Da {ad}",
+    "Circa {km} km"
+   ],
+   [
+    "Orari",
+    "Ogni giorno, dalle 07:00 alle 23:00"
+   ],
+   [
+    "Dentisti",
+    "Due, per ogni caso"
+   ]
+  ],
+  "semtNot": "{ad} è un quartiere del distretto di {ilce}.",
+  "bolumler": [
+   {
+    "h": "Come raggiungerci da {ad}",
+    "p": [
+     "{yol}",
+     "Dalla stazione della metropolitana Şişli-Mecidiyeköy e dalla fermata del metrobüs di Mecidiyeköy, lo studio dista circa cinque minuti a piedi. È al quarto piano e l'edificio ha l'ascensore. Se viene in auto, c'è parcheggio davanti all'edificio."
+    ]
+   },
+   {
+    "h": "Due dentisti guardano il suo caso",
+    "p": [
+     "Qui ottiene due pareri in una sola visita. Dr. Dt. Devrim Biriken Sipahi è dentista da 35 anni. Suo figlio, Dt. Ekin Sipahi, lavora con gli impianti e con un flusso di lavoro digitale. Guardano il suo caso insieme, e lei sente chiaramente quale trattamento serve e quale no.",
+     "Conserviamo un dente ogni volta che si può conservare. Prima di un impianto verifichiamo se una devitalizzazione o un restauro possono salvare il suo dente."
+    ]
+   },
+   {
+    "h": "Che cosa facciamo in studio",
+    "liste": [
+     "Impianti dentali, pianificati su una scansione digitale, con denti provvisori durante la guarigione",
+     "Corone monolitiche in zirconio, nella maggior parte dei casi applicate un giorno dopo la scansione",
+     "Faccette in composito, senza limare i denti",
+     "Devitalizzazione, di solito in una sola seduta",
+     "Estrazione del dente del giudizio",
+     "Sbiancamento dentale in studio, in circa un'ora"
+    ],
+    "p": [
+     "Con noi lavorano anche un ortodontista, un chirurgo e un parodontologo, quindi la maggior parte dei trattamenti si completa nello stesso studio."
+    ]
+   },
+   {
+    "h": "Sera, sabato e domenica",
+    "p": [
+     "Lo studio è aperto ogni giorno dalle 07:00 alle 23:00, weekend e festivi compresi, quindi può venire dopo il lavoro o di domenica. Di notte siamo chiusi. Ci scriva o ci chiami prima di partire e le diremo l'orario adatto per quel giorno."
+    ]
+   }
+  ],
+  "sorular": [
+   {
+    "s": "Il vostro studio è a {ad}?",
+    "c": "No. È a Şişli Merkez, a circa {km} km da {ad} in linea d'aria."
+   },
+   {
+    "s": "Come arrivo allo studio da {ad}?",
+    "c": "{kisa}"
+   },
+   {
+    "s": "Siete aperti la sera e nel fine settimana?",
+    "c": "Sì. Ogni giorno dalle 07:00 alle 23:00, sabato e domenica compresi."
+   },
+   {
+    "s": "Mi serve un appuntamento?",
+    "c": "Ci scriva o ci chiami prima e fissiamo un orario. Spesso si può essere visitati lo stesso giorno."
+   }
+  ]
+ },
+ "yer": {
+  "sultanahmet": {
+   "ad": "Sultanahmet",
+   "yol": "Da Sultanahmet prenda il tram T1 fino a Laleli-Üniversite e cammini fino alla stazione di Vezneciler. Da lì la metropolitana M2 arriva a Şişli-Mecidiyeköy senza cambi, in direzione Hacıosman.",
+   "kisa": "Tram T1 fino a Laleli-Üniversite, una breve camminata fino a Vezneciler, poi la metropolitana M2 fino a Şişli-Mecidiyeköy."
+  }
+ },
+ "ozel": {
+  "sisli": {
+   "ad": "Şişli",
+   "baslik": "Dentista a Şişli, Istanbul: studio dentistico di famiglia | Dt. Ekin Sipahi",
+   "aciklama": "Un dentista a Istanbul, a Şişli. Uno studio dentistico di famiglia in Abide-i Hürriyet Caddesi, a cinque minuti a piedi dalla metropolitana. Aperto ogni giorno 07:00–23:00.",
+   "h1": "Un dentista nel centro di Şişli, a Istanbul.",
+   "giris": "Il nostro studio è a Şişli Merkez, proprio all'inizio di Abide-i Hürriyet Caddesi. Dt. Ekin Sipahi parla inglese e lavora qui insieme a Dr. Dt. Devrim Biriken Sipahi.",
+   "konu": "una visita allo studio di Şişli",
+   "ozet": [
+    [
+     "Indirizzo",
+     "Abide-i Hürriyet Cd. No:148, 4° piano, Şişli"
+    ],
+    [
+     "Metropolitana e metrobüs",
+     "Entrambi a cinque minuti a piedi"
+    ],
+    [
+     "In auto",
+     "Parcheggio davanti all'edificio"
+    ],
+    [
+     "Ascensore",
+     "Sì"
+    ]
+   ],
+   "foto": {
+    "src": "/img/bekleme-salonu.webp",
+    "alt": "Sala d'attesa dello studio di Şişli"
+   },
+   "bolumler": [
+    {
+     "h": "Dove siamo",
+     "p": [
+      "Lo studio si trova a questo indirizzo dal 2021. È al quarto piano e l'edificio ha l'ascensore. La metropolitana e il metrobüs sono a circa cinque minuti a piedi ciascuno, ed è così che arrivano la maggior parte dei nostri pazienti.",
+      "Se viene in auto, c'è parcheggio davanti all'edificio. I pazienti lasciano l'auto anche sulla strada di fronte o nella via laterale."
+     ]
+    },
+    {
+     "h": "Com'è la prima visita",
+     "p": [
+      "La prima visita dura da 10 a 15 minuti. Guardiamo lo stato generale dei suoi denti, facciamo una radiografia se serve, e poi le diciamo che cosa va fatto e dov'è il problema. Sente quale trattamento è necessario e quale no, e decide lei."
+     ]
+    },
+    {
+     "h": "Due dentisti, due poltrone",
+     "p": [
+      "Lo studio ha due sale di trattamento. La visitano Dr. Dt. Devrim Biriken Sipahi, dentista da 35 anni, e suo figlio Dt. Ekin Sipahi. Con noi lavorano anche un ortodontista, un chirurgo e un parodontologo, quindi la maggior parte dei trattamenti si completa qui."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Lo studio è facile da raggiungere con i mezzi pubblici?",
+     "c": "Sì. La metropolitana e il metrobüs sono a circa cinque minuti a piedi ciascuno."
+    },
+    {
+     "s": "Mi serve un appuntamento?",
+     "c": "Ci scriva o ci chiami prima e fissiamo un orario. Spesso si può essere visitati lo stesso giorno."
+    },
+    {
+     "s": "C'è l'ascensore nell'edificio?",
+     "c": "Sì. Lo studio è al quarto piano e l'edificio ha l'ascensore."
+    }
+   ]
+  },
+  "taksim": {
+   "ad": "Taksim",
+   "baslik": "Dentista vicino a Taksim, a due fermate di metropolitana | Dt. Ekin Sipahi",
+   "aciklama": "Un dentista a due fermate di metropolitana da Taksim, Istanbul. M2 fino a Şişli-Mecidiyeköy, poi cinque minuti a piedi. Aperto ogni giorno 07:00–23:00.",
+   "h1": "Un dentista a due fermate di metropolitana da Taksim.",
+   "giris": "Il nostro studio non è a Taksim. È a Şişli Merkez, e da Taksim lo si raggiunge con la metropolitana M2 senza cambiare linea.",
+   "konu": "una visita da Taksim",
+   "foto": {
+    "src": "/img/bekleme-salonu.webp",
+    "alt": "Sala d'attesa dello studio"
+   },
+   "bolumler": [
+    {
+     "h": "Il percorso da Taksim",
+     "liste": [
+      "Alla stazione di Taksim prenda la M2 in direzione Hacıosman.",
+      "Passi Osmanbey e scenda alla seconda fermata, Şişli-Mecidiyeköy.",
+      "Lo studio è a circa cinque minuti a piedi dalla stazione."
+     ]
+    },
+    {
+     "h": "Se alloggia vicino a Taksim o a İstiklal",
+     "p": [
+      "Se è in visita a Istanbul e le succede qualcosa a un dente, ci mandi prima un messaggio su WhatsApp, con una foto se può, e le diremo quando venire. Lo studio è aperto dalle 07:00 alle 23:00, sabato e domenica compresi."
+     ]
+    },
+    {
+     "h": "Se lavora da quelle parti",
+     "p": [
+      "Può venire prima del lavoro, dalle 07:00, oppure dopo, fino alle 23:00. Durante la visita parliamo prima di come conservare il dente e le spieghiamo quale trattamento serve e quale no."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Quante fermate ci sono da Taksim allo studio?",
+     "c": "Due fermate sulla M2: Taksim, Osmanbey, Şişli-Mecidiyeköy. Nessun cambio di linea."
+    },
+    {
+     "s": "Lo studio è aperto la sera?",
+     "c": "Sì, fino alle 23:00 ogni giorno."
+    },
+    {
+     "s": "Sono un turista con mal di denti. Potete visitarmi oggi?",
+     "c": "Ci scriva o ci chiami prima. Siamo aperti ogni giorno dalle 07:00 alle 23:00 e le diremo quando venire."
+    }
+   ]
+  }
+ }
+}

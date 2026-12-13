@@ -1,0 +1,537 @@
+{
+ "sayfalar": [
+  {
+   "id": "dental-implants",
+   "slug": "tandimplantater",
+   "ad": "Tandimplantater",
+   "sorun": "Manglende tænder",
+   "kisa": "Implantater planlagt på en digital scanning, med midlertidige tænder under helingen.",
+   "baslik": "Tandimplantater i Şişli, Istanbul | Dt. Ekin Sipahi",
+   "aciklama": "Tandimplantater planlagt på et panoramarøntgenbillede og en digital scanning hos tandlægen i Şişli, Istanbul. Midlertidige tænder under helingen. Åben hver dag 07:00–23:00.",
+   "h1": "Tandimplantater, planlagt på en digital scanning.",
+   "giris": "Før vi taler om et implantat, undersøger vi, om din egen tand kan bevares. Når den ikke kan, planlægges implantatet på et røntgenbillede og en digital scanning, og du bærer midlertidige tænder, mens det heler.",
+   "konu": "tandimplantater",
+   "ozet": [
+    [
+     "Planlægning",
+     "Panoramarøntgen på klinikken, CT-scanning når knoglen skal ses i 3D, digitalt aftryk"
+    ],
+    [
+     "Endelige tænder",
+     "Cirka tre måneder efter operationen"
+    ],
+    [
+     "Under helingen",
+     "Midlertidige tænder"
+    ],
+    [
+     "Implantatsystem",
+     "SIN (Intra-Lock-implantatet)"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Første spørgsmål: kan tanden blive?",
+     "p": [
+      "Et implantat erstatter en tand, der allerede er mistet eller ikke kan reddes. Vi synes ikke, det er rigtigt at trække tænder, som stadig kan bruges, for at sætte implantater. Det første skridt er derfor altid det samme: Vi undersøger, om en rodbehandling eller en genopbygning kan holde tanden i din mund."
+     ]
+    },
+    {
+     "h": "Sådan forløber behandlingen",
+     "liste": [
+      "Vurdering. Vi undersøger dig og tager et panoramarøntgenbillede på klinikken. Når knoglen skal ses i tre dimensioner, kommer en CT-scanning til.",
+      "Operation. Implantatet sættes. Hvis knoglens bredde og tæthed er gode, kan det ske i samme besøg som udtrækningen.",
+      "Midlertidige tænder. Du sendes ikke hjem med et hul. Hvis knoglen er god, kan de midlertidige tænder sættes fast på implantatet med det samme.",
+      "Endelige tænder. Cirka tre måneder senere, når implantatet er vokset sammen med knoglen, tages aftrykket med en digital scanner, og de endelige tænder sættes på plads."
+     ]
+    },
+    {
+     "h": "Én enkelt tand eller en hel tandbue",
+     "p": [
+      "Vi sætter enkelte implantater, og vi genopbygger hele tandbuer. Til en hel tandbue bruger vi som regel skruefæstede tænder; cementerede kroner er til genopbygninger på nogle få enheder. Når der ikke er knogle nok, er korte implantater en af de muligheder, vi ser på."
+     ]
+    },
+    {
+     "h": "Et eksempel fra klinikken",
+     "p": [
+      "En 65-årig patient kom med manglende kindtænder i højre side af underkæben. Vi satte tre implantater og planlagde en bro ovenpå. Aftrykket blev taget med den digitale scanner. Efter cirka tre måneders heling blev zirkoniumbroen lavet og sat på plads på én dag."
+     ]
+    },
+    {
+     "h": "Hvad der kan gå galt, og hvad vi så gør",
+     "p": [
+      "Et implantat kan svigte. De sædvanlige årsager er betændelse omkring implantatet, kraftig rygning og mangelfuld tandbørstning. Et implantat, der er svigtet, kan laves om, nogle gange i en anden position. Det fortæller vi dig før behandlingen, ikke bagefter."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Står jeg uden tænder, mens implantatet heler?",
+     "c": "Nej. Du bærer midlertidige tænder i helingsperioden."
+    },
+    {
+     "s": "Hvor lang tid tager en implantatbehandling?",
+     "c": "De endelige tænder sættes på cirka tre måneder efter operationen, når implantatet er vokset sammen med knoglen."
+    },
+    {
+     "s": "Kan implantatet sættes samme dag, som tanden trækkes ud?",
+     "c": "Ja, når knoglens bredde og tæthed er gode. Vi afgør det efter undersøgelsen og røntgenbilledet."
+    },
+    {
+     "s": "Hvilket implantatsystem bruger I?",
+     "c": "Vi bruger SIN, Intra-Lock-implantatet. Når behandlingen er færdig, får du dit implantatkort. Dine røntgenbilleder opbevares på klinikken, og vi ser på dem sammen, når du kommer."
+    },
+    {
+     "s": "Jeg bor i udlandet. Hvor mange gange skal jeg komme?",
+     "c": "Behandlingen har to trin med cirka tre måneders mellemrum: operationen og de endelige tænder. Send os dit røntgenbillede på WhatsApp, så fortæller vi dig, hvad din sag kræver."
+    }
+   ],
+   "ilgili": [
+    "zirconia-crowns",
+    "root-canal-treatment"
+   ]
+  },
+  {
+   "id": "zirconia-crowns",
+   "slug": "zirkoniumkroner",
+   "ad": "Zirkoniumkroner",
+   "sorun": "Gamle eller slidte kroner",
+   "kisa": "Fornyet i monolitisk zirkonium, i en farve valgt til dig.",
+   "baslik": "Monolitiske zirkoniumkroner i Şişli, Istanbul | Dt. Ekin Sipahi",
+   "aciklama": "Monolitiske zirkoniumkroner til front- og kindtænder hos tandlægen i Şişli, Istanbul. Digitalt aftryk, farve valgt til den enkelte patient. Åben hver dag 07:00–23:00.",
+   "h1": "Monolitiske zirkoniumkroner i en farve, der passer til dit ansigt.",
+   "giris": "Vi bruger monolitisk zirkonium på alle tænder, også fortænderne. Aftrykket er digitalt, farven vælges til dig, og vi laver ikke tænder, der ligner hvide fliser.",
+   "konu": "zirkoniumkroner",
+   "ozet": [
+    [
+     "Materiale",
+     "Monolitisk zirkonium, på front- og kindtænder"
+    ],
+    [
+     "Aftryk",
+     "Digitalt, med en intraoral 3D-scanner"
+    ],
+    [
+     "Isætning",
+     "I de fleste tilfælde én dag efter scanningen"
+    ],
+    [
+     "Farve",
+     "Valgt til hver enkelt patient"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Hvornår en krone er det rigtige",
+     "p": [
+      "En krone er til en tand, der har mistet en stor del af sin struktur, for eksempel efter en stor fyldning eller en rodbehandling, og til gamle kroner, der skal fornyes. Hvis tanden har brug for en rodbehandling, kommer den først; kronen laves bagefter. Vi sliber ikke raske tænder ned uden grund: Når ønsket kun er et pænere smil, ser vi først på kompositfacader."
+     ]
+    },
+    {
+     "h": "Hvorfor monolitisk zirkonium",
+     "p": [
+      "Zirkonium er hårdt og holdbart. Glaskeramik kan se lidt mere sart ud, men er mere skrøbeligt. Vi mener, at monolitisk zirkonium er det bedre materiale, og vi bruger det på alle tænder, også fortænderne."
+     ]
+    },
+    {
+     "h": "Farve og form",
+     "p": [
+      "Der findes ingen standardfarve. Farven vælges til hver enkelt person, og vi går efter det mest naturlige resultat frem for det hvideste. Tændernes form vælges også med dit ansigt for øje."
+     ]
+    },
+    {
+     "h": "Hvor mange dage det tager",
+     "p": [
+      "Aftrykket tages digitalt med en 3D-scanner. Vores samarbejdslaboratorium arbejder også i weekenden, og i de fleste tilfælde sættes kronerne på plads én dag efter scanningen. Indtil da bærer du midlertidige tænder. Midlertidige tænder er kun til udseendet: bid ikke i hård mad med dem."
+     ]
+    },
+    {
+     "h": "Pleje af en krone",
+     "p": [
+      "En tand under en krone kan stadig få huller, hvis den ikke bliver børstet, og det kan gå så vidt, at tanden går tabt. Lugt under en krone skyldes dårlig pasform eller hul nedenunder; ved en krone, der passer godt, er det som regel ikke noget problem."
+     ]
+    }
+   ],
+   "vaka": "zirkonyum",
+   "sorular": [
+    {
+     "s": "Bruger I også zirkonium på fortænder?",
+     "c": "Ja. Vi bruger monolitisk zirkonium på alle tænder, også fortænderne."
+    },
+    {
+     "s": "Hvor længe venter jeg på mine kroner?",
+     "c": "Aftrykket er digitalt, og i de fleste tilfælde sættes kronerne på plads én dag efter scanningen. Imens bærer du midlertidige tænder."
+    },
+    {
+     "s": "Kommer mine tænder til at se for hvide ud?",
+     "c": "Nej. Farven vælges til hver enkelt patient, og vi går efter et naturligt resultat."
+    },
+    {
+     "s": "Kan tanden under en krone få hul?",
+     "c": "Ja, hvis den ikke bliver børstet og passet. En krone erstatter ikke tandbørstning."
+    }
+   ],
+   "ilgili": [
+    "composite-veneers",
+    "dental-implants"
+   ]
+  },
+  {
+   "id": "composite-veneers",
+   "slug": "kompositfacader",
+   "ad": "Kompositfacader",
+   "sorun": "Et smil, du gerne vil ændre",
+   "kisa": "Kompositfacader sat på uden at slibe tænderne ned.",
+   "baslik": "Kompositfacader uden slibning af tænderne, Şişli Istanbul | Dt. Ekin Sipahi",
+   "aciklama": "Kompositfacader (bonding) sat på uden at slibe tænderne ned, hos tandlægen i Şişli, Istanbul. Designet prøves i din mund, før noget bliver permanent.",
+   "h1": "Kompositfacader, sat på uden at slibe dine tænder ned.",
+   "giris": "De fleste, der spørger os om et nyt smil, ønsker rettere og pænere tænder uden at få dem slebet ned. Det kan kompositfacader. De er den æstetiske behandling, vi udfører oftest.",
+   "konu": "kompositfacader",
+   "ozet": [
+    [
+     "Slibning af tanden",
+     "Ingen"
+    ],
+    [
+     "Besøg",
+     "Som regel to"
+    ],
+    [
+     "Materialer",
+     "Tokuyama Estelite Asteria og 3M-kompositter"
+    ],
+    [
+     "Før noget bliver permanent",
+     "Designet prøves i din mund"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Hvad en kompositfacade er",
+     "p": [
+      "En kompositfacade, også kaldet bonding, er et tyndt lag tandfarvet komposit, der formes direkte på tanden. Tanden slibes ikke ned. Den passer godt til let skæve tænder, mellemrum og slidte kanter."
+     ]
+    },
+    {
+     "h": "Du ser det, før du beslutter dig",
+     "p": [
+      "Vi begynder med en prøve i din egen mund. Du ser designet på dine tænder, og intet permanent gøres, før du har godkendt det. Hvis der er noget, du ikke kan lide, ændrer vi det sammen. Arbejdet er som regel færdigt samme dag; du kommer tilbage én gang mere for at få det poleret."
+     ]
+    },
+    {
+     "h": "Komposit eller porcelæn?",
+     "p": [
+      "Porcelæns- og e.max-facader kræver, at 0,5 til 1 mm af tanden fjernes. Der findes ingen porcelænsfacade, som lader tanden helt urørt. Derfor mener vi ikke, det er rigtigt at slibe unge patienters tænder ned blot for at få dem til at se pænere ud. Porcelæn overvejer vi mest til ældre patienter med lidt trangt tandsæt, og vi ser også på vaner som sammenbidning, før vi vælger."
+     ]
+    },
+    {
+     "h": "Hvor længe de holder",
+     "p": [
+      "Med god pleje og regelmæssige besøg til tandrensning er en polering ofte alt, hvad en kompositfacade har brug for. Vi har patienter, der kommer tilbage efter tyve år kun for at få poleret deres. Overfladepletter fjernes ved polering ved tandrensningen; selve farven ændrer sig ikke varigt."
+     ]
+    }
+   ],
+   "vaka": "kompozit",
+   "sorular": [
+    {
+     "s": "Bliver mine tænder slebet ned til kompositfacader?",
+     "c": "Nej. Kompositfacader sættes på uden at slibe tænderne ned."
+    },
+    {
+     "s": "Hvor mange besøg tager kompositfacader?",
+     "c": "Som regel færdige samme dag, med ét besøg mere til polering. Designet prøves først i din mund."
+    },
+    {
+     "s": "Kan man få porcelænsfacader uden at slibe?",
+     "c": "Nej. Porcelæns- og e.max-facader kræver, at 0,5 til 1 mm af tanden fjernes. Hvis du ikke vil have slebet dine tænder ned, er komposit det bedre valg."
+    },
+    {
+     "s": "Misfarves kompositfacader?",
+     "c": "Der kan komme overfladepletter, og de poleres væk ved tandrensningen."
+    }
+   ],
+   "ilgili": [
+    "teeth-whitening",
+    "zirconia-crowns"
+   ]
+  },
+  {
+   "id": "root-canal-treatment",
+   "slug": "rodbehandling",
+   "ad": "Rodbehandling",
+   "sorun": "En tand, du frygter at miste",
+   "kisa": "Som regel færdig på ét besøg, så tanden bliver i din mund.",
+   "baslik": "Rodbehandling på ét besøg, Şişli Istanbul | Dt. Ekin Sipahi",
+   "aciklama": "Rodbehandling hos tandlægen i Şişli, Istanbul, som regel færdig på ét besøg på 10 til 60 minutter. Målet er at bevare din egen tand. Åben hver dag 07:00–23:00.",
+   "h1": "Rodbehandling, som regel på ét besøg.",
+   "giris": "En rodbehandling er måden, hvorpå en tand med dybe huller eller smerter bevares i stedet for at blive trukket ud. På vores klinik er den som regel færdig på ét besøg.",
+   "konu": "rodbehandling",
+   "ozet": [
+    [
+     "Besøg",
+     "Som regel ét"
+    ],
+    [
+     "Tid i stolen",
+     "10 til 60 minutter, afhængigt af kanalerne"
+    ],
+    [
+     "At spise",
+     "Når følelsesløsheden er gået væk"
+    ],
+    [
+     "Graviditet og amning",
+     "Behandlingen kan udføres"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Hvornår du har brug for en",
+     "p": [
+      "Let ømhed betyder som regel, at et hul er ved at nå nerven. Hvis det får lov at blive, kan det senere udvikle sig til en rodbehandling; hvor hurtigt afhænger af, hvor dybt hullet er. Når smerterne først er begyndt, skal du ikke vente. Vi anbefaler ikke husråd mod tandpine: En smertestillende pille kan dæmpe det et stykke tid, men hullet fortsætter med at gå dybere."
+     ]
+    },
+    {
+     "h": "Hvor lang tid det tager",
+     "p": [
+      "På vores klinik tager en rodbehandling mellem 10 minutter og en time og bliver færdig på ét besøg. Kindtænder med flere eller krumme kanaler tager længere tid. Du kan spise, når følelsesløsheden er gået væk. Lidt ømhed bagefter kan forekomme, når en stor del af tanden er ødelagt."
+     ]
+    },
+    {
+     "h": "Bylder og hævelse",
+     "p": [
+      "En tand med byld behandles med en rodbehandling, der også dræner infektionen. Antibiotika alene løser det ikke, og vi udskriver det kun, når røntgenbilledet giver en grund til det. Hvis tanden ikke kan reddes, fjernes den; den beslutning træffes efter undersøgelsen. Hævelse, der spreder sig mod øjet eller halsen, eller problemer med at trække vejret eller synke, kræver akut hjælp på en skadestue med det samme."
+     ]
+    },
+    {
+     "h": "Efter rodbehandlingen",
+     "p": [
+      "Hvis tanden har mistet en stor del af sin struktur, dækkes den med en krone efter rodbehandlingen, i den rækkefølge. En rodbehandling, der ikke har virket, kan behandles igen. Nogle tænder kan ikke reddes anden gang; det afhænger af tanden og knoglen omkring den, og vi fortæller dig, hvordan det forholder sig."
+     ]
+    },
+    {
+     "h": "Et eksempel fra klinikken",
+     "p": [
+      "En patient kom til os efter et slag mod en fortand. Rodbehandlingen blev færdig på to besøg. Tanden var blevet mørk, så den blev gjort lysere indefra over nogle flere besøg, uden at smilets udseende blev ændret."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Hvor mange besøg tager en rodbehandling?",
+     "c": "Som regel ét. Den tager mellem 10 minutter og en time afhængigt af kanalerne."
+    },
+    {
+     "s": "Hvornår kan jeg spise efter en rodbehandling?",
+     "c": "Når følelsesløsheden er gået væk."
+    },
+    {
+     "s": "Kan man få en rodbehandling under graviditet?",
+     "c": "Ja. Rodbehandling og fyldninger kan udføres under graviditet og amning."
+    },
+    {
+     "s": "Kan en rodbehandling, der ikke har virket, behandles igen?",
+     "c": "Ja, en ny rodbehandling er mulig. Nogle tænder kan ikke reddes; det fortæller vi dig efter undersøgelsen og røntgenbilledet."
+    }
+   ],
+   "ilgili": [
+    "zirconia-crowns",
+    "wisdom-tooth-removal"
+   ]
+  },
+  {
+   "id": "wisdom-tooth-removal",
+   "slug": "fjernelse-af-visdomstand",
+   "ad": "Fjernelse af visdomstand",
+   "sorun": "En visdomstand, der generer",
+   "kisa": "Den, der gør ondt, fjernes. Den, der ikke generer, lades i fred.",
+   "baslik": "Fjernelse af visdomstand i Şişli, Istanbul | Dt. Ekin Sipahi",
+   "aciklama": "Fjernelse af visdomstand hos tandlægen i Şişli, Istanbul. Visdomstænder med smerter fjernes, rolige lades i fred. Åben hver dag 07:00–23:00, også om søndagen.",
+   "h1": "Visdomstænder: den, der gør ondt, fjernes; den rolige bliver.",
+   "giris": "En visdomstand, der gør ondt, skal fjernes; intet andet får det til at holde op. En visdomstand, der ikke generer, behøver man ikke røre.",
+   "konu": "en visdomstand",
+   "ozet": [
+    [
+     "Udtrækningens varighed",
+     "1 til 20 minutter, afhængigt af tandens position"
+    ],
+    [
+     "Følelsesløshed",
+     "Væk efter cirka to timer"
+    ],
+    [
+     "Sting",
+     "Kun efter vanskelige udtrækninger"
+    ],
+    [
+     "Sport",
+     "Efter 48 timer"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Fjernes den, eller lader vi den være?",
+     "p": [
+      "Smerter fra en visdomstand breder sig til øret, halsen og hele siden af ansigtet. Når det sker, fjernes tanden. Hvis din visdomstand hverken giver smerter eller gør skade, fjerner vi den ikke bare fordi, den er der."
+     ]
+    },
+    {
+     "h": "Hvor svær udtrækningen er",
+     "p": [
+      "En udtrækning tager alt fra et minut til tyve minutter. Jo mere tanden hælder, jo sværere er den; de sværeste er tænder, hvis krone vender bagud, og tænder, der ligger på tværs. Vi fortæller dig, hvilken slags din er, efter røntgenbilledet."
+     ]
+    },
+    {
+     "h": "De første dage bagefter",
+     "liste": [
+      "Spyt ikke ud. Let sivning synkes. Spytning er en almindelig grund til blødning, der ikke stopper.",
+      "Ikke noget meget varmt eller meget koldt. Ingen te og ingen alkohol.",
+      "Ryg så lidt som muligt, og slet ikke den første dag.",
+      "Tyg ikke på den side. Børst tænder som sædvanligt, og hold området rent.",
+      "Brug is efter en vanskelig udtrækning for at holde hævelsen nede.",
+      "Smerterne varer nogle dage; efter en kirurgisk udtrækning kan de vare op til en uge.",
+      "Hvis blødningen er kraftig, eller følelsesløsheden ikke er væk efter to timer, så kontakt os."
+     ]
+    },
+    {
+     "h": "Smerter, der begynder nogle dage senere",
+     "p": [
+      "Smerter, der begynder en til tre dage efter udtrækningen, med et hul, der ser tomt ud, er en tør tandhule. Spytning, kraftig rygning og at drikke gennem sugerør er de sædvanlige årsager. Kom tilbage, så behandler vi den."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Skal alle visdomstænder fjernes?",
+     "c": "Nej. En visdomstand, der gør ondt, fjernes. En, der ikke generer, lades i fred."
+    },
+    {
+     "s": "Hvor lang tid tager det at trække en visdomstand ud?",
+     "c": "Fra et minut til cirka tyve, afhængigt af hvordan tanden sidder."
+    },
+    {
+     "s": "Kan jeg få fjernet en visdomstand om søndagen?",
+     "c": "Ja. Klinikken har åbent hver dag fra 07:00 til 23:00, og om søndagen kommer de fleste af vores patienter på grund af smerter."
+    },
+    {
+     "s": "Hvornår kan jeg dyrke sport efter udtrækningen?",
+     "c": "Efter 48 timer."
+    }
+   ],
+   "ilgili": [
+    "root-canal-treatment",
+    "dental-implants"
+   ]
+  },
+  {
+   "id": "teeth-whitening",
+   "slug": "tandblegning",
+   "ad": "Tandblegning",
+   "sorun": "Tænder, der er blevet mørkere",
+   "kisa": "Blegning på klinikken, i ét besøg på cirka en time.",
+   "baslik": "Tandblegning på klinikken i Şişli, Istanbul | Dt. Ekin Sipahi",
+   "aciklama": "Tandblegning udført på klinikken i ét besøg på cirka en time, i Şişli, Istanbul. Hvem det passer til, hvor længe det holder, og hvad du skal undgå bagefter.",
+   "h1": "Tandblegning, udført på klinikken på cirka en time.",
+   "giris": "Vi bleger tænder på klinikken, i ét enkelt besøg. Vi giver ikke blegeskinner med til brug derhjemme.",
+   "konu": "tandblegning",
+   "ozet": [
+    [
+     "Hvor",
+     "På klinikken"
+    ],
+    [
+     "Besøg",
+     "Ét, cirka en time"
+    ],
+    [
+     "Materiale",
+     "Biowhiten"
+    ],
+    [
+     "Bagefter",
+     "Undgå mad og drikke, der misfarver, i en uge"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Er blegning skadelig?",
+     "p": [
+      "Blegning, der udføres korrekt, skader ikke tænderne. Ømhed bagefter afhænger i høj grad af det materiale, der bruges. Vi bruger Biowhiten."
+     ]
+    },
+    {
+     "h": "Hvem der bør vente",
+     "p": [
+      "Vi bleger ikke tænder, der allerede er meget ømfindtlige. Først behandles årsagen til ømfindtligheden, for eksempel med fyldninger eller et lille indgreb på tandkødet, og bagefter kan blegning blive mulig."
+     ]
+    },
+    {
+     "h": "Hvor længe det holder",
+     "p": [
+      "Det varierer fra person til person: Det kan være tre måneder eller et år, og i gennemsnit et til to år. Rygning, hvor meget te og kaffe du drikker, og tandsten forkorter det. Blegning kan gentages."
+     ]
+    },
+    {
+     "h": "Efter besøget",
+     "p": [
+      "Hold dig i en uge fra ting, der misfarver, for eksempel rødvin. Hvis målet er en anden form og ikke kun en lysere farve, kan kompositfacader være det bedre svar, og det siger vi dig."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Hvor lang tid tager blegning?",
+     "c": "Ét besøg på cirka en time, på klinikken."
+    },
+    {
+     "s": "Giver I blegeskinner med hjem?",
+     "c": "Nej. Vi bleger kun på klinikken."
+    },
+    {
+     "s": "Hvor længe holder resultatet?",
+     "c": "I gennemsnit et til to år. Rygning, te, kaffe og tandsten forkorter det."
+    },
+    {
+     "s": "Mine tænder er meget ømfindtlige. Kan jeg få dem bleget?",
+     "c": "Ikke med det samme. Årsagen til ømfindtligheden behandles først; bagefter kan blegning være mulig."
+    }
+   ],
+   "ilgili": [
+    "composite-veneers",
+    "zirconia-crowns"
+   ]
+  }
+ ],
+ "vakalar": {
+  "zirkonyum": [
+   {
+    "baslik": "Gamle kroner, fornyet",
+    "metin": "Før: slidte kroner i overkæben og misfarvede tænder i underkæben. Efter: begge dele fornyet i monolitisk zirkonium.",
+    "once": "/img/zirkonyum-once.webp",
+    "sonra": "/img/zirkonyum-sonra.webp"
+   },
+   {
+    "baslik": "Slidte og misfarvede tænder",
+    "metin": "Før: misfarvning, slid og afslåede kanter. Efter: smilet bygget op igen i monolitisk zirkonium, med en naturlig farve.",
+    "once": "/img/zirkonyum-2-once.webp",
+    "sonra": "/img/zirkonyum-2-sonra.webp"
+   }
+  ],
+  "kompozit": [
+   {
+    "baslik": "Et nyt smil, uden slibning af tænderne",
+    "metin": "Tænderne blev slet ikke slebet ned. Kun komposit blev brugt.",
+    "once": "/img/kompozit-once.webp",
+    "sonra": "/img/kompozit-sonra.webp"
+   }
+  ],
+  "kanal": [
+   {
+    "baslik": "En fortand blev mørk efter et slag",
+    "metin": "Rodbehandling på to besøg, derefter blev tanden gjort lysere indefra over nogle flere besøg.",
+    "once": "/img/kanal-once.webp",
+    "sonra": "/img/kanal-sonra.webp"
+   }
+  ]
+ }
+}

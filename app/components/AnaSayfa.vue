@@ -15,7 +15,8 @@ const saatler = Object.entries(a.saatKart as Record<string, { ad: string, kisa: 
   .filter(k => k.yol) as { ad: string, kisa: string, yol: string }[]
 
 // Ana sayfada yalnızca kliniğe en yakın altı semt görünür.
-const yakin = (alanlar.anaSayfa as string[]).filter(s => yol('bolge', s)).map(s => ({ ad: alanAd(ic, s), yol: yol('bolge', s)! }))
+// Dar dillerde (yalnızca birkaç bölge sayfası olan diller) o dilin bölgeleri görünür.
+const yakin = ((alanlar.darDiller as string[]).includes(dil) ? alanlar.darBolgeler : alanlar.anaSayfa as string[]).filter(s => yol('bolge', s)).map(s => ({ ad: alanAd(ic, s), yol: yol('bolge', s)! }))
 const acilYol = yol('niyet', 'emergency-dentist-istanbul')
 const ingilizceYol = yol('niyet', 'english-speaking-dentist-istanbul')
 const yurtYol = yol('niyet', 'dental-treatment-in-istanbul')

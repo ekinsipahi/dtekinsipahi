@@ -12,7 +12,7 @@ const { ui, f } = useIc()
       <p class="giris soluk" style="max-width: 620px">{{ f(ui.kapanis.metin) }}</p>
       <div class="dugmeler">
         <WaDugme :konu="props.konu" buyuk />
-        <a :href="telBag" class="btn btn-cizgi" data-track="telefon">{{ site.telefonGorunen }}</a>
+        <a :href="telBag" class="btn btn-cizgi" data-track="telefon"><bdi dir="ltr">{{ site.telefonGorunen }}</bdi></a>
       </div>
     </div>
   </section>

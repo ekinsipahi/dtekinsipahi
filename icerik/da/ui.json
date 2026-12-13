@@ -1,0 +1,458 @@
+{
+ "meta": {
+  "kod": "da",
+  "html": "da",
+  "ogLocale": "da_DK",
+  "ad": "Dansk",
+  "onek": "/da",
+  "seg": {
+   "tedaviler": "behandlinger",
+   "bolge": "tandlaege",
+   "hekimler": "tandlaeger",
+   "iletisim": "kontakt",
+   "gizlilik": "privatliv"
+  }
+ },
+ "ortak": {
+  "anaSayfa": "Forside",
+  "ara": "Ring {tel}",
+  "waYaz": "Skriv til os på WhatsApp",
+  "waSor": "Spørg på WhatsApp",
+  "harita": "Åbn i Google Maps",
+  "devami": "Læs mere",
+  "oku": "Læs",
+  "saat": "Åbningstid",
+  "herGun": "Hver dag, {a} til {k}",
+  "once": "Før",
+  "sonra": "Efter",
+  "onceSonraAria": "Skift mellem før og efter",
+  "atla": "Gå til indholdet",
+  "kirintiAria": "Brødkrummesti",
+  "dilSec": "Sprog"
+ },
+ "wa": {
+  "genel": "Hej, jeg skriver fra ekinsipahi.com.tr.",
+  "konulu": "Hej, jeg skriver fra ekinsipahi.com.tr angående {konu}."
+ },
+ "bas": {
+  "ust": "Åben hver dag, {a} til {k}",
+  "adres": "Abide-i Hürriyet Caddesi, Şişli, Istanbul",
+  "logoAlt": "Tandklinik · Şişli",
+  "logoAria": "Dt. Ekin Sipahi, forside",
+  "menuAria": "Hovedmenu",
+  "menuDugme": "Menu",
+  "menu": {
+   "tedaviler": "Behandlinger",
+   "hekimler": "Tandlæger",
+   "acil": "Tandpine",
+   "yurtdisi": "Fra udlandet",
+   "iletisim": "Kontakt"
+  }
+ },
+ "alt": {
+  "hakkinda": "Dt. Ekin Sipahi arbejder på Dr. Dt. Devrim Biriken Sipahi Dental Clinic sammen med Dr. Dt. Devrim Biriken Sipahi.",
+  "tedaviler": "Behandlinger",
+  "ihtiyac": "Når du har brug for os",
+  "hekimler": "Tandlægerne",
+  "iletisim": "Kontakt",
+  "adres": "Abide-i Hürriyet Cd. No:148, 4. sal, Şişli, Istanbul",
+  "saat": "Hver dag {a} til {k}",
+  "yakin": "Tæt på dig",
+  "uyari": "Oplysningerne på dette websted erstatter ikke en undersøgelse."
+ },
+ "sabit": {
+  "ara": "Ring til klinikken"
+ },
+ "kapanis": {
+  "etiket": "Kontakt",
+  "baslik": "Vis os problemet. Vi fortæller dig, hvad der kan gøres.",
+  "metin": "Send et billede eller et røntgenbillede på WhatsApp. En af de to tandlæger læser det og svarer dig personligt. Klinikken har åbent hver dag fra {a} til {k}."
+ },
+ "aile": {
+  "fotoAlt": "Dr. Dt. Devrim Biriken Sipahi og Dt. Ekin Sipahi behandler en patient sammen",
+  "etiket": "En familieklinik",
+  "baslik": "En mor og hendes søn tager sig af dig her.",
+  "metin": "Dr. Dt. Devrim Biriken Sipahi har 35 år bag tandlægestolen. Hendes søn, Dt. Ekin Sipahi, bidrager med implantologi og digital tandpleje. Din plan lægges af dem begge, og du får at vide helt åbent, hvad du har brug for, og hvad du ikke har.",
+  "r1": "års erfaring",
+  "r2": "tandlæger på hver sag",
+  "r3": "digital planlægning",
+  "bag": "Mød de to tandlæger"
+ },
+ "icerik": {
+  "klinik": "Klinikken",
+  "kart": "To tandlæger, 35 års erfaring, én plan til dig.",
+  "nerede": "Hvor",
+  "neredeD": "Şişli, Istanbul",
+  "dil": "Sprog",
+  "dilD": "Engelsk tales",
+  "google": "Google",
+  "googleD": "{puan} fra {sayi} anmeldelser",
+  "sonuclar": "Resultater",
+  "sonuclarB": "Fra vores egne patienter.",
+  "sorular": "Spørgsmål",
+  "sorularB": "Det spørger patienterne om.",
+  "ilgiliTedavi": "Relaterede behandlinger",
+  "ilgiliNiyet": "Kan også være nyttigt",
+  "ilgiliBolge": "Behandlinger på klinikken"
+ },
+ "ana": {
+  "baslik": "Dt. Ekin Sipahi | Tandlæge i Istanbul, familieklinik i Şişli",
+  "aciklama": "35 års erfaring kombineret med digital implantologi. Dt. Ekin Sipahi og Dr. Dt. Devrim Biriken Sipahi planlægger hver sag sammen på tandklinikken i Şişli, Istanbul. Åben hver dag 07:00–23:00.",
+  "etiket": "En familieklinik, to generationer",
+  "h1": "Femogtredive års erfaring kombineret med digital implantologi.",
+  "giris": "Uanset hvordan dine tænder har det, er du velkommen til at lade os kigge på dem. Dr. Dt. Devrim Biriken Sipahi og Dt. Ekin Sipahi planlægger hver sag sammen, og næsten altid findes der en vej videre.",
+  "waRontgen": "Send os dit røntgenbillede på WhatsApp",
+  "guven": "{puan} på Google fra {sayi} anmeldelser · Engelsk tales · Åben hver dag {a}–{k}",
+  "fotoAlt": "Dr. Dt. Devrim Biriken Sipahi og Dt. Ekin Sipahi behandler en patient sammen",
+  "fotoYazi": "Mor og søn i arbejdet på klinikken i Şişli.",
+  "guc": [
+   {
+    "rakam": "35",
+    "h": "år i faget",
+    "p": "Dr. Dt. Devrim Biriken Sipahi har behandlet patienter i 35 år. Erfaring er det, der fortæller os, hvilken behandling en tand har brug for, og hvilken den ikke har."
+   },
+   {
+    "rakam": "3D",
+    "h": "digital tandpleje",
+    "p": "Aftryk tages med en intraoral 3D-scanner. Implantater og kroner planlægges på scanningen, før der gøres noget i din mund."
+   },
+   {
+    "rakam": "Implantat",
+    "h": "implantologi",
+    "p": "Dt. Ekin Sipahi har videreuddannet sig i oral implantologi. Mens implantatet heler, bærer du midlertidige tænder, så du ikke står med et hul."
+   }
+  ],
+  "tedaviEtiket": "Det behandler vi",
+  "tedaviH": "Du kommer med problemet. Vi har midlerne til at løse det.",
+  "tedaviP": "Kirurgi, genopbygning og æstetik udføres på samme klinik af de samme to tandlæger. En tandregulør, en kirurg og en parodontolog arbejder også sammen med os.",
+  "acilH": "Smerter, der ikke kan vente",
+  "acilP": "Klinikken har åbent hver dag fra {a} til {k}, også om søndagen.",
+  "acilBag": "Åben i dag",
+  "sonucEtiket": "Resultater",
+  "sonucH": "Arbejdet taler for sig selv.",
+  "sonucSekme": {
+   "zirkonyum": "Zirkoniumkroner",
+   "kompozit": "Kompositfacader",
+   "kanal": "Rodbehandling"
+  },
+  "sonucIpucu": "Træk linjen hen over billedet.",
+  "hekimEtiket": "Tandlægerne",
+  "hekimH": "To generationer ser på hver sag.",
+  "devrimUnvan": "Tandlæge, 35 år i faget",
+  "devrimP": "Klinikken bærer hendes navn og arbejder efter hendes princip: lav kun den behandling, tanden har brug for. Protetik, kompositfacader, rodbehandling og vanskelige udtrækninger er hendes daglige arbejde.",
+  "ekinUnvan": "Tandlæge, oral implantologi",
+  "ekinP": "Implantater, kirurgiske indgreb og tænder lavet med en fuldt digital arbejdsgang. Han taler engelsk og taler selv med patienter fra udlandet.",
+  "hekimBag": "Mere om de to tandlæger",
+  "saatEtiket": "Når du har brug for os",
+  "saatH": "Åben fra {a} til {k}, hver dag.",
+  "saatP": "Aftener, lørdage, søndage og helligdage har de samme åbningstider. Vi har lukket om natten, fra {k} til {a}.",
+  "saatKart": {
+   "emergency-dentist-istanbul": {
+    "ad": "Tandpine i dag",
+    "kisa": "Ring eller skriv først. Vi fortæller dig, hvornår du kan komme."
+   },
+   "dentist-open-late-istanbul": {
+    "ad": "Åben til 23:00",
+    "kisa": "Alle behandlinger udføres også om aftenen."
+   },
+   "weekend-dentist-istanbul": {
+    "ad": "Lørdag og søndag",
+    "kisa": "Begge tandlæger er til stede. Laboratoriet arbejder også."
+   },
+   "dentist-open-sunday-istanbul": {
+    "ad": "Søndage",
+    "kisa": "De fleste patienter om søndagen kommer med smerter."
+   }
+  },
+  "yorumEtiket": "Det siger patienterne",
+  "yorumP": "Gennemsnit af {sayi} anmeldelser af vores klinik på Google.",
+  "yorumBag": "Læs dem på Google",
+  "yorumKaynak": "Google-anmeldelse",
+  "salonAlt": "Klinikkens venteværelse",
+  "ziyaretEtiket": "Besøg",
+  "ziyaretH": "I centrum af Şişli, fem minutter fra metroen.",
+  "ziyaret": [
+   [
+    "Åbningstid",
+    "Hver dag, {a} til {k}"
+   ],
+   [
+    "Adresse",
+    "Abide-i Hürriyet Cd. No:148, 4. sal, Şişli"
+   ],
+   [
+    "Metro",
+    "M2, Şişli-Mecidiyeköy. To stop fra Taksim."
+   ],
+   [
+    "I bil",
+    "Parkering foran bygningen. Elevator indenfor."
+   ]
+  ],
+  "yolSor": "Spørg om vej",
+  "yolSorKonu": "vejen til klinikken",
+  "ziyaretFotoAlt": "Dr. Dt. Devrim Biriken Sipahi undersøger en patient på klinikken",
+  "yakinEtiket": "I Istanbul",
+  "yakinH": "En engelsktalende tandlæge tæt på det sted, hvor du bor.",
+  "yurtEtiket": "Fra udlandet",
+  "yurtH": "Rejser du til Istanbul for at blive behandlet?",
+  "yurtP": "Patienter kommer til os fra Canada, Storbritannien, Rusland og Frankrig. Vi ser først på dit røntgenbillede, så du ved, hvad besøget skal bruges til, før du bestiller en flybillet.",
+  "yurtWa": "Send dit røntgenbillede",
+  "yurtKonu": "behandling til en patient, der kommer fra udlandet",
+  "yurtBag": "Sådan foregår det",
+  "sssEtiket": "Spørgsmål",
+  "sssH": "Det spørger man om hver dag.",
+  "sorular": [
+   {
+    "s": "Min sag er vanskelig. Skal jeg stadig komme?",
+    "c": "Ja. Vanskelige sager ses af begge tandlæger, og planen lægges på en digital scanning. Send os gerne dit røntgenbillede først."
+   },
+   {
+    "s": "Står jeg uden tænder, mens et implantat heler?",
+    "c": "Nej. Du bærer midlertidige tænder i helingsperioden."
+   },
+   {
+    "s": "Har I åbent om søndagen og om aftenen?",
+    "c": "Ja. Klinikken har åbent hver dag fra 07:00 til 23:00, også om søndagen."
+   },
+   {
+    "s": "Taler tandlægerne engelsk?",
+    "c": "Ja. Dt. Ekin Sipahi taler engelsk og taler direkte med dig, uden tolk."
+   },
+   {
+    "s": "Jeg bor i udlandet. Hvordan kommer vi i gang?",
+    "c": "På WhatsApp. Send dit røntgenbillede, så fortæller vi dig, hvad besøget skal bruges til."
+   }
+  ]
+ },
+ "hekimler": {
+  "baslik": "Tandlægerne: Dt. Ekin Sipahi og Dr. Dt. Devrim Biriken Sipahi",
+  "aciklama": "En mor og en søn, der praktiserer sammen i Şişli, Istanbul: 35 års klinisk erfaring og en tandlæge med uddannelse i oral implantologi og digital tandpleje.",
+  "kirinti": "Tandlægerne",
+  "h1": "To generationer ser på hver sag.",
+  "giris": "Du bliver behandlet af en mor og hendes søn. Den ene har 35 år bag tandlægestolen, den anden bidrager med implantologi og en digital arbejdsgang. Planen for en vanskelig sag lægges af dem begge.",
+  "devrimUnvan": "Tandlæge, 35 år i faget",
+  "devrimP": [
+   "Hun er uddannet fra tandlægeuddannelsen på Ankara Universitet og har behandlet patienter i 35 år. Klinikken bærer hendes navn og arbejder efter hendes princip: lav kun den behandling, tanden har brug for.",
+   "Hendes daglige arbejde er protetik, kompositfacader, rodbehandling, præparation af tænder og vanskelige eller kirurgiske udtrækninger."
+  ],
+  "devrimKunye": [
+   [
+    "På klinikken",
+    "Også lørdag og søndag"
+   ],
+   [
+    "Tilgang",
+    "Mindst muligt indgreb. Kun det, der er nødvendigt."
+   ]
+  ],
+  "ekinUnvan": "Tandlæge, oral implantologi",
+  "ekinP": [
+   "Han blev uddannet tandlæge fra Istanbul Kent Universitet i 2025 efter to års klinisk praktik på fakultetet. Samme år begyndte han at behandle patienter på sin mors klinik. Han tager fortsat en masteruddannelse i oral implantologi på samme universitet, som efter planen afsluttes i 2028.",
+   "Han har indtil nu sat mere end 200 implantater. Ved sager med tre eller fire implantater udfører han selv kirurgien: han sætter implantaterne, tager scanningen til tænderne og sætter dem på plads efter højdekontrollen, mens Dr. Dt. Devrim Biriken Sipahi følger sagen som helhed. Ved meget komplekse sager med kraftigt knogletab udføres kirurgien af den kirurg, som klinikken samarbejder med, og han laver tænderne sammen med sin mor.",
+   "Hans arbejde er implantater, operationer i blødt væv og andre kirurgiske indgreb samt tænder lavet med en digital arbejdsgang på en 3D-scanner. Han udfører også rodbehandling, facader og udtrækninger. Han taler engelsk og taler selv med patienter fra udlandet."
+  ],
+  "diller": "Sprog",
+  "dillerD": "Tyrkisk, engelsk",
+  "sicil": "Registreringsnr.",
+  "birlikteAlt": "De to tandlæger behandler en patient sammen",
+  "birlikteEtiket": "Vi arbejder sammen",
+  "birlikteH": "Hvad det betyder for dig.",
+  "birlikte": [
+   "Begge tandlæger er på klinikken lørdag og søndag.",
+   "Vi sliber ikke tænder ned uden grund. Unge patienter kommer ofte og ønsker at få deres tænder slebet ned; vi fraråder det. Når ønsket er et pænere smil, kommer kompositfacader først.",
+   "Før et implantat undersøger vi, om din egen tand kan bevares.",
+   "Tænderne laves i en naturlig farve. Vi laver ikke tænder, der ligner hvide fliser.",
+   "En tandregulør, en kirurg og en parodontolog arbejder sammen med klinikken."
+  ],
+  "belgeler": {
+   "etiket": "Uddannelse og kursusbeviser",
+   "baslik": "Hans eksamensbevis og de kurser, han har deltaget i.",
+   "giris": "Dt. Ekin Sipahis tandlægeeksamen og de kurser, han har deltaget i, fra studietiden og til i dag. Kursusdokumenterne er deltagerbeviser, ikke specialistkvalifikationer.",
+   "buyut": "Åbn dokumentet i større format",
+   "liste": [
+    {
+     "src": "diploma",
+     "ad": "Bacheloruddannelse i tandlægevidenskab",
+     "ayrinti": [
+      "Istanbul Kent Universitet, Det Odontologiske Fakultet",
+      "1. juli 2025"
+     ]
+    },
+    {
+     "src": "arti-anterior-2026",
+     "ad": "Æstetiske restaureringer i frontområdet",
+     "ayrinti": [
+      "Artı Kurs, digitalt tandlægefagligt uddannelsesprogram",
+      "27.–28. juni 2026"
+     ]
+    },
+    {
+     "src": "arti-fonksiyonel-2026",
+     "ad": "Funktionel tandpleje",
+     "ayrinti": [
+      "Artı Kurs, digitalt tandlægefagligt uddannelsesprogram",
+      "9.–10. maj 2026"
+     ]
+    },
+    {
+     "src": "endodonti-2-2026",
+     "ad": "Advanced Endodontic Hands-on Course, modul 2",
+     "ayrinti": [
+      "ID Çapar Dental Akademi",
+      "17.–18. januar 2026, Istanbul"
+     ]
+    },
+    {
+     "src": "endodonti-1-2025",
+     "ad": "Advanced Endodontic Hands-on Course, modul 1",
+     "ayrinti": [
+      "ID Çapar Dental Akademi",
+      "18.–19. oktober 2025, Istanbul"
+     ]
+    },
+    {
+     "src": "akyadent-2025",
+     "ad": "Grundlæggende implantologi og implantatbåren protetik",
+     "ayrinti": [
+      "Akyadent",
+      "6.–7. september 2025, Istanbul"
+     ]
+    },
+    {
+     "src": "dentis-2025",
+     "ad": "Omfattende kursus i implantatbåren protetik",
+     "ayrinti": [
+      "Dentis Akademi",
+      "30.–31. august 2025, Istanbul"
+     ]
+    },
+    {
+     "src": "kompozit-2025",
+     "ad": "Direct Composite Veneer Master Class",
+     "ayrinti": [
+      "Tokuyama Türkiye · Mars Dental Akademi",
+      "23.–24. august 2025, Istanbul"
+     ]
+    },
+    {
+     "src": "endoart-2023",
+     "ad": "Advanced Endodontic Hands-on Course, modul 1",
+     "ayrinti": [
+      "Endoart · Incidental",
+      "21.–22. oktober 2023, Istanbul"
+     ]
+    },
+    {
+     "src": "implants",
+     "ad": "Implants",
+     "ayrinti": [
+      "2 dage, 20 timers teoretisk og praktisk undervisning"
+     ]
+    },
+    {
+     "src": "digitals",
+     "ad": "Digitals",
+     "ayrinti": [
+      "2 dage, 20 timers teoretisk og praktisk undervisning"
+     ]
+    },
+    {
+     "src": "posteriors",
+     "ad": "Posteriors",
+     "ayrinti": [
+      "2 dage, 20 timers teoretisk og praktisk undervisning"
+     ]
+    }
+   ]
+  }
+ },
+ "iletisim": {
+  "baslik": "Kontakt og vejvisning | Dt. Ekin Sipahi, Şişli Istanbul",
+  "aciklama": "WhatsApp, telefon og vejvisning til tandklinikken på Abide-i Hürriyet Caddesi, Şişli, Istanbul. Fem minutters gang fra metroen. Åben hver dag 07:00–23:00.",
+  "kirinti": "Kontakt",
+  "h1": "Skriv, ring eller kig forbi.",
+  "giris": "Den hurtigste vej er WhatsApp. Beskriv problemet, og send et billede eller et røntgenbillede, hvis du har et. En tandlæge læser det og svarer. Vi svarer på røntgenbilleder og fotos inden for et døgn. Vi har også åbent under bayram-højtiderne, på samme tider.",
+  "klinikEtiket": "Klinikken",
+  "klinikAd": "Dr. Dt. Devrim Biriken Sipahi Dental Clinic",
+  "adres": "Adresse",
+  "adresD": "Merkez Mah., Abide-i Hürriyet Cd. No:148 D:11, 4. sal, Şişli, Istanbul",
+  "kapali": "Lukket",
+  "kapaliD": "{k} til {a}",
+  "telefon": "Telefon",
+  "yolEtiket": "Sådan kommer du hertil",
+  "yolH": "Fem minutters gang fra metroen.",
+  "yol": [
+   "Metro: M2 til Şişli-Mecidiyeköy. Fra Taksim er det andet stop i retning mod Hacıosman.",
+   "Metrobüs: også omkring fem minutters gang.",
+   "I bil: parkering foran bygningen. Patienter bruger også vejen overfor og sidegaden.",
+   "Klinikken ligger på 4. sal. Bygningen har elevator."
+  ],
+  "salonAlt": "Klinikkens venteværelse"
+ },
+ "tedavilerSayfa": {
+  "baslik": "Tandbehandlinger i Şişli, Istanbul | Dt. Ekin Sipahi",
+  "aciklama": "Implantater, monolitiske zirkoniumkroner, kompositfacader, rodbehandling, visdomstænder og tandblegning på en familieklinik i Şişli, Istanbul.",
+  "kirinti": "Behandlinger",
+  "h1": "Du kommer med problemet. Vi har midlerne til at løse det.",
+  "giris": "Hver behandling nedenfor planlægges af to tandlæger sammen: én med 35 år i faget og én uddannet i oral implantologi og digital tandpleje. Hvis en tand kan bevares, bevarer vi den.",
+  "wa": "Spørg, hvilken behandling du har brug for",
+  "digerEtiket": "Det udføres også på klinikken",
+  "digerP": "Tandfarvede kompositfyldninger, fjernelse af tandsten, bideskinner mod sammenbidning, behandling af tandkødsaftrækning, tandregulering med bøjler eller usynlige skinner samt tandpleje for børn fra to år. Skriv til os, så fortæller vi dig, hvordan det ville forløbe for dig.",
+  "kapanis": "Er du usikker på, hvilken behandling du har brug for? Spørg en tandlæge."
+ },
+ "hata": {
+  "baslik": "Siden blev ikke fundet | Dt. Ekin Sipahi",
+  "yok": "Siden blev ikke fundet",
+  "sorun": "Noget gik galt",
+  "h1": "Denne side findes ikke.",
+  "ana": "Gå til forsiden"
+ },
+ "gizlilik": {
+  "ad": "Privatliv",
+  "baslik": "Privatlivspolitik | Dt. Ekin Sipahi",
+  "aciklama": "Hvad dette websted registrerer, når du besøger det, hvorfor, og hvordan du kontakter os om det.",
+  "h1": "Privatlivspolitik",
+  "giris": "Denne side forklarer i almindeligt sprog, hvad der registreres, når du besøger dette websted, og hvad der sker, når du skriver til os.",
+  "bolumler": [
+   {
+    "h": "Hvem der er ansvarlig",
+    "p": [
+     "Dette websted tilhører Dt. Ekin Sipahi, som arbejder på Dr. Dt. Devrim Biriken Sipahi Dental Clinic, Merkez Mah., Abide-i Hürriyet Cd. No:148 D:11, Şişli, Istanbul. Hvis du har spørgsmål om dine data, kan du ringe eller skrive til {tel}. Dataansvarlig er Dt. Ekin Sipahi. Klinikken er en tandlægepraksis, der er registreret i Dr. Dt. Devrim Biriken Sipahis navn."
+    ]
+   },
+   {
+    "h": "Hvad der registreres, når du browser",
+    "p": [
+     "Webstedet sætter ingen cookies. For at kunne skelne besøg fra hinanden gemmes en tilfældig identifikator i din browsers lokale lager. Sammen med den registrerer vi, hvilke sider du åbner, hvor længe du bliver, og hvor langt du ruller, hvilke kontaktknapper du trykker på (telefon, WhatsApp, kort), hvilken side du kom fra, din enhedstype, skærmstørrelse og browser, din IP-adresse med det land og den by, der kan udledes af den, samt identifikatorer for annoncekliks, hvis det link, du fulgte, indeholdt en.",
+     "Ud fra disse registreringer anslår systemet, hvad et besøg handler om, for eksempel akutte smerter eller undersøgelse af en behandling. Skønnet kobles ikke til dit navn."
+    ]
+   },
+   {
+    "h": "Hvorfor vi registrerer det",
+    "p": [
+     "Vi bruger disse registreringer til at se, hvilke sider der er nyttige, til at forbedre webstedet og til at skelne rigtige besøgende fra automatisk trafik. Vi sælger dem ikke, og vi giver dem ikke videre til annoncører."
+    ]
+   },
+   {
+    "h": "Hvor registreringerne opbevares",
+    "p": [
+     "Besøgsregistreringer sendes til dentaltourism.tr, et websted, der drives af den samme klinik, og gemmes på servere i Frankfurt i Tyskland. Skrifttyperne på dette websted hentes fra Google Fonts, så din browser kontakter også Google, når en side åbnes."
+    ]
+   },
+   {
+    "h": "Når du skriver eller ringer",
+    "p": [
+     "Hvis du kontakter os på WhatsApp eller telefon, bruger vi det, du fortæller os, herunder de fotos og røntgenbilleder, du sender, kun til at svare dig og til at aftale dit besøg. WhatsApp er en tjeneste fra Meta og har sine egne privatlivsvilkår."
+    ]
+   },
+   {
+    "h": "Dine valg",
+    "p": [
+     "Når du rydder dette websteds data i din browser, fjernes identifikatoren. Du kan spørge os om disse registreringer eller bede om, at de slettes, på {tel}. Hvis du befinder dig i Tyrkiet, fastlægger artikel 11 i lov nr. 6698 (KVKK) dine rettigheder."
+    ]
+   }
+  ],
+  "tarih": "Senest opdateret: 14. december 2026"
+ }
+}

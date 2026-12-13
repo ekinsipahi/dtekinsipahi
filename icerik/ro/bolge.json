@@ -1,0 +1,205 @@
+{
+ "sablon": {
+  "baslik": "Dentist lângă {ad}, Istanbul | Dt. Ekin Sipahi",
+  "aciklama": "O clinică stomatologică de familie în Şişli, la aproximativ {km} km de {ad}. Doi medici planifică împreună fiecare caz: 35 de ani de experiență și implantologie digitală. Deschis în fiecare zi, 07:00–23:00.",
+  "kirinti": "Dentist lângă {ad}",
+  "h1": "Un dentist de familie pentru pacienții care vin din {ad}.",
+  "giris": "Clinica noastră nu este în {ad}. Este în Şişli Merkez, la aproximativ {km} km distanță în linie dreaptă. Aici aveți grijă de o mamă și de fiul ei: Dr. Dt. Devrim Biriken Sipahi, cu 35 de ani de practică, și Dt. Ekin Sipahi.",
+  "konu": "o vizită din {ad}",
+  "ozet": [
+   [
+    "Clinica",
+    "Şişli Merkez, Istanbul"
+   ],
+   [
+    "Din {ad}",
+    "Aproximativ {km} km"
+   ],
+   [
+    "Program",
+    "În fiecare zi, de la 07:00 la 23:00"
+   ],
+   [
+    "Medici",
+    "Doi, pentru fiecare caz"
+   ]
+  ],
+  "semtNot": "{ad} este un cartier din districtul {ilce}.",
+  "bolumler": [
+   {
+    "h": "Cum ajungeți la noi din {ad}",
+    "p": [
+     "{yol}",
+     "De la stația de metrou Şişli-Mecidiyeköy și de la stația de metrobüs Mecidiyeköy, clinica este la aproximativ cinci minute pe jos. Se află la etajul patru, iar clădirea are lift. Dacă veniți cu mașina, există parcare în fața clădirii."
+    ]
+   },
+   {
+    "h": "Doi medici se uită la cazul dumneavoastră",
+    "p": [
+     "Aici primiți două păreri într-o singură vizită. Dr. Dt. Devrim Biriken Sipahi este medic stomatolog de 35 de ani. Fiul ei, Dt. Ekin Sipahi, lucrează cu implanturi și cu un flux de lucru digital. Se uită împreună la cazul dumneavoastră și aflați pe șleau ce tratament este necesar și care nu.",
+     "Păstrăm un dinte ori de câte ori se poate păstra. Înainte de un implant, verificăm dacă un tratament de canal sau o restaurare poate salva dintele dumneavoastră."
+    ]
+   },
+   {
+    "h": "Ce facem în clinică",
+    "liste": [
+     "Implanturi dentare, planificate pe o scanare digitală, cu dinți provizorii în timpul vindecării",
+     "Coroane monolitice din zirconiu, în cele mai multe cazuri montate la o zi după scanare",
+     "Fațete din compozit, fără șlefuirea dinților",
+     "Tratament de canal, de obicei într-o singură ședință",
+     "Extracția molarului de minte",
+     "Albire dentară în clinică, în aproximativ o oră"
+    ],
+    "p": [
+     "Colaborăm și cu un ortodont, un chirurg și un parodontolog, așa că cele mai multe tratamente se finalizează în aceeași clinică."
+    ]
+   },
+   {
+    "h": "Seara, sâmbăta și duminica",
+    "p": [
+     "Clinica este deschisă în fiecare zi, de la 07:00 la 23:00, inclusiv în weekend și în sărbătorile legale, așa că puteți veni după program sau într-o duminică. Peste noapte suntem închiși. Scrieți sau sunați înainte să plecați și vă spunem ora care se potrivește în ziua respectivă."
+    ]
+   }
+  ],
+  "sorular": [
+   {
+    "s": "Este clinica dumneavoastră în {ad}?",
+    "c": "Nu. Este în Şişli Merkez, la aproximativ {km} km de {ad} în linie dreaptă."
+   },
+   {
+    "s": "Cum ajung la clinică din {ad}?",
+    "c": "{kisa}"
+   },
+   {
+    "s": "Sunteți deschiși seara și în weekend?",
+    "c": "Da. În fiecare zi, de la 07:00 la 23:00, inclusiv sâmbăta și duminica."
+   },
+   {
+    "s": "Am nevoie de programare?",
+    "c": "Scrieți sau sunați mai întâi și stabilim o oră. Adesea puteți fi primit în aceeași zi."
+   }
+  ]
+ },
+ "yer": {
+  "sultanahmet": {
+   "ad": "Sultanahmet",
+   "yol": "De la Sultanahmet, luați tramvaiul T1 până la Laleli-Üniversite și mergeți pe jos până la stația Vezneciler. De acolo, metroul M2 merge până la Şişli-Mecidiyeköy fără schimbare, în direcția Hacıosman.",
+   "kisa": "Tramvaiul T1 până la Laleli-Üniversite, o scurtă plimbare pe jos până la Vezneciler, apoi metroul M2 până la Şişli-Mecidiyeköy."
+  }
+ },
+ "ozel": {
+  "sisli": {
+   "ad": "Şişli",
+   "baslik": "Dentist care vorbește engleza în Şişli, Istanbul | Dt. Ekin Sipahi",
+   "aciklama": "Dentist care vorbește engleza în Şişli, Istanbul. O clinică stomatologică de familie pe Abide-i Hürriyet Caddesi, la cinci minute de metrou, pe jos. Deschis în fiecare zi, 07:00–23:00.",
+   "h1": "Un dentist care vorbește engleza în centrul din Şişli.",
+   "giris": "Clinica noastră este în Şişli Merkez, chiar la începutul străzii Abide-i Hürriyet Caddesi. Dt. Ekin Sipahi vorbește engleza și lucrează aici împreună cu Dr. Dt. Devrim Biriken Sipahi.",
+   "konu": "o vizită la clinica din Şişli",
+   "ozet": [
+    [
+     "Adresă",
+     "Abide-i Hürriyet Cd. No:148, etajul 4, Şişli"
+    ],
+    [
+     "Metrou și metrobüs",
+     "Ambele la cinci minute pe jos"
+    ],
+    [
+     "Cu mașina",
+     "Parcare în fața clădirii"
+    ],
+    [
+     "Lift",
+     "Da"
+    ]
+   ],
+   "foto": {
+    "src": "/img/bekleme-salonu.webp",
+    "alt": "Sala de așteptare a clinicii din Şişli"
+   },
+   "bolumler": [
+    {
+     "h": "Unde ne aflăm",
+     "p": [
+      "Clinica este la această adresă din 2021. Se află la etajul patru, iar clădirea are lift. Metroul și metrobüs-ul sunt fiecare la aproximativ cinci minute pe jos, iar așa ajung la noi cei mai mulți pacienți.",
+      "Dacă veniți cu mașina, există parcare în fața clădirii. Pacienții își lasă mașina și pe strada din față sau pe strada laterală."
+     ]
+    },
+    {
+     "h": "Cum arată prima vizită",
+     "p": [
+      "Primul consult durează 10 până la 15 minute. Ne uităm la starea generală a dinților, facem o radiografie dacă este nevoie, apoi vă spunem ce trebuie făcut și unde este problema. Aflați ce tratament este necesar și care nu, iar dumneavoastră decideți."
+     ]
+    },
+    {
+     "h": "Doi medici, două fotolii",
+     "p": [
+      "Clinica are două cabinete de tratament. Sunteți văzut de Dr. Dt. Devrim Biriken Sipahi, medic stomatolog de 35 de ani, și de fiul ei, Dt. Ekin Sipahi. Cu noi lucrează și un ortodont, un chirurg și un parodontolog, așa că cele mai multe tratamente se finalizează aici."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Este clinica ușor de ajuns cu transportul în comun?",
+     "c": "Da. Metroul și metrobüs-ul sunt fiecare la aproximativ cinci minute pe jos."
+    },
+    {
+     "s": "Am nevoie de programare?",
+     "c": "Scrieți sau sunați mai întâi și stabilim o oră. Adesea puteți fi primit în aceeași zi."
+    },
+    {
+     "s": "Are clădirea lift?",
+     "c": "Da. Clinica este la etajul patru, iar clădirea are lift."
+    }
+   ]
+  },
+  "taksim": {
+   "ad": "Taksim",
+   "baslik": "Dentist care vorbește engleza lângă Taksim, două stații de metrou | Dt. Ekin Sipahi",
+   "aciklama": "Dentist care vorbește engleza, la două stații de metrou de Taksim, Istanbul. M2 până la Şişli-Mecidiyeköy, apoi cinci minute pe jos. Deschis în fiecare zi, 07:00–23:00.",
+   "h1": "Un dentist care vorbește engleza, la două stații de metrou de Taksim.",
+   "giris": "Clinica noastră nu este în Taksim. Este în Şişli Merkez, iar din Taksim ajungeți la ea cu metroul M2, fără să schimbați linia.",
+   "konu": "o vizită din Taksim",
+   "foto": {
+    "src": "/img/bekleme-salonu.webp",
+    "alt": "Sala de așteptare a clinicii"
+   },
+   "bolumler": [
+    {
+     "h": "Traseul din Taksim",
+     "liste": [
+      "La stația Taksim, luați M2 în direcția Hacıosman.",
+      "Treceți de Osmanbey și coborâți la a doua stație, Şişli-Mecidiyeköy.",
+      "Clinica este la aproximativ cinci minute pe jos de stație."
+     ]
+    },
+    {
+     "h": "Dacă locuiți lângă Taksim sau İstiklal",
+     "p": [
+      "Dacă vizitați Istanbulul și ceva nu merge bine cu un dinte, trimiteți mai întâi un mesaj pe WhatsApp, cu o fotografie dacă puteți, și vă spunem când să veniți. Clinica este deschisă de la 07:00 la 23:00, inclusiv sâmbăta și duminica."
+     ]
+    },
+    {
+     "h": "Dacă lucrați acolo",
+     "p": [
+      "Puteți veni înainte de program, de la 07:00, sau după, până la 23:00. La consult vorbim mai întâi despre păstrarea dintelui și vă explicăm ce tratament este necesar și care nu."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "La câte stații este clinica de Taksim?",
+     "c": "La două stații pe M2: Taksim, Osmanbey, Şişli-Mecidiyeköy. Fără schimbarea liniei."
+    },
+    {
+     "s": "Este clinica deschisă seara?",
+     "c": "Da, până la 23:00 în fiecare zi."
+    },
+    {
+     "s": "Sunt turist și mă doare un dinte. Mă puteți primi astăzi?",
+     "c": "Scrieți sau sunați mai întâi. Suntem deschiși în fiecare zi, de la 07:00 la 23:00, și vă spunem când să veniți."
+    }
+   ]
+  }
+ }
+}

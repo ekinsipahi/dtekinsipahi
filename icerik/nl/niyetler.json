@@ -1,0 +1,461 @@
+{
+ "sayfalar": [
+  {
+   "id": "emergency-dentist-istanbul",
+   "slug": "spoed-tandarts-istanbul",
+   "ad": "Spoedtandarts",
+   "baslik": "Spoedtandarts in Istanbul, elke dag open 07:00–23:00 | Dt. Ekin Sipahi",
+   "aciklama": "Tandpijn, een zwelling of een gebroken tand in Istanbul? Onze tandartspraktijk in Şişli is elke dag open van 07:00 tot 23:00. Bel of schrijf eerst en wij zeggen u wanneer u kunt komen.",
+   "h1": "Tandpijn in Istanbul? Wij zijn elke dag open van 07:00 tot 23:00.",
+   "giris": "Heeft u pijn, bel of schrijf ons dan voordat u vertrekt. Wij zijn een tandartspraktijk, geen ziekenhuis, en we zijn 's nachts niet open; maar tussen 07:00 en 23:00, zeven dagen per week, zijn we er.",
+   "konu": "een dringend tandprobleem",
+   "ozet": [
+    [
+     "Open",
+     "Elke dag, 07:00 tot 23:00"
+    ],
+    [
+     "Gesloten",
+     "23:00 tot 07:00"
+    ],
+    [
+     "Voordat u komt",
+     "Bel of stuur een WhatsApp-bericht"
+    ],
+    [
+     "Taal",
+     "Engels gesproken"
+    ]
+   ],
+   "foto": {
+    "src": "/img/devrim-tedavi.webp",
+    "alt": "Dr. Dt. Devrim Biriken Sipahi behandelt een patiënt"
+   },
+   "bolumler": [
+    {
+     "h": "Wat wij doen bij een pijnlijke tand",
+     "p": [
+      "De meeste mensen die met pijn bij ons komen, hebben een van twee dingen nodig: een wortelkanaalbehandeling, die meestal in één sessie klaar is, of het trekken van een verstandskies. Een tand met een abces wordt behandeld met een wortelkanaalbehandeling waarbij ook de ontsteking wordt afgevoerd. Als de tand niet te redden is, wordt hij verwijderd, en dat wordt na het onderzoek en de röntgenfoto besloten."
+     ]
+    },
+    {
+     "h": "Wat u thuis niet moet doen",
+     "p": [
+      "Wij raden geen huismiddeltjes aan. Leg geen aspirine of kruidnagel op de tand en breng geen warmte aan. Een pijnstiller die u al in huis heeft, kan de pijn een tijdje dempen, maar houdt de cariës niet tegen om dieper te gaan. Neem op eigen houtje geen overgebleven antibiotica."
+     ]
+    },
+    {
+     "h": "Wanneer u in plaats daarvan een ziekenhuis nodig heeft",
+     "p": [
+      "Een zwelling die zich naar het oog of de hals verspreidt, of moeite met ademen of slikken, zijn redenen om op elk uur direct naar de spoedeisende hulp van een ziekenhuis te gaan. Hetzelfde geldt tussen 23:00 en 07:00, als onze praktijk gesloten is."
+     ]
+    },
+    {
+     "h": "Hoe u ons snel bereikt",
+     "p": [
+      "Stuur een WhatsApp-bericht of bel. Vertel waar het pijn doet en sinds wanneer; een foto helpt. Wij zeggen u op welk tijdstip u dezelfde dag kunt komen."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Bent u 's nachts open?",
+     "c": "Nee. De praktijk is elke dag open van 07:00 tot 23:00 en gesloten van 23:00 tot 07:00."
+    },
+    {
+     "s": "Kan ik vandaag zonder afspraak komen?",
+     "c": "Meestal wel, maar bel of schrijf eerst, zodat wij u het juiste tijdstip kunnen zeggen."
+    },
+    {
+     "s": "Behandelt u toeristen en bezoekers?",
+     "c": "Ja. Dt. Ekin Sipahi spreekt Engels en praat rechtstreeks met u."
+    },
+    {
+     "s": "Ik heb een dik gezicht. Wat moet ik doen?",
+     "c": "Neem direct contact met ons op. Als de zwelling zich naar het oog of de hals verspreidt, of u moeite heeft met ademen of slikken, ga dan naar de spoedeisende hulp van een ziekenhuis."
+    }
+   ],
+   "ilgili": [
+    "dentist-open-late-istanbul",
+    "dentist-open-sunday-istanbul"
+   ]
+  },
+  {
+   "id": "dentist-open-late-istanbul",
+   "slug": "tandarts-avond-open-istanbul",
+   "ad": "Tandarts 's avonds open",
+   "baslik": "Tandarts 's avonds open in Istanbul, elke avond tot 23:00 | Dt. Ekin Sipahi",
+   "aciklama": "Een tandarts in Istanbul die 's avonds open is tot 23:00, elke dag van de week. Familiepraktijk in Şişli, vijf minuten van de metro. Engels gesproken.",
+   "h1": "Een tandarts in Istanbul die elke avond open is tot 23:00.",
+   "giris": "Onze tandartspraktijk in Şişli blijft zeven dagen per week open tot 23:00. 's Avonds wordt elke soort behandeling gedaan, niet alleen spoedwerk.",
+   "konu": "een afspraak in de avond",
+   "ozet": [
+    [
+     "Avonduren",
+     "Tot 23:00, elke dag"
+    ],
+    [
+     "'s Nachts",
+     "Gesloten van 23:00 tot 07:00"
+    ],
+    [
+     "Behandelingen 's avonds",
+     "Alle, ook wortelkanaalbehandelingen"
+    ],
+    [
+     "Metro",
+     "M2 Şişli-Mecidiyeköy, vijf minuten lopen"
+    ]
+   ],
+   "foto": {
+    "src": "/img/bekleme-salonu.webp",
+    "alt": "Wachtruimte van de praktijk"
+   },
+   "bolumler": [
+    {
+     "h": "Waarom we laat open blijven",
+     "p": [
+      "Veel van onze patiënten werken op de kantoren rond Mecidiyeköy en Osmanbey en komen zelden tijdens de lunch. Ze komen voor hun werk of erna. Daarom gaat de praktijk om 07:00 open en sluit pas om 23:00."
+     ]
+    },
+    {
+     "h": "Wat er 's avonds kan",
+     "p": [
+      "Tussen 20:00 en 23:00 wordt alles gedaan: onderzoeken, vullingen, wortelkanaalbehandelingen, extracties en pijnlijke gevallen. Meestal kunt u dezelfde dag komen, maar het is beter eerst met ons te spreken, zodat wij u een tijd kunnen geven."
+     ]
+    },
+    {
+     "h": "Na 23:00",
+     "p": [
+      "We zijn 's nachts gesloten en we zijn geen wachtdienst. Ga bij een zwelling die zich naar het oog of de hals verspreidt, of bij moeite met ademen of slikken, naar de spoedeisende hulp van een ziekenhuis."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Hoe laat sluit u?",
+     "c": "Om 23:00, elke dag van de week."
+    },
+    {
+     "s": "Kan ik 's avonds een wortelkanaalbehandeling krijgen?",
+     "c": "Ja. Elke behandeling wordt ook in de avonduren gedaan."
+    },
+    {
+     "s": "Bent u na middernacht open?",
+     "c": "Nee. We zijn gesloten van 23:00 tot 07:00."
+    }
+   ],
+   "ilgili": [
+    "emergency-dentist-istanbul",
+    "weekend-dentist-istanbul"
+   ]
+  },
+  {
+   "id": "weekend-dentist-istanbul",
+   "slug": "tandarts-weekend-istanbul",
+   "ad": "Tandarts in het weekend",
+   "baslik": "Tandarts in het weekend in Istanbul, zaterdag en zondag 07:00–23:00 | Dt. Ekin Sipahi",
+   "aciklama": "Een tandarts in Istanbul die op zaterdag en zondag open is van 07:00 tot 23:00. Beide tandartsen zijn in het weekend in de praktijk en het laboratorium werkt ook.",
+   "h1": "Een tandarts in Istanbul die het hele weekend open is.",
+   "giris": "Zaterdag en zondag zijn voor ons gewone werkdagen. De openingstijden zijn dezelfde als door de week, 07:00 tot 23:00, en beide tandartsen zijn in de praktijk.",
+   "konu": "een afspraak in het weekend",
+   "ozet": [
+    [
+     "Zaterdag",
+     "07:00 tot 23:00"
+    ],
+    [
+     "Zondag",
+     "07:00 tot 23:00"
+    ],
+    [
+     "Wie er is",
+     "Beide tandartsen"
+    ],
+    [
+     "Laboratorium",
+     "Werkt ook in het weekend"
+    ]
+   ],
+   "foto": {
+    "src": "/img/iki-hekim.webp",
+    "alt": "Dt. Ekin Sipahi en Dr. Dt. Devrim Biriken Sipahi behandelen samen een patiënt"
+   },
+   "bolumler": [
+    {
+     "h": "Geen beperkte dienst",
+     "p": [
+      "In het weekend zijn Dr. Dt. Devrim Biriken Sipahi en Dt. Ekin Sipahi allebei hier en wordt elke behandeling gedaan. De meest voorkomende weekendbezoeken zijn wortelkanaalbehandelingen, extracties, vullingen en mensen met pijn."
+     ]
+    },
+    {
+     "h": "Kronen en implantaattanden in het weekend",
+     "p": [
+      "Werk dat van het laboratorium afhangt, zoals zirconiumkronen en de tanden op implantaten, hoeft niet tot maandag te wachten. De afdruk wordt digitaal gemaakt met een 3D-scanner, ons partnerlaboratorium werkt ook in het weekend en in de meeste gevallen worden de kronen in één dag geplaatst."
+     ]
+    },
+    {
+     "h": "Hoe u het regelt",
+     "p": [
+      "Bel of schrijf ons op de dag zelf. Wij zeggen u welk tijdstip schikt, afhankelijk van hoe druk het in de praktijk is."
+     ]
+    },
+    {
+     "h": "Feestdagen",
+     "p": [
+      "We zijn ook open op nationale en religieuze feestdagen. Bel eerst en wij zoeken een geschikt tijdstip."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Bent u op zaterdag open?",
+     "c": "Ja, van 07:00 tot 23:00."
+    },
+    {
+     "s": "Zijn beide tandartsen in het weekend aanwezig?",
+     "c": "Ja. Beide tandartsen werken op zaterdag en zondag."
+    },
+    {
+     "s": "Kan er in het weekend een kroon worden gemaakt?",
+     "c": "In de meeste gevallen wel. De afdruk is digitaal en ons partnerlaboratorium werkt in het weekend."
+    }
+   ],
+   "ilgili": [
+    "dentist-open-sunday-istanbul",
+    "dentist-open-late-istanbul"
+   ]
+  },
+  {
+   "id": "dentist-open-sunday-istanbul",
+   "slug": "tandarts-zondag-open-istanbul",
+   "ad": "Tandarts open op zondag",
+   "baslik": "Tandarts open op zondag in Istanbul, 07:00–23:00 | Dt. Ekin Sipahi",
+   "aciklama": "Een tandarts die op zondag open is in Istanbul, van 07:00 tot 23:00. De meeste patiënten op zondag komen met pijn: een verstandskies wordt getrokken of een wortelkanaalbehandeling wordt dezelfde dag gedaan.",
+   "h1": "Een tandarts open op zondag in Istanbul.",
+   "giris": "Onze tandartspraktijk in Şişli is op zondag open van 07:00 tot 23:00. De meeste patiënten die we op zondag zien, komen vanwege pijn.",
+   "konu": "een afspraak op zondag",
+   "ozet": [
+    [
+     "Zondagse openingstijden",
+     "07:00 tot 23:00"
+    ],
+    [
+     "Meest voorkomend",
+     "Verstandskies trekken, wortelkanaalbehandeling"
+    ],
+    [
+     "Wie er is",
+     "Beide tandartsen"
+    ],
+    [
+     "Voordat u komt",
+     "Bel of stuur een WhatsApp-bericht"
+    ]
+   ],
+   "foto": {
+    "src": "/img/devrim-calisirken.webp",
+    "alt": "Dr. Dt. Devrim Biriken Sipahi behandelt een patiënt"
+   },
+   "bolumler": [
+    {
+     "h": "Hoe een zondag in de praktijk eruitziet",
+     "p": [
+      "Op zondag heeft bijna iedereen die komt pijn. De behandeling is meestal een van twee: een verstandskies wordt getrokken, of er wordt een wortelkanaalbehandeling gedaan. Een wortelkanaalbehandeling is meestal in één sessie klaar, dus u hoeft niet tot maandag te wachten om van de pijn af te zijn."
+     ]
+    },
+    {
+     "h": "Al het andere kan ook",
+     "p": [
+      "Zondag is niet alleen voor pijn. Beide tandartsen zijn in de praktijk en elke behandeling wordt gedaan. Ons partnerlaboratorium werkt ook op zondag, zodat kronen en implantaattanden vooruitgang kunnen boeken."
+     ]
+    },
+    {
+     "h": "Bel eerst",
+     "p": [
+      "Stuur een bericht of bel voordat u komt. Wij zeggen u het tijdstip dat die dag schikt."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Bent u echt open op zondag?",
+     "c": "Ja. Elke zondag van 07:00 tot 23:00. Tijdens de bayramfeesten zijn we ook open, op dezelfde tijden."
+    },
+    {
+     "s": "Kan er op zondag een tand worden getrokken?",
+     "c": "Ja. Het trekken van een verstandskies is een van de meest voorkomende behandelingen op zondag."
+    },
+    {
+     "s": "Werkt het laboratorium op zondag?",
+     "c": "Ja. Ons partnerlaboratorium werkt ook op zondag."
+    }
+   ],
+   "ilgili": [
+    "weekend-dentist-istanbul",
+    "emergency-dentist-istanbul"
+   ]
+  },
+  {
+   "id": "english-speaking-dentist-istanbul",
+   "slug": "tandarts-istanbul-engels",
+   "ad": "Tandarts voor buitenlanders",
+   "baslik": "Tandarts in Istanbul voor buitenlanders: behandeling in het Engels (Şişli) | Dt. Ekin Sipahi",
+   "aciklama": "Tandarts in Istanbul voor buitenlanders. Dt. Ekin Sipahi spreekt Engels en praat rechtstreeks met u, zonder tolk, in een familiepraktijk in Şişli, elke dag open 07:00–23:00.",
+   "h1": "Tandarts in Istanbul voor buitenlanders: behandeling in het Engels.",
+   "giris": "Dt. Ekin Sipahi spreekt Engels en legt u zelf uw behandeling uit. Hij werkt in een familiepraktijk in Şişli, samen met Dr. Dt. Devrim Biriken Sipahi, die al 35 jaar tandarts is.",
+   "konu": "een afspraak in het Engels",
+   "ozet": [
+    [
+     "Taal",
+     "Engels, rechtstreeks met de tandarts"
+    ],
+    [
+     "Andere talen",
+     "Schrijf op WhatsApp in uw eigen taal; een tolk als dat nodig is"
+    ],
+    [
+     "Eerste contact",
+     "WhatsApp"
+    ],
+    [
+     "Eerste onderzoek",
+     "10 tot 15 minuten"
+    ]
+   ],
+   "foto": {
+    "src": "/img/ekin-sipahi.webp",
+    "alt": "Dt. Ekin Sipahi"
+   },
+   "bolumler": [
+    {
+     "h": "Waarom dat belangrijk is",
+     "p": [
+      "Een behandelplan is pas van u als u het begrijpt. Bij het eerste onderzoek kijken we naar de algemene staat van uw tanden en zeggen we u daarna wat er moet gebeuren en waar het probleem zit, in gewoon Engels. U hoort welke behandeling nodig is en welke niet."
+     ]
+    },
+    {
+     "h": "Wie er bij ons komt",
+     "p": [
+      "De meeste van onze buitenlandse patiënten wonen in Istanbul, rond Cihangir en Şişli. Ze komen vooral uit Canada, het Verenigd Koninkrijk en Rusland, en we hebben ook patiënten uit Frankrijk en Mexico behandeld."
+     ]
+    },
+    {
+     "h": "Hoe wij werken",
+     "p": [
+      "We doen alleen de behandeling die nodig is. We slijpen geen gezonde tanden af voor een sneller resultaat: als de wens een mooiere glimlach is, kijken we eerst naar composietveneers, omdat die worden geplaatst zonder de tanden af te slijpen. En voor een implantaat controleren we of uw eigen tand behouden kan worden."
+     ]
+    },
+    {
+     "h": "Beginnen",
+     "p": [
+      "Schrijf ons in het Engels via WhatsApp. Beschrijf het probleem en stuur een foto of een röntgenfoto als u die heeft. Wij antwoorden en maken een afspraak."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Praat ik rechtstreeks met de tandarts?",
+     "c": "Ja. Dt. Ekin Sipahi spreekt Engels en praat zelf met u."
+    },
+    {
+     "s": "Kan ik u in het Engels schrijven op WhatsApp?",
+     "c": "Ja. Zo beginnen de meeste van onze buitenlandse patiënten."
+    },
+    {
+     "s": "Wat als ik een andere taal spreek?",
+     "c": "In de praktijk spreken we Turks en Engels. In andere talen schrijft u ons op WhatsApp gewoon in uw eigen taal: wij antwoorden met behulp van vertaling en regelen voor het bezoek een tolk als dat nodig is."
+    }
+   ],
+   "ilgili": [
+    "dental-treatment-in-istanbul",
+    "emergency-dentist-istanbul"
+   ]
+  },
+  {
+   "id": "dental-treatment-in-istanbul",
+   "slug": "tandbehandeling-in-istanbul",
+   "ad": "Vanuit het buitenland",
+   "baslik": "Tandbehandeling in Istanbul voor patiënten uit het buitenland | Dt. Ekin Sipahi",
+   "aciklama": "Naar Istanbul reizen voor een tandheelkundige behandeling? Stuur eerst uw röntgenfoto. Een familiepraktijk in Şişli die digitaal plant en alleen de behandeling doet die u nodig heeft.",
+   "h1": "Naar Istanbul reizen voor een tandheelkundige behandeling.",
+   "giris": "Stuur ons uw röntgenfoto voordat u een vlucht boekt. Wij vertellen u waarvoor het bezoek zou zijn, uit hoeveel fasen het bestaat en of u het überhaupt nodig heeft.",
+   "konu": "een behandeling voor een patiënt uit het buitenland",
+   "ozet": [
+    [
+     "Eerste stap",
+     "Uw röntgenfoto via WhatsApp"
+    ],
+    [
+     "Zirconiumkronen",
+     "In de meeste gevallen een dag na de digitale scan geplaatst"
+    ],
+    [
+     "Implantaten",
+     "Twee fasen, ongeveer drie maanden uit elkaar"
+    ],
+    [
+     "Taal",
+     "Engels gesproken"
+    ]
+   ],
+   "foto": {
+    "src": "/img/tedavi-odasi.webp",
+    "alt": "Behandelkamer van de praktijk"
+   },
+   "bolumler": [
+    {
+     "h": "Wat voor praktijk wij zijn",
+     "p": [
+      "Wij zijn een familiepraktijk: een moeder met 35 jaar in de tandheelkunde en haar zoon, die zich verder heeft geschoold in orale implantologie. We doen alleen de behandeling die nodig is en slijpen geen gezonde tanden af om een glimlach snel af te maken. Tanden worden gemaakt in een natuurlijke tint, gekozen voor elke patiënt."
+     ]
+    },
+    {
+     "h": "Hoe lang u moet blijven",
+     "liste": [
+      "Zirconiumkronen: de afdruk is digitaal en in de meeste gevallen worden de kronen een dag na de scan geplaatst.",
+      "Composietveneers: meestal dezelfde dag klaar, plus één bezoek om te polijsten.",
+      "Implantaten: twee fasen. De operatie, en ongeveer drie maanden later de definitieve tanden. Daartussen draagt u tijdelijke tanden.",
+      "Bleken: één sessie van ongeveer een uur.",
+      "Wortelkanaalbehandeling: meestal één sessie."
+     ]
+    },
+    {
+     "h": "Digitale planning",
+     "p": [
+      "Afdrukken worden gemaakt met een intraorale 3D-scanner. Implantaten worden gepland op een panoramische röntgenfoto, met een tomografie als het bot driedimensionaal bekeken moet worden. Ons partnerlaboratorium werkt ook in het weekend."
+     ]
+    },
+    {
+     "h": "Voordat u reist",
+     "p": [
+      "Stuur de röntgenfoto en een paar foto's via WhatsApp. Als de behandeling die u nodig zou hebben volgens ons onnodig lijkt, zeggen we dat. Daarna spreken we samen de data af. De praktijk is elke dag open van 07:00 tot 23:00, waardoor er ruimte is om de bezoeken in een kort verblijf te passen. Röntgenfoto's en foto's beantwoorden we binnen een dag."
+     ]
+    }
+   ],
+   "vaka": "zirkonyum",
+   "sorular": [
+    {
+     "s": "Kunt u me vertellen wat ik nodig heb voordat ik reis?",
+     "c": "Wij kunnen u vertellen wat we op uw röntgenfoto en foto's zien. Het definitieve plan wordt gemaakt na het onderzoek in de praktijk."
+    },
+    {
+     "s": "Hoeveel reizen vragen implantaten?",
+     "c": "Twee. De operatie, en ongeveer drie maanden later de definitieve tanden."
+    },
+    {
+     "s": "Spreekt u Engels?",
+     "c": "Ja. Dt. Ekin Sipahi spreekt Engels en praat rechtstreeks met u."
+    },
+    {
+     "s": "Bent u in het weekend open?",
+     "c": "Ja. Elke dag van 07:00 tot 23:00, zaterdag en zondag inbegrepen."
+    }
+   ],
+   "ilgili": [
+    "english-speaking-dentist-istanbul",
+    "weekend-dentist-istanbul"
+   ]
+  }
+ ]
+}

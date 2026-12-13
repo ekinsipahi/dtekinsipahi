@@ -72,5 +72,8 @@ export function useIc() {
   }
   const tedavi = (id: string): Sayfa | undefined => ic.tedaviler.find(s => s.id === id)
   const niyet = (id: string): Sayfa | undefined => ic.niyetler.find(s => s.id === id)
-  return { ic, ui: ic.ui, dil, yol, wa, f: doldur, tedavi, niyet }
+  // Sağdan-sola dillerde telefon numarası soldan-sağa yalıtılır (U+2066 … U+2069); yoksa rakam öbekleri ters sıraya dizilir.
+  const sabit = (alanlar.sagdanSola as string[]).includes(dil) ? { tel: `\u2066${site.telefonGorunen}\u2069` } : null
+  const f = sabit ? (metin: string, d: Record<string, string | number> = {}) => doldur(metin, { ...sabit, ...d }) : doldur
+  return { ic, ui: ic.ui, dil, yol, wa, f, tedavi, niyet }
 }

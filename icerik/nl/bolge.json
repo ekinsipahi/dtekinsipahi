@@ -1,0 +1,205 @@
+{
+ "sablon": {
+  "baslik": "Tandarts bij {ad}, Istanbul | Dt. Ekin Sipahi",
+  "aciklama": "Een familiepraktijk in Şişli, ongeveer {km} km van {ad}. Twee tandartsen plannen elke casus samen: 35 jaar ervaring en digitale implantologie. Elke dag open 07:00–23:00.",
+  "kirinti": "Tandarts bij {ad}",
+  "h1": "Een familietandarts voor patiënten uit {ad}.",
+  "giris": "Onze tandartspraktijk in Istanbul ligt niet in {ad}. Ze ligt in Şişli Merkez, in een rechte lijn ongeveer {km} km verderop. Hier wordt u verzorgd door een moeder en haar zoon: Dr. Dt. Devrim Biriken Sipahi, met 35 jaar in de praktijk, en Dt. Ekin Sipahi.",
+  "konu": "een bezoek vanuit {ad}",
+  "ozet": [
+   [
+    "Praktijk",
+    "Şişli Merkez, Istanbul"
+   ],
+   [
+    "Vanaf {ad}",
+    "Ongeveer {km} km"
+   ],
+   [
+    "Openingstijden",
+    "Elke dag, 07:00 tot 23:00"
+   ],
+   [
+    "Tandartsen",
+    "Twee, bij elke casus"
+   ]
+  ],
+  "semtNot": "{ad} is een wijk in het district {ilce}.",
+  "bolumler": [
+   {
+    "h": "Hoe u ons bereikt vanuit {ad}",
+    "p": [
+     "{yol}",
+     "Vanaf metrostation Şişli-Mecidiyeköy en vanaf de metrobushalte Mecidiyeköy is het ongeveer vijf minuten lopen naar de praktijk. Ze is op de vierde verdieping en het gebouw heeft een lift. Komt u met de auto, dan kunt u voor het gebouw parkeren."
+    ]
+   },
+   {
+    "h": "Twee tandartsen bekijken uw casus",
+    "p": [
+     "Wat u hier krijgt, zijn twee meningen in één bezoek. Dr. Dt. Devrim Biriken Sipahi is al 35 jaar tandarts. Haar zoon, Dt. Ekin Sipahi, werkt met implantaten en een digitale werkwijze. Samen bekijken ze uw casus en u hoort eerlijk welke behandeling nodig is en welke niet.",
+     "We behouden een tand zodra het kan. Voor een implantaat controleren we of een wortelkanaalbehandeling of een restauratie uw eigen tand kan redden."
+    ]
+   },
+   {
+    "h": "Wat wij in de praktijk doen",
+    "liste": [
+     "Tandimplantaten, gepland op een digitale scan, met tijdelijke tanden tijdens de genezing",
+     "Monolithische zirconiumkronen, in de meeste gevallen een dag na de scan geplaatst",
+     "Composietveneers, zonder de tanden af te slijpen",
+     "Wortelkanaalbehandeling, meestal in één sessie",
+     "Verstandskiezen trekken",
+     "Tanden bleken in de praktijk, in ongeveer een uur"
+    ],
+    "p": [
+     "Een orthodontist, een chirurg en een parodontoloog werken ook met ons samen, zodat de meeste behandelingen in dezelfde praktijk worden afgerond."
+    ]
+   },
+   {
+    "h": "Avonden, zaterdagen en zondagen",
+    "p": [
+     "De praktijk is elke dag open van 07:00 tot 23:00, weekends en feestdagen inbegrepen, zodat u na uw werk of op zondag kunt komen. 's Nachts zijn we gesloten. Schrijf of bel voordat u op weg gaat en wij zeggen u het tijdstip dat die dag schikt."
+    ]
+   }
+  ],
+  "sorular": [
+   {
+    "s": "Ligt uw praktijk in {ad}?",
+    "c": "Nee. Ze ligt in Şişli Merkez, in een rechte lijn ongeveer {km} km van {ad}."
+   },
+   {
+    "s": "Hoe kom ik vanuit {ad} bij de praktijk?",
+    "c": "{kisa}"
+   },
+   {
+    "s": "Bent u 's avonds en in het weekend open?",
+    "c": "Ja. Elke dag van 07:00 tot 23:00, zaterdag en zondag inbegrepen."
+   },
+   {
+    "s": "Heb ik een afspraak nodig?",
+    "c": "Schrijf of bel eerst en wij maken een tijd af. Vaak kunt u dezelfde dag terecht."
+   }
+  ]
+ },
+ "yer": {
+  "sultanahmet": {
+   "ad": "Sultanahmet",
+   "yol": "Neem vanaf Sultanahmet de T1-tram naar Laleli-Üniversite en loop naar station Vezneciler. Vandaar gaat de M2-metro zonder overstap naar Şişli-Mecidiyeköy, in de richting van Hacıosman.",
+   "kisa": "T1-tram naar Laleli-Üniversite, een kort stuk lopen naar Vezneciler, dan de M2-metro naar Şişli-Mecidiyeköy."
+  }
+ },
+ "ozel": {
+  "sisli": {
+   "ad": "Şişli",
+   "baslik": "Tandarts in Şişli, Istanbul: behandeling in het Engels | Dt. Ekin Sipahi",
+   "aciklama": "Tandarts in Şişli, Istanbul, met behandeling in het Engels. Een familiepraktijk aan de Abide-i Hürriyet Caddesi, vijf minuten lopen van de metro. Elke dag open 07:00–23:00.",
+   "h1": "Een tandarts in het centrum van Şişli: behandeling in het Engels.",
+   "giris": "Onze tandartspraktijk ligt in Şişli Merkez, helemaal aan het begin van de Abide-i Hürriyet Caddesi. Dt. Ekin Sipahi spreekt Engels en werkt hier samen met Dr. Dt. Devrim Biriken Sipahi.",
+   "konu": "een bezoek aan de praktijk in Şişli",
+   "ozet": [
+    [
+     "Adres",
+     "Abide-i Hürriyet Cd. No:148, 4e verdieping, Şişli"
+    ],
+    [
+     "Metro en metrobus",
+     "Beide vijf minuten lopen"
+    ],
+    [
+     "Met de auto",
+     "Parkeren voor het gebouw"
+    ],
+    [
+     "Lift",
+     "Ja"
+    ]
+   ],
+   "foto": {
+    "src": "/img/bekleme-salonu.webp",
+    "alt": "Wachtruimte van de praktijk in Şişli"
+   },
+   "bolumler": [
+    {
+     "h": "Waar wij zijn",
+     "p": [
+      "De praktijk zit sinds 2021 op dit adres. Ze is op de vierde verdieping en het gebouw heeft een lift. De metro en de metrobus zijn elk ongeveer vijf minuten lopen, en zo bereiken de meeste van onze patiënten ons.",
+      "Komt u met de auto, dan kunt u voor het gebouw parkeren. Patiënten zetten hun auto ook aan de overkant van de weg of in de zijstraat."
+     ]
+    },
+    {
+     "h": "Hoe het eerste bezoek eruitziet",
+     "p": [
+      "Het eerste onderzoek duurt 10 tot 15 minuten. We kijken naar de algemene staat van uw tanden, maken een röntgenfoto als dat nodig is en zeggen u dan wat er moet gebeuren en waar het probleem zit. U hoort welke behandeling nodig is en welke niet, en u beslist."
+     ]
+    },
+    {
+     "h": "Twee tandartsen, twee stoelen",
+     "p": [
+      "De praktijk heeft twee behandelkamers. U wordt gezien door Dr. Dt. Devrim Biriken Sipahi, die al 35 jaar tandarts is, en door haar zoon Dt. Ekin Sipahi. Een orthodontist, een chirurg en een parodontoloog werken ook met ons samen, zodat de meeste behandelingen hier worden afgerond."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Is de praktijk makkelijk te bereiken met het openbaar vervoer?",
+     "c": "Ja. De metro en de metrobus zijn elk ongeveer vijf minuten lopen."
+    },
+    {
+     "s": "Heb ik een afspraak nodig?",
+     "c": "Schrijf of bel eerst en wij maken een tijd af. Vaak kunt u dezelfde dag terecht."
+    },
+    {
+     "s": "Is er een lift in het gebouw?",
+     "c": "Ja. De praktijk is op de vierde verdieping en het gebouw heeft een lift."
+    }
+   ]
+  },
+  "taksim": {
+   "ad": "Taksim",
+   "baslik": "Tandarts bij Taksim, Istanbul: twee metrohaltes, behandeling in het Engels | Dt. Ekin Sipahi",
+   "aciklama": "Tandarts twee metrohaltes van Taksim, Istanbul, met behandeling in het Engels. M2 naar Şişli-Mecidiyeköy, dan vijf minuten lopen. Elke dag open 07:00–23:00.",
+   "h1": "Een tandarts twee metrohaltes van Taksim: behandeling in het Engels.",
+   "giris": "Onze tandartspraktijk ligt niet in Taksim. Ze ligt in Şişli Merkez en vanaf Taksim bent u er met de M2-metro zonder overstappen.",
+   "konu": "een bezoek vanuit Taksim",
+   "foto": {
+    "src": "/img/bekleme-salonu.webp",
+    "alt": "Wachtruimte van de praktijk"
+   },
+   "bolumler": [
+    {
+     "h": "De route vanaf Taksim",
+     "liste": [
+      "Neem op station Taksim de M2 in de richting van Hacıosman.",
+      "Passeer Osmanbey en stap uit bij de tweede halte, Şişli-Mecidiyeköy.",
+      "De praktijk is ongeveer vijf minuten lopen van het station."
+     ]
+    },
+    {
+     "h": "Als u in de buurt van Taksim of İstiklal verblijft",
+     "p": [
+      "Als u Istanbul bezoekt en er gaat iets mis met een tand, stuur dan eerst een bericht via WhatsApp, met een foto als u kunt, en wij zeggen u wanneer u kunt komen. De praktijk is open van 07:00 tot 23:00, zaterdag en zondag inbegrepen."
+     ]
+    },
+    {
+     "h": "Als u daar werkt",
+     "p": [
+      "U kunt komen voor uw werk, vanaf 07:00, of erna, tot 23:00. Bij het onderzoek praten we eerst over het behouden van de tand en leggen we uit welke behandeling nodig is en welke niet."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Hoeveel haltes is de praktijk van Taksim?",
+     "c": "Twee haltes op de M2: Taksim, Osmanbey, Şişli-Mecidiyeköy. Geen overstap."
+    },
+    {
+     "s": "Is de praktijk 's avonds open?",
+     "c": "Ja, elke dag tot 23:00."
+    },
+    {
+     "s": "Ik ben een toerist met kiespijn. Kunt u me vandaag zien?",
+     "c": "Schrijf of bel eerst. We zijn elke dag open van 07:00 tot 23:00 en zeggen u wanneer u kunt komen."
+    }
+   ]
+  }
+ }
+}

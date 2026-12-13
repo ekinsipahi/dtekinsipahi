@@ -36,7 +36,7 @@ useSayfaBasi({
           <div class="kunye"><span class="soluk">{{ c.adres }}</span><span>{{ c.adresD }}</span></div>
           <div class="kunye"><span class="soluk">{{ ui.ortak.saat }}</span><span>{{ f(ui.ortak.herGun) }}</span></div>
           <div class="kunye"><span class="soluk">{{ c.kapali }}</span><span>{{ f(c.kapaliD) }}</span></div>
-          <div class="kunye"><span class="soluk">{{ c.telefon }}</span><span><a :href="telBag" data-track="telefon">{{ site.telefonGorunen }}</a></span></div>
+          <div class="kunye"><span class="soluk">{{ c.telefon }}</span><span><a :href="telBag" data-track="telefon" dir="ltr">{{ site.telefonGorunen }}</a></span></div>
           <div class="kunye son"><span class="soluk">Instagram</span><span><a :href="site.instagram" target="_blank" rel="noopener" data-track="instagram">{{ site.instagramAd }}</a></span></div>
         </div>
         <div class="dugmeler">

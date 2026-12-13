@@ -1,0 +1,537 @@
+{
+ "sayfalar": [
+  {
+   "id": "dental-implants",
+   "slug": "tandimplantat",
+   "ad": "Tandimplantat",
+   "sorun": "Saknade tänder",
+   "kisa": "Implantat planerade på en digital skanning, med temporära tänder under läkningen.",
+   "baslik": "Tandimplantat i Şişli, Istanbul | Dt. Ekin Sipahi",
+   "aciklama": "Tandimplantat planerade på en panoramaröntgen och en digital skanning hos tandläkare i Şişli, Istanbul. Temporära tänder under läkningen. Öppet varje dag 07:00–23:00.",
+   "h1": "Tandimplantat, planerade på en digital skanning.",
+   "giris": "Innan vi pratar om ett implantat undersöker vi om din egen tand kan räddas. När den inte kan det planeras implantatet på en röntgenbild och en digital skanning, och du har temporära tänder medan det läker.",
+   "konu": "tandimplantat",
+   "ozet": [
+    [
+     "Planering",
+     "Panoramaröntgen på kliniken, tomografi när benet behöver ses i 3D, digitalt avtryck"
+    ],
+    [
+     "Slutliga tänder",
+     "Cirka tre månader efter operationen"
+    ],
+    [
+     "Under läkningen",
+     "Temporära tänder"
+    ],
+    [
+     "Implantatsystem",
+     "SIN (Intra-Lock-implantatet)"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Första frågan: kan tanden bli kvar?",
+     "p": [
+      "Ett implantat ersätter en tand som redan är förlorad eller inte går att rädda. Vi tycker inte att det är rätt att dra tänder som fortfarande går att använda för att kunna sätta in implantat. Därför är första steget alltid detsamma: vi undersöker om en rotfyllning eller en restaurering kan behålla tanden i din mun."
+     ]
+    },
+    {
+     "h": "Så går behandlingen till",
+     "liste": [
+      "Utvärdering. Vi undersöker dig och tar en panoramaröntgen på kliniken. När benet behöver ses i tre dimensioner kompletteras det med en tomografi.",
+      "Operation. Implantatet sätts in. Om benets bredd och täthet är goda kan detta göras vid samma tillfälle som tanduttagningen.",
+      "Temporära tänder. Du skickas inte hem med en lucka. Om benet är gott kan de temporära tänderna fästas på implantatet direkt.",
+      "Slutliga tänder. Cirka tre månader senare, när implantatet har vuxit fast i benet, tas avtrycket med en digital skanner och de slutliga tänderna sätts på plats."
+     ]
+    },
+    {
+     "h": "Enstaka tand eller hel båge",
+     "p": [
+      "Vi sätter in enstaka implantat och vi återställer hela tandbågar. För en hel båge använder vi i regel skruvförankrade tänder; cementerade kronor är till för restaureringar av några få enheter. När det inte finns tillräckligt med ben är korta implantat ett av alternativen vi tittar på."
+     ]
+    },
+    {
+     "h": "Ett exempel från kliniken",
+     "p": [
+      "En 65-årig patient kom med saknade bakre tänder i nedre högra käken. Vi satte in tre implantat och planerade en bro ovanpå. Avtrycket togs med den digitala skannern. Efter cirka tre månaders läkning framställdes zirkoniabron och sattes på plats på en dag."
+     ]
+    },
+    {
+     "h": "Vad som kan gå fel, och vad vi gör då",
+     "p": [
+      "Ett implantat kan misslyckas. Vanliga orsaker är inflammation runt implantatet, kraftigt rökande och dålig tandborstning. Ett misslyckat implantat kan göras om, ibland i en annan position. Det säger vi före behandlingen, inte efter."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Blir jag utan tänder medan implantatet läker?",
+     "c": "Nej. Under läkningstiden har du temporära tänder."
+    },
+    {
+     "s": "Hur lång tid tar en implantatbehandling?",
+     "c": "De slutliga tänderna sätts på plats cirka tre månader efter operationen, när implantatet har vuxit fast i benet."
+    },
+    {
+     "s": "Kan implantatet sättas in samma dag som tanden dras?",
+     "c": "Ja, när benets bredd och täthet är goda. Vi avgör det efter undersökningen och röntgenbilden."
+    },
+    {
+     "s": "Vilket implantatsystem använder ni?",
+     "c": "Vi använder SIN, Intra-Lock-implantatet. När behandlingen är klar får du ditt implantatkort. Dina röntgenbilder sparas på kliniken och vi tittar på dem tillsammans när du kommer."
+    },
+    {
+     "s": "Jag bor utomlands. Hur många gånger behöver jag komma?",
+     "c": "Behandlingen har två steg med cirka tre månader emellan: operationen och de slutliga tänderna. Skicka din röntgenbild på WhatsApp så berättar vi vad ditt fall kräver."
+    }
+   ],
+   "ilgili": [
+    "zirconia-crowns",
+    "root-canal-treatment"
+   ]
+  },
+  {
+   "id": "zirconia-crowns",
+   "slug": "zirkoniakronor",
+   "ad": "Zirkoniakronor",
+   "sorun": "Gamla eller slitna kronor",
+   "kisa": "Förnyade i monolitisk zirkonia, i en nyans som väljs för dig.",
+   "baslik": "Monolitiska zirkoniakronor i Şişli, Istanbul | Dt. Ekin Sipahi",
+   "aciklama": "Monolitiska zirkoniakronor för fram- och kindtänder hos tandläkare i Şişli, Istanbul. Digitalt avtryck, nyans vald för varje patient. Öppet varje dag 07:00–23:00.",
+   "h1": "Monolitiska zirkoniakronor, i en nyans som passar ditt ansikte.",
+   "giris": "Vi använder monolitisk zirkonia på alla tänder, framtänderna inräknade. Avtrycket är digitalt, nyansen väljs för dig och vi gör inte tänder som ser ut som vita kakelplattor.",
+   "konu": "zirkoniakronor",
+   "ozet": [
+    [
+     "Material",
+     "Monolitisk zirkonia, på fram- och kindtänder"
+    ],
+    [
+     "Avtryck",
+     "Digitalt, med en intraoral 3D-skanner"
+    ],
+    [
+     "Isättning",
+     "I de flesta fall en dag efter skanningen"
+    ],
+    [
+     "Nyans",
+     "Väljs för varje patient"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "När en krona är rätt svar",
+     "p": [
+      "En krona är till för en tand som har förlorat mycket av sin struktur, till exempel efter en stor fyllning eller en rotfyllning, och för gamla kronor som behöver bytas. Om tanden behöver en rotfyllning kommer den först; kronan görs efteråt. Vi slipar inte ner friska tänder utan anledning: när önskan bara är ett vackrare leende tittar vi först på kompositfasader."
+     ]
+    },
+    {
+     "h": "Varför monolitisk zirkonia",
+     "p": [
+      "Zirkonia är hårt och hållbart. Glaskeramik kan se lite mer lätt ut men är mer sprött. Vi anser att monolitisk zirkonia är det bättre materialet och använder det på alla tänder, även framtänderna."
+     ]
+    },
+    {
+     "h": "Nyans och form",
+     "p": [
+      "Det finns ingen standardnyans. Färgen väljs för varje person, och vi siktar på det mest naturliga resultatet snarare än det vitaste. Tändernas form väljs också med ditt ansikte i åtanke."
+     ]
+    },
+    {
+     "h": "Hur många dagar det tar",
+     "p": [
+      "Avtrycket tas digitalt med en 3D-skanner. Vårt samarbetslaboratorium arbetar också på helger, och i de flesta fall sätts kronorna på plats en dag efter skanningen. Fram till dess har du temporära tänder. Temporära tänder är bara till för utseendet: bit inte i hård mat med dem."
+     ]
+    },
+    {
+     "h": "Att sköta en krona",
+     "p": [
+      "En tand under en krona kan ändå få karies om den inte borstas, och det kan gå så långt att tanden går förlorad. Lukt under en krona kommer från dålig passform eller från karies under kronan; med en krona som passar väl är det i regel inget problem."
+     ]
+    }
+   ],
+   "vaka": "zirkonyum",
+   "sorular": [
+    {
+     "s": "Använder ni zirkonia även på framtänder?",
+     "c": "Ja. Vi använder monolitisk zirkonia på alla tänder, framtänderna inräknade."
+    },
+    {
+     "s": "Hur länge väntar jag på mina kronor?",
+     "c": "Avtrycket är digitalt och i de flesta fall sätts kronorna på plats en dag efter skanningen. Däremellan har du temporära tänder."
+    },
+    {
+     "s": "Kommer mina tänder att se för vita ut?",
+     "c": "Nej. Nyansen väljs för varje patient och vi siktar på ett naturligt resultat."
+    },
+    {
+     "s": "Kan tanden under en krona få karies?",
+     "c": "Ja, om den inte borstas och sköts. En krona ersätter inte tandborstning."
+    }
+   ],
+   "ilgili": [
+    "composite-veneers",
+    "dental-implants"
+   ]
+  },
+  {
+   "id": "composite-veneers",
+   "slug": "kompositfasader",
+   "ad": "Kompositfasader",
+   "sorun": "Ett leende du vill förändra",
+   "kisa": "Kompositfasader som sätts på utan att tänderna slipas ner.",
+   "baslik": "Kompositfasader utan nedslipning, Şişli Istanbul | Dt. Ekin Sipahi",
+   "aciklama": "Kompositfasader (bonding) som sätts på utan att tänderna slipas ner, hos tandläkare i Şişli, Istanbul. Designen provas i din mun innan något bestående görs.",
+   "h1": "Kompositfasader, utan att dina tänder slipas ner.",
+   "giris": "De flesta som ber oss om ett nytt leende vill ha rakare, vackrare tänder utan att tänderna slipas ner. Kompositfasader gör just det, och de är den estetiska behandling vi gör oftast.",
+   "konu": "kompositfasader",
+   "ozet": [
+    [
+     "Nedslipning av tanden",
+     "Ingen"
+    ],
+    [
+     "Besök",
+     "Vanligtvis två"
+    ],
+    [
+     "Material",
+     "Tokuyama Estelite Asteria och 3M-kompositer"
+    ],
+    [
+     "Innan något bestående görs",
+     "Designen provas i din mun"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Vad en kompositfasad är",
+     "p": [
+      "En kompositfasad, även kallad bonding, är ett tunt lager tandfärgad komposit som formas direkt på tanden. Tanden slipas inte ner. Den passar bra för lätt trånga tänder, mellanrum och slitna kanter."
+     ]
+    },
+    {
+     "h": "Du ser den innan du bestämmer dig",
+     "p": [
+      "Vi börjar med en provning i din egen mun. Du ser designen på dina tänder, och inget bestående görs förrän du godkänner den. Om det är något du inte gillar ändrar vi det tillsammans. Arbetet är oftast klart samma dag; du kommer tillbaka en gång till för polering."
+     ]
+    },
+    {
+     "h": "Komposit eller porslin?",
+     "p": [
+      "Porslins- och e.max-fasader kräver att 0,5 till 1 mm av tanden tas bort. Det finns ingen porslinsfasad som lämnar tanden helt orörd. Därför tycker vi inte att det är rätt att slipa ner unga patienters tänder bara för utseendets skull. Porslin överväger vi mer för äldre patienter med lite trångställning, och vi tittar också på vanor som tandpressning innan vi väljer."
+     ]
+    },
+    {
+     "h": "Hur länge de håller",
+     "p": [
+      "Med god skötsel och regelbundna tandrengöringar är polering ofta allt en kompositfasad behöver. Vi har patienter som kommer tillbaka efter tjugo år bara för att få sina fasader polerade. Ytliga fläckar tas bort genom polering vid rengöringsbesöket; själva färgen förändras inte bestående."
+     ]
+    }
+   ],
+   "vaka": "kompozit",
+   "sorular": [
+    {
+     "s": "Slipas mina tänder ner för kompositfasader?",
+     "c": "Nej. Kompositfasader sätts på utan att tänderna slipas ner."
+    },
+    {
+     "s": "Hur många besök tar kompositfasader?",
+     "c": "Vanligtvis klart samma dag, med ett besök till för polering. Designen provas först i din mun."
+    },
+    {
+     "s": "Kan porslinsfasader göras utan nedslipning?",
+     "c": "Nej. Porslins- och e.max-fasader kräver 0,5 till 1 mm nedslipning av tanden. Om du inte vill att tänderna slipas ner är komposit det bättre valet."
+    },
+    {
+     "s": "Missfärgas kompositfasader?",
+     "c": "Ytliga fläckar kan bildas, och de poleras bort vid rengöringsbesöket."
+    }
+   ],
+   "ilgili": [
+    "teeth-whitening",
+    "zirconia-crowns"
+   ]
+  },
+  {
+   "id": "root-canal-treatment",
+   "slug": "rotfyllning",
+   "ad": "Rotfyllning",
+   "sorun": "En tand du är rädd att förlora",
+   "kisa": "Oftast klar på ett besök, så att tanden blir kvar i din mun.",
+   "baslik": "Rotfyllning på ett besök, Şişli Istanbul | Dt. Ekin Sipahi",
+   "aciklama": "Rotfyllning hos tandläkare i Şişli, Istanbul, oftast klar på ett besök på 10 till 60 minuter. Målet är att behålla din egen tand. Öppet varje dag 07:00–23:00.",
+   "h1": "Rotfyllning, oftast på ett besök.",
+   "giris": "En rotfyllning är sättet att behålla en kraftigt kariesangripen eller smärtande tand i stället för att dra den. På vår klinik är den oftast klar på ett enda besök.",
+   "konu": "rotfyllning",
+   "ozet": [
+    [
+     "Besök",
+     "Vanligtvis ett"
+    ],
+    [
+     "Tid i stolen",
+     "10 till 60 minuter, beroende på kanalerna"
+    ],
+    [
+     "Att äta",
+     "När bedövningen har gått ur"
+    ],
+    [
+     "Graviditet och amning",
+     "Behandlingen kan göras"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "När du behöver en",
+     "p": [
+      "Lätt känslighet betyder oftast att karies närmar sig nerven. Om den lämnas kan den senare bli ett fall för rotfyllning; hur snabbt beror på hur djup kariesen är. När smärtan väl har börjat ska du inte vänta. Vi föreslår inga huskurer mot tandvärk: en värktablett kan lugna det en stund, men kariesen fortsätter att gå djupare."
+     ]
+    },
+    {
+     "h": "Hur lång tid det tar",
+     "p": [
+      "På vår klinik tar en rotfyllning mellan 10 minuter och en timme och blir klar på ett besök. Kindtänder med flera eller krökta kanaler tar längre tid. Du kan äta när bedövningen har gått ur. En viss känslighet efteråt kan förekomma när mycket av tanden har förstörts."
+     ]
+    },
+    {
+     "h": "Böld och svullnad",
+     "p": [
+      "En tand med böld behandlas med en rotfyllning som också dränerar infektionen. Enbart antibiotika löser det inte, och vi skriver ut det bara när röntgenbilden visar en anledning. Om tanden inte går att rädda dras den; det beslutet fattas efter undersökningen. Svullnad som sprider sig mot ögat eller halsen, eller svårigheter att andas eller svälja, kräver att du genast åker till en akutmottagning."
+     ]
+    },
+    {
+     "h": "Efter rotfyllningen",
+     "p": [
+      "Om tanden har förlorat mycket av sin struktur täcks den med en krona efter rotfyllningen, i den ordningen. En rotfyllning som har misslyckats kan behandlas om. Vissa tänder går inte att rädda andra gången; det beror på tanden och benet runt den, och vi berättar hur det ligger till."
+     ]
+    },
+    {
+     "h": "Ett exempel från kliniken",
+     "p": [
+      "En patient kom till oss efter ett slag mot en framtand. Rotfyllningen blev klar på två besök. Tanden hade mörknat, så den ljusades upp inifrån under några besök till, utan att leendets utseende förändrades."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Hur många besök tar en rotfyllning?",
+     "c": "Vanligtvis ett. Det tar mellan 10 minuter och en timme beroende på kanalerna."
+    },
+    {
+     "s": "När kan jag äta efter en rotfyllning?",
+     "c": "När bedövningen har gått ur."
+    },
+    {
+     "s": "Kan en rotfyllning göras under graviditet?",
+     "c": "Ja. Rotfyllning och fyllningar kan göras under graviditet och amning."
+    },
+    {
+     "s": "Kan en misslyckad rotfyllning behandlas om?",
+     "c": "Ja, en omrotfyllning är möjlig. Vissa tänder går inte att rädda; vi berättar efter undersökningen och röntgenbilden."
+    }
+   ],
+   "ilgili": [
+    "zirconia-crowns",
+    "wisdom-tooth-removal"
+   ]
+  },
+  {
+   "id": "wisdom-tooth-removal",
+   "slug": "utdragning-av-visdomstand",
+   "ad": "Utdragning av visdomstand",
+   "sorun": "En besvärlig visdomstand",
+   "kisa": "Den som gör ont dras. Den som inte besvärar lämnas ifred.",
+   "baslik": "Utdragning av visdomstand i Şişli, Istanbul | Dt. Ekin Sipahi",
+   "aciklama": "Utdragning av visdomstand hos tandläkare i Şişli, Istanbul. Smärtande visdomständer dras, tysta lämnas ifred. Öppet varje dag 07:00–23:00, söndagar inkluderade.",
+   "h1": "Visdomständer: den som gör ont dras, den tysta får vara kvar.",
+   "giris": "En visdomstand som gör ont behöver dras; inget annat lugnar den. En visdomstand som inte besvärar behöver inte röras.",
+   "konu": "en visdomstand",
+   "ozet": [
+    [
+     "Tid för uttagning",
+     "1 till 20 minuter, beroende på tandens läge"
+    ],
+    [
+     "Bedövning",
+     "Går ur inom cirka två timmar"
+    ],
+    [
+     "Stygn",
+     "Först efter svåra uttagningar"
+    ],
+    [
+     "Idrott",
+     "Efter 48 timmar"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Dra den eller lämna den?",
+     "p": [
+      "Smärta från en visdomstand strålar ut mot örat, halsen och hela ansiktssidan. När det händer dras tanden. Om din visdomstand inte orsakar smärta eller skada drar vi den inte bara för att den finns där."
+     ]
+    },
+    {
+     "h": "Hur svår uttagningen är",
+     "p": [
+      "En uttagning tar allt från en minut till tjugo minuter. Ju mer tanden lutar, desto svårare är den; svårast är tänder vars krona är vänd bakåt, och tänder som ligger på sidan. Vi berättar vilken sort din är efter röntgenbilden."
+     ]
+    },
+    {
+     "h": "De första dagarna efteråt",
+     "liste": [
+      "Spotta inte. Lätt sipprande sväljs. Att spotta är en vanlig orsak till blödning som inte upphör.",
+      "Inget mycket varmt eller mycket kallt. Inget te och ingen alkohol.",
+      "Rök så lite som möjligt, och inte alls under åtminstone första dagen.",
+      "Tugga inte på den sidan. Borsta som vanligt och håll området rent.",
+      "Använd is efter en svår uttagning, för att hålla svullnaden nere.",
+      "Smärtan varar några dagar; efter en kirurgisk uttagning kan den vara upp till en vecka.",
+      "Om blödningen är kraftig, eller bedövningen inte har gått ur efter två timmar, kontakta oss."
+     ]
+    },
+    {
+     "h": "Smärta som börjar några dagar senare",
+     "p": [
+      "Smärta som börjar ett till tre dagar efter uttagningen, med ett tomt utseende i tandgropen, är en torr alveol. Att spotta, rökning och att dricka med sugrör är de vanliga orsakerna. Kom tillbaka så behandlar vi det."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Ska varje visdomstand dras?",
+     "c": "Nej. En visdomstand som gör ont dras. En som inte besvärar lämnas ifred."
+    },
+    {
+     "s": "Hur lång tid tar det att dra en visdomstand?",
+     "c": "Från en minut till cirka tjugo, beroende på hur tanden ligger."
+    },
+    {
+     "s": "Kan jag få en visdomstand utdragen en söndag?",
+     "c": "Ja. Kliniken är öppen varje dag från 07:00 till 23:00, och på söndagar kommer de flesta av våra patienter på grund av smärta."
+    },
+    {
+     "s": "När kan jag idrotta efter uttagningen?",
+     "c": "Efter 48 timmar."
+    }
+   ],
+   "ilgili": [
+    "root-canal-treatment",
+    "dental-implants"
+   ]
+  },
+  {
+   "id": "teeth-whitening",
+   "slug": "tandblekning",
+   "ad": "Tandblekning",
+   "sorun": "Tänder som har mörknat",
+   "kisa": "Blekning som görs på kliniken, vid ett tillfälle på cirka en timme.",
+   "baslik": "Tandblekning på kliniken i Şişli, Istanbul | Dt. Ekin Sipahi",
+   "aciklama": "Tandblekning som görs på kliniken vid ett tillfälle på cirka en timme, hos tandläkare i Şişli, Istanbul. Vem den passar, hur länge den håller och vad man ska undvika efteråt.",
+   "h1": "Tandblekning, gjord på kliniken på cirka en timme.",
+   "giris": "Vi blekar tänder på kliniken, vid ett enda tillfälle. Vi ger inte ut blekskenor att använda hemma.",
+   "konu": "tandblekning",
+   "ozet": [
+    [
+     "Var",
+     "På kliniken"
+    ],
+    [
+     "Tillfälle",
+     "Ett, cirka en timme"
+    ],
+    [
+     "Material",
+     "Biowhiten"
+    ],
+    [
+     "Efteråt",
+     "Undvik mat och dryck som färgar i en vecka"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Är blekning skadlig?",
+     "p": [
+      "Blekning som görs på rätt sätt skadar inte tänderna. Känsligheten efteråt beror mycket på vilket material som används. Vi använder Biowhiten."
+     ]
+    },
+    {
+     "h": "Vem som bör vänta",
+     "p": [
+      "Vi blekar inte tänder som redan är mycket känsliga. Först behandlas orsaken till känsligheten, till exempel med fyllningar eller ett litet ingrepp på tandköttet, och efter det kan blekning bli möjlig."
+     ]
+    },
+    {
+     "h": "Hur länge den håller",
+     "p": [
+      "Det varierar från person till person: det kan vara tre månader eller ett år, och i genomsnitt ett till två år. Rökning, hur mycket te och kaffe du dricker, och tandsten förkortar det. Blekningen kan göras om."
+     ]
+    },
+    {
+     "h": "Efter behandlingen",
+     "p": [
+      "Håll dig undan från sådant som färgar, till exempel rödvin, i en vecka. Om målet är en annan form och inte bara en ljusare färg kan kompositfasader vara det bättre svaret, och det säger vi då."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Hur lång tid tar blekningen?",
+     "c": "Ett tillfälle på cirka en timme, på kliniken."
+    },
+    {
+     "s": "Ger ni ut blekskenor för hemmabruk?",
+     "c": "Nej. Vi blekar bara på kliniken."
+    },
+    {
+     "s": "Hur länge håller resultatet?",
+     "c": "I genomsnitt ett till två år. Rökning, te, kaffe och tandsten förkortar det."
+    },
+    {
+     "s": "Mina tänder är mycket känsliga. Kan jag få dem blekta?",
+     "c": "Inte direkt. Orsaken till känsligheten behandlas först; blekning kan vara möjlig efteråt."
+    }
+   ],
+   "ilgili": [
+    "composite-veneers",
+    "zirconia-crowns"
+   ]
+  }
+ ],
+ "vakalar": {
+  "zirkonyum": [
+   {
+    "baslik": "Gamla kronor, förnyade",
+    "metin": "Före: slitna överkäkskronor och missfärgade tänder i underkäken. Efter: båda förnyade i monolitisk zirkonia.",
+    "once": "/img/zirkonyum-once.webp",
+    "sonra": "/img/zirkonyum-sonra.webp"
+   },
+   {
+    "baslik": "Slitna och missfärgade tänder",
+    "metin": "Före: missfärgning, slitage och flisade kanter. Efter: leendet återuppbyggt i monolitisk zirkonia, med nyansen hållen naturlig.",
+    "once": "/img/zirkonyum-2-once.webp",
+    "sonra": "/img/zirkonyum-2-sonra.webp"
+   }
+  ],
+  "kompozit": [
+   {
+    "baslik": "Ett nytt leende, inga tänder nedslipade",
+    "metin": "Tänderna slipades inte ner alls. Bara komposit användes.",
+    "once": "/img/kompozit-once.webp",
+    "sonra": "/img/kompozit-sonra.webp"
+   }
+  ],
+  "kanal": [
+   {
+    "baslik": "En framtand som mörknade efter ett slag",
+    "metin": "Rotfyllning på två besök, därefter ljusades tanden upp inifrån under några besök till.",
+    "once": "/img/kanal-once.webp",
+    "sonra": "/img/kanal-sonra.webp"
+   }
+  ]
+ }
+}

@@ -1,0 +1,537 @@
+{
+ "sayfalar": [
+  {
+   "id": "dental-implants",
+   "slug": "implanty-dentystyczne",
+   "ad": "Implanty dentystyczne",
+   "sorun": "Brakujące zęby",
+   "kisa": "Implanty planowane na skanie cyfrowym, z zębami tymczasowymi w czasie gojenia.",
+   "baslik": "Implanty dentystyczne w Şişli, Stambuł | Dt. Ekin Sipahi",
+   "aciklama": "Implanty dentystyczne planowane na zdjęciu panoramicznym i skanie cyfrowym w klinice stomatologicznej w Stambule, w Şişli. Zęby tymczasowe w czasie gojenia. Czynne codziennie 07:00–23:00.",
+   "h1": "Implanty dentystyczne, planowane na skanie cyfrowym.",
+   "giris": "Zanim zaczniemy mówić o implancie, sprawdzamy, czy własny ząb da się zachować. Gdy się nie da, implant planujemy na zdjęciu rentgenowskim i skanie cyfrowym, a na czas gojenia dostajesz zęby tymczasowe.",
+   "konu": "implanty dentystyczne",
+   "ozet": [
+    [
+     "Planowanie",
+     "Zdjęcie panoramiczne w klinice, tomografia, gdy kość trzeba obejrzeć w 3D, wycisk cyfrowy"
+    ],
+    [
+     "Zęby docelowe",
+     "Około trzech miesięcy po zabiegu"
+    ],
+    [
+     "W czasie gojenia",
+     "Zęby tymczasowe"
+    ],
+    [
+     "System implantów",
+     "SIN (implant Intra-Lock)"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Na początek: czy ząb może zostać?",
+     "p": [
+      "Implant zastępuje ząb, który został już utracony albo którego nie da się uratować. Nie uważamy za słuszne usuwanie zębów, które jeszcze służą, po to, by wszczepić implanty. Dlatego pierwszy krok jest zawsze ten sam: sprawdzamy, czy leczenie kanałowe lub odbudowa pozwolą zatrzymać ząb w Twoich ustach."
+     ]
+    },
+    {
+     "h": "Jak przebiega leczenie",
+     "liste": [
+      "Ocena. Badamy Cię i robimy w klinice zdjęcie panoramiczne. Gdy kość trzeba obejrzeć w trzech wymiarach, dodajemy tomografię.",
+      "Zabieg. Wszczepiamy implant. Jeśli szerokość i gęstość kości są dobre, można to zrobić podczas tej samej wizyty co usunięcie zęba.",
+      "Zęby tymczasowe. Nie odsyłamy Cię do domu z luką. Jeśli kość jest dobra, zęby tymczasowe można zamocować na implancie od razu.",
+      "Zęby docelowe. Po około trzech miesiącach, gdy implant zrósł się z kością, wycisk pobieramy skanerem cyfrowym i zakładamy zęby docelowe."
+     ]
+    },
+    {
+     "h": "Jeden ząb albo cały łuk",
+     "p": [
+      "Wszczepiamy pojedyncze implanty i odbudowujemy całe łuki. W przypadku całego łuku zwykle stosujemy zęby przykręcane; korony cementowane są do odbudów obejmujących kilka zębów. Gdy kości jest za mało, jedną z opcji, które rozważamy, są implanty krótkie."
+     ]
+    },
+    {
+     "h": "Przykład z kliniki",
+     "p": [
+      "Przyszedł do nas 65-letni pacjent, któremu brakowało tylnych zębów w prawej żuchwie. Wszczepiliśmy trzy implanty i zaplanowaliśmy na nich most. Wycisk pobraliśmy skanerem cyfrowym. Po około trzech miesiącach gojenia most z cyrkonu został przygotowany i założony w ciągu jednego dnia."
+     ]
+    },
+    {
+     "h": "Co może pójść źle i co wtedy robimy",
+     "p": [
+      "Implant może się nie przyjąć. Zwykle przyczyną jest zapalenie wokół implantu, intensywne palenie i słaba higiena. Implant, który się nie przyjął, można wszczepić ponownie, czasem w innym miejscu. Mówimy Ci o tym przed leczeniem, a nie po."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Czy będę bez zębów, kiedy implant się goi?",
+     "c": "Nie. W czasie gojenia nosisz zęby tymczasowe."
+    },
+    {
+     "s": "Jak długo trwa leczenie implantologiczne?",
+     "c": "Zęby docelowe zakładamy około trzech miesięcy po zabiegu, gdy implant zrośnie się z kością."
+    },
+    {
+     "s": "Czy implant można wszczepić w dniu usunięcia zęba?",
+     "c": "Tak, gdy szerokość i gęstość kości są dobre. Decydujemy po badaniu i zdjęciu rentgenowskim."
+    },
+    {
+     "s": "Jakiego systemu implantów używacie?",
+     "c": "Używamy SIN, implantu Intra-Lock. Po zakończeniu leczenia dostajesz kartę implantu. Twoje zdjęcia rentgenowskie przechowujemy w klinice i oglądamy je razem, gdy przychodzisz."
+    },
+    {
+     "s": "Mieszkam za granicą. Ile razy muszę przyjechać?",
+     "c": "Leczenie ma dwa etapy w odstępie około trzech miesięcy: zabieg i zęby docelowe. Wyślij nam zdjęcie rentgenowskie na WhatsAppie, a powiemy, czego potrzebuje Twój przypadek."
+    }
+   ],
+   "ilgili": [
+    "zirconia-crowns",
+    "root-canal-treatment"
+   ]
+  },
+  {
+   "id": "zirconia-crowns",
+   "slug": "korony-cyrkonowe",
+   "ad": "Korony cyrkonowe",
+   "sorun": "Stare lub zużyte korony",
+   "kisa": "Wymienione na korony z cyrkonu monolitycznego, w odcieniu dobranym dla Ciebie.",
+   "baslik": "Korony z cyrkonu monolitycznego w Şişli, Stambuł | Dt. Ekin Sipahi",
+   "aciklama": "Korony z cyrkonu monolitycznego na zęby przednie i tylne w Şişli w Stambule. Wycisk cyfrowy, odcień dobrany dla każdego pacjenta. Czynne codziennie 07:00–23:00.",
+   "h1": "Korony z cyrkonu monolitycznego, w odcieniu pasującym do Twojej twarzy.",
+   "giris": "Cyrkon monolityczny stosujemy na wszystkich zębach, także na przednich. Wycisk jest cyfrowy, odcień jest dobrany dla Ciebie, a my nie robimy zębów przypominających białe kafelki.",
+   "konu": "korony cyrkonowe",
+   "ozet": [
+    [
+     "Materiał",
+     "Cyrkon monolityczny, na zęby przednie i tylne"
+    ],
+    [
+     "Wycisk",
+     "Cyfrowy, skanerem wewnątrzustnym 3D"
+    ],
+    [
+     "Zakładanie",
+     "W większości przypadków dzień po skanie"
+    ],
+    [
+     "Odcień",
+     "Dobrany dla każdego pacjenta"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Kiedy korona jest właściwym rozwiązaniem",
+     "p": [
+      "Korona jest dla zęba, który stracił dużo swojej struktury, na przykład po dużym wypełnieniu lub leczeniu kanałowym, oraz dla starych koron, które trzeba wymienić. Jeśli ząb wymaga leczenia kanałowego, ono idzie pierwsze; korona powstaje potem. Nie szlifujemy zdrowych zębów bez powodu: gdy chodzi tylko o ładniejszy uśmiech, najpierw rozważamy licówki kompozytowe."
+     ]
+    },
+    {
+     "h": "Dlaczego cyrkon monolityczny",
+     "p": [
+      "Cyrkon jest twardy i trwały. Ceramika szklana może wyglądać nieco delikatniej, ale jest bardziej krucha. Uważamy cyrkon monolityczny za lepszy materiał i stosujemy go na każdym zębie, także na przednich."
+     ]
+    },
+    {
+     "h": "Odcień i kształt",
+     "p": [
+      "Nie ma jednego standardowego odcienia. Kolor dobieramy dla każdej osoby, a naszym celem jest najbardziej naturalny efekt, nie najbielszy. Kształt zębów dobieramy też z myślą o Twojej twarzy."
+     ]
+    },
+    {
+     "h": "Ile to trwa",
+     "p": [
+      "Wycisk pobieramy cyfrowo skanerem 3D. Nasze laboratorium partnerskie pracuje także w weekendy, więc w większości przypadków korony zakładamy dzień po skanie. Do tego czasu nosisz zęby tymczasowe. Zęby tymczasowe są tylko dla wyglądu: nie gryź nimi twardych pokarmów."
+     ]
+    },
+    {
+     "h": "Dbanie o koronę",
+     "p": [
+      "Ząb pod koroną może się psuć, jeśli nie jest szczotkowany, i może to doprowadzić nawet do utraty zęba. Zapach spod korony pochodzi ze słabego dopasowania albo z próchnicy pod spodem; przy dobrze dopasowanej koronie zwykle nie ma z tym problemu."
+     ]
+    }
+   ],
+   "vaka": "zirkonyum",
+   "sorular": [
+    {
+     "s": "Czy cyrkon stosujecie także na zęby przednie?",
+     "c": "Tak. Cyrkon monolityczny stosujemy na wszystkich zębach, także na przednich."
+    },
+    {
+     "s": "Jak długo czeka się na korony?",
+     "c": "Wycisk jest cyfrowy, a w większości przypadków korony zakładamy dzień po skanie. W międzyczasie nosisz zęby tymczasowe."
+    },
+    {
+     "s": "Czy moje zęby nie będą wyglądać zbyt biało?",
+     "c": "Nie. Odcień jest dobrany dla każdego pacjenta, a naszym celem jest naturalny efekt."
+    },
+    {
+     "s": "Czy ząb pod koroną może się zepsuć?",
+     "c": "Tak, jeśli nie jest szczotkowany i pielęgnowany. Korona nie zastępuje mycia zębów."
+    }
+   ],
+   "ilgili": [
+    "composite-veneers",
+    "dental-implants"
+   ]
+  },
+  {
+   "id": "composite-veneers",
+   "slug": "licowki-kompozytowe",
+   "ad": "Licówki kompozytowe",
+   "sorun": "Uśmiech, który chcesz zmienić",
+   "kisa": "Licówki kompozytowe zakładane bez szlifowania zębów.",
+   "baslik": "Licówki kompozytowe bez szlifowania zębów, Şişli, Stambuł | Dt. Ekin Sipahi",
+   "aciklama": "Licówki kompozytowe (bonding) zakładane bez szlifowania zębów w Şişli w Stambule. Projekt jest sprawdzany w Twoich ustach, zanim zrobimy cokolwiek trwałego.",
+   "h1": "Licówki kompozytowe, zakładane bez szlifowania zębów.",
+   "giris": "Większość osób, które proszą nas o nowy uśmiech, chce równiejszych, ładniejszych zębów bez ich szlifowania. Licówki kompozytowe właśnie to dają i jest to zabieg estetyczny, który wykonujemy najczęściej.",
+   "konu": "licówki kompozytowe",
+   "ozet": [
+    [
+     "Szlifowanie zębów",
+     "Brak"
+    ],
+    [
+     "Wizyty",
+     "Zwykle dwie"
+    ],
+    [
+     "Materiały",
+     "Tokuyama Estelite Asteria i kompozyty 3M"
+    ],
+    [
+     "Zanim zrobimy coś trwałego",
+     "Projekt jest sprawdzany w Twoich ustach"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Czym jest licówka kompozytowa",
+     "p": [
+      "Licówka kompozytowa, zwana też bondingiem, to cienka warstwa kompozytu w kolorze zęba, kształtowana bezpośrednio na zębie. Ząb nie jest szlifowany. Dobrze nadaje się do lekko stłoczonych zębów, szpar i startych krawędzi."
+     ]
+    },
+    {
+     "h": "Widzisz efekt, zanim zdecydujesz",
+     "p": [
+      "Zaczynamy od próby w Twoich własnych ustach. Widzisz projekt na swoich zębach i nic trwałego nie jest robione, dopóki go nie zaakceptujesz. Jeśli coś Ci się nie podoba, zmieniamy to razem. Praca jest zwykle gotowa tego samego dnia; wracasz jeszcze raz na polerowanie."
+     ]
+    },
+    {
+     "h": "Kompozyt czy porcelana?",
+     "p": [
+      "Licówki porcelanowe i e.max wymagają zeszlifowania 0,5 do 1 mm zęba. Nie istnieje licówka porcelanowa, która zostawia ząb całkowicie nietknięty. Dlatego nie uważamy za słuszne szlifowanie zębów młodych pacjentów tylko po to, by lepiej wyglądały. Porcelanę rozważamy raczej u starszych pacjentów z niewielkim stłoczeniem, a przed wyborem zwracamy uwagę także na nawyki, takie jak zaciskanie zębów."
+     ]
+    },
+    {
+     "h": "Jak długo wytrzymują",
+     "p": [
+      "Przy dobrej pielęgnacji i regularnych wizytach higienizacyjnych licówka kompozytowa często wymaga tylko wypolerowania. Mamy pacjentów, którzy wracają po dwudziestu latach tylko po to, by wypolerować swoje licówki. Osady na powierzchni usuwamy polerowaniem podczas wizyty higienizacyjnej; sam kolor nie zmienia się trwale."
+     ]
+    }
+   ],
+   "vaka": "kompozit",
+   "sorular": [
+    {
+     "s": "Czy do licówek kompozytowych szlifuje się zęby?",
+     "c": "Nie. Licówki kompozytowe zakładamy bez szlifowania zębów."
+    },
+    {
+     "s": "Ile wizyt trwają licówki kompozytowe?",
+     "c": "Zwykle praca jest gotowa tego samego dnia, a jedna dodatkowa wizyta służy polerowaniu. Projekt najpierw sprawdzamy w Twoich ustach."
+    },
+    {
+     "s": "Czy licówki porcelanowe można zrobić bez szlifowania?",
+     "c": "Nie. Licówki porcelanowe i e.max wymagają zeszlifowania 0,5 do 1 mm zęba. Jeśli nie chcesz szlifowania zębów, lepszym wyborem jest kompozyt."
+    },
+    {
+     "s": "Czy licówki kompozytowe się przebarwiają?",
+     "c": "Na powierzchni mogą powstawać osady, które usuwamy polerowaniem podczas wizyty higienizacyjnej."
+    }
+   ],
+   "ilgili": [
+    "teeth-whitening",
+    "zirconia-crowns"
+   ]
+  },
+  {
+   "id": "root-canal-treatment",
+   "slug": "leczenie-kanalowe",
+   "ad": "Leczenie kanałowe",
+   "sorun": "Ząb, który boisz się stracić",
+   "kisa": "Zwykle kończy się podczas jednej wizyty, więc ząb zostaje w Twoich ustach.",
+   "baslik": "Leczenie kanałowe w jednej wizycie, Şişli, Stambuł | Dt. Ekin Sipahi",
+   "aciklama": "Leczenie kanałowe w Şişli w Stambule, zwykle kończy się podczas jednej wizyty trwającej od 10 do 60 minut. Celem jest zachowanie własnego zęba. Czynne codziennie 07:00–23:00.",
+   "h1": "Leczenie kanałowe, zwykle w jednej wizycie.",
+   "giris": "Leczenie kanałowe to sposób, by mocno zniszczony lub bolący ząb zachować, zamiast go usuwać. W naszej klinice zwykle kończy się podczas jednej wizyty.",
+   "konu": "leczenie kanałowe",
+   "ozet": [
+    [
+     "Wizyty",
+     "Zwykle jedna"
+    ],
+    [
+     "Czas przy fotelu",
+     "Od 10 do 60 minut, zależnie od kanałów"
+    ],
+    [
+     "Jedzenie",
+     "Gdy minie znieczulenie"
+    ],
+    [
+     "Ciąża i karmienie piersią",
+     "Leczenie można wykonać"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Kiedy jest potrzebne",
+     "p": [
+      "Lekka nadwrażliwość zwykle oznacza, że próchnica zbliża się do nerwu. Jeśli się jej nie leczy, z czasem może dojść do leczenia kanałowego; jak szybko, zależy od głębokości próchnicy. Gdy ból już się pojawił, nie czekaj. Nie polecamy domowych sposobów na ból zęba: środek przeciwbólowy może na jakiś czas uspokoić ból, ale próchnica wciąż idzie głębiej."
+     ]
+    },
+    {
+     "h": "Ile to trwa",
+     "p": [
+      "W naszej klinice leczenie kanałowe trwa od 10 minut do godziny i kończy się podczas jednej wizyty. Zęby tylne z kilkoma lub zakrzywionymi kanałami wymagają więcej czasu. Jeść możesz, gdy minie znieczulenie. Po zabiegu może się pojawić nadwrażliwość, gdy duża część zęba była zniszczona."
+     ]
+    },
+    {
+     "h": "Ropień i obrzęk",
+     "p": [
+      "Ząb z ropniem leczymy kanałowo, co jednocześnie odprowadza zakażenie. Same antybiotyki nie rozwiązują problemu, a przepisujemy je tylko wtedy, gdy zdjęcie rentgenowskie to uzasadnia. Jeśli ząba nie da się uratować, usuwamy go; decyzję podejmujemy po badaniu. Obrzęk rozszerzający się w stronę oka lub szyi albo trudności z oddychaniem czy połykaniem wymagają natychmiastowej pomocy w szpitalu."
+     ]
+    },
+    {
+     "h": "Po leczeniu kanałowym",
+     "p": [
+      "Jeśli ząb stracił dużo swojej struktury, po leczeniu kanałowym zakrywamy go koroną, właśnie w takiej kolejności. Nieudane leczenie kanałowe można powtórzyć. Niektórych zębów nie da się uratować za drugim razem; zależy to od zęba i kości wokół niego, a my mówimy, jak jest w Twoim przypadku."
+     ]
+    },
+    {
+     "h": "Przykład z kliniki",
+     "p": [
+      "Pacjent przyszedł do nas po uderzeniu w ząb przedni. Leczenie kanałowe zakończyliśmy w dwóch wizytach. Ząb ściemniał, więc przez kilka kolejnych wizyt rozjaśnialiśmy go od środka, nie zmieniając wyglądu uśmiechu."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Ile wizyt trwa leczenie kanałowe?",
+     "c": "Zwykle jedną. Trwa od 10 minut do godziny, zależnie od kanałów."
+    },
+    {
+     "s": "Kiedy mogę jeść po leczeniu kanałowym?",
+     "c": "Gdy minie znieczulenie."
+    },
+    {
+     "s": "Czy leczenie kanałowe można wykonać w ciąży?",
+     "c": "Tak. Leczenie kanałowe i wypełnienia można wykonywać w czasie ciąży i karmienia piersią."
+    },
+    {
+     "s": "Czy nieudane leczenie kanałowe można powtórzyć?",
+     "c": "Tak, ponowne leczenie jest możliwe. Niektórych zębów nie da się uratować; powiemy to po badaniu i zdjęciu rentgenowskim."
+    }
+   ],
+   "ilgili": [
+    "zirconia-crowns",
+    "wisdom-tooth-removal"
+   ]
+  },
+  {
+   "id": "wisdom-tooth-removal",
+   "slug": "usuwanie-zebow-madrosci",
+   "ad": "Usuwanie zęba mądrości",
+   "sorun": "Dokuczliwy ząb mądrości",
+   "kisa": "Ten, który boli, jest usuwany. Ten, który nie sprawia kłopotu, zostaje.",
+   "baslik": "Usuwanie zębów mądrości w Şişli, Stambuł | Dt. Ekin Sipahi",
+   "aciklama": "Usuwanie zębów mądrości w Şişli w Stambule. Bolące zęby mądrości usuwamy, spokojne zostawiamy. Czynne codziennie 07:00–23:00, także w niedziele.",
+   "h1": "Zęby mądrości: ten, który boli, wychodzi, spokojny zostaje.",
+   "giris": "Ząb mądrości, który boli, trzeba usunąć; nic innego tego nie uspokoi. Ząb mądrości, który nie sprawia kłopotu, nie wymaga ruszania.",
+   "konu": "ząb mądrości",
+   "ozet": [
+    [
+     "Czas usuwania",
+     "Od 1 do 20 minut, zależnie od ułożenia zęba"
+    ],
+    [
+     "Znieczulenie",
+     "Mija po około dwóch godzinach"
+    ],
+    [
+     "Szwy",
+     "Tylko po trudnych usunięciach"
+    ],
+    [
+     "Sport",
+     "Po 48 godzinach"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Usunąć czy zostawić?",
+     "p": [
+      "Ból zęba mądrości promieniuje do ucha, gardła i całej strony twarzy. Wtedy ząb usuwamy. Jeśli Twój ząb mądrości nie boli i nie wyrządza szkód, nie usuwamy go tylko dlatego, że jest."
+     ]
+    },
+    {
+     "h": "Jak trudne jest usunięcie",
+     "p": [
+      "Usunięcie trwa od minuty do dwudziestu minut. Im bardziej ząb jest pochylony, tym trudniej; najtrudniejsze są zęby, których korona jest skierowana do tyłu, i zęby leżące na boku. Po zdjęciu rentgenowskim mówimy, z jakim zębem mamy do czynienia."
+     ]
+    },
+    {
+     "h": "Pierwsze dni po zabiegu",
+     "liste": [
+      "Nie pluj. Lekką wydzielinę połykaj. Plucie to częsta przyczyna krwawienia, które nie ustaje.",
+      "Nic bardzo gorącego ani bardzo zimnego. Bez herbaty i bez alkoholu.",
+      "Pal jak najmniej, a w pierwszej dobie wcale.",
+      "Nie żuj po tej stronie. Szczotkuj zęby jak zwykle i dbaj o czystość tego miejsca.",
+      "Po trudnym usunięciu przykładaj lód, by ograniczyć obrzęk.",
+      "Ból trwa kilka dni; po usunięciu chirurgicznym może trwać do tygodnia.",
+      "Jeśli krwawienie jest silne albo znieczulenie nie minęło po dwóch godzinach, skontaktuj się z nami."
+     ]
+    },
+    {
+     "h": "Ból, który zaczyna się po kilku dniach",
+     "p": [
+      "Ból, który zaczyna się jeden do trzech dni po usunięciu, gdy zagłębienie wygląda na puste, to suchy zębodół. Zwykle powodują go plucie, intensywne palenie i picie przez słomkę. Wróć do nas, a go wyleczymy."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Czy każdy ząb mądrości trzeba usunąć?",
+     "c": "Nie. Ząb mądrości, który boli, usuwamy. Ten, który nie sprawia kłopotu, zostaje."
+    },
+    {
+     "s": "Ile trwa usunięcie zęba mądrości?",
+     "c": "Od jednej minuty do około dwudziestu, zależnie od ułożenia zęba."
+    },
+    {
+     "s": "Czy ząb mądrości można usunąć w niedzielę?",
+     "c": "Tak. Klinika jest czynna codziennie od 07:00 do 23:00, a w niedziele większość pacjentów przychodzi z powodu bólu."
+    },
+    {
+     "s": "Kiedy mogę uprawiać sport po usunięciu?",
+     "c": "Po 48 godzinach."
+    }
+   ],
+   "ilgili": [
+    "root-canal-treatment",
+    "dental-implants"
+   ]
+  },
+  {
+   "id": "teeth-whitening",
+   "slug": "wybielanie-zebow",
+   "ad": "Wybielanie zębów",
+   "sorun": "Zęby, które pociemniały",
+   "kisa": "Wybielanie w klinice, podczas jednej wizyty trwającej około godziny.",
+   "baslik": "Wybielanie zębów w klinice w Şişli, Stambuł | Dt. Ekin Sipahi",
+   "aciklama": "Wybielanie zębów w klinice, podczas jednej wizyty trwającej około godziny, w Şişli w Stambule. Dla kogo jest, jak długo działa i czego unikać po zabiegu.",
+   "h1": "Wybielanie zębów w klinice, w około godzinę.",
+   "giris": "Zęby wybielamy w klinice, podczas jednej wizyty. Nie wydajemy nakładek do wybielania w domu.",
+   "konu": "wybielanie zębów",
+   "ozet": [
+    [
+     "Gdzie",
+     "W klinice"
+    ],
+    [
+     "Wizyta",
+     "Jedna, około godziny"
+    ],
+    [
+     "Materiał",
+     "Biowhiten"
+    ],
+    [
+     "Po zabiegu",
+     "Przez tydzień unikaj jedzenia i napojów, które barwią"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Czy wybielanie szkodzi?",
+     "p": [
+      "Prawidłowo wykonane wybielanie nie szkodzi zębom. Nadwrażliwość po zabiegu w dużej mierze zależy od użytego materiału. My używamy Biowhiten."
+     ]
+    },
+    {
+     "h": "Kto powinien poczekać",
+     "p": [
+      "Nie wybielamy zębów, które są już bardzo wrażliwe. Najpierw leczymy przyczynę nadwrażliwości, na przykład wypełnieniami lub niewielkim zabiegiem na dziąśle, a po nim wybielanie może stać się możliwe."
+     ]
+    },
+    {
+     "h": "Jak długo działa",
+     "p": [
+      "To zależy od osoby: może to być trzy miesiące albo rok, a przeciętnie od roku do dwóch lat. Skracają to palenie, ilość wypijanej herbaty i kawy oraz kamień nazębny. Wybielanie można powtórzyć."
+     ]
+    },
+    {
+     "h": "Po wizycie",
+     "p": [
+      "Przez tydzień unikaj rzeczy, które barwią, na przykład czerwonego wina. Jeśli oprócz jaśniejszego koloru zależy Ci na innym kształcie, lepszym rozwiązaniem mogą być licówki kompozytowe i wtedy Ci to powiemy."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Ile trwa wybielanie?",
+     "c": "Jedną wizytę, około godziny, w klinice."
+    },
+    {
+     "s": "Czy wydajecie nakładki do wybielania w domu?",
+     "c": "Nie. Wybielamy tylko w klinice."
+    },
+    {
+     "s": "Jak długo utrzymuje się efekt?",
+     "c": "Przeciętnie od roku do dwóch lat. Skracają go palenie, herbata, kawa i kamień nazębny."
+    },
+    {
+     "s": "Moje zęby są bardzo wrażliwe. Czy mogę je wybielić?",
+     "c": "Nie od razu. Najpierw leczymy przyczynę nadwrażliwości; potem wybielanie może być możliwe."
+    }
+   ],
+   "ilgili": [
+    "composite-veneers",
+    "zirconia-crowns"
+   ]
+  }
+ ],
+ "vakalar": {
+  "zirkonyum": [
+   {
+    "baslik": "Stare korony, wymienione",
+    "metin": "Przed: zużyte korony górne i przebarwione zęby dolne. Po: jedne i drugie wymienione na korony z cyrkonu monolitycznego.",
+    "once": "/img/zirkonyum-once.webp",
+    "sonra": "/img/zirkonyum-sonra.webp"
+   },
+   {
+    "baslik": "Zęby zużyte i przebarwione",
+    "metin": "Przed: przebarwienia, starcie i wyszczerbione krawędzie. Po: uśmiech odbudowany w cyrkonie monolitycznym, z zachowaniem naturalnego odcienia.",
+    "once": "/img/zirkonyum-2-once.webp",
+    "sonra": "/img/zirkonyum-2-sonra.webp"
+   }
+  ],
+  "kompozit": [
+   {
+    "baslik": "Nowy uśmiech, bez szlifowania zębów",
+    "metin": "Zęby nie były w ogóle szlifowane. Użyliśmy tylko kompozytu.",
+    "once": "/img/kompozit-once.webp",
+    "sonra": "/img/kompozit-sonra.webp"
+   }
+  ],
+  "kanal": [
+   {
+    "baslik": "Ząb przedni, który pociemniał po uderzeniu",
+    "metin": "Leczenie kanałowe w dwóch wizytach, potem ząb rozjaśniano od środka podczas kilku kolejnych wizyt.",
+    "once": "/img/kanal-once.webp",
+    "sonra": "/img/kanal-sonra.webp"
+   }
+  ]
+ }
+}

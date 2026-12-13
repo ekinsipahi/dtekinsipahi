@@ -1,0 +1,458 @@
+{
+ "meta": {
+  "kod": "it",
+  "html": "it",
+  "ogLocale": "it_IT",
+  "ad": "Italiano",
+  "onek": "/it",
+  "seg": {
+   "tedaviler": "trattamenti",
+   "bolge": "dentista",
+   "hekimler": "dentisti",
+   "iletisim": "contatti",
+   "gizlilik": "privacy"
+  }
+ },
+ "ortak": {
+  "anaSayfa": "Home",
+  "ara": "Chiama {tel}",
+  "waYaz": "Scrivici su WhatsApp",
+  "waSor": "Chiedi su WhatsApp",
+  "harita": "Apri in Google Maps",
+  "devami": "Continua a leggere",
+  "oku": "Leggi",
+  "saat": "Orari",
+  "herGun": "Ogni giorno, dalle {a} alle {k}",
+  "once": "Prima",
+  "sonra": "Dopo",
+  "onceSonraAria": "Passa dal prima al dopo",
+  "atla": "Vai al contenuto",
+  "kirintiAria": "Percorso di navigazione",
+  "dilSec": "Lingua"
+ },
+ "wa": {
+  "genel": "Buongiorno, vi scrivo da ekinsipahi.com.tr.",
+  "konulu": "Buongiorno, vi scrivo da ekinsipahi.com.tr a proposito di {konu}."
+ },
+ "bas": {
+  "ust": "Aperto ogni giorno, dalle {a} alle {k}",
+  "adres": "Abide-i Hürriyet Caddesi, Şişli, Istanbul",
+  "logoAlt": "Clinica dentale · Şişli",
+  "logoAria": "Dt. Ekin Sipahi, home",
+  "menuAria": "Principale",
+  "menuDugme": "Menu",
+  "menu": {
+   "tedaviler": "Trattamenti",
+   "hekimler": "Dentisti",
+   "acil": "Mal di denti",
+   "yurtdisi": "Dall'estero",
+   "iletisim": "Contatti"
+  }
+ },
+ "alt": {
+  "hakkinda": "Dt. Ekin Sipahi lavora presso lo studio dentistico Dr. Dt. Devrim Biriken Sipahi, insieme a Dr. Dt. Devrim Biriken Sipahi.",
+  "tedaviler": "Trattamenti",
+  "ihtiyac": "Quando ha bisogno di noi",
+  "hekimler": "I dentisti",
+  "iletisim": "Contatti",
+  "adres": "Abide-i Hürriyet Cd. No:148, 4° piano, Şişli, Istanbul",
+  "saat": "Ogni giorno dalle {a} alle {k}",
+  "yakin": "Vicino a lei",
+  "uyari": "Le informazioni di questo sito non sostituiscono una visita."
+ },
+ "sabit": {
+  "ara": "Chiama lo studio"
+ },
+ "kapanis": {
+  "etiket": "Contatti",
+  "baslik": "Ci mostri il problema. Le diremo che cosa si può fare.",
+  "metin": "Ci mandi una foto o una radiografia su WhatsApp. Uno dei due dentisti la guarda e le risponde di persona. Lo studio è aperto ogni giorno dalle {a} alle {k}."
+ },
+ "aile": {
+  "fotoAlt": "Dr. Dt. Devrim Biriken Sipahi e Dt. Ekin Sipahi mentre curano insieme un paziente",
+  "etiket": "Uno studio di famiglia",
+  "baslik": "Qui si prendono cura di lei una madre e suo figlio.",
+  "metin": "Dr. Dt. Devrim Biriken Sipahi ha 35 anni di esperienza in studio. Suo figlio, Dt. Ekin Sipahi, porta l'implantologia e l'odontoiatria digitale. Il suo piano di cura lo fanno insieme, e le dicono chiaramente di che cosa ha bisogno e di che cosa no.",
+  "r1": "anni di esperienza",
+  "r2": "dentisti per ogni caso",
+  "r3": "pianificazione digitale",
+  "bag": "Conosca i due dentisti"
+ },
+ "icerik": {
+  "klinik": "Lo studio",
+  "kart": "Due dentisti, 35 anni di esperienza, un solo piano di cura per lei.",
+  "nerede": "Dove",
+  "neredeD": "Şişli, Istanbul",
+  "dil": "Lingua",
+  "dilD": "Si parla inglese",
+  "google": "Google",
+  "googleD": "{puan} su {sayi} recensioni",
+  "sonuclar": "Risultati",
+  "sonuclarB": "Dei nostri pazienti.",
+  "sorular": "Domande",
+  "sorularB": "Che cosa chiedono i pazienti.",
+  "ilgiliTedavi": "Trattamenti correlati",
+  "ilgiliNiyet": "Può servirle anche",
+  "ilgiliBolge": "I trattamenti in studio"
+ },
+ "ana": {
+  "baslik": "Dt. Ekin Sipahi | Dentista a Istanbul, studio dentistico di famiglia a Şişli",
+  "aciklama": "35 anni di esperienza uniti all'implantologia digitale. Dt. Ekin Sipahi e Dr. Dt. Devrim Biriken Sipahi pianificano ogni caso insieme nella clinica dentale di famiglia a Şişli, Istanbul. Aperto ogni giorno 07:00–23:00.",
+  "etiket": "Uno studio di famiglia, due generazioni",
+  "h1": "Trentacinque anni di esperienza, uniti all'implantologia digitale.",
+  "giris": "Qualunque sia lo stato dei suoi denti, venga a farli vedere. Dr. Dt. Devrim Biriken Sipahi e Dt. Ekin Sipahi pianificano ogni caso insieme, e quasi sempre una strada c'è.",
+  "waRontgen": "Ci mandi la sua radiografia su WhatsApp",
+  "guven": "{puan} su Google da {sayi} recensioni · si parla inglese · aperto ogni giorno {a}–{k}",
+  "fotoAlt": "Dr. Dt. Devrim Biriken Sipahi e Dt. Ekin Sipahi mentre curano insieme un paziente",
+  "fotoYazi": "Madre e figlio al lavoro nello studio di Şişli.",
+  "guc": [
+   {
+    "rakam": "35",
+    "h": "anni di attività",
+    "p": "Dr. Dt. Devrim Biriken Sipahi cura i pazienti da 35 anni. È l'esperienza che ci dice quale trattamento serve a un dente e quale no."
+   },
+   {
+    "rakam": "3D",
+    "h": "odontoiatria digitale",
+    "p": "Le impronte si prendono con uno scanner intraorale 3D. Impianti e corone si pianificano sulla scansione, prima di fare qualsiasi cosa nella sua bocca."
+   },
+   {
+    "rakam": "Impianto",
+    "h": "implantologia",
+    "p": "Dt. Ekin Sipahi si è formato ulteriormente in implantologia orale. Durante la guarigione porta denti provvisori, così non resta con uno spazio vuoto."
+   }
+  ],
+  "tedaviEtiket": "Che cosa curiamo",
+  "tedaviH": "Lei porta il problema. Noi abbiamo i mezzi per risolverlo.",
+  "tedaviP": "Chirurgia, restauro ed estetica si fanno nello stesso studio, dagli stessi due dentisti. Con noi lavorano anche un ortodontista, un chirurgo e un parodontologo.",
+  "acilH": "Un dolore che non può aspettare",
+  "acilP": "Lo studio è aperto ogni giorno dalle {a} alle {k}, domenica compresa.",
+  "acilBag": "Aperto oggi",
+  "sonucEtiket": "Risultati",
+  "sonucH": "Il lavoro parla da sé.",
+  "sonucSekme": {
+   "zirkonyum": "Corone in zirconio",
+   "kompozit": "Faccette in composito",
+   "kanal": "Devitalizzazione"
+  },
+  "sonucIpucu": "Trascini la linea sulla fotografia.",
+  "hekimEtiket": "I dentisti",
+  "hekimH": "Due generazioni guardano ogni caso.",
+  "devrimUnvan": "Dentista, 35 anni di attività",
+  "devrimP": "Lo studio porta il suo nome e segue la sua regola: fare solo il trattamento di cui il dente ha bisogno. Protesi, faccette in composito, devitalizzazioni ed estrazioni difficili sono il suo lavoro di ogni giorno.",
+  "ekinUnvan": "Dentista, implantologia orale",
+  "ekinP": "Impianti, interventi chirurgici e denti realizzati con un flusso di lavoro completamente digitale. Parla inglese e si rivolge di persona ai pazienti che vengono dall'estero.",
+  "hekimBag": "Di più sui due dentisti",
+  "saatEtiket": "Quando ha bisogno di noi",
+  "saatH": "Aperto dalle {a} alle {k}, ogni giorno.",
+  "saatP": "Sera, sabato, domenica e festivi hanno gli stessi orari. Di notte siamo chiusi, dalle {k} alle {a}.",
+  "saatKart": {
+   "emergency-dentist-istanbul": {
+    "ad": "Mal di denti oggi",
+    "kisa": "Prima ci chiami o ci scriva. Le diremo quando venire."
+   },
+   "dentist-open-late-istanbul": {
+    "ad": "Aperto fino alle 23:00",
+    "kisa": "Ogni trattamento si fa anche la sera."
+   },
+   "weekend-dentist-istanbul": {
+    "ad": "Sabato e domenica",
+    "kisa": "Ci sono entrambi i dentisti. Lavora anche il laboratorio."
+   },
+   "dentist-open-sunday-istanbul": {
+    "ad": "La domenica",
+    "kisa": "La maggior parte dei pazienti della domenica viene per un dolore."
+   }
+  },
+  "yorumEtiket": "Che cosa dicono i pazienti",
+  "yorumP": "Media di {sayi} recensioni del nostro studio su Google.",
+  "yorumBag": "Le legga su Google",
+  "yorumKaynak": "Recensione su Google",
+  "salonAlt": "Sala d'attesa dello studio",
+  "ziyaretEtiket": "Come venire",
+  "ziyaretH": "Nel centro di Şişli, a cinque minuti dalla metropolitana.",
+  "ziyaret": [
+   [
+    "Orari",
+    "Ogni giorno, dalle {a} alle {k}"
+   ],
+   [
+    "Indirizzo",
+    "Abide-i Hürriyet Cd. No:148, 4° piano, Şişli"
+   ],
+   [
+    "Metropolitana",
+    "M2, Şişli-Mecidiyeköy. Due fermate da Taksim."
+   ],
+   [
+    "In auto",
+    "Parcheggio davanti all'edificio. Ascensore all'interno."
+   ]
+  ],
+  "yolSor": "Chieda come arrivare",
+  "yolSorKonu": "come raggiungere lo studio",
+  "ziyaretFotoAlt": "Dr. Dt. Devrim Biriken Sipahi visita un paziente nello studio",
+  "yakinEtiket": "A Istanbul",
+  "yakinH": "Un dentista a Istanbul che parla inglese, vicino a dove soggiorna.",
+  "yurtEtiket": "Dall'estero",
+  "yurtH": "Viaggiare a Istanbul per curarsi.",
+  "yurtP": "Da noi vengono pazienti dal Canada, dal Regno Unito, dalla Russia e dalla Francia. Studiamo prima la sua radiografia, così sa a che cosa servirà la visita prima di prenotare un volo.",
+  "yurtWa": "Ci mandi la radiografia",
+  "yurtKonu": "cure per un paziente che viene dall'estero",
+  "yurtBag": "Come funziona",
+  "sssEtiket": "Domande",
+  "sssH": "Quelle che ci fanno ogni giorno.",
+  "sorular": [
+   {
+    "s": "Il mio caso è difficile. Devo venire comunque?",
+    "c": "Sì. I casi difficili li guardano entrambi i dentisti, e il piano si fa su una scansione digitale. Se vuole, ci mandi prima la radiografia."
+   },
+   {
+    "s": "Resterò senza denti mentre l'impianto guarisce?",
+    "c": "No. Durante la guarigione porta denti provvisori."
+   },
+   {
+    "s": "Siete aperti la domenica e la sera?",
+    "c": "Sì. Lo studio è aperto ogni giorno dalle 07:00 alle 23:00, domenica compresa."
+   },
+   {
+    "s": "I dentisti parlano inglese?",
+    "c": "Sì. Dt. Ekin Sipahi parla inglese e si rivolge direttamente a lei, senza interprete."
+   },
+   {
+    "s": "Vivo all'estero. Come cominciamo?",
+    "c": "Su WhatsApp. Ci mandi la radiografia e le diciamo a che cosa servirebbe la visita."
+   }
+  ]
+ },
+ "hekimler": {
+  "baslik": "I dentisti: Dt. Ekin Sipahi e Dr. Dt. Devrim Biriken Sipahi",
+  "aciklama": "Madre e figlio che esercitano insieme a Şişli, Istanbul: 35 anni di esperienza clinica e un dentista formato in implantologia orale e odontoiatria digitale.",
+  "kirinti": "I dentisti",
+  "h1": "Due generazioni guardano ogni caso.",
+  "giris": "A curarla sono una madre e suo figlio. Una porta 35 anni di esperienza in studio, l'altro porta l'implantologia e un flusso di lavoro digitale. Il piano per un caso difficile lo fanno insieme.",
+  "devrimUnvan": "Dentista, 35 anni di attività",
+  "devrimP": [
+   "Laureata alla Facoltà di Odontoiatria dell'Università di Ankara, cura i pazienti da 35 anni. Lo studio porta il suo nome e segue la sua regola: fare solo il trattamento di cui il dente ha bisogno.",
+   "Il suo lavoro quotidiano è fatto di protesi, faccette in composito, devitalizzazioni, preparazione dei denti ed estrazioni difficili o chirurgiche."
+  ],
+  "devrimKunye": [
+   [
+    "In studio",
+    "Anche sabato e domenica"
+   ],
+   [
+    "Approccio",
+    "Minimamente invasivo. Solo ciò che serve."
+   ]
+  ],
+  "ekinUnvan": "Dentista, implantologia orale",
+  "ekinP": [
+   "Si è laureato alla Facoltà di Odontoiatria dell'Università Kent di Istanbul nel 2025, dopo due anni di tirocinio clinico presso la facoltà. Nello stesso anno ha iniziato a curare i pazienti nello studio di sua madre. Sta proseguendo un master in implantologia orale presso la stessa università, che terminerà nel 2028.",
+   "Finora ha inserito più di 200 impianti. Nei casi con tre o quattro impianti esegue lui stesso l'intervento: inserisce gli impianti, fa la scansione per i denti e li applica dopo il controllo dell'altezza, mentre Dr. Dt. Devrim Biriken Sipahi segue il caso nel suo insieme. Nei casi molto complessi con grave perdita di osso l'intervento lo esegue il chirurgo che collabora con lo studio, e i denti li realizza insieme a sua madre.",
+   "Si occupa di impianti, interventi sui tessuti molli e altre procedure chirurgiche, e di denti realizzati con un flusso di lavoro digitale su scanner 3D. Esegue anche devitalizzazioni, faccette ed estrazioni. Parla inglese e si rivolge di persona ai pazienti che vengono dall'estero."
+  ],
+  "diller": "Lingue",
+  "dillerD": "Turco, inglese",
+  "sicil": "N. di iscrizione",
+  "birlikteAlt": "I due dentisti mentre curano insieme un paziente",
+  "birlikteEtiket": "Lavorare insieme",
+  "birlikteH": "Che cosa significa per lei.",
+  "birlikte": [
+   "Il sabato e la domenica ci sono in studio entrambi i dentisti.",
+   "Non limiamo i denti senza motivo. Spesso i pazienti giovani vengono a chiedere di farsi limare i denti; noi diciamo di no. Quando il desiderio è un sorriso più bello, si comincia dalle faccette in composito.",
+   "Prima di un impianto verifichiamo se il suo dente può essere conservato.",
+   "I denti si fanno in una tonalità naturale. Non facciamo denti che sembrano piastrelle bianche.",
+   "Con lo studio collaborano un ortodontista, un chirurgo e un parodontologo."
+  ],
+  "belgeler": {
+   "etiket": "Studi e attestati",
+   "baslik": "La sua laurea e i corsi che ha frequentato.",
+   "giris": "La laurea in odontoiatria di Dt. Ekin Sipahi e i corsi che ha frequentato, dagli anni di studio a oggi. I documenti dei corsi sono attestati di frequenza, non titoli di specializzazione.",
+   "buyut": "Apri il documento ingrandito",
+   "liste": [
+    {
+     "src": "diploma",
+     "ad": "Laurea in odontoiatria",
+     "ayrinti": [
+      "Università Kent di Istanbul, Facoltà di Odontoiatria",
+      "1° luglio 2025"
+     ]
+    },
+    {
+     "src": "arti-anterior-2026",
+     "ad": "Restauri estetici anteriori",
+     "ayrinti": [
+      "Programma di formazione odontoiatrica digitale Artı Kurs",
+      "27–28 giugno 2026"
+     ]
+    },
+    {
+     "src": "arti-fonksiyonel-2026",
+     "ad": "Odontoiatria funzionale",
+     "ayrinti": [
+      "Programma di formazione odontoiatrica digitale Artı Kurs",
+      "9–10 maggio 2026"
+     ]
+    },
+    {
+     "src": "endodonti-2-2026",
+     "ad": "Corso pratico di endodonzia avanzata, modulo 2",
+     "ayrinti": [
+      "ID Çapar Dental Akademi",
+      "17–18 gennaio 2026, Istanbul"
+     ]
+    },
+    {
+     "src": "endodonti-1-2025",
+     "ad": "Corso pratico di endodonzia avanzata, modulo 1",
+     "ayrinti": [
+      "ID Çapar Dental Akademi",
+      "18–19 ottobre 2025, Istanbul"
+     ]
+    },
+    {
+     "src": "akyadent-2025",
+     "ad": "Implantologia di base e protesi su impianti",
+     "ayrinti": [
+      "Akyadent",
+      "6–7 settembre 2025, Istanbul"
+     ]
+    },
+    {
+     "src": "dentis-2025",
+     "ad": "Formazione completa sulla protesi su impianti",
+     "ayrinti": [
+      "Dentis Akademi",
+      "30–31 agosto 2025, Istanbul"
+     ]
+    },
+    {
+     "src": "kompozit-2025",
+     "ad": "Master class sulle faccette dirette in composito",
+     "ayrinti": [
+      "Tokuyama Türkiye · Mars Dental Akademi",
+      "23–24 agosto 2025, Istanbul"
+     ]
+    },
+    {
+     "src": "endoart-2023",
+     "ad": "Corso pratico di endodonzia avanzata, modulo 1",
+     "ayrinti": [
+      "Endoart · Incidental",
+      "21–22 ottobre 2023, Istanbul"
+     ]
+    },
+    {
+     "src": "implants",
+     "ad": "Impianti",
+     "ayrinti": [
+      "2 giorni, 20 ore di formazione teorica e pratica"
+     ]
+    },
+    {
+     "src": "digitals",
+     "ad": "Digitale",
+     "ayrinti": [
+      "2 giorni, 20 ore di formazione teorica e pratica"
+     ]
+    },
+    {
+     "src": "posteriors",
+     "ad": "Settori posteriori",
+     "ayrinti": [
+      "2 giorni, 20 ore di formazione teorica e pratica"
+     ]
+    }
+   ]
+  }
+ },
+ "iletisim": {
+  "baslik": "Contatti e indicazioni | Dt. Ekin Sipahi, Şişli Istanbul",
+  "aciklama": "WhatsApp, telefono e indicazioni per lo studio dentistico in Abide-i Hürriyet Caddesi, Şişli, Istanbul. A cinque minuti a piedi dalla metropolitana. Aperto ogni giorno 07:00–23:00.",
+  "kirinti": "Contatti",
+  "h1": "Ci scriva, ci chiami o passi a trovarci.",
+  "giris": "Il modo più rapido è WhatsApp. Descriva il problema e, se ce l'ha, mandi una foto o una radiografia. Un dentista la legge e risponde. Rispondiamo a radiografie e fotografie entro un giorno. Siamo aperti anche durante le festività del bayram, con gli stessi orari.",
+  "klinikEtiket": "Lo studio",
+  "klinikAd": "Studio dentistico Dr. Dt. Devrim Biriken Sipahi",
+  "adres": "Indirizzo",
+  "adresD": "Merkez Mah., Abide-i Hürriyet Cd. No:148 D:11, 4° piano, Şişli, Istanbul",
+  "kapali": "Chiuso",
+  "kapaliD": "dalle {k} alle {a}",
+  "telefon": "Telefono",
+  "yolEtiket": "Come arrivare",
+  "yolH": "Cinque minuti a piedi dalla metropolitana.",
+  "yol": [
+   "Metropolitana: M2 fino a Şişli-Mecidiyeköy. Da Taksim è la seconda fermata in direzione Hacıosman.",
+   "Metrobüs: anche da qui sono circa cinque minuti a piedi.",
+   "In auto: parcheggio davanti all'edificio. I pazienti lasciano l'auto anche sulla strada di fronte e nella via laterale.",
+   "Lo studio è al quarto piano. L'edificio ha l'ascensore."
+  ],
+  "salonAlt": "Sala d'attesa dello studio"
+ },
+ "tedavilerSayfa": {
+  "baslik": "Cure dentali a Şişli, Istanbul | Dt. Ekin Sipahi",
+  "aciklama": "Impianti, corone monolitiche in zirconio, faccette in composito, devitalizzazione, denti del giudizio e sbiancamento in uno studio dentistico di famiglia a Şişli, Istanbul.",
+  "kirinti": "Trattamenti",
+  "h1": "Lei porta il problema. Noi abbiamo i mezzi per risolverlo.",
+  "giris": "Ogni trattamento qui sotto lo pianificano insieme due dentisti: uno con 35 anni di attività, uno formato in implantologia orale e odontoiatria digitale. Se un dente si può conservare, lo conserviamo.",
+  "wa": "Chieda quale trattamento le serve",
+  "digerEtiket": "Si fa anche in studio",
+  "digerP": "Otturazioni in composito del colore del dente, pulizia del tartaro, bite notturni per chi serra i denti, trattamento delle recessioni gengivali, ortodonzia con apparecchio o con allineatori trasparenti e odontoiatria per bambini a partire dai due anni. Ci scriva e le diremo come si svolgerebbe nel suo caso.",
+  "kapanis": "Non sa quale trattamento le serve? Lo chieda a un dentista."
+ },
+ "hata": {
+  "baslik": "Pagina non trovata | Dt. Ekin Sipahi",
+  "yok": "Pagina non trovata",
+  "sorun": "Qualcosa è andato storto",
+  "h1": "Questa pagina non esiste.",
+  "ana": "Vai alla home page"
+ },
+ "gizlilik": {
+  "ad": "Privacy",
+  "baslik": "Informativa sulla privacy | Dt. Ekin Sipahi",
+  "aciklama": "Che cosa registra questo sito quando lo visita, perché, e come contattarci in merito.",
+  "h1": "Informativa sulla privacy",
+  "giris": "Questa pagina spiega con parole semplici che cosa viene registrato quando visita il sito e che cosa succede quando ci scrive.",
+  "bolumler": [
+   {
+    "h": "Chi è responsabile",
+    "p": [
+     "Questo sito appartiene a Dt. Ekin Sipahi, che lavora presso lo studio dentistico Dr. Dt. Devrim Biriken Sipahi, Merkez Mah., Abide-i Hürriyet Cd. No:148 D:11, Şişli, Istanbul. Per qualsiasi domanda sui suoi dati può chiamare o scrivere al numero {tel}. Il titolare del trattamento è Dt. Ekin Sipahi. Lo studio è un ambulatorio odontoiatrico registrato a nome di Dr. Dt. Devrim Biriken Sipahi."
+    ]
+   },
+   {
+    "h": "Che cosa viene registrato mentre naviga",
+    "p": [
+     "Il sito non installa cookie. Per distinguere le visite, nella memoria locale del suo browser viene conservato un identificativo casuale. Insieme a questo registriamo le pagine che apre, quanto tempo si ferma e fin dove scorre la pagina, quali pulsanti di contatto preme (telefono, WhatsApp, mappa), la pagina da cui arriva, il tipo di dispositivo, le dimensioni dello schermo e il browser, il suo indirizzo IP con il paese e la città che se ne ricavano, e gli identificativi dei clic pubblicitari se il link che ha seguito ne conteneva uno.",
+     "Da questi dati il sistema stima di che cosa tratta una visita, per esempio un dolore urgente o la ricerca di informazioni su un trattamento. La stima non è collegata al suo nome."
+    ]
+   },
+   {
+    "h": "Perché li registriamo",
+    "p": [
+     "Usiamo questi dati per vedere quali pagine sono utili, per migliorare il sito e per distinguere i visitatori reali dal traffico automatico. Non li vendiamo e non li cediamo a inserzionisti."
+    ]
+   },
+   {
+    "h": "Dove sono conservati i dati",
+    "p": [
+     "I dati delle visite vengono inviati a dentaltourism.tr, un sito gestito dallo stesso studio, e conservati su server a Francoforte, in Germania. I caratteri di questo sito vengono caricati da Google Fonts, quindi quando si apre una pagina il suo browser contatta anche Google."
+    ]
+   },
+   {
+    "h": "Quando ci scrive o ci chiama",
+    "p": [
+     "Se ci contatta su WhatsApp o per telefono, usiamo ciò che ci dice, comprese le fotografie e le radiografie che ci invia, soltanto per risponderle e per fissare la sua visita. WhatsApp è un servizio di Meta e ha le proprie condizioni sulla privacy."
+    ]
+   },
+   {
+    "h": "Le sue scelte",
+    "p": [
+     "Cancellando i dati di questo sito nel suo browser si elimina l'identificativo. Può chiederci informazioni su questi dati, o chiederne la cancellazione, al numero {tel}. Se si trova in Türkiye, l'articolo 11 della Legge n. 6698 (KVKK) stabilisce i suoi diritti."
+    ]
+   }
+  ],
+  "tarih": "Ultimo aggiornamento: 14 dicembre 2026"
+ }
+}

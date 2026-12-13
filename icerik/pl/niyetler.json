@@ -1,0 +1,461 @@
+{
+ "sayfalar": [
+  {
+   "id": "emergency-dentist-istanbul",
+   "slug": "dentysta-pilnie-stambul",
+   "ad": "Dentysta na ból zęba",
+   "baslik": "Dentysta w Stambule na ból zęba, czynne codziennie 07:00–23:00 | Dt. Ekin Sipahi",
+   "aciklama": "Ból zęba, obrzęk lub złamany ząb w Stambule? Nasza klinika stomatologiczna w Şişli jest czynna codziennie od 07:00 do 23:00. Najpierw zadzwoń lub napisz, a powiemy, kiedy przyjść.",
+   "h1": "Ból zęba w Stambule? Jesteśmy czynni codziennie od 07:00 do 23:00.",
+   "giris": "Jeśli czujesz ból, zadzwoń lub napisz do nas, zanim wyruszysz. Jesteśmy kliniką stomatologiczną, nie szpitalem, i nie pracujemy w nocy; ale między 07:00 a 23:00, siedem dni w tygodniu, jesteśmy na miejscu.",
+   "konu": "pilny problem z zębem",
+   "ozet": [
+    [
+     "Czynne",
+     "Codziennie, od 07:00 do 23:00"
+    ],
+    [
+     "Zamknięte",
+     "Od 23:00 do 07:00"
+    ],
+    [
+     "Zanim przyjdziesz",
+     "Zadzwoń lub wyślij wiadomość na WhatsAppie"
+    ],
+    [
+     "Język",
+     "Mówimy po angielsku"
+    ]
+   ],
+   "foto": {
+    "src": "/img/devrim-tedavi.webp",
+    "alt": "Dr. Dt. Devrim Biriken Sipahi leczy pacjenta"
+   },
+   "bolumler": [
+    {
+     "h": "Co robimy przy bolącym zębie",
+     "p": [
+      "Większość osób, które przychodzą do nas z bólem, potrzebuje jednego z dwóch zabiegów: leczenia kanałowego, które zwykle kończy się podczas jednej wizyty, albo usunięcia zęba mądrości. Ząb z ropniem leczymy kanałowo, co jednocześnie odprowadza zakażenie. Jeśli ząba nie da się uratować, usuwamy go, a decyzję podejmujemy po badaniu i zdjęciu rentgenowskim."
+     ]
+    },
+    {
+     "h": "Czego nie robić w domu",
+     "p": [
+      "Nie polecamy domowych sposobów. Nie kładź na ząb aspiryny ani goździków i nie przykładaj ciepła. Środek przeciwbólowy, który już masz, może na jakiś czas uspokoić ból, ale nie powstrzyma próchnicy przed wnikaniem głębiej. Nie bierz na własną rękę antybiotyków, które zostały po wcześniejszej kuracji."
+     ]
+    },
+    {
+     "h": "Kiedy zamiast tego potrzebny jest szpital",
+     "p": [
+      "Obrzęk rozszerzający się w stronę oka lub szyi albo trudności z oddychaniem lub połykaniem to powód, by natychmiast zgłosić się na szpitalny oddział ratunkowy, o każdej porze. Dotyczy to także godzin od 23:00 do 07:00, gdy nasza klinika jest zamknięta."
+     ]
+    },
+    {
+     "h": "Jak szybko się z nami skontaktować",
+     "p": [
+      "Wyślij wiadomość na WhatsAppie albo zadzwoń. Powiedz, gdzie boli i od kiedy; pomaga zdjęcie. Powiemy Ci, na którą godzinę przyjść tego samego dnia."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Czy jesteście czynni w nocy?",
+     "c": "Nie. Klinika jest czynna codziennie od 07:00 do 23:00, a od 23:00 do 07:00 jest zamknięta."
+    },
+    {
+     "s": "Czy mogę przyjść dzisiaj bez umówienia?",
+     "c": "Zwykle tak, ale najpierw zadzwoń lub napisz, żebyśmy mogli podać właściwą godzinę."
+    },
+    {
+     "s": "Czy leczycie turystów i osoby odwiedzające Stambuł?",
+     "c": "Tak. Dt. Ekin Sipahi mówi po angielsku i rozmawia z Tobą bezpośrednio."
+    },
+    {
+     "s": "Mam spuchniętą twarz. Co robić?",
+     "c": "Skontaktuj się z nami od razu. Jeśli obrzęk rozszerza się w stronę oka lub szyi albo masz trudności z oddychaniem lub połykaniem, udaj się na szpitalny oddział ratunkowy."
+    }
+   ],
+   "ilgili": [
+    "dentist-open-late-istanbul",
+    "dentist-open-sunday-istanbul"
+   ]
+  },
+  {
+   "id": "dentist-open-late-istanbul",
+   "slug": "dentysta-wieczorem-stambul",
+   "ad": "Dentysta czynny wieczorem",
+   "baslik": "Dentysta w Stambule czynny wieczorem, do 23:00 każdego dnia | Dt. Ekin Sipahi",
+   "aciklama": "Dentysta w Stambule czynny wieczorem do 23:00, każdego dnia tygodnia. Rodzinna klinika stomatologiczna w Şişli, pięć minut od metra. Mówimy po angielsku.",
+   "h1": "Dentysta w Stambule czynny do 23:00 każdego wieczoru.",
+   "giris": "Nasza klinika w Şişli jest czynna do 23:00, siedem dni w tygodniu. Wieczorem wykonujemy każdy rodzaj leczenia, nie tylko pilne przypadki.",
+   "konu": "wizyta wieczorna",
+   "ozet": [
+    [
+     "Godziny wieczorne",
+     "Do 23:00, codziennie"
+    ],
+    [
+     "W nocy",
+     "Zamknięte od 23:00 do 07:00"
+    ],
+    [
+     "Leczenie wieczorem",
+     "Każde, także leczenie kanałowe"
+    ],
+    [
+     "Metro",
+     "M2 Şişli-Mecidiyeköy, pięć minut pieszo"
+    ]
+   ],
+   "foto": {
+    "src": "/img/bekleme-salonu.webp",
+    "alt": "Poczekalnia kliniki"
+   },
+   "bolumler": [
+    {
+     "h": "Dlaczego jesteśmy czynni do późna",
+     "p": [
+      "Wielu naszych pacjentów pracuje w biurach wokół Mecidiyeköy i Osmanbey i rzadko przychodzi w porze lunchu. Przychodzą przed pracą albo po niej. Dlatego klinika otwiera się o 07:00 i zamyka dopiero o 23:00."
+     ]
+    },
+    {
+     "h": "Co można zrobić wieczorem",
+     "p": [
+      "Między 20:00 a 23:00 wykonujemy wszystko: badania, wypełnienia, leczenie kanałowe, usuwanie zębów i przypadki z bólem. Zwykle można przyjść tego samego dnia, ale lepiej najpierw z nami porozmawiać, żebyśmy mogli podać godzinę."
+     ]
+    },
+    {
+     "h": "Po 23:00",
+     "p": [
+      "W nocy mamy zamknięte i nie jesteśmy służbą dyżurną. Przy obrzęku rozszerzającym się w stronę oka lub szyi albo trudnościach z oddychaniem lub połykaniem udaj się na szpitalny oddział ratunkowy."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "O której zamykacie?",
+     "c": "O 23:00, każdego dnia tygodnia."
+    },
+    {
+     "s": "Czy leczenie kanałowe można wykonać wieczorem?",
+     "c": "Tak. Każde leczenie wykonujemy także w godzinach wieczornych."
+    },
+    {
+     "s": "Czy jesteście czynni po północy?",
+     "c": "Nie. Mamy zamknięte od 23:00 do 07:00."
+    }
+   ],
+   "ilgili": [
+    "emergency-dentist-istanbul",
+    "weekend-dentist-istanbul"
+   ]
+  },
+  {
+   "id": "weekend-dentist-istanbul",
+   "slug": "dentysta-weekend-stambul",
+   "ad": "Dentysta w weekend",
+   "baslik": "Dentysta w Stambule w weekend, sobota i niedziela 07:00–23:00 | Dt. Ekin Sipahi",
+   "aciklama": "Dentysta w Stambule czynny w sobotę i niedzielę od 07:00 do 23:00. W weekendy w klinice jest oboje dentystów, a laboratorium też pracuje.",
+   "h1": "Dentysta w Stambule czynny przez cały weekend.",
+   "giris": "Sobota i niedziela są dla nas zwykłymi dniami pracy. Godziny są takie same jak w tygodniu, od 07:00 do 23:00, a w klinice jest oboje dentystów.",
+   "konu": "wizyta weekendowa",
+   "ozet": [
+    [
+     "Sobota",
+     "Od 07:00 do 23:00"
+    ],
+    [
+     "Niedziela",
+     "Od 07:00 do 23:00"
+    ],
+    [
+     "Kto jest w klinice",
+     "Oboje dentystów"
+    ],
+    [
+     "Laboratorium",
+     "Pracuje także w weekendy"
+    ]
+   ],
+   "foto": {
+    "src": "/img/iki-hekim.webp",
+    "alt": "Dt. Ekin Sipahi i Dr. Dt. Devrim Biriken Sipahi leczą razem jednego pacjenta"
+   },
+   "bolumler": [
+    {
+     "h": "Nie w ograniczonym zakresie",
+     "p": [
+      "W weekend Dr. Dt. Devrim Biriken Sipahi i Dt. Ekin Sipahi są oboje na miejscu i wykonujemy każde leczenie. Najczęstsze weekendowe wizyty to leczenie kanałowe, usuwanie zębów, wypełnienia i osoby z bólem."
+     ]
+    },
+    {
+     "h": "Korony i zęby na implantach w weekend",
+     "p": [
+      "Prace zależne od laboratorium, takie jak korony cyrkonowe i zęby zakładane na implantach, nie muszą czekać do poniedziałku. Wycisk pobieramy cyfrowo skanerem 3D, nasze laboratorium partnerskie pracuje także w weekendy, a w większości przypadków korony zakładamy w ciągu jednego dnia."
+     ]
+    },
+    {
+     "h": "Jak się umówić",
+     "p": [
+      "Zadzwoń lub napisz do nas tego samego dnia. Powiemy, jaka godzina pasuje, zależnie od obłożenia kliniki."
+     ]
+    },
+    {
+     "h": "Święta",
+     "p": [
+      "Jesteśmy czynni także w święta państwowe i religijne. Najpierw zadzwoń, a znajdziemy odpowiednią godzinę."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Czy jesteście czynni w sobotę?",
+     "c": "Tak, od 07:00 do 23:00."
+    },
+    {
+     "s": "Czy w weekend jest oboje dentystów?",
+     "c": "Tak. Oboje dentystów pracuje w sobotę i niedzielę."
+    },
+    {
+     "s": "Czy koronę można wykonać w weekend?",
+     "c": "W większości przypadków tak. Wycisk jest cyfrowy, a nasze laboratorium partnerskie pracuje w weekendy."
+    }
+   ],
+   "ilgili": [
+    "dentist-open-sunday-istanbul",
+    "dentist-open-late-istanbul"
+   ]
+  },
+  {
+   "id": "dentist-open-sunday-istanbul",
+   "slug": "dentysta-niedziela-stambul",
+   "ad": "Dentysta czynny w niedzielę",
+   "baslik": "Dentysta czynny w niedzielę w Stambule, 07:00–23:00 | Dt. Ekin Sipahi",
+   "aciklama": "Dentysta czynny w niedzielę w Stambule, od 07:00 do 23:00. Większość niedzielnych pacjentów przychodzi z bólem: ząb mądrości usuwamy lub leczenie kanałowe wykonujemy tego samego dnia.",
+   "h1": "Dentysta czynny w niedzielę w Stambule.",
+   "giris": "Nasza klinika stomatologiczna w Şişli jest czynna w niedziele od 07:00 do 23:00. Większość pacjentów, których przyjmujemy w niedzielę, przychodzi z powodu bólu.",
+   "konu": "wizyta niedzielna",
+   "ozet": [
+    [
+     "Godziny w niedzielę",
+     "Od 07:00 do 23:00"
+    ],
+    [
+     "Najczęściej",
+     "Usuwanie zęba mądrości, leczenie kanałowe"
+    ],
+    [
+     "Kto jest w klinice",
+     "Oboje dentystów"
+    ],
+    [
+     "Zanim przyjdziesz",
+     "Zadzwoń lub wyślij wiadomość na WhatsAppie"
+    ]
+   ],
+   "foto": {
+    "src": "/img/devrim-calisirken.webp",
+    "alt": "Dr. Dt. Devrim Biriken Sipahi leczy pacjenta"
+   },
+   "bolumler": [
+    {
+     "h": "Jak wygląda niedziela w klinice",
+     "p": [
+      "W niedziele prawie wszyscy, którzy przychodzą, mają ból. Leczenie to zwykle jedno z dwóch: usunięcie zęba mądrości albo leczenie kanałowe. Leczenie kanałowe zwykle kończy się podczas jednej wizyty, więc nie musisz czekać do poniedziałku, by przestało boleć."
+     ]
+    },
+    {
+     "h": "Wszystko inne też jest możliwe",
+     "p": [
+      "Niedziela nie jest tylko na ból. W klinice jest oboje dentystów i wykonujemy każde leczenie. Nasze laboratorium partnerskie pracuje także w niedziele, więc prace nad koronami i zębami na implantach mogą iść naprzód."
+     ]
+    },
+    {
+     "h": "Najpierw zadzwoń",
+     "p": [
+      "Wyślij wiadomość lub zadzwoń, zanim przyjdziesz. Powiemy Ci, jaka godzina pasuje tego dnia."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Czy naprawdę jesteście czynni w niedzielę?",
+     "c": "Tak. Każdej niedzieli od 07:00 do 23:00. W czasie bayramu również jesteśmy czynni, w tych samych godzinach."
+    },
+    {
+     "s": "Czy w niedzielę można usunąć ząb?",
+     "c": "Tak. Usuwanie zęba mądrości to jeden z najczęstszych niedzielnych zabiegów."
+    },
+    {
+     "s": "Czy laboratorium pracuje w niedzielę?",
+     "c": "Tak. Nasze laboratorium partnerskie pracuje także w niedziele."
+    }
+   ],
+   "ilgili": [
+    "weekend-dentist-istanbul",
+    "emergency-dentist-istanbul"
+   ]
+  },
+  {
+   "id": "english-speaking-dentist-istanbul",
+   "slug": "dentysta-angielski-stambul",
+   "ad": "Dentysta mówiący po angielsku",
+   "baslik": "Dentysta w Stambule mówiący po angielsku (Şişli) | Dt. Ekin Sipahi",
+   "aciklama": "Dentysta w Stambule mówiący po angielsku. Dt. Ekin Sipahi rozmawia z Tobą bezpośrednio, bez tłumacza, w rodzinnej klinice stomatologicznej w Şişli, czynnej codziennie 07:00–23:00.",
+   "h1": "Dentysta w Stambule mówiący po angielsku.",
+   "giris": "Dt. Ekin Sipahi mówi po angielsku i sam wyjaśnia Ci leczenie. Pracuje w rodzinnej klinice stomatologicznej w Şişli razem z Dr. Dt. Devrim Biriken Sipahi, dentystką od 35 lat.",
+   "konu": "wizyta po angielsku",
+   "ozet": [
+    [
+     "Język",
+     "Angielski, bezpośrednio z dentystą"
+    ],
+    [
+     "Inne języki",
+     "Napisz na WhatsAppie w swoim języku; tłumacz, gdy będzie potrzebny"
+    ],
+    [
+     "Pierwszy kontakt",
+     "WhatsApp"
+    ],
+    [
+     "Pierwsze badanie",
+     "10 do 15 minut"
+    ]
+   ],
+   "foto": {
+    "src": "/img/ekin-sipahi.webp",
+    "alt": "Dt. Ekin Sipahi"
+   },
+   "bolumler": [
+    {
+     "h": "Dlaczego to ważne",
+     "p": [
+      "Plan leczenia jest naprawdę Twój tylko wtedy, gdy go rozumiesz. Podczas pierwszego badania oglądamy ogólny stan Twoich zębów, a potem mówimy, co trzeba zrobić i gdzie jest problem, prostym angielskim. Słyszysz, które leczenie jest konieczne, a które nie."
+     ]
+    },
+    {
+     "h": "Kto do nas przychodzi",
+     "p": [
+      "Większość naszych zagranicznych pacjentów mieszka w Stambule, w okolicach Cihangir i Şişli. Przychodzą głównie z Kanady, Zjednoczonego Królestwa i Rosji, a leczyliśmy też pacjentów z Francji i Meksyku."
+     ]
+    },
+    {
+     "h": "Jak pracujemy",
+     "p": [
+      "Wykonujemy tylko to leczenie, które jest potrzebne. Nie szlifujemy zdrowych zębów dla szybszego efektu: gdy chodzi o ładniejszy uśmiech, najpierw rozważamy licówki kompozytowe, bo zakłada się je bez zeszlifowywania zębów. A przed implantem sprawdzamy, czy własny ząb można zachować."
+     ]
+    },
+    {
+     "h": "Jak zacząć",
+     "p": [
+      "Napisz do nas na WhatsAppie po angielsku. Opisz problem i wyślij zdjęcie lub zdjęcie rentgenowskie, jeśli je masz. Odpiszemy i umówimy termin."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Czy będę rozmawiać z dentystą bezpośrednio?",
+     "c": "Tak. Dt. Ekin Sipahi mówi po angielsku i sam z Tobą rozmawia."
+    },
+    {
+     "s": "Czy mogę pisać do Was po angielsku na WhatsAppie?",
+     "c": "Tak. Tak zaczyna większość naszych zagranicznych pacjentów."
+    },
+    {
+     "s": "A jeśli mówię w innym języku?",
+     "c": "W klinice mówimy po turecku i po angielsku. W innych językach napisz do nas na WhatsAppie we własnym języku: odpowiemy z pomocą tłumaczenia i zorganizujemy tłumacza na wizytę, gdy będzie potrzebny."
+    }
+   ],
+   "ilgili": [
+    "dental-treatment-in-istanbul",
+    "emergency-dentist-istanbul"
+   ]
+  },
+  {
+   "id": "dental-treatment-in-istanbul",
+   "slug": "leczenie-zebow-stambul",
+   "ad": "Z zagranicy",
+   "baslik": "Leczenie zębów w Stambule dla pacjentów z zagranicy | Dt. Ekin Sipahi",
+   "aciklama": "Jedziesz do Stambułu na leczenie zębów? Najpierw wyślij zdjęcie rentgenowskie. Rodzinna klinika stomatologiczna w Şişli, która planuje cyfrowo i wykonuje tylko to leczenie, którego potrzebujesz.",
+   "h1": "Przyjazd do Stambułu na leczenie zębów.",
+   "giris": "Zanim kupisz bilet, wyślij nam zdjęcie rentgenowskie. Powiemy, do czego służyłaby wizyta, ile ma etapów i czy w ogóle jej potrzebujesz.",
+   "konu": "leczenie dla pacjenta przyjeżdżającego z zagranicy",
+   "ozet": [
+    [
+     "Pierwszy krok",
+     "Twoje zdjęcie rentgenowskie na WhatsAppie"
+    ],
+    [
+     "Korony cyrkonowe",
+     "W większości przypadków zakładane dzień po skanie cyfrowym"
+    ],
+    [
+     "Implanty",
+     "Dwa etapy, w odstępie około trzech miesięcy"
+    ],
+    [
+     "Język",
+     "Mówimy po angielsku"
+    ]
+   ],
+   "foto": {
+    "src": "/img/tedavi-odasi.webp",
+    "alt": "Gabinet zabiegowy kliniki"
+   },
+   "bolumler": [
+    {
+     "h": "Jaką jesteśmy kliniką",
+     "p": [
+      "Jesteśmy kliniką rodzinną: matka z 35-letnim doświadczeniem w stomatologii i jej syn, który kształcił się dalej w implantologii stomatologicznej. Wykonujemy tylko to leczenie, które jest potrzebne, i nie szlifujemy zdrowych zębów, by szybko skończyć uśmiech. Zęby wykonujemy w naturalnym odcieniu, dobranym dla każdego pacjenta."
+     ]
+    },
+    {
+     "h": "Jak długo trzeba zostać",
+     "liste": [
+      "Korony cyrkonowe: wycisk jest cyfrowy, a w większości przypadków korony zakładamy dzień po skanie.",
+      "Licówki kompozytowe: zwykle gotowe tego samego dnia, plus jedna wizyta na polerowanie.",
+      "Implanty: dwa etapy. Zabieg i zęby docelowe około trzech miesięcy później. W międzyczasie nosisz zęby tymczasowe.",
+      "Wybielanie: jedna wizyta trwająca około godziny.",
+      "Leczenie kanałowe: zwykle jedna wizyta."
+     ]
+    },
+    {
+     "h": "Planowanie cyfrowe",
+     "p": [
+      "Wyciski pobieramy skanerem wewnątrzustnym 3D. Implanty planujemy na zdjęciu panoramicznym, z tomografią, gdy kość trzeba obejrzeć w trzech wymiarach. Nasze laboratorium partnerskie pracuje także w weekendy."
+     ]
+    },
+    {
+     "h": "Zanim wyjedziesz",
+     "p": [
+      "Wyślij zdjęcie rentgenowskie i kilka zdjęć na WhatsAppie. Jeśli leczenie, które Ci zaproponowano, wydaje nam się zbędne, powiemy to. Potem wspólnie ustalimy terminy. Klinika jest czynna codziennie od 07:00 do 23:00, co daje miejsce, by zmieścić wizyty w krótkim pobycie. Na zdjęcia rentgenowskie i fotografie odpowiadamy w ciągu doby."
+     ]
+    }
+   ],
+   "vaka": "zirkonyum",
+   "sorular": [
+    {
+     "s": "Czy możecie powiedzieć, czego potrzebuję, zanim wyjadę?",
+     "c": "Możemy powiedzieć, co widzimy na Twoim zdjęciu rentgenowskim i fotografiach. Ostateczny plan powstaje po badaniu w klinice."
+    },
+    {
+     "s": "Ile podróży wymagają implanty?",
+     "c": "Dwie. Zabieg i około trzech miesięcy później zęby docelowe."
+    },
+    {
+     "s": "Czy mówicie po angielsku?",
+     "c": "Tak. Dt. Ekin Sipahi mówi po angielsku i rozmawia z Tobą bezpośrednio."
+    },
+    {
+     "s": "Czy jesteście czynni w weekendy?",
+     "c": "Tak. Codziennie od 07:00 do 23:00, także w soboty i niedziele."
+    }
+   ],
+   "ilgili": [
+    "english-speaking-dentist-istanbul",
+    "weekend-dentist-istanbul"
+   ]
+  }
+ ]
+}

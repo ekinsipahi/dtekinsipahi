@@ -35,8 +35,12 @@ Bütün metin `icerik/` klasöründedir; bileşenlerde metin yoktur. Her dilin k
 
 ### Diller
 
-Yayındaki diller `icerik/alanlar.json` içindeki `diller` satırındadır: `["en", "tr", "ru", "de", "fr"]`.
-İngilizce kökte durur, diğerleri `/tr/`, `/ru/`, `/de/`, `/fr/` altında, adresleri de o dilde.
+Yayındaki diller `icerik/alanlar.json` içindeki `diller` satırındadır: 13 dil.
+İngilizce kökte durur, diğerleri kendi kodunun altında (`/tr/`, `/ru/`, `/de/`, `/fr/`, `/it/` …), adresleri de o dilde (Arapçada adresler İngilizce kalır).
+
+**Dar diller** (`darDiller`: İtalyanca, Rumence, Arapça, Danca, Hollandaca, İsveççe, Lehçe, Bulgarca): yalnızca çekirdek sayfalar ve üç bölge sayfası (`darBolgeler`: Şişli, Taksim, Sultanahmet) yayınlanır, dil başına 20 sayfa.
+Bu dillerin `bolge.json` dosyası yalnızca o üç yeri içerir; hedef İstanbul'da yaşayan ya da İstanbul'a gelmiş yabancıdır ("İstanbul'da diş hekimi / diş kliniği" aramaları), ülke geneli sağlık turizmi aramaları değil.
+Arapça sağdan sola yazılır (`sagdanSola`); dil seçicideki adlar `dilAdlari` satırındadır.
 Bir dili kapatmak için kodunu bu listeden çıkarmak yeterli; sayfaları, site haritası ve hreflang kendiliğinden güncellenir.
 
 Yeni dil eklemek: `icerik/en/` klasörü kopyalanıp çevrilir, kod `diller` listesine eklenir, `npm run denetle` çalıştırılır.

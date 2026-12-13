@@ -1,7 +1,11 @@
 {
-  "_not": "Bölge sayfalarının dilden bağımsız verisi. diller = yayındaki dil aileleri (bir dili kapatmak için listeden çıkarın). genis: true olan semtler bütün dillerde, diğer semtler yalnızca tr ve en dillerinde yayınlanır. İlçeler bütün dillerde yayınlanır.",
-  "diller": ["en", "tr", "ru", "de", "fr"],
+  "_not": "Bölge sayfalarının dilden bağımsız verisi. diller = yayındaki dil aileleri (bir dili kapatmak için listeden çıkarın). darDiller = yalnızca çekirdek sayfalar + darBolgeler yayınlanan diller (İstanbul'daki yabancılar için; bolge.json yalnızca o bölgeleri içerir). genis: true olan semtler bütün dillerde, diğer semtler yalnızca tr ve en dillerinde yayınlanır. İlçeler bütün dillerde yayınlanır.",
+  "diller": ["en", "tr", "ru", "de", "fr", "it", "ro", "ar", "da", "nl", "sv", "pl", "bg"],
   "semtDilleri": ["tr", "en"],
+  "darDiller": ["it", "ro", "ar", "da", "nl", "sv", "pl", "bg"],
+  "darBolgeler": ["sisli", "taksim", "sultanahmet"],
+  "sagdanSola": ["ar"],
+  "dilAdlari": { "en": "English", "tr": "Türkçe", "ru": "Русский", "de": "Deutsch", "fr": "Français", "it": "Italiano", "ro": "Română", "ar": "العربية", "da": "Dansk", "nl": "Nederlands", "sv": "Svenska", "pl": "Polski", "bg": "Български" },
   "klinik": [41.066152, 28.986969],
   "altBilgi": ["sisli", "nisantasi", "mecidiyekoy", "osmanbey", "taksim", "besiktas", "kagithane"],
   "anaSayfa": ["nisantasi", "tesvikiye", "osmanbey", "mecidiyekoy", "taksim", "cihangir"],

@@ -13,7 +13,19 @@ const YASAK = {
   de: /garantie|garantier|beste[rn]? zahn|rund um die uhr|24 stunden|24\/7|kostenlos|gratis|\bpreis|billig|günstig/i,
   fr: /garanti|meilleur dentiste|24h|24 heures|24\/7|gratuit|\bprix\b|\btarif|pas cher/i,
   ru: /гарант|лучш(ий|ая|ие) стоматолог|круглосуточн|24 часа|24\/7|бесплатн|\bцен[аыу]\b|дешев|недорог/i,
+  it: /garanzi|garantit|miglior dentista|24 ore|24\/7|gratis|gratuit|\bprezz|economic|a buon mercato/i,
+  ro: /garan[tț]i|cel mai bun|24 de ore|24\/7|gratuit|\bpre[tț]|ieftin/i,
+  ar: /ضمان|[أا]فضل طبيب|24 ساعة|24\/7|مجان|سعر|أسعار|رخيص/,
+  da: /garanti|bedste tandlæge|døgnet rundt|24 timer|24\/7|gratis|\bpris|billig/i,
+  nl: /garantie|garandeer|beste tandarts|24 uur|24\/7|gratis|kosteloos|\bprijs|\bprijzen|goedkoop/i,
+  sv: /garanti|bästa tandläkare|dygnet runt|24 timmar|24\/7|gratis|kostnadsfri|\bpris|billig/i,
+  pl: /gwaranc|najlepszy dentysta|całodobow|24 godzin|24\/7|bezpłatn|darmow|\bcen[ayę]?\b|\btani/i,
+  bg: /гаранц|най-добр|денонощ|24 часа|24\/7|безплатн|\bцен[аи]\b|евтин/i,
 }
+// Dar diller (alanlar.darDiller): bölge sayfalarından yalnızca alanlar.darBolgeler yayınlanır; bolge.json o kadarını içerir.
+const alanlar = JSON.parse(fs.readFileSync(path.join(kok, 'alanlar.json'), 'utf8'))
+const DAR = new Set(alanlar.darDiller ?? [])
+const sec = (o, anahtarlar) => Object.fromEntries(Object.entries(o).filter(([k]) => anahtarlar.includes(k)))
 const tutucular = s => [...new Set(s.match(/\{[a-z]+\}/gi) ?? [])].sort().join(',')
 let hata = 0, uyari = 0
 const H = (...a) => { hata++; console.log('HATA  ', ...a) }
@@ -65,6 +77,7 @@ for (const dil of diller) {
       en = { sayfalar: en.sayfalar.filter(s => s.id !== at).map(s => ({ ...s, ilgili: (s.ilgili ?? []).filter(i => i !== at) })) }
       if (x.sayfalar?.some(s => s.id === at)) H('tr niyetler', at, 'Türkçede olmamalı')
     }
+    if (f === 'bolge.json' && DAR.has(dil)) en = { ...en, yer: sec(en.yer, alanlar.darBolgeler), ozel: sec(en.ozel, alanlar.darBolgeler) }
     if (f === 'niyetler.json' || f === 'tedaviler.json') {
       const enId = en.sayfalar.map(s => s.id).join(), xId = (x.sayfalar ?? []).map(s => s.id).join()
       if (enId !== xId) H(dil, f, `sayfa kimlikleri/sırası farklı: ${xId}`)

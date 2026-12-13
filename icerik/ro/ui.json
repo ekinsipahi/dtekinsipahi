@@ -1,0 +1,458 @@
+{
+ "meta": {
+  "kod": "ro",
+  "html": "ro",
+  "ogLocale": "ro_RO",
+  "ad": "Română",
+  "onek": "/ro",
+  "seg": {
+   "tedaviler": "tratamente",
+   "bolge": "dentist",
+   "hekimler": "medici",
+   "iletisim": "contact",
+   "gizlilik": "confidentialitate"
+  }
+ },
+ "ortak": {
+  "anaSayfa": "Pagina principală",
+  "ara": "Sunați la {tel}",
+  "waYaz": "Scrieți-ne pe WhatsApp",
+  "waSor": "Întrebați pe WhatsApp",
+  "harita": "Deschide în Google Maps",
+  "devami": "Citiți mai mult",
+  "oku": "Citiți",
+  "saat": "Program",
+  "herGun": "În fiecare zi, de la {a} la {k}",
+  "once": "Înainte",
+  "sonra": "După",
+  "onceSonraAria": "Treceți între înainte și după",
+  "atla": "Treceți la conținut",
+  "kirintiAria": "Traseu de navigare",
+  "dilSec": "Limba"
+ },
+ "wa": {
+  "genel": "Bună ziua, vă scriu de pe ekinsipahi.com.tr.",
+  "konulu": "Bună ziua, vă scriu de pe ekinsipahi.com.tr în legătură cu {konu}."
+ },
+ "bas": {
+  "ust": "Deschis în fiecare zi, de la {a} la {k}",
+  "adres": "Abide-i Hürriyet Caddesi, Şişli, Istanbul",
+  "logoAlt": "Clinică stomatologică · Şişli",
+  "logoAria": "Dt. Ekin Sipahi, pagina principală",
+  "menuAria": "Principal",
+  "menuDugme": "Meniu",
+  "menu": {
+   "tedaviler": "Tratamente",
+   "hekimler": "Medici",
+   "acil": "Durere de dinți",
+   "yurtdisi": "Din străinătate",
+   "iletisim": "Contact"
+  }
+ },
+ "alt": {
+  "hakkinda": "Dt. Ekin Sipahi lucrează la Clinica stomatologică Dr. Dt. Devrim Biriken Sipahi, împreună cu Dr. Dt. Devrim Biriken Sipahi.",
+  "tedaviler": "Tratamente",
+  "ihtiyac": "Când aveți nevoie de noi",
+  "hekimler": "Medicii stomatologi",
+  "iletisim": "Contact",
+  "adres": "Abide-i Hürriyet Cd. No:148, etajul 4, Şişli, Istanbul",
+  "saat": "În fiecare zi, de la {a} la {k}",
+  "yakin": "Aproape de dumneavoastră",
+  "uyari": "Informațiile de pe acest site nu înlocuiesc consultul."
+ },
+ "sabit": {
+  "ara": "Sunați la clinică"
+ },
+ "kapanis": {
+  "etiket": "Contact",
+  "baslik": "Arătați-ne problema. Vă spunem ce se poate face.",
+  "metin": "Trimiteți o fotografie sau o radiografie pe WhatsApp. Unul dintre cei doi medici o citește și vă răspunde personal. Clinica este deschisă în fiecare zi, de la {a} la {k}."
+ },
+ "aile": {
+  "fotoAlt": "Dr. Dt. Devrim Biriken Sipahi și Dt. Ekin Sipahi tratând împreună un pacient",
+  "etiket": "O clinică de familie",
+  "baslik": "O mamă și fiul ei au grijă de dumneavoastră aici.",
+  "metin": "Dr. Dt. Devrim Biriken Sipahi are 35 de ani de practică la fotoliul stomatologic. Fiul ei, Dt. Ekin Sipahi, aduce implantologia și stomatologia digitală. Planul dumneavoastră îl fac amândoi și vi se spune pe șleau de ce aveți nevoie și de ce nu.",
+  "r1": "ani de experiență",
+  "r2": "medici pentru fiecare caz",
+  "r3": "planificare digitală",
+  "bag": "Faceți cunoștință cu cei doi medici"
+ },
+ "icerik": {
+  "klinik": "Clinica",
+  "kart": "Doi medici, 35 de ani de experiență, un singur plan pentru dumneavoastră.",
+  "nerede": "Unde",
+  "neredeD": "Şişli, Istanbul",
+  "dil": "Limba",
+  "dilD": "Se vorbește engleza",
+  "google": "Google",
+  "googleD": "{puan} din {sayi} recenzii",
+  "sonuclar": "Rezultate",
+  "sonuclarB": "De la proprii noștri pacienți.",
+  "sorular": "Întrebări",
+  "sorularB": "Ce întreabă pacienții.",
+  "ilgiliTedavi": "Tratamente asemănătoare",
+  "ilgiliNiyet": "Vă mai poate folosi",
+  "ilgiliBolge": "Tratamente în clinică"
+ },
+ "ana": {
+  "baslik": "Dt. Ekin Sipahi | Dentist în Istanbul, clinică stomatologică de familie în Şişli",
+  "aciklama": "35 de ani de experiență, îmbinați cu implantologia digitală. Dt. Ekin Sipahi și Dr. Dt. Devrim Biriken Sipahi planifică împreună fiecare caz, într-o clinică stomatologică din Şişli, Istanbul. Deschis în fiecare zi, 07:00–23:00.",
+  "etiket": "O clinică de familie, două generații",
+  "h1": "Treizeci și cinci de ani de experiență, îmbinați cu implantologia digitală.",
+  "giris": "Oricum ar arăta dinții dumneavoastră, veniți să ne uităm împreună. Dr. Dt. Devrim Biriken Sipahi și Dt. Ekin Sipahi planifică fiecare caz împreună și, aproape întotdeauna, există o soluție.",
+  "waRontgen": "Trimiteți-ne radiografia pe WhatsApp",
+  "guven": "{puan} pe Google din {sayi} recenzii · Se vorbește engleza · Deschis în fiecare zi {a}–{k}",
+  "fotoAlt": "Dr. Dt. Devrim Biriken Sipahi și Dt. Ekin Sipahi tratând împreună un pacient",
+  "fotoYazi": "Mama și fiul la lucru, în clinica din Şişli.",
+  "guc": [
+   {
+    "rakam": "35",
+    "h": "ani de practică",
+    "p": "Dr. Dt. Devrim Biriken Sipahi tratează pacienți de 35 de ani. Experiența ne spune ce tratament are nevoie un dinte și ce tratament nu are nevoie."
+   },
+   {
+    "rakam": "3D",
+    "h": "stomatologie digitală",
+    "p": "Amprentele se iau cu un scanner intraoral 3D. Implanturile și coroanele se planifică pe scanare, înainte să se facă ceva în gura dumneavoastră."
+   },
+   {
+    "rakam": "Implant",
+    "h": "implantologie",
+    "p": "Dt. Ekin Sipahi s-a format suplimentar în implantologie orală. În timpul vindecării purtați dinți provizorii, așa că nu rămâneți cu un gol."
+   }
+  ],
+  "tedaviEtiket": "Ce tratăm",
+  "tedaviH": "Dumneavoastră aduceți problema. Noi avem mijloacele să o rezolvăm.",
+  "tedaviP": "Chirurgia, restaurările și estetica se fac în aceeași clinică, de aceiași doi medici. Colaborăm și cu un ortodont, un chirurg și un parodontolog.",
+  "acilH": "Durere care nu poate aștepta",
+  "acilP": "Clinica este deschisă în fiecare zi, de la {a} la {k}, inclusiv duminica.",
+  "acilBag": "Deschis astăzi",
+  "sonucEtiket": "Rezultate",
+  "sonucH": "Lucrările vorbesc de la sine.",
+  "sonucSekme": {
+   "zirkonyum": "Coroane din zirconiu",
+   "kompozit": "Fațete din compozit",
+   "kanal": "Tratament de canal"
+  },
+  "sonucIpucu": "Trageți linia peste fotografie.",
+  "hekimEtiket": "Medicii stomatologi",
+  "hekimH": "Fiecare caz este privit de două generații.",
+  "devrimUnvan": "Medic stomatolog, 35 de ani de practică",
+  "devrimP": "Clinica îi poartă numele și lucrează după regula ei: se face doar tratamentul de care dintele are nevoie. Protezarea, fațetele din compozit, tratamentele de canal și extracțiile dificile sunt munca ei de zi cu zi.",
+  "ekinUnvan": "Medic stomatolog, implantologie orală",
+  "ekinP": "Implanturi, intervenții chirurgicale și dinți realizați printr-un flux de lucru complet digital. Vorbește engleza și discută chiar el cu pacienții din străinătate.",
+  "hekimBag": "Mai multe despre cei doi medici",
+  "saatEtiket": "Când aveți nevoie de noi",
+  "saatH": "Deschis de la {a} la {k}, în fiecare zi.",
+  "saatP": "Seara, sâmbăta, duminica și în zilele de sărbătoare programul este același. Peste noapte, de la {k} la {a}, clinica este închisă.",
+  "saatKart": {
+   "emergency-dentist-istanbul": {
+    "ad": "Durere de dinți astăzi",
+    "kisa": "Sunați sau scrieți mai întâi. Vă spunem când să veniți."
+   },
+   "dentist-open-late-istanbul": {
+    "ad": "Deschis până la 23:00",
+    "kisa": "Orice tratament se face și seara."
+   },
+   "weekend-dentist-istanbul": {
+    "ad": "Sâmbătă și duminică",
+    "kisa": "Sunt prezenți amândoi medicii. Și laboratorul lucrează."
+   },
+   "dentist-open-sunday-istanbul": {
+    "ad": "Duminica",
+    "kisa": "Majoritatea pacienților de duminică vin cu dureri."
+   }
+  },
+  "yorumEtiket": "Ce spun pacienții",
+  "yorumP": "Media a {sayi} recenzii despre clinica noastră pe Google.",
+  "yorumBag": "Citiți-le pe Google",
+  "yorumKaynak": "Recenzie Google",
+  "salonAlt": "Sala de așteptare a clinicii",
+  "ziyaretEtiket": "Vizită",
+  "ziyaretH": "În centrul din Şişli, la cinci minute de metrou.",
+  "ziyaret": [
+   [
+    "Program",
+    "În fiecare zi, de la {a} la {k}"
+   ],
+   [
+    "Adresă",
+    "Abide-i Hürriyet Cd. No:148, etajul 4, Şişli"
+   ],
+   [
+    "Metrou",
+    "M2, Şişli-Mecidiyeköy. Două stații de Taksim."
+   ],
+   [
+    "Cu mașina",
+    "Parcare în fața clădirii. Lift în interior."
+   ]
+  ],
+  "yolSor": "Cereți indicații de drum",
+  "yolSorKonu": "indicații de drum spre clinică",
+  "ziyaretFotoAlt": "Dr. Dt. Devrim Biriken Sipahi examinând un pacient în clinică",
+  "yakinEtiket": "În Istanbul",
+  "yakinH": "Un dentist care vorbește engleza, aproape de locul în care locuiți.",
+  "yurtEtiket": "Din străinătate",
+  "yurtH": "Veniți în Istanbul pentru tratament.",
+  "yurtP": "Pacienții vin la noi din Canada, Regatul Unit, Rusia și Franța. Mai întâi studiem radiografia dumneavoastră, ca să știți pentru ce ar fi vizita înainte să cumpărați un bilet de avion.",
+  "yurtWa": "Trimiteți radiografia",
+  "yurtKonu": "tratament pentru un pacient care vine din străinătate",
+  "yurtBag": "Cum funcționează",
+  "sssEtiket": "Întrebări",
+  "sssH": "Întrebate în fiecare zi.",
+  "sorular": [
+   {
+    "s": "Cazul meu este dificil. Să vin totuși?",
+    "c": "Da. Cazurile dificile sunt privite de amândoi medicii, iar planul se face pe o scanare digitală. Dacă doriți, trimiteți-ne mai întâi radiografia."
+   },
+   {
+    "s": "Voi rămâne fără dinți cât se vindecă implantul?",
+    "c": "Nu. În perioada de vindecare purtați dinți provizorii."
+   },
+   {
+    "s": "Sunteți deschiși duminica și seara?",
+    "c": "Da. Clinica este deschisă în fiecare zi, de la 07:00 la 23:00, inclusiv duminica."
+   },
+   {
+    "s": "Medicii vorbesc engleza?",
+    "c": "Da. Dt. Ekin Sipahi vorbește engleza și discută direct cu dumneavoastră, fără interpret."
+   },
+   {
+    "s": "Locuiesc în străinătate. Cum începem?",
+    "c": "Pe WhatsApp. Trimiteți radiografia și vă spunem pentru ce ar fi vizita."
+   }
+  ]
+ },
+ "hekimler": {
+  "baslik": "Medicii stomatologi: Dt. Ekin Sipahi și Dr. Dt. Devrim Biriken Sipahi",
+  "aciklama": "O mamă și fiul ei care lucrează împreună în Şişli, Istanbul: 35 de ani de experiență clinică și un medic format în implantologie orală și stomatologie digitală.",
+  "kirinti": "Medicii stomatologi",
+  "h1": "Fiecare caz este privit de două generații.",
+  "giris": "Sunteți tratat de o mamă și de fiul ei. Una aduce 35 de ani la fotoliul stomatologic, celălalt aduce implantologia și un flux de lucru digital. Planul pentru un caz dificil îl fac amândoi.",
+  "devrimUnvan": "Medic stomatolog, 35 de ani de practică",
+  "devrimP": [
+   "Absolventă a Facultății de Stomatologie a Universității din Ankara, tratează pacienți de 35 de ani. Clinica îi poartă numele și lucrează după regula ei: se face doar tratamentul de care dintele are nevoie.",
+   "Munca ei de zi cu zi înseamnă protezare, fațete din compozit, tratamente de canal, prepararea dinților și extracții dificile sau chirurgicale."
+  ],
+  "devrimKunye": [
+   [
+    "În clinică",
+    "Și sâmbăta, și duminica"
+   ],
+   [
+    "Abordare",
+    "Minim invazivă. Doar ce este necesar."
+   ]
+  ],
+  "ekinUnvan": "Medic stomatolog, implantologie orală",
+  "ekinP": [
+   "A absolvit Facultatea de Stomatologie a Universității İstanbul Kent în 2025, după doi ani de internat clinic la facultate. În același an a început să trateze pacienți în clinica mamei sale. Continuă un master în implantologie orală la aceeași universitate, pe care îl va încheia în 2028.",
+   "Până acum a plasat peste 200 de implanturi. În cazurile cu trei sau patru implanturi face el însuși chirurgia: plasează implanturile, ia scanarea pentru dinți și îi montează după verificarea înălțimii, în timp ce Dr. Dt. Devrim Biriken Sipahi urmărește cazul în ansamblu. În cazurile foarte complexe, cu pierdere osoasă severă, chirurgia o face chirurgul care colaborează cu clinica, iar dinții îi realizează împreună cu mama sa.",
+   "Lucrează cu implanturi, intervenții asupra țesuturilor moi și alte proceduri chirurgicale, precum și cu dinți realizați printr-un flux de lucru digital, pe un scanner 3D. Face și tratamente de canal, fațete și extracții. Vorbește engleza și discută chiar el cu pacienții din străinătate."
+  ],
+  "diller": "Limbi",
+  "dillerD": "Turcă, engleză",
+  "sicil": "Număr de înregistrare",
+  "birlikteAlt": "Cei doi medici tratând împreună un pacient",
+  "birlikteEtiket": "Lucrând împreună",
+  "birlikteH": "Ce înseamnă asta pentru dumneavoastră.",
+  "birlikte": [
+   "Sâmbăta și duminica sunt în clinică amândoi medicii.",
+   "Nu șlefuim dinți fără motiv. Pacienții tineri vin adesea cerând să li se șlefuiască dinții; le spunem să nu o facă. Când dorința este un zâmbet mai frumos, fațetele din compozit sunt prima variantă.",
+   "Înainte de un implant, verificăm dacă dintele dumneavoastră poate fi păstrat.",
+   "Dinții se fac într-o nuanță naturală. Nu facem dinți care arată ca niște plăci albe.",
+   "Cu clinica colaborează un ortodont, un chirurg și un parodontolog."
+  ],
+  "belgeler": {
+   "etiket": "Studii și certificate",
+   "baslik": "Diploma sa și cursurile la care a participat.",
+   "giris": "Diploma de stomatologie a lui Dt. Ekin Sipahi și cursurile la care a participat, din anii de studenție până astăzi. Documentele cursurilor sunt certificate de participare, nu atestate de specialitate.",
+   "buyut": "Deschideți documentul mărit",
+   "liste": [
+    {
+     "src": "diploma",
+     "ad": "Diplomă de licență în stomatologie",
+     "ayrinti": [
+      "Universitatea İstanbul Kent, Facultatea de Stomatologie",
+      "1 iulie 2025"
+     ]
+    },
+    {
+     "src": "arti-anterior-2026",
+     "ad": "Restaurări estetice anterioare",
+     "ayrinti": [
+      "Artı Kurs, program digital de formare stomatologică",
+      "27–28 iunie 2026"
+     ]
+    },
+    {
+     "src": "arti-fonksiyonel-2026",
+     "ad": "Stomatologie funcțională",
+     "ayrinti": [
+      "Artı Kurs, program digital de formare stomatologică",
+      "9–10 mai 2026"
+     ]
+    },
+    {
+     "src": "endodonti-2-2026",
+     "ad": "Curs practic avansat de endodonție, modulul 2",
+     "ayrinti": [
+      "ID Çapar Dental Akademi",
+      "17–18 ianuarie 2026, Istanbul"
+     ]
+    },
+    {
+     "src": "endodonti-1-2025",
+     "ad": "Curs practic avansat de endodonție, modulul 1",
+     "ayrinti": [
+      "ID Çapar Dental Akademi",
+      "18–19 octombrie 2025, Istanbul"
+     ]
+    },
+    {
+     "src": "akyadent-2025",
+     "ad": "Implantologie de bază și protezare pe implanturi",
+     "ayrinti": [
+      "Akyadent",
+      "6–7 septembrie 2025, Istanbul"
+     ]
+    },
+    {
+     "src": "dentis-2025",
+     "ad": "Curs complet de protezare pe implanturi",
+     "ayrinti": [
+      "Dentis Akademi",
+      "30–31 august 2025, Istanbul"
+     ]
+    },
+    {
+     "src": "kompozit-2025",
+     "ad": "Master class de fațete directe din compozit",
+     "ayrinti": [
+      "Tokuyama Türkiye · Mars Dental Akademi",
+      "23–24 august 2025, Istanbul"
+     ]
+    },
+    {
+     "src": "endoart-2023",
+     "ad": "Curs practic avansat de endodonție, modulul 1",
+     "ayrinti": [
+      "Endoart · Incidental",
+      "21–22 octombrie 2023, Istanbul"
+     ]
+    },
+    {
+     "src": "implants",
+     "ad": "Implants",
+     "ayrinti": [
+      "2 zile, 20 de ore de instruire teoretică și practică"
+     ]
+    },
+    {
+     "src": "digitals",
+     "ad": "Digitals",
+     "ayrinti": [
+      "2 zile, 20 de ore de instruire teoretică și practică"
+     ]
+    },
+    {
+     "src": "posteriors",
+     "ad": "Posteriors",
+     "ayrinti": [
+      "2 zile, 20 de ore de instruire teoretică și practică"
+     ]
+    }
+   ]
+  }
+ },
+ "iletisim": {
+  "baslik": "Contact și indicații de drum | Dt. Ekin Sipahi, Şişli Istanbul",
+  "aciklama": "WhatsApp, telefon și indicații de drum pentru clinica de pe Abide-i Hürriyet Caddesi, Şişli, Istanbul. La cinci minute de metrou, pe jos. Deschis în fiecare zi, 07:00–23:00.",
+  "kirinti": "Contact",
+  "h1": "Scrieți, sunați sau treceți pe la noi.",
+  "giris": "Cel mai rapid este pe WhatsApp. Descrieți problema și trimiteți o fotografie sau o radiografie, dacă aveți. Un medic o citește și vă răspunde. Răspundem la radiografii și fotografii în cel mult o zi. Suntem deschiși și în sărbătorile de bayram, în același program.",
+  "klinikEtiket": "Clinica",
+  "klinikAd": "Clinica stomatologică Dr. Dt. Devrim Biriken Sipahi",
+  "adres": "Adresă",
+  "adresD": "Merkez Mah., Abide-i Hürriyet Cd. No:148 D:11, etajul 4, Şişli, Istanbul",
+  "kapali": "Închis",
+  "kapaliD": "de la {k} la {a}",
+  "telefon": "Telefon",
+  "yolEtiket": "Cum ajungeți",
+  "yolH": "La cinci minute de metrou, pe jos.",
+  "yol": [
+   "Metrou: M2 până la Şişli-Mecidiyeköy. De la Taksim este a doua stație, în direcția Hacıosman.",
+   "Metrobüs: tot la aproximativ cinci minute pe jos.",
+   "Cu mașina: parcare în fața clădirii. Pacienții parchează și pe strada din față și pe strada laterală.",
+   "Clinica este la etajul patru. Clădirea are lift."
+  ],
+  "salonAlt": "Sala de așteptare a clinicii"
+ },
+ "tedavilerSayfa": {
+  "baslik": "Tratamente stomatologice în Şişli, Istanbul | Dt. Ekin Sipahi",
+  "aciklama": "Implanturi, coroane monolitice din zirconiu, fațete din compozit, tratamente de canal, molari de minte și albire, într-o clinică stomatologică de familie din Şişli, Istanbul.",
+  "kirinti": "Tratamente",
+  "h1": "Dumneavoastră aduceți problema. Noi avem mijloacele să o rezolvăm.",
+  "giris": "Fiecare tratament de mai jos este planificat de doi medici împreună: unul cu 35 de ani de practică, celălalt format în implantologie orală și stomatologie digitală. Dacă un dinte poate fi păstrat, îl păstrăm.",
+  "wa": "Întrebați ce tratament vă trebuie",
+  "digerEtiket": "Se fac și în clinică",
+  "digerP": "Obturații din compozit de culoarea dintelui, detartraj, gutiere de noapte pentru încleștarea dinților, tratamentul retracției gingivale, ortodonție cu aparat dentar sau cu alignere transparente și stomatologie pentru copii de la vârsta de doi ani. Scrieți-ne și vă spunem cum ar decurge în cazul dumneavoastră.",
+  "kapanis": "Nu sunteți sigur ce tratament vă trebuie? Întrebați un medic."
+ },
+ "hata": {
+  "baslik": "Pagina nu a fost găsită | Dt. Ekin Sipahi",
+  "yok": "Pagina nu a fost găsită",
+  "sorun": "Ceva nu a mers bine",
+  "h1": "Această pagină nu există.",
+  "ana": "Mergeți la pagina principală"
+ },
+ "gizlilik": {
+  "ad": "Confidențialitate",
+  "baslik": "Notă de confidențialitate | Dt. Ekin Sipahi",
+  "aciklama": "Ce înregistrează acest site când îl vizitați, de ce și cum ne puteți contacta în această privință.",
+  "h1": "Notă de confidențialitate",
+  "giris": "Această pagină explică pe înțelesul tuturor ce se înregistrează când vizitați acest site și ce se întâmplă când ne scrieți.",
+  "bolumler": [
+   {
+    "h": "Cine răspunde",
+    "p": [
+     "Acest site aparține lui Dt. Ekin Sipahi, care lucrează la Clinica stomatologică Dr. Dt. Devrim Biriken Sipahi, Merkez Mah., Abide-i Hürriyet Cd. No:148 D:11, Şişli, Istanbul. Pentru orice întrebare despre datele dumneavoastră, sunați sau scrieți la {tel}. Operatorul de date este Dt. Ekin Sipahi. Clinica este un cabinet stomatologic înregistrat pe numele Dr. Dt. Devrim Biriken Sipahi."
+    ]
+   },
+   {
+    "h": "Ce se înregistrează când navigați",
+    "p": [
+     "Site-ul nu setează cookie-uri. Pentru a deosebi vizitele, în spațiul de stocare local al browserului dumneavoastră se păstrează un identificator aleatoriu. Împreună cu acesta înregistrăm paginile pe care le deschideți, cât timp rămâneți și cât derulați pagina, ce butoane de contact apăsați (telefon, WhatsApp, hartă), pagina de la care ați venit, tipul dispozitivului, dimensiunea ecranului și browserul, adresa dumneavoastră IP împreună cu țara și orașul deduse din ea, precum și identificatorii de clic publicitar, dacă linkul urmat conținea unul.",
+     "Pe baza acestor înregistrări, sistemul estimează despre ce este o vizită, de exemplu o durere urgentă sau informare despre un tratament. Estimarea nu este legată de numele dumneavoastră."
+    ]
+   },
+   {
+    "h": "De ce le înregistrăm",
+    "p": [
+     "Folosim aceste înregistrări ca să vedem ce pagini sunt utile, ca să îmbunătățim site-ul și ca să deosebim vizitatorii reali de traficul automat. Nu le vindem și nu le dăm agenților de publicitate."
+    ]
+   },
+   {
+    "h": "Unde sunt păstrate înregistrările",
+    "p": [
+     "Înregistrările vizitelor sunt trimise către dentaltourism.tr, un site administrat de aceeași clinică, și sunt stocate pe servere din Frankfurt, Germania. Fonturile acestui site se încarcă de la Google Fonts, așa că browserul dumneavoastră contactează și Google atunci când se deschide o pagină."
+    ]
+   },
+   {
+    "h": "Când scrieți sau sunați",
+    "p": [
+     "Dacă ne contactați pe WhatsApp sau la telefon, folosim ce ne spuneți, inclusiv fotografiile și radiografiile trimise, doar pentru a vă răspunde și pentru a stabili vizita. WhatsApp este un serviciu Meta și are propriile condiții de confidențialitate."
+    ]
+   },
+   {
+    "h": "Alegerile dumneavoastră",
+    "p": [
+     "Ștergerea datelor acestui site din browser elimină identificatorul. Ne puteți întreba despre aceste înregistrări sau puteți cere ștergerea lor la {tel}. Dacă vă aflați în Türkiye, articolul 11 din Legea nr. 6698 (KVKK) stabilește drepturile dumneavoastră."
+    ]
+   }
+  ],
+  "tarih": "Ultima actualizare: 14 decembrie 2026"
+ }
+}

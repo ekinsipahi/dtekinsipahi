@@ -1,0 +1,537 @@
+{
+ "sayfalar": [
+  {
+   "id": "dental-implants",
+   "slug": "implanturi-dentare",
+   "ad": "Implanturi dentare",
+   "sorun": "Dinți lipsă",
+   "kisa": "Implanturi planificate pe o scanare digitală, cu dinți provizorii în timpul vindecării.",
+   "baslik": "Implanturi dentare în Şişli, Istanbul | Dt. Ekin Sipahi",
+   "aciklama": "Implanturi dentare planificate pe o radiografie panoramică și o scanare digitală, într-o clinică stomatologică din Şişli, Istanbul. Dinți provizorii în timpul vindecării. Deschis în fiecare zi, 07:00–23:00.",
+   "h1": "Implanturi dentare, planificate pe o scanare digitală.",
+   "giris": "Înainte să vorbim despre un implant, verificăm dacă dintele dumneavoastră poate fi păstrat. Când nu poate, implantul se planifică pe o radiografie și pe o scanare digitală, iar în timpul vindecării purtați dinți provizorii.",
+   "konu": "implanturi dentare",
+   "ozet": [
+    [
+     "Planificare",
+     "Radiografie panoramică în clinică, tomografie când osul trebuie văzut în 3D, amprentă digitală"
+    ],
+    [
+     "Dinții definitivi",
+     "La aproximativ trei luni după operație"
+    ],
+    [
+     "În timpul vindecării",
+     "Dinți provizorii"
+    ],
+    [
+     "Sistem de implant",
+     "SIN (implantul Intra-Lock)"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Prima întrebare: poate rămâne dintele?",
+     "p": [
+      "Un implant înlocuiește un dinte deja pierdut sau care nu mai poate fi salvat. Nu considerăm corect să extragem dinți încă utilizabili ca să punem implanturi. Așa că primul pas este mereu același: vedem dacă un tratament de canal sau o restaurare poate păstra dintele în gura dumneavoastră."
+     ]
+    },
+    {
+     "h": "Cum decurge tratamentul",
+     "liste": [
+      "Evaluarea. Vă examinăm și facem o radiografie panoramică în clinică. Când osul trebuie văzut în trei dimensiuni, se adaugă o tomografie.",
+      "Operația. Se plasează implantul. Dacă lățimea și densitatea osului sunt bune, acest lucru se poate face în aceeași ședință cu extracția.",
+      "Dinții provizorii. Nu plecați acasă cu un gol. Dacă osul este bun, dinții provizorii se pot fixa pe implant imediat.",
+      "Dinții definitivi. După aproximativ trei luni, când implantul s-a unit cu osul, amprenta se ia cu un scanner digital și se montează dinții definitivi."
+     ]
+    },
+    {
+     "h": "Un singur dinte sau o arcadă completă",
+     "p": [
+      "Plasăm implanturi singulare și restaurăm arcade complete. Pentru o arcadă completă folosim, în general, dinți fixați cu șuruburi; coroanele cimentate sunt pentru restaurări de câteva elemente. Când nu există suficient os, implanturile scurte sunt una dintre variantele pe care le analizăm."
+     ]
+    },
+    {
+     "h": "Un exemplu din clinică",
+     "p": [
+      "Un pacient de 65 de ani a venit fără dinții din spate ai maxilarului inferior drept. Am plasat trei implanturi și am planificat o punte deasupra lor. Amprenta s-a luat cu scannerul digital. După aproximativ trei luni de vindecare, puntea din zirconiu a fost pregătită și montată într-o singură zi."
+     ]
+    },
+    {
+     "h": "Ce poate merge prost și ce facem atunci",
+     "p": [
+      "Un implant poate eșua. Motivele obișnuite sunt inflamația din jurul implantului, fumatul în exces și periajul necorespunzător. Un implant eșuat poate fi refăcut, uneori într-o altă poziție. Vă spunem acest lucru înainte de tratament, nu după."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Voi rămâne fără dinți cât se vindecă implantul?",
+     "c": "Nu. În perioada de vindecare purtați dinți provizorii."
+    },
+    {
+     "s": "Cât durează tratamentul cu implanturi?",
+     "c": "Dinții definitivi se montează la aproximativ trei luni după operație, când implantul s-a unit cu osul."
+    },
+    {
+     "s": "Se poate plasa implantul în ziua extracției?",
+     "c": "Da, când lățimea și densitatea osului sunt bune. Decidem după examinare și radiografie."
+    },
+    {
+     "s": "Ce sistem de implant folosiți?",
+     "c": "Folosim SIN, implantul Intra-Lock. La sfârșitul tratamentului primiți cardul de implant. Radiografiile dumneavoastră se păstrează la clinică și le privim împreună când veniți."
+    },
+    {
+     "s": "Locuiesc în străinătate. De câte ori trebuie să vin?",
+     "c": "Tratamentul are două etape, la aproximativ trei luni distanță: operația și dinții definitivi. Trimiteți-ne radiografia pe WhatsApp și vă spunem de ce are nevoie cazul dumneavoastră."
+    }
+   ],
+   "ilgili": [
+    "zirconia-crowns",
+    "root-canal-treatment"
+   ]
+  },
+  {
+   "id": "zirconia-crowns",
+   "slug": "coroane-zirconiu",
+   "ad": "Coroane din zirconiu",
+   "sorun": "Coroane vechi sau uzate",
+   "kisa": "Refăcute din zirconiu monolitic, într-o nuanță aleasă pentru dumneavoastră.",
+   "baslik": "Coroane monolitice din zirconiu în Şişli, Istanbul | Dt. Ekin Sipahi",
+   "aciklama": "Coroane monolitice din zirconiu pentru dinții din față și din spate, într-o clinică stomatologică din Şişli, Istanbul. Amprentă digitală, nuanță aleasă pentru fiecare pacient. Deschis în fiecare zi, 07:00–23:00.",
+   "h1": "Coroane monolitice din zirconiu, într-o nuanță potrivită chipului dumneavoastră.",
+   "giris": "Folosim zirconiu monolitic pe toți dinții, inclusiv pe cei din față. Amprenta este digitală, nuanța este aleasă pentru dumneavoastră și nu facem dinți care arată ca niște plăci albe.",
+   "konu": "coroane din zirconiu",
+   "ozet": [
+    [
+     "Material",
+     "Zirconiu monolitic, pe dinții din față și din spate"
+    ],
+    [
+     "Amprentă",
+     "Digitală, cu un scanner intraoral 3D"
+    ],
+    [
+     "Montare",
+     "În cele mai multe cazuri la o zi după scanare"
+    ],
+    [
+     "Nuanță",
+     "Aleasă pentru fiecare pacient"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Când o coroană este răspunsul potrivit",
+     "p": [
+      "O coroană este pentru un dinte care și-a pierdut mult din structură, de exemplu după o obturație mare sau după un tratament de canal, și pentru coroanele vechi care trebuie refăcute. Dacă dintele are nevoie de tratament de canal, acesta vine primul; coroana se face după. Nu șlefuim dinți sănătoși fără motiv: când dorința este doar un zâmbet mai frumos, ne uităm mai întâi la fațetele din compozit."
+     ]
+    },
+    {
+     "h": "De ce zirconiu monolitic",
+     "p": [
+      "Zirconiul este dur și durabil. Ceramica sticloasă poate arăta puțin mai fin, dar este mai fragilă. Considerăm zirconiul monolitic materialul mai bun și îl folosim pe fiecare dinte, inclusiv în față."
+     ]
+    },
+    {
+     "h": "Nuanța și forma",
+     "p": [
+      "Nu există o nuanță standard. Culoarea se alege pentru fiecare om în parte și urmărim rezultatul cel mai natural, nu cel mai alb. Forma dinților se alege ținând cont și de chipul dumneavoastră."
+     ]
+    },
+    {
+     "h": "Câte zile durează",
+     "p": [
+      "Amprenta se ia digital, cu un scanner 3D. Laboratorul nostru partener lucrează și în weekend, iar în cele mai multe cazuri coroanele se montează la o zi după scanare. Până atunci purtați dinți provizorii. Dinții provizorii sunt doar pentru aspect: nu mușcați cu ei alimente tari."
+     ]
+    },
+    {
+     "h": "Îngrijirea unei coroane",
+     "p": [
+      "Un dinte aflat sub o coroană se poate carea dacă nu este periat, iar lucrul acesta poate merge până la pierderea dintelui. Mirosul de sub o coroană vine dintr-o adaptare slabă sau dintr-o carie dedesubt; la o coroană bine adaptată, de obicei nu este o problemă."
+     ]
+    }
+   ],
+   "vaka": "zirkonyum",
+   "sorular": [
+    {
+     "s": "Folosiți zirconiu și pe dinții din față?",
+     "c": "Da. Folosim zirconiu monolitic pe toți dinții, inclusiv pe cei din față."
+    },
+    {
+     "s": "Cât aștept pentru coroane?",
+     "c": "Amprenta este digitală, iar în cele mai multe cazuri coroanele se montează la o zi după scanare. Între timp purtați dinți provizorii."
+    },
+    {
+     "s": "Vor arăta dinții mei prea albi?",
+     "c": "Nu. Nuanța se alege pentru fiecare pacient și urmărim un rezultat natural."
+    },
+    {
+     "s": "Se poate carea dintele de sub o coroană?",
+     "c": "Da, dacă nu este periat și îngrijit. O coroană nu înlocuiește periajul."
+    }
+   ],
+   "ilgili": [
+    "composite-veneers",
+    "dental-implants"
+   ]
+  },
+  {
+   "id": "composite-veneers",
+   "slug": "fatete-compozit",
+   "ad": "Fațete din compozit",
+   "sorun": "Un zâmbet pe care vreți să îl schimbați",
+   "kisa": "Fațete din compozit, plasate fără a șlefui dinții.",
+   "baslik": "Fațete din compozit fără șlefuirea dinților, Şişli Istanbul | Dt. Ekin Sipahi",
+   "aciklama": "Fațete din compozit (bonding) plasate fără șlefuirea dinților, într-o clinică stomatologică din Şişli, Istanbul. Designul se încearcă în gura dumneavoastră înainte de orice intervenție definitivă.",
+   "h1": "Fațete din compozit, plasate fără a vă șlefui dinții.",
+   "giris": "Cei mai mulți oameni care ne cer un zâmbet nou vor dinți mai drepți și mai frumoși, fără să îi șlefuiască. Fațetele din compozit fac exact asta și sunt tratamentul estetic pe care îl facem cel mai des.",
+   "konu": "fațete din compozit",
+   "ozet": [
+    [
+     "Reducerea dintelui",
+     "Deloc"
+    ],
+    [
+     "Ședințe",
+     "De obicei două"
+    ],
+    [
+     "Materiale",
+     "Tokuyama Estelite Asteria și compozite 3M"
+    ],
+    [
+     "Înainte de orice intervenție definitivă",
+     "Designul se încearcă în gura dumneavoastră"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Ce este o fațetă din compozit",
+     "p": [
+      "O fațetă din compozit, numită și bonding, este un strat subțire de compozit de culoarea dintelui, modelat direct pe dinte. Dintele nu se șlefuiește. Se potrivește bine pentru dinți ușor înghesuiți, spații între dinți și margini uzate."
+     ]
+    },
+    {
+     "h": "Vedeți înainte să decideți",
+     "p": [
+      "Începem cu o probă chiar în gura dumneavoastră. Vedeți designul pe dinții dumneavoastră și nu se face nimic definitiv până nu îl aprobați. Dacă ceva nu vă place, schimbăm împreună. Lucrarea se termină de obicei în aceeași zi; reveniți o dată pentru lustruire."
+     ]
+    },
+    {
+     "h": "Compozit sau porțelan?",
+     "p": [
+      "Fațetele din porțelan și e.max cer îndepărtarea a 0,5 până la 1 mm din dinte. Nu există fațetă din porțelan care să lase dintele complet neatins. Din acest motiv nu considerăm corect să șlefuim dinții pacienților tineri doar ca să arate mai bine. Porțelanul îl luăm în calcul mai ales pentru pacienți mai în vârstă, cu puțină înghesuire, și înainte de a alege ne uităm și la obiceiuri precum încleștarea dinților."
+     ]
+    },
+    {
+     "h": "Cât țin",
+     "p": [
+      "Cu îngrijire bună și vizite regulate de curățare, o lustruire este adesea tot ce are nevoie o fațetă din compozit. Avem pacienți care revin după douăzeci de ani doar ca să li se lustruiască fațetele. Petele de suprafață se îndepărtează prin lustruire la vizita de curățare; culoarea în sine nu se schimbă definitiv."
+     ]
+    }
+   ],
+   "vaka": "kompozit",
+   "sorular": [
+    {
+     "s": "Mi se șlefuiesc dinții pentru fațetele din compozit?",
+     "c": "Nu. Fațetele din compozit se plasează fără a șlefui dinții."
+    },
+    {
+     "s": "Câte vizite cer fațetele din compozit?",
+     "c": "De obicei se termină în aceeași zi, cu încă o vizită pentru lustruire. Designul se încearcă mai întâi în gura dumneavoastră."
+    },
+    {
+     "s": "Se pot face fațete din porțelan fără șlefuire?",
+     "c": "Nu. Fațetele din porțelan și e.max cer reducerea dintelui cu 0,5 până la 1 mm. Dacă nu doriți să vi se șlefuiască dinții, compozitul este alegerea mai bună."
+    },
+    {
+     "s": "Se pătează fațetele din compozit?",
+     "c": "Se pot forma pete de suprafață, care se îndepărtează prin lustruire la vizita de curățare."
+    }
+   ],
+   "ilgili": [
+    "teeth-whitening",
+    "zirconia-crowns"
+   ]
+  },
+  {
+   "id": "root-canal-treatment",
+   "slug": "tratament-de-canal",
+   "ad": "Tratament de canal",
+   "sorun": "Un dinte pe care vă temeți să îl pierdeți",
+   "kisa": "De obicei se termină într-o singură vizită, iar dintele rămâne în gura dumneavoastră.",
+   "baslik": "Tratament de canal într-o singură vizită, Şişli Istanbul | Dt. Ekin Sipahi",
+   "aciklama": "Tratament de canal într-o clinică stomatologică din Şişli, Istanbul, de obicei terminat într-o singură ședință de 10 până la 60 de minute. Scopul este să păstrăm dintele dumneavoastră. Deschis în fiecare zi, 07:00–23:00.",
+   "h1": "Tratament de canal, de obicei într-o singură vizită.",
+   "giris": "Tratamentul de canal este felul în care un dinte foarte cariat sau dureros este păstrat, nu extras. În clinica noastră se termină de obicei într-o singură ședință.",
+   "konu": "tratament de canal",
+   "ozet": [
+    [
+     "Ședințe",
+     "De obicei una"
+    ],
+    [
+     "Timp la fotoliu",
+     "10 până la 60 de minute, în funcție de canale"
+    ],
+    [
+     "Mâncatul",
+     "După ce trece anestezia"
+    ],
+    [
+     "Sarcină și alăptare",
+     "Tratamentul se poate face"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Când aveți nevoie de el",
+     "p": [
+      "O sensibilitate ușoară înseamnă, de obicei, că o carie se apropie de nerv. Dacă este lăsată, mai târziu poate ajunge un caz de tratament de canal; cât de repede depinde de adâncimea cariei. Odată ce a început durerea, nu mai așteptați. Nu recomandăm remedii de casă pentru durerea de dinți: un calmant poate liniști durerea pentru o vreme, dar caria continuă să meargă mai adânc."
+     ]
+    },
+    {
+     "h": "Cât durează",
+     "p": [
+      "În clinica noastră, un tratament de canal durează între 10 minute și o oră și se termină într-o singură ședință. Molarii cu mai multe canale sau cu canale curbe cer mai mult timp. Puteți mânca după ce trece anestezia. O anumită sensibilitate ulterioară poate apărea când o mare parte din dinte a fost distrusă."
+     ]
+    },
+    {
+     "h": "Abces și umflătură",
+     "p": [
+      "Un dinte cu abces se tratează printr-un tratament de canal care drenează și infecția. Antibioticele singure nu rezolvă problema și le prescriem doar când radiografia arată un motiv. Dacă dintele nu mai poate fi salvat, se extrage; această decizie se ia după examinare. O umflătură care se întinde spre ochi sau spre gât, sau dificultatea de a respira ori de a înghiți, cer mers imediat la spital."
+     ]
+    },
+    {
+     "h": "După tratamentul de canal",
+     "p": [
+      "Dacă dintele și-a pierdut mult din structură, după tratamentul de canal se acoperă cu o coroană, în această ordine. Un tratament de canal eșuat poate fi refăcut. Unii dinți nu mai pot fi salvați a doua oară; depinde de dinte și de osul din jurul lui, iar noi vă spunem care este situația."
+     ]
+    },
+    {
+     "h": "Un exemplu din clinică",
+     "p": [
+      "Un pacient a venit la noi după o lovitură la un dinte din față. Tratamentul de canal s-a terminat în două ședințe. Dintele se întunecase, așa că a fost deschis la culoare din interior, în câteva vizite în plus, fără ca zâmbetul să se schimbe."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Câte vizite cere un tratament de canal?",
+     "c": "De obicei una. Durează între 10 minute și o oră, în funcție de canale."
+    },
+    {
+     "s": "Când pot mânca după un tratament de canal?",
+     "c": "Când a trecut anestezia."
+    },
+    {
+     "s": "Se poate face tratament de canal în timpul sarcinii?",
+     "c": "Da. Tratamentul de canal și obturațiile se pot face în timpul sarcinii și al alăptării."
+    },
+    {
+     "s": "Se poate repeta un tratament de canal eșuat?",
+     "c": "Da, retratamentul este posibil. Unii dinți nu pot fi salvați; vă spunem după examinare și radiografie."
+    }
+   ],
+   "ilgili": [
+    "zirconia-crowns",
+    "wisdom-tooth-removal"
+   ]
+  },
+  {
+   "id": "wisdom-tooth-removal",
+   "slug": "extractie-masea-de-minte",
+   "ad": "Extracția molarului de minte",
+   "sorun": "Un molar de minte care deranjează",
+   "kisa": "Cel care doare se extrage. Cel care nu deranjează se lasă în pace.",
+   "baslik": "Extracția molarului de minte în Şişli, Istanbul | Dt. Ekin Sipahi",
+   "aciklama": "Extracția molarului de minte într-o clinică stomatologică din Şişli, Istanbul. Molarii de minte dureroși se extrag, cei liniștiți se lasă. Deschis în fiecare zi, 07:00–23:00, inclusiv duminica.",
+   "h1": "Molarii de minte: cel care doare iese, cel liniștit rămâne.",
+   "giris": "Un molar de minte care doare trebuie extras; nimic altceva nu liniștește durerea. Un molar de minte care nu deranjează nu trebuie atins.",
+   "konu": "un molar de minte",
+   "ozet": [
+    [
+     "Durata extracției",
+     "1 până la 20 de minute, în funcție de poziția dintelui"
+    ],
+    [
+     "Anestezia",
+     "Trece în aproximativ două ore"
+    ],
+    [
+     "Suturi",
+     "Doar după extracții dificile"
+    ],
+    [
+     "Sport",
+     "După 48 de ore"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Se extrage sau se lasă?",
+     "p": [
+      "Durerea de la un molar de minte se întinde spre ureche, spre gât și spre toată partea feței. Când se întâmplă asta, dintele se extrage. Dacă molarul de minte nu produce durere sau stricăciuni, nu îl extragem doar pentru că există."
+     ]
+    },
+    {
+     "h": "Cât de grea este extracția",
+     "p": [
+      "O extracție durează de la un minut până la douăzeci de minute. Cu cât dintele este mai înclinat, cu atât este mai grea; cele mai grele sunt dinții cu coroana întoarsă spre spate și dinții culcați pe o parte. După radiografie vă spunem care este cazul dumneavoastră."
+     ]
+    },
+    {
+     "h": "Primele zile după extracție",
+     "liste": [
+      "Nu scuipați. Sângerarea ușoară se înghite. Scuipatul este un motiv frecvent pentru o sângerare care nu se oprește.",
+      "Nimic foarte fierbinte sau foarte rece. Fără ceai și fără alcool.",
+      "Fumați cât mai puțin și deloc cel puțin în prima zi.",
+      "Nu mestecați pe partea respectivă. Periați ca de obicei și țineți zona curată.",
+      "Folosiți gheață după o extracție dificilă, ca să țineți umflătura sub control.",
+      "Durerea ține câteva zile; după o extracție chirurgicală poate ține până la o săptămână.",
+      "Dacă sângerarea este abundentă sau anestezia nu a trecut după două ore, contactați-ne."
+     ]
+    },
+    {
+     "h": "Durerea care începe după câteva zile",
+     "p": [
+      "Durerea care începe la una până la trei zile după extracție, cu o alveolă care pare goală, este o alveolită. Scuipatul, fumatul în exces și băutul cu paiul sunt cauzele obișnuite. Reveniți și o tratăm."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Trebuie extrași toți molarii de minte?",
+     "c": "Nu. Un molar de minte care doare se extrage. Unul care nu deranjează se lasă în pace."
+    },
+    {
+     "s": "Cât durează extracția unui molar de minte?",
+     "c": "De la un minut până la aproximativ douăzeci, în funcție de poziția dintelui."
+    },
+    {
+     "s": "Pot extrage un molar de minte duminica?",
+     "c": "Da. Clinica este deschisă în fiecare zi, de la 07:00 la 23:00, iar duminica majoritatea pacienților noștri vin din cauza durerii."
+    },
+    {
+     "s": "Când pot face sport după extracție?",
+     "c": "După 48 de ore."
+    }
+   ],
+   "ilgili": [
+    "root-canal-treatment",
+    "dental-implants"
+   ]
+  },
+  {
+   "id": "teeth-whitening",
+   "slug": "albire-dentara",
+   "ad": "Albire dentară",
+   "sorun": "Dinți care s-au întunecat",
+   "kisa": "Albire făcută în clinică, într-o singură ședință de aproximativ o oră.",
+   "baslik": "Albire dentară în clinică, Şişli, Istanbul | Dt. Ekin Sipahi",
+   "aciklama": "Albire dentară făcută în clinică, într-o singură ședință de aproximativ o oră, într-o clinică stomatologică din Şişli, Istanbul. Cui i se potrivește, cât durează și ce trebuie evitat după.",
+   "h1": "Albire dentară, făcută în clinică în aproximativ o oră.",
+   "giris": "Albim dinții în clinică, într-o singură ședință. Nu dăm gutiere de albire pentru folosit acasă.",
+   "konu": "albire dentară",
+   "ozet": [
+    [
+     "Unde",
+     "În clinică"
+    ],
+    [
+     "Ședință",
+     "Una, de aproximativ o oră"
+    ],
+    [
+     "Material",
+     "Biowhiten"
+    ],
+    [
+     "După",
+     "Evitați alimentele și băuturile care pătează timp de o săptămână"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Este albirea dăunătoare?",
+     "p": [
+      "O albire făcută corect nu dăunează dinților. Sensibilitatea de după depinde mult de materialul folosit. Noi folosim Biowhiten."
+     ]
+    },
+    {
+     "h": "Cine ar trebui să aștepte",
+     "p": [
+      "Nu albim dinți care sunt deja foarte sensibili. Mai întâi se tratează cauza sensibilității, de exemplu cu obturații sau cu o mică intervenție asupra gingiei, iar după aceea albirea poate deveni posibilă."
+     ]
+    },
+    {
+     "h": "Cât durează efectul",
+     "p": [
+      "Diferă de la om la om: poate fi vorba de trei luni sau de un an, iar în medie de unul până la doi ani. Fumatul, cât ceai și cât cafea beți și tartrul îl scurtează. Albirea se poate repeta."
+     ]
+    },
+    {
+     "h": "După ședință",
+     "p": [
+      "Timp de o săptămână, feriți-vă de ce pătează, de exemplu vinul roșu. Dacă scopul este o altă formă, pe lângă o culoare mai deschisă, fațetele din compozit pot fi răspunsul mai bun, iar noi vă spunem acest lucru."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Cât durează albirea?",
+     "c": "O ședință de aproximativ o oră, în clinică."
+    },
+    {
+     "s": "Dați gutiere de albire pentru acasă?",
+     "c": "Nu. Albim doar în clinică."
+    },
+    {
+     "s": "Cât durează rezultatul?",
+     "c": "În medie unul până la doi ani. Fumatul, ceaiul, cafeaua și tartrul îl scurtează."
+    },
+    {
+     "s": "Dinții mei sunt foarte sensibili. Pot face albire?",
+     "c": "Nu imediat. Mai întâi se tratează cauza sensibilității; după aceea albirea poate fi posibilă."
+    }
+   ],
+   "ilgili": [
+    "composite-veneers",
+    "zirconia-crowns"
+   ]
+  }
+ ],
+ "vakalar": {
+  "zirkonyum": [
+   {
+    "baslik": "Coroane vechi, refăcute",
+    "metin": "Înainte: coroane superioare uzate și dinți inferiori pătați. După: ambele refăcute din zirconiu monolitic.",
+    "once": "/img/zirkonyum-once.webp",
+    "sonra": "/img/zirkonyum-sonra.webp"
+   },
+   {
+    "baslik": "Dinți uzați și pătați",
+    "metin": "Înainte: pete, uzură și margini ciobite. După: zâmbetul refăcut din zirconiu monolitic, cu nuanța păstrată naturală.",
+    "once": "/img/zirkonyum-2-once.webp",
+    "sonra": "/img/zirkonyum-2-sonra.webp"
+   }
+  ],
+  "kompozit": [
+   {
+    "baslik": "Un zâmbet nou, fără dinți șlefuiți",
+    "metin": "Dinții nu au fost șlefuiți deloc. S-a folosit doar compozit.",
+    "once": "/img/kompozit-once.webp",
+    "sonra": "/img/kompozit-sonra.webp"
+   }
+  ],
+  "kanal": [
+   {
+    "baslik": "Un dinte din față întunecat după o lovitură",
+    "metin": "Tratament de canal în două ședințe, apoi dintele a fost deschis la culoare din interior, în câteva vizite în plus.",
+    "once": "/img/kanal-once.webp",
+    "sonra": "/img/kanal-sonra.webp"
+   }
+  ]
+ }
+}

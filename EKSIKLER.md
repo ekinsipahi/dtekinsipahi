@@ -20,6 +20,7 @@ Boş olan alan sitede hiç görünmez; doldurulduğunda kendiliğinden çıkar.
 - Search Console'a alan adının eklenmesi ve `sitemap.xml` gönderimi.
 - dentaltourism.tr yayına alındıktan sonra ilk ziyaretle takibin çalıştığı yönetim panelinden doğrulanacak (site: ekinsipahi.com.tr).
 - Rusça, Almanca ve Fransızca metinleri o dili bilen biri bir kez okumalı (makine denetiminden geçti, ana dili konuşan biri okumadı).
+- 13.12.2026'da eklenen sekiz dil (İtalyanca, Rumence, Arapça, Danca, Hollandaca, İsveççe, Lehçe, Bulgarca) için de aynısı geçerli: makine çevirisi + denetim, ana dili konuşan biri okumadı.
 - Bölge sayfalarındaki yol tarifleri (metro, metrobüs, Marmaray hatları) yayından önce hekim tarafından gözden geçirilmeli.
 - Ziyaret takibi için kısa bir aydınlatma (KVKK) metni istenirse eklenecek; şu an sitede yok.
 
@@ -40,3 +41,11 @@ Boş olan alan sitede hiç görünmez; doldurulduğunda kendiliğinden çıkar.
 - Kişi şemasına lisans diploması (`hasCredential`) eklendi.
 - Implants / Digitals / Posteriors belgeleri tarihsiz kalır (hekim tarihleri hatırlamıyor, "direkt koy" dedi).
 - Bayramlarda da 07:00–23:00 açık (hekimin 13.12 cevabı): iletişim sayfası ve pazar sayfasının ilk sorusuna eklendi.
+
+## 13.12.2026 — sekiz yeni dil (dar kapsam)
+
+- İtalyanca, Rumence, Arapça, Danca, Hollandaca, İsveççe, Lehçe, Bulgarca: dil başına 20 sayfa (ana sayfa, tedaviler + 6 tedavi, 6 niyet sayfası, hekimler, iletişim, aydınlatma, Şişli / Taksim / Sultanahmet).
+- Hedef İstanbul'daki yabancı: başlıklarda o dilde "İstanbul'da diş hekimi / diş kliniği". Ülke geneli sağlık turizmi kelimeleri hedeflenmedi.
+- Hiçbir sayfa o dilin klinikte konuşulduğunu söylemez: "klinikte Türkçe ve İngilizce; kendi dilinizde yazın, çeviriyle yanıtlarız, gerekirse tercüman".
+- Arapça sağdan sola; telefon numarası soldan sağa yalıtılır. Dil seçici 13 dille açılır listeye döndü.
+- dentaltourism.tr tarafında yeni dillerin akşam / hafta sonu / pazar / İngilizce sayfa adresleri persona sinyallerine eklendi.

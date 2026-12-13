@@ -1,0 +1,205 @@
+{
+ "sablon": {
+  "baslik": "Dentysta w Stambule blisko {ad} | Dt. Ekin Sipahi",
+  "aciklama": "Rodzinna klinika stomatologiczna w Stambule, w Şişli, około {km} km od {ad}. Dwoje dentystów wspólnie planuje każdy przypadek: 35 lat doświadczenia i cyfrowa implantologia. Czynne codziennie 07:00–23:00.",
+  "kirinti": "Dentysta blisko {ad}",
+  "h1": "Rodzinny dentysta dla pacjentów przyjeżdżających z {ad}.",
+  "giris": "Nasza klinika nie leży w {ad}. Jest w Şişli Merkez, około {km} km stąd w linii prostej. Opiekuje się Tobą tu matka z synem: Dr. Dt. Devrim Biriken Sipahi, z 35-letnią praktyką, i Dt. Ekin Sipahi.",
+  "konu": "wizyta z {ad}",
+  "ozet": [
+   [
+    "Klinika",
+    "Şişli Merkez, Stambuł"
+   ],
+   [
+    "Z {ad}",
+    "Około {km} km"
+   ],
+   [
+    "Godziny",
+    "Codziennie, od 07:00 do 23:00"
+   ],
+   [
+    "Dentyści",
+    "Dwoje, przy każdym przypadku"
+   ]
+  ],
+  "semtNot": "{ad} to dzielnica w okręgu {ilce}.",
+  "bolumler": [
+   {
+    "h": "Jak do nas dojechać z {ad}",
+    "p": [
+     "{yol}",
+     "Od stacji metra Şişli-Mecidiyeköy i od przystanku metrobüs Mecidiyeköy klinika jest około pięciu minut pieszo. Znajduje się na czwartym piętrze, a w budynku jest winda. Jeśli przyjeżdżasz samochodem, przed budynkiem jest parking."
+    ]
+   },
+   {
+    "h": "Na Twój przypadek patrzy dwoje dentystów",
+    "p": [
+     "Dostajesz tu dwie opinie podczas jednej wizyty. Dr. Dt. Devrim Biriken Sipahi jest dentystką od 35 lat. Jej syn, Dt. Ekin Sipahi, pracuje z implantami i cyfrowym sposobem pracy. Oglądają Twój przypadek razem, a Ty słyszysz wprost, które leczenie jest potrzebne, a które nie.",
+     "Ząb zachowujemy zawsze, gdy się da. Przed implantem sprawdzamy, czy leczenie kanałowe lub odbudowa uratują Twój własny ząb."
+    ]
+   },
+   {
+    "h": "Co robimy w klinice",
+    "liste": [
+     "Implanty dentystyczne, planowane na skanie cyfrowym, z zębami tymczasowymi w czasie gojenia",
+     "Korony z cyrkonu monolitycznego, w większości przypadków zakładane dzień po skanie",
+     "Licówki kompozytowe, bez szlifowania zębów",
+     "Leczenie kanałowe, zwykle podczas jednej wizyty",
+     "Usuwanie zębów mądrości",
+     "Wybielanie zębów w klinice, w około godzinę"
+    ],
+    "p": [
+     "Współpracują z nami także ortodonta, chirurg i periodontolog, więc większość leczenia kończymy w tej samej klinice."
+    ]
+   },
+   {
+    "h": "Wieczory, soboty i niedziele",
+    "p": [
+     "Klinika jest czynna codziennie od 07:00 do 23:00, także w weekendy i święta, więc możesz przyjść po pracy albo w niedzielę. W nocy mamy zamknięte. Napisz lub zadzwoń, zanim wyruszysz, a powiemy Ci godzinę, która pasuje tego dnia."
+    ]
+   }
+  ],
+  "sorular": [
+   {
+    "s": "Czy Wasza klinika jest w {ad}?",
+    "c": "Nie. Jest w Şişli Merkez, około {km} km od {ad} w linii prostej."
+   },
+   {
+    "s": "Jak dojechać do kliniki z {ad}?",
+    "c": "{kisa}"
+   },
+   {
+    "s": "Czy jesteście czynni wieczorem i w weekend?",
+    "c": "Tak. Codziennie od 07:00 do 23:00, także w soboty i niedziele."
+   },
+   {
+    "s": "Czy muszę się umawiać na wizytę?",
+    "c": "Najpierw napisz lub zadzwoń, a ustalimy godzinę. Często można być przyjętym tego samego dnia."
+   }
+  ]
+ },
+ "yer": {
+  "sultanahmet": {
+   "ad": "Sultanahmet",
+   "yol": "Z Sultanahmet jedź tramwajem T1 do przystanku Laleli-Üniversite i przejdź pieszo do stacji Vezneciler. Stamtąd metro M2 jedzie do Şişli-Mecidiyeköy bez przesiadki, w kierunku Hacıosman.",
+   "kisa": "Tramwaj T1 do Laleli-Üniversite, krótki spacer do Vezneciler, potem metro M2 do Şişli-Mecidiyeköy."
+  }
+ },
+ "ozel": {
+  "sisli": {
+   "ad": "Şişli",
+   "baslik": "Dentysta w Şişli, Stambuł: leczenie po angielsku | Dt. Ekin Sipahi",
+   "aciklama": "Dentysta w Stambule, w Şişli, mówiący po angielsku. Rodzinna klinika stomatologiczna przy Abide-i Hürriyet Caddesi, pięć minut pieszo od metra. Czynne codziennie 07:00–23:00.",
+   "h1": "Dentysta mówiący po angielsku w centrum Şişli.",
+   "giris": "Nasza klinika jest w Şişli Merkez, na samym początku Abide-i Hürriyet Caddesi. Dt. Ekin Sipahi mówi po angielsku i pracuje tu razem z Dr. Dt. Devrim Biriken Sipahi.",
+   "konu": "wizyta w klinice w Şişli",
+   "ozet": [
+    [
+     "Adres",
+     "Abide-i Hürriyet Cd. No:148, 4. piętro, Şişli"
+    ],
+    [
+     "Metro i metrobüs",
+     "Oba po pięć minut pieszo"
+    ],
+    [
+     "Samochodem",
+     "Parking przed budynkiem"
+    ],
+    [
+     "Winda",
+     "Tak"
+    ]
+   ],
+   "foto": {
+    "src": "/img/bekleme-salonu.webp",
+    "alt": "Poczekalnia kliniki w Şişli"
+   },
+   "bolumler": [
+    {
+     "h": "Gdzie jesteśmy",
+     "p": [
+      "Klinika mieści się pod tym adresem od 2021 roku. Jest na czwartym piętrze, a w budynku jest winda. Metro i metrobüs są oddalone o około pięć minut pieszo i właśnie tak dociera do nas większość pacjentów.",
+      "Jeśli przyjeżdżasz samochodem, przed budynkiem jest parking. Pacjenci zostawiają samochód także na ulicy naprzeciwko albo w bocznej uliczce."
+     ]
+    },
+    {
+     "h": "Jak wygląda pierwsza wizyta",
+     "p": [
+      "Pierwsze badanie trwa od 10 do 15 minut. Oglądamy ogólny stan Twoich zębów, w razie potrzeby robimy zdjęcie rentgenowskie, a potem mówimy, co należy zrobić i gdzie jest problem. Słyszysz, które leczenie jest konieczne, a które nie, i to Ty decydujesz."
+     ]
+    },
+    {
+     "h": "Dwoje dentystów, dwa fotele",
+     "p": [
+      "W klinice są dwa gabinety zabiegowe. Przyjmuje Cię Dr. Dt. Devrim Biriken Sipahi, dentystka od 35 lat, i jej syn Dt. Ekin Sipahi. Z nami współpracują także ortodonta, chirurg i periodontolog, więc większość leczenia kończymy tutaj."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Czy do kliniki łatwo dojechać komunikacją miejską?",
+     "c": "Tak. Metro i metrobüs są oddalone o około pięć minut pieszo."
+    },
+    {
+     "s": "Czy muszę się umawiać na wizytę?",
+     "c": "Najpierw napisz lub zadzwoń, a ustalimy godzinę. Często można być przyjętym tego samego dnia."
+    },
+    {
+     "s": "Czy w budynku jest winda?",
+     "c": "Tak. Klinika jest na czwartym piętrze, a w budynku jest winda."
+    }
+   ]
+  },
+  "taksim": {
+   "ad": "Taksim",
+   "baslik": "Dentysta w Stambule blisko Taksim, dwa przystanki metra | Dt. Ekin Sipahi",
+   "aciklama": "Dentysta w Stambule mówiący po angielsku, dwa przystanki metra od Taksim. M2 do Şişli-Mecidiyeköy, potem pięć minut pieszo. Czynne codziennie 07:00–23:00.",
+   "h1": "Dentysta mówiący po angielsku, dwa przystanki metra od Taksim.",
+   "giris": "Nasza klinika nie leży w Taksim. Jest w Şişli Merkez, a z Taksim dojedziesz do niej metrem M2 bez przesiadki.",
+   "konu": "wizyta z Taksim",
+   "foto": {
+    "src": "/img/bekleme-salonu.webp",
+    "alt": "Poczekalnia kliniki"
+   },
+   "bolumler": [
+    {
+     "h": "Trasa z Taksim",
+     "liste": [
+      "Na stacji Taksim wsiądź w metro M2 w kierunku Hacıosman.",
+      "Minij Osmanbey i wysiądź na drugim przystanku, Şişli-Mecidiyeköy.",
+      "Klinika jest około pięciu minut pieszo od stacji."
+     ]
+    },
+    {
+     "h": "Jeśli mieszkasz w pobliżu Taksim lub İstiklal",
+     "p": [
+      "Jeśli zwiedzasz Stambuł i coś złego dzieje się z zębem, najpierw wyślij wiadomość na WhatsAppie, najlepiej ze zdjęciem, a powiemy Ci, kiedy przyjść. Klinika jest czynna od 07:00 do 23:00, także w soboty i niedziele."
+     ]
+    },
+    {
+     "h": "Jeśli tam pracujesz",
+     "p": [
+      "Możesz przyjść przed pracą, od 07:00, albo po niej, do 23:00. Podczas badania najpierw rozmawiamy o zachowaniu zęba i wyjaśniamy, które leczenie jest potrzebne, a które nie."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Ile przystanków dzieli klinikę od Taksim?",
+     "c": "Dwa przystanki metra M2: Taksim, Osmanbey, Şişli-Mecidiyeköy. Bez przesiadki."
+    },
+    {
+     "s": "Czy klinika jest czynna wieczorem?",
+     "c": "Tak, codziennie do 23:00."
+    },
+    {
+     "s": "Jestem turystą i boli mnie ząb. Czy możecie mnie przyjąć dzisiaj?",
+     "c": "Najpierw napisz lub zadzwoń. Jesteśmy czynni codziennie od 07:00 do 23:00 i powiemy Ci, kiedy przyjść."
+    }
+   ]
+  }
+ }
+}

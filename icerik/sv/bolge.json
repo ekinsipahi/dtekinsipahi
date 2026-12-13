@@ -1,0 +1,205 @@
+{
+ "sablon": {
+  "baslik": "Tandläkare nära {ad}, Istanbul | Dt. Ekin Sipahi",
+  "aciklama": "En tandklinik för hela familjen i Şişli, cirka {km} km från {ad}. Två tandläkare planerar varje fall tillsammans: 35 års erfarenhet och digital implantologi. Öppet varje dag 07:00–23:00.",
+  "kirinti": "Tandläkare nära {ad}",
+  "h1": "En familjetandläkare för patienter som kommer från {ad}.",
+  "giris": "Vår klinik ligger inte i {ad}. Den ligger i Şişli Merkez, cirka {km} km bort fågelvägen. Här tar en mor och hennes son hand om dig: Dr. Dt. Devrim Biriken Sipahi, med 35 år i yrket, och Dt. Ekin Sipahi.",
+  "konu": "ett besök från {ad}",
+  "ozet": [
+   [
+    "Klinik",
+    "Şişli Merkez, Istanbul"
+   ],
+   [
+    "Från {ad}",
+    "Cirka {km} km"
+   ],
+   [
+    "Öppettider",
+    "Varje dag, 07:00 till 23:00"
+   ],
+   [
+    "Tandläkare",
+    "Två, i varje fall"
+   ]
+  ],
+  "semtNot": "{ad} är ett område i stadsdelen {ilce}.",
+  "bolumler": [
+   {
+    "h": "Så tar du dig till oss från {ad}",
+    "p": [
+     "{yol}",
+     "Från tunnelbanestationen Şişli-Mecidiyeköy och från metrobüs-hållplatsen Mecidiyeköy är det cirka fem minuter till fots till kliniken. Den ligger på fjärde våningen och byggnaden har hiss. Kommer du med bil finns det parkering framför byggnaden."
+    ]
+   },
+   {
+    "h": "Två tandläkare tittar på ditt fall",
+    "p": [
+     "Här får du två bedömningar i ett besök. Dr. Dt. Devrim Biriken Sipahi har varit tandläkare i 35 år. Hennes son, Dt. Ekin Sipahi, arbetar med implantat och ett digitalt arbetsflöde. De tittar på ditt fall tillsammans, och du får veta tydligt vilken behandling som behövs och vilken som inte behövs.",
+     "Vi behåller en tand när den går att behålla. Före ett implantat undersöker vi om en rotfyllning eller en restaurering kan rädda din egen tand."
+    ]
+   },
+   {
+    "h": "Vad vi gör på kliniken",
+    "liste": [
+     "Tandimplantat, planerade på en digital skanning, med temporära tänder under läkningen",
+     "Monolitiska zirkoniakronor, i de flesta fall på plats en dag efter skanningen",
+     "Kompositfasader, utan att tänderna slipas ner",
+     "Rotfyllning, oftast på ett enda besök",
+     "Utdragning av visdomstand",
+     "Tandblekning på kliniken, på cirka en timme"
+    ],
+    "p": [
+     "En ortodontist, en kirurg och en parodontolog arbetar också med oss, så de flesta behandlingar blir klara på samma klinik."
+    ]
+   },
+   {
+    "h": "Kvällar, lördagar och söndagar",
+    "p": [
+     "Kliniken är öppen varje dag från 07:00 till 23:00, helger och helgdagar inkluderade, så du kan komma efter jobbet eller en söndag. Vi är stängda under natten. Skriv eller ring innan du ger dig av så säger vi vilken tid som passar den dagen."
+    ]
+   }
+  ],
+  "sorular": [
+   {
+    "s": "Ligger er klinik i {ad}?",
+    "c": "Nej. Den ligger i Şişli Merkez, cirka {km} km från {ad} fågelvägen."
+   },
+   {
+    "s": "Hur tar jag mig till kliniken från {ad}?",
+    "c": "{kisa}"
+   },
+   {
+    "s": "Har ni öppet på kvällen och på helgen?",
+    "c": "Ja. Varje dag från 07:00 till 23:00, lördagar och söndagar inkluderade."
+   },
+   {
+    "s": "Behöver jag boka tid?",
+    "c": "Skriv eller ring först så ordnar vi en tid. Du kan ofta bli tagen emot samma dag."
+   }
+  ]
+ },
+ "yer": {
+  "sultanahmet": {
+   "ad": "Sultanahmet",
+   "yol": "Från Sultanahmet tar du spårvagn T1 till Laleli-Üniversite och går till stationen Vezneciler. Därifrån går tunnelbana M2 till Şişli-Mecidiyeköy utan byte, i riktning mot Hacıosman.",
+   "kisa": "Spårvagn T1 till Laleli-Üniversite, en kort promenad till Vezneciler, sedan tunnelbana M2 till Şişli-Mecidiyeköy."
+  }
+ },
+ "ozel": {
+  "sisli": {
+   "ad": "Şişli",
+   "baslik": "Engelsktalande tandläkare i Şişli, Istanbul | Dt. Ekin Sipahi",
+   "aciklama": "Engelsktalande tandläkare i Şişli, Istanbul. En familjeklinik på Abide-i Hürriyet Caddesi, fem minuter till fots från tunnelbanan. Öppet varje dag 07:00–23:00.",
+   "h1": "En engelsktalande tandläkare i centrala Şişli.",
+   "giris": "Vår klinik ligger i Şişli Merkez, allra i början av Abide-i Hürriyet Caddesi. Dt. Ekin Sipahi talar engelska och arbetar här tillsammans med Dr. Dt. Devrim Biriken Sipahi.",
+   "konu": "ett besök på kliniken i Şişli",
+   "ozet": [
+    [
+     "Adress",
+     "Abide-i Hürriyet Cd. No:148, 4:e våningen, Şişli"
+    ],
+    [
+     "Tunnelbana och metrobüs",
+     "Båda fem minuter till fots"
+    ],
+    [
+     "Med bil",
+     "Parkering framför byggnaden"
+    ],
+    [
+     "Hiss",
+     "Ja"
+    ]
+   ],
+   "foto": {
+    "src": "/img/bekleme-salonu.webp",
+    "alt": "Klinikens väntrum i Şişli"
+   },
+   "bolumler": [
+    {
+     "h": "Var vi finns",
+     "p": [
+      "Kliniken har legat på den här adressen sedan 2021. Den ligger på fjärde våningen, och byggnaden har hiss. Tunnelbanan och metrobüsen ligger var och en cirka fem minuter bort till fots, vilket är hur de flesta av våra patienter tar sig hit.",
+      "Kommer du med bil finns det parkering framför byggnaden. Patienter ställer också bilen på vägen mitt emot eller i sidogatan."
+     ]
+    },
+    {
+     "h": "Så ser det första besöket ut",
+     "p": [
+      "Den första undersökningen tar 10 till 15 minuter. Vi tittar på tändernas allmänna skick, tar en röntgenbild om det behövs, och berättar sedan vad som bör göras och var problemet sitter. Du får veta vilken behandling som är nödvändig och vilken som inte är det, och du bestämmer."
+     ]
+    },
+    {
+     "h": "Två tandläkare, två stolar",
+     "p": [
+      "Kliniken har två behandlingsrum. Du tas emot av Dr. Dt. Devrim Biriken Sipahi, som har varit tandläkare i 35 år, och av hennes son Dt. Ekin Sipahi. En ortodontist, en kirurg och en parodontolog arbetar också med oss, så de flesta behandlingar blir klara här."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Är kliniken lätt att nå med kollektivtrafik?",
+     "c": "Ja. Tunnelbanan och metrobüsen ligger var och en cirka fem minuter bort till fots."
+    },
+    {
+     "s": "Behöver jag boka tid?",
+     "c": "Skriv eller ring först så ordnar vi en tid. Du kan ofta bli tagen emot samma dag."
+    },
+    {
+     "s": "Finns det hiss i byggnaden?",
+     "c": "Ja. Kliniken ligger på fjärde våningen och byggnaden har hiss."
+    }
+   ]
+  },
+  "taksim": {
+   "ad": "Taksim",
+   "baslik": "Engelsktalande tandläkare nära Taksim, två stationer med tunnelbana | Dt. Ekin Sipahi",
+   "aciklama": "Engelsktalande tandläkare två tunnelbanestationer från Taksim, Istanbul. M2 till Şişli-Mecidiyeköy, sedan fem minuter till fots. Öppet varje dag 07:00–23:00.",
+   "h1": "En engelsktalande tandläkare två tunnelbanestationer från Taksim.",
+   "giris": "Vår klinik ligger inte i Taksim. Den ligger i Şişli Merkez, och från Taksim når du den med tunnelbana M2 utan att byta linje.",
+   "konu": "ett besök från Taksim",
+   "foto": {
+    "src": "/img/bekleme-salonu.webp",
+    "alt": "Klinikens väntrum"
+   },
+   "bolumler": [
+    {
+     "h": "Vägen från Taksim",
+     "liste": [
+      "Ta M2 från stationen Taksim i riktning mot Hacıosman.",
+      "Åk förbi Osmanbey och kliv av vid den andra stationen, Şişli-Mecidiyeköy.",
+      "Kliniken ligger cirka fem minuter till fots från stationen."
+     ]
+    },
+    {
+     "h": "Om du bor nära Taksim eller İstiklal",
+     "p": [
+      "Om du är på besök i Istanbul och något går fel med en tand, skicka först ett meddelande på WhatsApp, med ett foto om du kan, så säger vi när du ska komma. Kliniken är öppen från 07:00 till 23:00, lördagar och söndagar inkluderade."
+     ]
+    },
+    {
+     "h": "Om du arbetar där",
+     "p": [
+      "Du kan komma före jobbet, från 07:00, eller efter det, till 23:00. Vid undersökningen pratar vi först om att behålla tanden och förklarar vilken behandling som behövs och vilken som inte behövs."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Hur många stationer ligger kliniken från Taksim?",
+     "c": "Två stationer på M2: Taksim, Osmanbey, Şişli-Mecidiyeköy. Inget linjebyte."
+    },
+    {
+     "s": "Har kliniken öppet på kvällen?",
+     "c": "Ja, till 23:00 varje dag."
+    },
+    {
+     "s": "Jag är turist och har tandvärk. Kan ni ta emot mig i dag?",
+     "c": "Skriv eller ring först. Vi har öppet varje dag från 07:00 till 23:00 och säger när du ska komma."
+    }
+   ]
+  }
+ }
+}

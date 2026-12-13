@@ -1,0 +1,537 @@
+{
+ "sayfalar": [
+  {
+   "id": "dental-implants",
+   "slug": "tandimplantaten",
+   "ad": "Tandimplantaten",
+   "sorun": "Ontbrekende tanden",
+   "kisa": "Implantaten gepland op een digitale scan, met tijdelijke tanden tijdens de genezing.",
+   "baslik": "Tandimplantaten in Şişli, Istanbul | Dt. Ekin Sipahi",
+   "aciklama": "Tandimplantaten gepland op een panoramische röntgenfoto en een digitale scan in Şişli, Istanbul. Tijdelijke tanden tijdens de genezing. Elke dag open 07:00–23:00.",
+   "h1": "Tandimplantaten, gepland op een digitale scan.",
+   "giris": "Voordat we over een implantaat praten, controleren we of uw eigen tand behouden kan worden. Als dat niet kan, wordt het implantaat gepland op een röntgenfoto en een digitale scan en draagt u tijdelijke tanden terwijl het geneest.",
+   "konu": "tandimplantaten",
+   "ozet": [
+    [
+     "Planning",
+     "Panoramische röntgenfoto in de praktijk, tomografie als het bot driedimensionaal bekeken moet worden, digitale afdruk"
+    ],
+    [
+     "Definitieve tanden",
+     "Ongeveer drie maanden na de operatie"
+    ],
+    [
+     "Tijdens de genezing",
+     "Tijdelijke tanden"
+    ],
+    [
+     "Implantaatsysteem",
+     "SIN (het Intra-Lock-implantaat)"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Eerste vraag: kan de tand blijven?",
+     "p": [
+      "Een implantaat vervangt een tand die al verloren is of niet te redden is. Wij vinden het niet juist om tanden te trekken die nog bruikbaar zijn om implantaten te plaatsen. De eerste stap is dus altijd dezelfde: we kijken of een wortelkanaalbehandeling of een restauratie de tand in uw mond kan houden."
+     ]
+    },
+    {
+     "h": "Hoe de behandeling verloopt",
+     "liste": [
+      "Beoordeling. We onderzoeken u en maken een panoramische röntgenfoto in de praktijk. Als het bot in drie dimensies bekeken moet worden, komt er een tomografie bij.",
+      "Operatie. Het implantaat wordt geplaatst. Als de breedte en dichtheid van het bot goed zijn, kan dit in dezelfde sessie als de extractie.",
+      "Tijdelijke tanden. U gaat niet met een gat naar huis. Als het bot goed is, kunnen de tijdelijke tanden meteen op het implantaat worden vastgezet.",
+      "Definitieve tanden. Ongeveer drie maanden later, als het implantaat met het bot is vergroeid, wordt de afdruk met een digitale scanner gemaakt en worden de definitieve tanden geplaatst."
+     ]
+    },
+    {
+     "h": "Eén tand of een volledige kaak",
+     "p": [
+      "We plaatsen losse implantaten en herstellen volledige kaken. Bij een volledige kaak gebruiken we meestal vastgeschroefde tanden; gecementeerde kronen zijn voor restauraties van enkele elementen. Als er onvoldoende bot is, zijn korte implantaten een van de opties die we bekijken."
+     ]
+    },
+    {
+     "h": "Een voorbeeld uit de praktijk",
+     "p": [
+      "Een patiënt van 65 kwam met ontbrekende kiezen rechtsonder. We plaatsten drie implantaten en planden er een brug op. De afdruk werd met de digitale scanner gemaakt. Na ongeveer drie maanden genezing werd de zirconiumbrug gemaakt en in één dag geplaatst."
+     ]
+    },
+    {
+     "h": "Wat er mis kan gaan, en wat we dan doen",
+     "p": [
+      "Een implantaat kan mislukken. De gebruikelijke oorzaken zijn ontsteking rond het implantaat, veel roken en slecht poetsen. Een mislukt implantaat kan opnieuw worden gedaan, soms op een andere plek. Dat zeggen we u vóór de behandeling, niet erna."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Blijf ik zonder tanden terwijl het implantaat geneest?",
+     "c": "Nee. Tijdens de genezing draagt u tijdelijke tanden."
+    },
+    {
+     "s": "Hoe lang duurt een implantaatbehandeling?",
+     "c": "De definitieve tanden worden ongeveer drie maanden na de operatie geplaatst, als het implantaat met het bot is vergroeid."
+    },
+    {
+     "s": "Kan het implantaat op de dag van de extractie worden geplaatst?",
+     "c": "Ja, als de breedte en dichtheid van het bot goed zijn. Dat beslissen we na het onderzoek en de röntgenfoto."
+    },
+    {
+     "s": "Welk implantaatsysteem gebruikt u?",
+     "c": "We gebruiken SIN, het Intra-Lock-implantaat. Na afloop van de behandeling ontvangt u uw implantaatkaart. Uw röntgenfoto's blijven in de praktijk en we bekijken ze samen als u komt."
+    },
+    {
+     "s": "Ik woon in het buitenland. Hoe vaak moet ik komen?",
+     "c": "De behandeling heeft twee fasen met ongeveer drie maanden ertussen: de operatie en de definitieve tanden. Stuur ons uw röntgenfoto via WhatsApp en wij vertellen u wat uw casus nodig heeft."
+    }
+   ],
+   "ilgili": [
+    "zirconia-crowns",
+    "root-canal-treatment"
+   ]
+  },
+  {
+   "id": "zirconia-crowns",
+   "slug": "zirconiumkronen",
+   "ad": "Zirconiumkronen",
+   "sorun": "Oude of versleten kronen",
+   "kisa": "Vernieuwd in monolithisch zirconium, in een tint die voor u wordt gekozen.",
+   "baslik": "Monolithische zirconiumkronen in Şişli, Istanbul | Dt. Ekin Sipahi",
+   "aciklama": "Monolithische zirconiumkronen voor voor- en achtertanden in Şişli, Istanbul. Digitale afdruk, tint gekozen voor elke patiënt. Elke dag open 07:00–23:00.",
+   "h1": "Monolithische zirconiumkronen, in een tint die bij uw gezicht past.",
+   "giris": "We gebruiken monolithisch zirconium voor alle tanden, ook de voortanden. De afdruk is digitaal, de tint wordt voor u gekozen en we maken geen tanden die op witte tegeltjes lijken.",
+   "konu": "zirconiumkronen",
+   "ozet": [
+    [
+     "Materiaal",
+     "Monolithisch zirconium, op voor- en achtertanden"
+    ],
+    [
+     "Afdruk",
+     "Digitaal, met een intraorale 3D-scanner"
+    ],
+    [
+     "Plaatsing",
+     "In de meeste gevallen een dag na de scan"
+    ],
+    [
+     "Tint",
+     "Gekozen voor elke patiënt"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Wanneer een kroon het juiste antwoord is",
+     "p": [
+      "Een kroon is voor een tand die veel van zijn structuur heeft verloren, bijvoorbeeld na een grote vulling of een wortelkanaalbehandeling, en voor oude kronen die vernieuwd moeten worden. Als de tand een wortelkanaalbehandeling nodig heeft, gaat die voor; de kroon wordt daarna gemaakt. We slijpen geen gezonde tanden zonder reden: als de wens alleen een mooiere glimlach is, kijken we eerst naar composietveneers."
+     ]
+    },
+    {
+     "h": "Waarom monolithisch zirconium",
+     "p": [
+      "Zirconium is hard en duurzaam. Glaskeramiek kan er iets fijner uitzien, maar is brozer. Wij vinden monolithisch zirconium het betere materiaal en gebruiken het op elke tand, ook de voortanden."
+     ]
+    },
+    {
+     "h": "Tint en vorm",
+     "p": [
+      "Er is geen standaardtint. De kleur wordt voor ieder mens gekozen en we streven naar het meest natuurlijke resultaat, niet naar het witste. Ook de vorm van de tanden wordt gekozen met uw gezicht in gedachten."
+     ]
+    },
+    {
+     "h": "Hoeveel dagen het duurt",
+     "p": [
+      "De afdruk wordt digitaal gemaakt met een 3D-scanner. Ons partnerlaboratorium werkt ook in het weekend en in de meeste gevallen worden de kronen een dag na de scan geplaatst. Tot dan draagt u tijdelijke tanden. Tijdelijke tanden zijn alleen voor het uiterlijk: bijt er niet op hard voedsel."
+     ]
+    },
+    {
+     "h": "Een kroon verzorgen",
+     "p": [
+      "Een tand onder een kroon kan nog steeds bederven als hij niet wordt gepoetst, tot en met het verlies van de tand. Een geur onder een kroon komt door een slechte pasvorm of door cariës eronder; bij een goed passende kroon is het over het algemeen geen probleem."
+     ]
+    }
+   ],
+   "vaka": "zirkonyum",
+   "sorular": [
+    {
+     "s": "Gebruikt u zirconium ook op voortanden?",
+     "c": "Ja. We gebruiken monolithisch zirconium op alle tanden, ook de voortanden."
+    },
+    {
+     "s": "Hoe lang wacht ik op mijn kronen?",
+     "c": "De afdruk is digitaal en in de meeste gevallen worden de kronen een dag na de scan geplaatst. Ondertussen draagt u tijdelijke tanden."
+    },
+    {
+     "s": "Worden mijn tanden te wit?",
+     "c": "Nee. De tint wordt voor elke patiënt gekozen en we streven naar een natuurlijk resultaat."
+    },
+    {
+     "s": "Kan de tand onder een kroon bederven?",
+     "c": "Ja, als hij niet wordt gepoetst en verzorgd. Een kroon vervangt het poetsen niet."
+    }
+   ],
+   "ilgili": [
+    "composite-veneers",
+    "dental-implants"
+   ]
+  },
+  {
+   "id": "composite-veneers",
+   "slug": "composiet-veneers",
+   "ad": "Composietveneers",
+   "sorun": "Een glimlach die u wilt veranderen",
+   "kisa": "Composietveneers geplaatst zonder de tanden af te slijpen.",
+   "baslik": "Composietveneers zonder tanden af te slijpen, Şişli Istanbul | Dt. Ekin Sipahi",
+   "aciklama": "Composietveneers (bonding) geplaatst zonder de tanden af te slijpen, in Şişli, Istanbul. Het ontwerp wordt in uw mond uitgeprobeerd voordat er iets blijvends gebeurt.",
+   "h1": "Composietveneers, geplaatst zonder uw tanden af te slijpen.",
+   "giris": "De meeste mensen die ons om een nieuwe glimlach vragen, willen rechtere, mooiere tanden zonder dat ze worden afgeslepen. Composietveneers doen precies dat en ze zijn de esthetische behandeling die we het vaakst doen.",
+   "konu": "composietveneers",
+   "ozet": [
+    [
+     "Tand afslijpen",
+     "Niet"
+    ],
+    [
+     "Sessies",
+     "Meestal twee"
+    ],
+    [
+     "Materialen",
+     "Tokuyama Estelite Asteria en 3M-composieten"
+    ],
+    [
+     "Voordat er iets blijvends gebeurt",
+     "Het ontwerp wordt in uw mond uitgeprobeerd"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Wat een composietveneer is",
+     "p": [
+      "Een composietveneer, ook wel bonding genoemd, is een dun laagje tandkleurig composiet dat direct op de tand wordt gevormd. De tand wordt niet afgeslepen. Het is zeer geschikt voor licht scheefstaande tanden, spleten en versleten randen."
+     ]
+    },
+    {
+     "h": "U ziet het voordat u beslist",
+     "p": [
+      "We beginnen met een proef in uw eigen mond. U ziet het ontwerp op uw tanden en er gebeurt niets blijvends totdat u het goedkeurt. Als u iets niet mooi vindt, passen we het samen aan. Het werk is meestal dezelfde dag klaar; u komt nog één keer terug voor het polijsten."
+     ]
+    },
+    {
+     "h": "Composiet of porselein?",
+     "p": [
+      "Porseleinen en e.max-veneers vragen dat 0,5 tot 1 mm van de tand wordt verwijderd. Er bestaat geen porseleinen veneer die de tand volledig ongemoeid laat. Daarom vinden wij het niet juist om de tanden van jonge patiënten af te slijpen alleen om er mooier uit te zien. Porselein overwegen we meer bij oudere patiënten met weinig scheefstand, en we kijken ook naar gewoonten zoals klemmen op de tanden voordat we kiezen."
+     ]
+    },
+    {
+     "h": "Hoe lang ze meegaan",
+     "p": [
+      "Met goede verzorging en regelmatige controlebezoeken is polijsten vaak het enige wat een composietveneer nodig heeft. We hebben patiënten die na twintig jaar terugkomen alleen om hun veneers te laten polijsten. Oppervlakkige verkleuringen worden bij het reinigingsbezoek weggepolijst; de kleur zelf verandert niet blijvend."
+     ]
+    }
+   ],
+   "vaka": "kompozit",
+   "sorular": [
+    {
+     "s": "Worden mijn tanden afgeslepen voor composietveneers?",
+     "c": "Nee. Composietveneers worden geplaatst zonder de tanden af te slijpen."
+    },
+    {
+     "s": "Hoeveel bezoeken kosten composietveneers?",
+     "c": "Meestal zijn ze dezelfde dag klaar, met nog één bezoek om te polijsten. Het ontwerp wordt eerst in uw mond uitgeprobeerd."
+    },
+    {
+     "s": "Kunnen porseleinen veneers zonder afslijpen?",
+     "c": "Nee. Porseleinen en e.max-veneers vragen 0,5 tot 1 mm verwijdering van de tand. Als u niet wilt dat uw tanden worden afgeslepen, is composiet de betere keuze."
+    },
+    {
+     "s": "Verkleuren composietveneers?",
+     "c": "Er kunnen oppervlakkige verkleuringen ontstaan, en die worden bij het reinigingsbezoek weggepolijst."
+    }
+   ],
+   "ilgili": [
+    "teeth-whitening",
+    "zirconia-crowns"
+   ]
+  },
+  {
+   "id": "root-canal-treatment",
+   "slug": "wortelkanaalbehandeling",
+   "ad": "Wortelkanaalbehandeling",
+   "sorun": "Een tand die u dreigt te verliezen",
+   "kisa": "Meestal in één bezoek klaar, zodat de tand in uw mond blijft.",
+   "baslik": "Wortelkanaalbehandeling in één bezoek, Şişli Istanbul | Dt. Ekin Sipahi",
+   "aciklama": "Wortelkanaalbehandeling in Şişli, Istanbul, meestal klaar in één sessie van 10 tot 60 minuten. Het doel is uw eigen tand te behouden. Elke dag open 07:00–23:00.",
+   "h1": "Wortelkanaalbehandeling, meestal in één bezoek.",
+   "giris": "Een wortelkanaalbehandeling is de manier waarop een sterk bedorven of pijnlijke tand wordt behouden in plaats van getrokken. In onze praktijk is ze meestal in één sessie klaar.",
+   "konu": "een wortelkanaalbehandeling",
+   "ozet": [
+    [
+     "Sessies",
+     "Meestal één"
+    ],
+    [
+     "Tijd in de stoel",
+     "10 tot 60 minuten, afhankelijk van de kanalen"
+    ],
+    [
+     "Eten",
+     "Als de verdoving is uitgewerkt"
+    ],
+    [
+     "Zwangerschap en borstvoeding",
+     "Behandeling is mogelijk"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Wanneer u er een nodig heeft",
+     "p": [
+      "Lichte gevoeligheid betekent meestal dat cariës dicht bij de zenuw komt. Als het blijft zitten, kan het later een wortelkanaalgeval worden; hoe snel hangt af van hoe diep de cariës zit. Zodra de pijn is begonnen, moet u niet wachten. We raden geen huismiddeltjes tegen tandpijn aan: een pijnstiller kan het een tijdje dempen, maar de cariës gaat dieper."
+     ]
+    },
+    {
+     "h": "Hoe lang het duurt",
+     "p": [
+      "In onze praktijk duurt een wortelkanaalbehandeling tussen 10 minuten en een uur en is ze in één sessie klaar. Kiezen met meerdere of gebogen kanalen duren langer. U kunt eten als de verdoving is uitgewerkt. Enige gevoeligheid daarna kan voorkomen als een groot deel van de tand is aangetast."
+     ]
+    },
+    {
+     "h": "Abces en zwelling",
+     "p": [
+      "Een tand met een abces wordt behandeld met een wortelkanaalbehandeling waarbij ook de ontsteking wordt afgevoerd. Antibiotica alleen lossen het niet op en we schrijven ze alleen voor als de röntgenfoto daar aanleiding toe geeft. Als de tand niet meer te redden is, wordt hij verwijderd; dat besluit wordt na het onderzoek genomen. Een zwelling die zich naar het oog of de hals verspreidt, of moeite met ademen of slikken, vraagt meteen om een ziekenhuis."
+     ]
+    },
+    {
+     "h": "Na de wortelkanaalbehandeling",
+     "p": [
+      "Als de tand veel van zijn structuur heeft verloren, wordt hij na de wortelkanaalbehandeling met een kroon bedekt, in die volgorde. Een mislukte wortelkanaalbehandeling kan opnieuw worden gedaan. Sommige tanden zijn de tweede keer niet te redden; het hangt af van de tand en het bot eromheen, en we zeggen u hoe het ervoor staat."
+     ]
+    },
+    {
+     "h": "Een voorbeeld uit de praktijk",
+     "p": [
+      "Een patiënt kwam bij ons na een klap tegen een voortand. De wortelkanaalbehandeling was in twee sessies klaar. De tand was donker geworden en werd daarom in nog een paar bezoeken van binnenuit opgehelderd, zonder dat de glimlach er anders uit ging zien."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Hoeveel bezoeken duurt een wortelkanaalbehandeling?",
+     "c": "Meestal één. Ze duurt tussen 10 minuten en een uur, afhankelijk van de kanalen."
+    },
+    {
+     "s": "Wanneer mag ik eten na een wortelkanaalbehandeling?",
+     "c": "Als de verdoving is uitgewerkt."
+    },
+    {
+     "s": "Kan een wortelkanaalbehandeling tijdens de zwangerschap?",
+     "c": "Ja. Wortelkanaalbehandelingen en vullingen kunnen tijdens zwangerschap en borstvoeding worden gedaan."
+    },
+    {
+     "s": "Kan een mislukte wortelkanaalbehandeling opnieuw worden gedaan?",
+     "c": "Ja, een herbehandeling is mogelijk. Sommige tanden zijn niet te redden; dat zeggen we u na het onderzoek en de röntgenfoto."
+    }
+   ],
+   "ilgili": [
+    "zirconia-crowns",
+    "wisdom-tooth-removal"
+   ]
+  },
+  {
+   "id": "wisdom-tooth-removal",
+   "slug": "verstandskies-trekken",
+   "ad": "Verstandskies trekken",
+   "sorun": "Een lastige verstandskies",
+   "kisa": "De kies die pijn doet, wordt getrokken. De kies die geen last geeft, blijft met rust.",
+   "baslik": "Verstandskies laten trekken in Şişli, Istanbul | Dt. Ekin Sipahi",
+   "aciklama": "Verstandskiezen trekken in Şişli, Istanbul. Pijnlijke verstandskiezen worden getrokken, rustige blijven met rust. Elke dag open 07:00–23:00, ook op zondag.",
+   "h1": "Verstandskiezen: die pijn doet gaat eruit, de rustige blijft.",
+   "giris": "Een verstandskies die pijn doet, moet worden getrokken; niets anders maakt er een einde aan. Een verstandskies die geen last geeft, hoeft niet aangeraakt te worden.",
+   "konu": "een verstandskies",
+   "ozet": [
+    [
+     "Duur van de extractie",
+     "1 tot 20 minuten, afhankelijk van de stand van de kies"
+    ],
+    [
+     "Verdoving",
+     "Weg na ongeveer twee uur"
+    ],
+    [
+     "Hechtingen",
+     "Alleen na moeilijke extracties"
+    ],
+    [
+     "Sport",
+     "Na 48 uur"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Verwijderen of laten zitten?",
+     "p": [
+      "Pijn van een verstandskies straalt uit naar het oor, de keel en de hele kant van het gezicht. Als dat gebeurt, wordt de kies getrokken. Als uw verstandskies geen pijn of schade veroorzaakt, trekken we hem niet alleen omdat hij er is."
+     ]
+    },
+    {
+     "h": "Hoe moeilijk de extractie is",
+     "p": [
+      "Een extractie duurt van een minuut tot twintig minuten. Hoe schever de kies staat, hoe moeilijker het is; het moeilijkst zijn kiezen waarvan de kroon naar achteren is gedraaid en kiezen die op hun kant liggen. Welke soort de uwe is, zeggen we u na de röntgenfoto."
+     ]
+    },
+    {
+     "h": "De eerste dagen erna",
+     "liste": [
+      "Niet spuwen. Licht nasijpelen wordt doorgeslikt. Spuwen is een veelvoorkomende reden voor bloeden dat niet ophoudt.",
+      "Niets heel heets of heel koud. Geen thee en geen alcohol.",
+      "Rook zo min mogelijk en de eerste dag helemaal niet.",
+      "Kauw niet aan die kant. Poets zoals gewoonlijk en houd het gebied schoon.",
+      "Gebruik ijs na een moeilijke extractie om de zwelling te beperken.",
+      "De pijn duurt een paar dagen; na een chirurgische extractie kan ze tot een week duren.",
+      "Als het bloeden hevig is of de verdoving na twee uur niet is verdwenen, neem dan contact met ons op."
+     ]
+    },
+    {
+     "h": "Pijn die enkele dagen later begint",
+     "p": [
+      "Pijn die een tot drie dagen na de extractie begint, met een tandkas die leeg lijkt, is een droge alveolitis. Spuwen, veel roken en drinken door een rietje zijn de gebruikelijke oorzaken. Kom terug en wij behandelen het."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Moet elke verstandskies worden getrokken?",
+     "c": "Nee. Een verstandskies die pijn doet, wordt getrokken. Een kies die geen last geeft, blijft met rust."
+    },
+    {
+     "s": "Hoe lang duurt het trekken van een verstandskies?",
+     "c": "Van een minuut tot ongeveer twintig, afhankelijk van hoe de kies staat."
+    },
+    {
+     "s": "Kan ik op zondag een verstandskies laten trekken?",
+     "c": "Ja. De praktijk is elke dag open van 07:00 tot 23:00 en op zondag komen de meeste patiënten vanwege pijn."
+    },
+    {
+     "s": "Wanneer kan ik sporten na de extractie?",
+     "c": "Na 48 uur."
+    }
+   ],
+   "ilgili": [
+    "root-canal-treatment",
+    "dental-implants"
+   ]
+  },
+  {
+   "id": "teeth-whitening",
+   "slug": "tanden-bleken",
+   "ad": "Tanden bleken",
+   "sorun": "Tanden die donkerder zijn geworden",
+   "kisa": "Bleken in de praktijk, in één sessie van ongeveer een uur.",
+   "baslik": "Tanden bleken in de praktijk, Şişli, Istanbul | Dt. Ekin Sipahi",
+   "aciklama": "Tanden bleken in de praktijk in één sessie van ongeveer een uur, in Şişli, Istanbul. Voor wie het geschikt is, hoe lang het duurt en wat u daarna moet vermijden.",
+   "h1": "Tanden bleken, in de praktijk in ongeveer een uur.",
+   "giris": "We bleken tanden in de praktijk, in één sessie. We geven geen blekingsmallen mee voor thuisgebruik.",
+   "konu": "tanden bleken",
+   "ozet": [
+    [
+     "Waar",
+     "In de praktijk"
+    ],
+    [
+     "Sessie",
+     "Eén, ongeveer een uur"
+    ],
+    [
+     "Materiaal",
+     "Biowhiten"
+    ],
+    [
+     "Daarna",
+     "Een week lang geen voedsel en drank die verkleuren"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Is bleken schadelijk?",
+     "p": [
+      "Goed uitgevoerd bleken schaadt de tanden niet. Gevoeligheid achteraf hangt sterk af van het materiaal dat wordt gebruikt. Wij gebruiken Biowhiten."
+     ]
+    },
+    {
+     "h": "Wie moet wachten",
+     "p": [
+      "We bleken geen tanden die al erg gevoelig zijn. Eerst wordt de oorzaak van de gevoeligheid behandeld, bijvoorbeeld met vullingen of een kleine ingreep aan het tandvlees, en daarna kan bleken mogelijk worden."
+     ]
+    },
+    {
+     "h": "Hoe lang het meegaat",
+     "p": [
+      "Het verschilt per persoon: het kan drie maanden zijn of een jaar, gemiddeld een tot twee jaar. Roken, hoeveel thee en koffie u drinkt en tandsteen verkorten het. Bleken kan worden herhaald."
+     ]
+    },
+    {
+     "h": "Na de sessie",
+     "p": [
+      "Blijf een week lang weg van dingen die verkleuren, zoals rode wijn. Als het doel naast een lichtere kleur ook een andere vorm is, kunnen composietveneers het betere antwoord zijn, en dat zeggen we u."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Hoe lang duurt het bleken?",
+     "c": "Eén sessie van ongeveer een uur, in de praktijk."
+    },
+    {
+     "s": "Geeft u blekingsmallen voor thuis mee?",
+     "c": "Nee. We bleken alleen in de praktijk."
+    },
+    {
+     "s": "Hoe lang houdt het resultaat?",
+     "c": "Gemiddeld een tot twee jaar. Roken, thee, koffie en tandsteen verkorten het."
+    },
+    {
+     "s": "Mijn tanden zijn erg gevoelig. Kan ik ze laten bleken?",
+     "c": "Niet meteen. Eerst wordt de oorzaak van de gevoeligheid behandeld; daarna is bleken misschien mogelijk."
+    }
+   ],
+   "ilgili": [
+    "composite-veneers",
+    "zirconia-crowns"
+   ]
+  }
+ ],
+ "vakalar": {
+  "zirkonyum": [
+   {
+    "baslik": "Oude kronen, vernieuwd",
+    "metin": "Voor: versleten kronen boven en verkleurde tanden onder. Na: beide vernieuwd in monolithisch zirconium.",
+    "once": "/img/zirkonyum-once.webp",
+    "sonra": "/img/zirkonyum-sonra.webp"
+   },
+   {
+    "baslik": "Versleten en verkleurde tanden",
+    "metin": "Voor: verkleuring, slijtage en afgebrokkelde randen. Na: de glimlach opnieuw opgebouwd in monolithisch zirconium, met een natuurlijke tint.",
+    "once": "/img/zirkonyum-2-once.webp",
+    "sonra": "/img/zirkonyum-2-sonra.webp"
+   }
+  ],
+  "kompozit": [
+   {
+    "baslik": "Een nieuwe glimlach, geen tanden afgeslepen",
+    "metin": "De tanden zijn helemaal niet afgeslepen. Er is alleen composiet gebruikt.",
+    "once": "/img/kompozit-once.webp",
+    "sonra": "/img/kompozit-sonra.webp"
+   }
+  ],
+  "kanal": [
+   {
+    "baslik": "Een voortand die na een klap donker werd",
+    "metin": "Wortelkanaalbehandeling in twee sessies, daarna werd de tand in nog een paar bezoeken van binnenuit opgehelderd.",
+    "once": "/img/kanal-once.webp",
+    "sonra": "/img/kanal-sonra.webp"
+   }
+  ]
+ }
+}

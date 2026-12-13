@@ -1,0 +1,461 @@
+{
+ "sayfalar": [
+  {
+   "id": "emergency-dentist-istanbul",
+   "slug": "akut-tandlakare-istanbul",
+   "ad": "Akut tandläkare",
+   "baslik": "Akut tandläkare i Istanbul, öppet 07:00–23:00 varje dag | Dt. Ekin Sipahi",
+   "aciklama": "Tandvärk, svullnad eller en avbruten tand i Istanbul? Vår tandklinik i Şişli är öppen varje dag från 07:00 till 23:00. Ring eller skriv först så säger vi när du ska komma.",
+   "h1": "Tandvärk i Istanbul? Vi har öppet 07:00–23:00, varje dag.",
+   "giris": "Om du har ont, ring eller skriv till oss innan du ger dig av. Vi är en tandklinik, inte ett sjukhus, och vi har inte öppet under natten; men mellan 07:00 och 23:00, sju dagar i veckan, finns vi här.",
+   "konu": "ett akut tandproblem",
+   "ozet": [
+    [
+     "Öppet",
+     "Varje dag, 07:00 till 23:00"
+    ],
+    [
+     "Stängt",
+     "23:00 till 07:00"
+    ],
+    [
+     "Innan du kommer",
+     "Ring eller skicka ett WhatsApp-meddelande"
+    ],
+    [
+     "Språk",
+     "Engelska talas"
+    ]
+   ],
+   "foto": {
+    "src": "/img/devrim-tedavi.webp",
+    "alt": "Dr. Dt. Devrim Biriken Sipahi behandlar en patient"
+   },
+   "bolumler": [
+    {
+     "h": "Vad vi gör vid en tand som värker",
+     "p": [
+      "De flesta som kommer till oss med smärta behöver en av två saker: en rotfyllning, som oftast blir klar på ett besök, eller att en visdomstand dras. En tand med böld behandlas med en rotfyllning som också dränerar infektionen. Om tanden inte går att rädda dras den, och det avgörs efter undersökningen och röntgenbilden."
+     ]
+    },
+    {
+     "h": "Vad du inte ska göra hemma",
+     "p": [
+      "Vi rekommenderar inga huskurer. Lägg inte acetylsalicylsyra eller nejlikolja på tanden och använd inte värme. En värktablett du redan har kan lugna smärtan en stund, men den hindrar inte kariesen från att gå djupare. Ta inte överblivet antibiotika på egen hand."
+     ]
+    },
+    {
+     "h": "När du i stället behöver en akutmottagning",
+     "p": [
+      "Svullnad som sprider sig mot ögat eller halsen, eller svårigheter att andas eller svälja, är skäl att genast åka till en akutmottagning, vilken tid på dygnet det än är. Detsamma gäller mellan 23:00 och 07:00, när vår klinik är stängd."
+     ]
+    },
+    {
+     "h": "Så når du oss snabbt",
+     "p": [
+      "Skicka ett WhatsApp-meddelande eller ring. Berätta var det gör ont och sedan när; ett foto hjälper. Vi säger vilken tid du kan komma samma dag."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Har ni öppet under natten?",
+     "c": "Nej. Kliniken är öppen varje dag från 07:00 till 23:00 och stängd från 23:00 till 07:00."
+    },
+    {
+     "s": "Kan jag komma i dag utan tid?",
+     "c": "Oftast ja, men ring eller skriv först så att vi kan säga rätt tid."
+    },
+    {
+     "s": "Behandlar ni turister och besökare?",
+     "c": "Ja. Dt. Ekin Sipahi talar engelska och pratar direkt med dig."
+    },
+    {
+     "s": "Jag har ett svullet ansikte. Vad ska jag göra?",
+     "c": "Kontakta oss genast. Om svullnaden sprider sig till ögat eller halsen, eller du har svårt att andas eller svälja, åk till en akutmottagning."
+    }
+   ],
+   "ilgili": [
+    "dentist-open-late-istanbul",
+    "dentist-open-sunday-istanbul"
+   ]
+  },
+  {
+   "id": "dentist-open-late-istanbul",
+   "slug": "tandlakare-oppet-kvallstid-istanbul",
+   "ad": "Tandläkare med kvällsöppet",
+   "baslik": "Tandläkare i Istanbul med kvällsöppet, till 23:00 varje kväll | Dt. Ekin Sipahi",
+   "aciklama": "En tandläkare i Istanbul som har öppet på kvällen till 23:00, alla veckans dagar. Familjeklinik i Şişli, fem minuter från tunnelbanan. Engelska talas.",
+   "h1": "En tandläkare i Istanbul som har öppet till 23:00 varje kväll.",
+   "giris": "Vår tandklinik i Şişli har öppet till 23:00, sju dagar i veckan. På kvällen görs alla slags behandlingar, inte bara akuta.",
+   "konu": "en kvällstid",
+   "ozet": [
+    [
+     "Kvällstider",
+     "Till 23:00, varje dag"
+    ],
+    [
+     "Under natten",
+     "Stängt från 23:00 till 07:00"
+    ],
+    [
+     "Behandlingar på kvällen",
+     "Alla, rotfyllning inräknad"
+    ],
+    [
+     "Tunnelbana",
+     "M2 Şişli-Mecidiyeköy, fem minuter till fots"
+    ]
+   ],
+   "foto": {
+    "src": "/img/bekleme-salonu.webp",
+    "alt": "Klinikens väntrum"
+   },
+   "bolumler": [
+    {
+     "h": "Varför vi har öppet sent",
+     "p": [
+      "Många av våra patienter arbetar på kontoren runt Mecidiyeköy och Osmanbey och kommer sällan på lunchtid. De kommer före arbetet eller efter det. Därför öppnar kliniken 07:00 och stänger inte förrän 23:00."
+     ]
+    },
+    {
+     "h": "Vad som kan göras på kvällen",
+     "p": [
+      "Mellan 20:00 och 23:00 görs allt: undersökningar, fyllningar, rotfyllningar, tanduttagningar och smärtfall. Du kan oftast komma samma dag, men det är bättre att prata med oss först så att vi kan ge dig en tid."
+     ]
+    },
+    {
+     "h": "Efter 23:00",
+     "p": [
+      "Vi är stängda under natten och vi är ingen jourverksamhet. Vid svullnad som sprider sig mot ögat eller halsen, eller vid svårigheter att andas eller svälja, åk till en akutmottagning."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Vilken tid stänger ni?",
+     "c": "Klockan 23:00, alla veckans dagar."
+    },
+    {
+     "s": "Kan jag få en rotfyllning på kvällen?",
+     "c": "Ja. Alla behandlingar görs även under kvällstimmarna."
+    },
+    {
+     "s": "Har ni öppet efter midnatt?",
+     "c": "Nej. Vi är stängda från 23:00 till 07:00."
+    }
+   ],
+   "ilgili": [
+    "emergency-dentist-istanbul",
+    "weekend-dentist-istanbul"
+   ]
+  },
+  {
+   "id": "weekend-dentist-istanbul",
+   "slug": "tandlakare-helg-istanbul",
+   "ad": "Tandläkare på helgen",
+   "baslik": "Tandläkare i Istanbul på helgen, lördag och söndag 07:00–23:00 | Dt. Ekin Sipahi",
+   "aciklama": "En tandläkare i Istanbul med öppet lördag och söndag från 07:00 till 23:00. Båda tandläkarna är på kliniken på helgerna, och laboratoriet arbetar också.",
+   "h1": "En tandläkare i Istanbul som har öppet hela helgen.",
+   "giris": "Lördag och söndag är vanliga arbetsdagar för oss. Öppettiderna är desamma som i veckan, 07:00 till 23:00, och båda tandläkarna är på kliniken.",
+   "konu": "en helgtid",
+   "ozet": [
+    [
+     "Lördag",
+     "07:00 till 23:00"
+    ],
+    [
+     "Söndag",
+     "07:00 till 23:00"
+    ],
+    [
+     "Vem som är på plats",
+     "Båda tandläkarna"
+    ],
+    [
+     "Laboratorium",
+     "Arbetar också på helgerna"
+    ]
+   ],
+   "foto": {
+    "src": "/img/iki-hekim.webp",
+    "alt": "Dt. Ekin Sipahi och Dr. Dt. Devrim Biriken Sipahi behandlar en patient tillsammans"
+   },
+   "bolumler": [
+    {
+     "h": "Ingen mindre service",
+     "p": [
+      "På helgen är Dr. Dt. Devrim Biriken Sipahi och Dt. Ekin Sipahi båda här, och alla behandlingar görs. De vanligaste helgbesöken är rotfyllningar, tanduttagningar, fyllningar och människor som har ont."
+     ]
+    },
+    {
+     "h": "Kronor och implantattänder på helgen",
+     "p": [
+      "Arbete som beror på laboratoriet, som zirkoniakronor och de tänder som sätts på implantat, behöver inte vänta till måndag. Avtrycket tas digitalt med en 3D-skanner, vårt samarbetslaboratorium arbetar också på helgerna, och i de flesta fall sätts kronorna på plats på en dag."
+     ]
+    },
+    {
+     "h": "Så ordnar du det",
+     "p": [
+      "Ring eller skriv till oss samma dag. Vi säger vilken tid som passar, beroende på hur mycket det är på kliniken."
+     ]
+    },
+    {
+     "h": "Helgdagar",
+     "p": [
+      "Vi har öppet även på nationella och religiösa helgdagar. Ring först så hittar vi en lämplig tid."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Har ni öppet på lördagar?",
+     "c": "Ja, från 07:00 till 23:00."
+    },
+    {
+     "s": "Är båda tandläkarna på plats på helgen?",
+     "c": "Ja. Båda tandläkarna arbetar på lördag och söndag."
+    },
+    {
+     "s": "Kan en krona göras på helgen?",
+     "c": "I de flesta fall ja. Avtrycket är digitalt och vårt samarbetslaboratorium arbetar på helgerna."
+    }
+   ],
+   "ilgili": [
+    "dentist-open-sunday-istanbul",
+    "dentist-open-late-istanbul"
+   ]
+  },
+  {
+   "id": "dentist-open-sunday-istanbul",
+   "slug": "tandlakare-sondag-istanbul",
+   "ad": "Tandläkare som har öppet på söndagar",
+   "baslik": "Tandläkare i Istanbul med söndagsöppet, 07:00–23:00 | Dt. Ekin Sipahi",
+   "aciklama": "En tandläkare med söndagsöppet i Istanbul, från 07:00 till 23:00. De flesta som kommer på söndagar har ont: en visdomstand dras eller en rotfyllning görs samma dag.",
+   "h1": "En tandläkare med söndagsöppet i Istanbul.",
+   "giris": "Vår tandklinik i Şişli är öppen på söndagar från 07:00 till 23:00. De flesta patienter vi tar emot på en söndag kommer på grund av smärta.",
+   "konu": "en söndagstid",
+   "ozet": [
+    [
+     "Söndagstider",
+     "07:00 till 23:00"
+    ],
+    [
+     "Vanligast",
+     "Utdragning av visdomstand, rotfyllning"
+    ],
+    [
+     "Vem som är på plats",
+     "Båda tandläkarna"
+    ],
+    [
+     "Innan du kommer",
+     "Ring eller skicka ett WhatsApp-meddelande"
+    ]
+   ],
+   "foto": {
+    "src": "/img/devrim-calisirken.webp",
+    "alt": "Dr. Dt. Devrim Biriken Sipahi behandlar en patient"
+   },
+   "bolumler": [
+    {
+     "h": "Så ser en söndag på kliniken ut",
+     "p": [
+      "På söndagar har nästan alla som kommer ont. Behandlingen är oftast en av två: en visdomstand dras, eller en rotfyllning görs. En rotfyllning blir oftast klar på ett enda besök, så du behöver inte vänta till måndag för att slippa smärtan."
+     ]
+    },
+    {
+     "h": "Allt annat går också",
+     "p": [
+      "Söndagen är inte bara till för smärta. Båda tandläkarna är på kliniken och alla behandlingar görs. Vårt samarbetslaboratorium arbetar också på söndagar, så kronor och implantattänder kan komma framåt."
+     ]
+    },
+    {
+     "h": "Ring först",
+     "p": [
+      "Skicka ett meddelande eller ring innan du kommer. Vi säger vilken tid som passar den dagen."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Har ni verkligen öppet på söndagar?",
+     "c": "Ja. Varje söndag från 07:00 till 23:00. Vi har öppet även under bayram-helgerna, på samma tider."
+    },
+    {
+     "s": "Kan en tand dras på en söndag?",
+     "c": "Ja. Utdragning av visdomstand är en av de vanligaste söndagsbehandlingarna."
+    },
+    {
+     "s": "Arbetar laboratoriet på söndagar?",
+     "c": "Ja. Vårt samarbetslaboratorium arbetar också på söndagar."
+    }
+   ],
+   "ilgili": [
+    "weekend-dentist-istanbul",
+    "emergency-dentist-istanbul"
+   ]
+  },
+  {
+   "id": "english-speaking-dentist-istanbul",
+   "slug": "engelsktalande-tandlakare-istanbul",
+   "ad": "Engelsktalande tandläkare",
+   "baslik": "Engelsktalande tandläkare i Istanbul (Şişli) | Dt. Ekin Sipahi",
+   "aciklama": "En engelsktalande tandläkare i Istanbul. Dt. Ekin Sipahi pratar direkt med dig, utan tolk, på en familjeklinik i Şişli som är öppen varje dag 07:00–23:00.",
+   "h1": "En engelsktalande tandläkare i Istanbul.",
+   "giris": "Dt. Ekin Sipahi talar engelska och förklarar din behandling för dig själv. Han arbetar på en familjeklinik i Şişli tillsammans med Dr. Dt. Devrim Biriken Sipahi, som har varit tandläkare i 35 år.",
+   "konu": "en tid på engelska",
+   "ozet": [
+    [
+     "Språk",
+     "Engelska, direkt med tandläkaren"
+    ],
+    [
+     "Andra språk",
+     "Skriv på WhatsApp på ditt eget språk; tolk när det behövs"
+    ],
+    [
+     "Första kontakt",
+     "WhatsApp"
+    ],
+    [
+     "Första undersökningen",
+     "10 till 15 minuter"
+    ]
+   ],
+   "foto": {
+    "src": "/img/ekin-sipahi.webp",
+    "alt": "Dt. Ekin Sipahi"
+   },
+   "bolumler": [
+    {
+     "h": "Varför det spelar roll",
+     "p": [
+      "En behandlingsplan blir bara din om du förstår den. Vid den första undersökningen tittar vi på tändernas allmänna skick och berättar sedan vad som behöver göras och var problemet sitter, på enkel engelska. Du får veta vilken behandling som är nödvändig och vilken som inte är det."
+     ]
+    },
+    {
+     "h": "Vem som kommer till oss",
+     "p": [
+      "De flesta av våra utländska patienter bor i Istanbul, runt Cihangir och Şişli. De kommer mest från Kanada, Storbritannien och Ryssland, och vi har också behandlat patienter från Frankrike och Mexiko."
+     ]
+    },
+    {
+     "h": "Hur vi arbetar",
+     "p": [
+      "Vi gör bara den behandling som behövs. Vi slipar inte ner friska tänder för ett snabbare resultat: när önskan är ett vackrare leende tittar vi först på kompositfasader, eftersom de sätts på utan att tänderna slipas ner. Och före ett implantat undersöker vi om din egen tand kan räddas."
+     ]
+    },
+    {
+     "h": "Att komma igång",
+     "p": [
+      "Skriv till oss på WhatsApp på engelska. Beskriv problemet och skicka ett foto eller en röntgenbild om du har. Vi svarar och ordnar en tid."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Pratar jag direkt med tandläkaren?",
+     "c": "Ja. Dt. Ekin Sipahi talar engelska och pratar själv med dig."
+    },
+    {
+     "s": "Kan jag skriva till er på engelska på WhatsApp?",
+     "c": "Ja. Så börjar de flesta av våra utländska patienter."
+    },
+    {
+     "s": "Vad gäller om jag talar ett annat språk?",
+     "c": "På kliniken talar vi turkiska och engelska. På andra språk kan du skriva till oss på WhatsApp på ditt eget språk: vi svarar med hjälp av översättning och ordnar en tolk för besöket när det behövs."
+    }
+   ],
+   "ilgili": [
+    "dental-treatment-in-istanbul",
+    "emergency-dentist-istanbul"
+   ]
+  },
+  {
+   "id": "dental-treatment-in-istanbul",
+   "slug": "tandbehandling-i-istanbul",
+   "ad": "Du kommer från utlandet",
+   "baslik": "Tandbehandling i Istanbul för patienter från utlandet | Dt. Ekin Sipahi",
+   "aciklama": "Reser du till Istanbul för tandbehandling? Skicka först din röntgenbild. En familjeklinik i Şişli som planerar digitalt och bara gör den behandling du behöver.",
+   "h1": "Du reser till Istanbul för tandbehandling.",
+   "giris": "Innan du bokar en flygresa, skicka oss din röntgenbild. Vi berättar vad besöket skulle gälla, hur många steg det har och om du över huvud taget behöver det.",
+   "konu": "behandling för en patient som kommer från utlandet",
+   "ozet": [
+    [
+     "Första steget",
+     "Din röntgenbild på WhatsApp"
+    ],
+    [
+     "Zirkoniakronor",
+     "I de flesta fall på plats en dag efter den digitala skanningen"
+    ],
+    [
+     "Implantat",
+     "Två steg, med cirka tre månader emellan"
+    ],
+    [
+     "Språk",
+     "Engelska talas"
+    ]
+   ],
+   "foto": {
+    "src": "/img/tedavi-odasi.webp",
+    "alt": "Klinikens behandlingsrum"
+   },
+   "bolumler": [
+    {
+     "h": "Vad för slags klinik vi är",
+     "p": [
+      "Vi är en familjeklinik: en mor med 35 år inom tandvården och hennes son, som har vidareutbildat sig inom oral implantologi. Vi gör bara den behandling som behövs, och vi slipar inte ner friska tänder för att snabbt bli klara med ett leende. Tänderna görs i en naturlig nyans, vald för varje patient."
+     ]
+    },
+    {
+     "h": "Hur länge du behöver stanna",
+     "liste": [
+      "Zirkoniakronor: avtrycket är digitalt och i de flesta fall sätts kronorna på plats en dag efter skanningen.",
+      "Kompositfasader: oftast klara samma dag, plus ett besök för polering.",
+      "Implantat: två steg. Operationen, och de slutliga tänderna cirka tre månader senare. Däremellan har du temporära tänder.",
+      "Blekning: ett tillfälle på cirka en timme.",
+      "Rotfyllning: oftast ett besök."
+     ]
+    },
+    {
+     "h": "Digital planering",
+     "p": [
+      "Avtryck tas med en intraoral 3D-skanner. Implantat planeras på en panoramaröntgen, med en tomografi när benet behöver ses i tre dimensioner. Vårt samarbetslaboratorium arbetar också på helgerna."
+     ]
+    },
+    {
+     "h": "Innan du reser",
+     "p": [
+      "Skicka röntgenbilden och några foton på WhatsApp. Om behandlingen du har fått veta att du behöver ser onödig ut för oss, säger vi det. Därefter bestämmer vi datumen tillsammans. Kliniken är öppen varje dag från 07:00 till 23:00, vilket ger utrymme att passa in besöken i en kort vistelse. Röntgenbilder och foton besvarar vi inom ett dygn."
+     ]
+    }
+   ],
+   "vaka": "zirkonyum",
+   "sorular": [
+    {
+     "s": "Kan ni säga vad jag behöver innan jag reser?",
+     "c": "Vi kan berätta vad vi ser på din röntgenbild och dina foton. Den slutliga planen görs efter undersökningen på kliniken."
+    },
+    {
+     "s": "Hur många resor behöver implantat?",
+     "c": "Två. Operationen, och cirka tre månader senare de slutliga tänderna."
+    },
+    {
+     "s": "Talar ni engelska?",
+     "c": "Ja. Dt. Ekin Sipahi talar engelska och pratar direkt med dig."
+    },
+    {
+     "s": "Har ni öppet på helgerna?",
+     "c": "Ja. Varje dag från 07:00 till 23:00, lördagar och söndagar inkluderade."
+    }
+   ],
+   "ilgili": [
+    "english-speaking-dentist-istanbul",
+    "weekend-dentist-istanbul"
+   ]
+  }
+ ]
+}

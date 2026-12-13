@@ -1,0 +1,537 @@
+{
+ "sayfalar": [
+  {
+   "id": "dental-implants",
+   "slug": "impianti-dentali",
+   "ad": "Impianti dentali",
+   "sorun": "Denti mancanti",
+   "kisa": "Impianti pianificati su scansione digitale, con denti provvisori durante la guarigione.",
+   "baslik": "Impianti dentali a Şişli, Istanbul | Dt. Ekin Sipahi",
+   "aciklama": "Impianti dentali pianificati su panoramica e scansione digitale a Şişli, Istanbul. Denti provvisori durante la guarigione. Aperto ogni giorno 07:00–23:00.",
+   "h1": "Impianti dentali, pianificati su una scansione digitale.",
+   "giris": "Prima di parlare di impianto, verifichiamo se il suo dente si può conservare. Quando non è possibile, l'impianto si pianifica su una radiografia e su una scansione digitale, e durante la guarigione porta denti provvisori.",
+   "konu": "impianti dentali",
+   "ozet": [
+    [
+     "Pianificazione",
+     "Panoramica in studio, TAC quando serve vedere l'osso in 3D, impronta digitale"
+    ],
+    [
+     "Denti definitivi",
+     "Circa tre mesi dopo l'intervento"
+    ],
+    [
+     "Durante la guarigione",
+     "Denti provvisori"
+    ],
+    [
+     "Sistema implantare",
+     "SIN (l'impianto Intra-Lock)"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Prima domanda: il dente può restare?",
+     "p": [
+      "Un impianto sostituisce un dente già perso o che non si può salvare. Non riteniamo giusto togliere denti ancora utilizzabili per inserire impianti. Per questo il primo passo è sempre lo stesso: valutiamo se una devitalizzazione o un restauro possono tenere il dente nella sua bocca."
+     ]
+    },
+    {
+     "h": "Come si svolge il trattamento",
+     "liste": [
+      "Valutazione. La visitiamo e facciamo una panoramica in studio. Quando serve vedere l'osso in tre dimensioni, si aggiunge una TAC.",
+      "Intervento. Si inserisce l'impianto. Se larghezza e densità dell'osso sono buone, si può fare nella stessa seduta dell'estrazione.",
+      "Denti provvisori. Non la mandiamo a casa con uno spazio vuoto. Se l'osso è buono, i denti provvisori si possono fissare subito sull'impianto.",
+      "Denti definitivi. Circa tre mesi dopo, quando l'impianto si è unito all'osso, l'impronta si prende con lo scanner digitale e si applicano i denti definitivi."
+     ]
+    },
+    {
+     "h": "Un dente singolo o un'arcata intera",
+     "p": [
+      "Inseriamo impianti singoli e ricostruiamo arcate intere. Per un'arcata intera usiamo in genere denti avvitati; le corone cementate sono per restauri di poche unità. Quando l'osso non basta, gli impianti corti sono una delle possibilità che valutiamo."
+     ]
+    },
+    {
+     "h": "Un esempio dallo studio",
+     "p": [
+      "Un paziente di 65 anni è venuto con i denti posteriori della mandibola destra mancanti. Abbiamo inserito tre impianti e pianificato un ponte sopra. L'impronta è stata presa con lo scanner digitale. Dopo circa tre mesi di guarigione, il ponte in zirconio è stato preparato e applicato in un giorno."
+     ]
+    },
+    {
+     "h": "Che cosa può andare storto, e che cosa facciamo allora",
+     "p": [
+      "Un impianto può non attecchire. I motivi più frequenti sono l'infiammazione intorno all'impianto, il fumo pesante e una scarsa igiene. Un impianto fallito si può rifare, a volte in una posizione diversa. Glielo diciamo prima del trattamento, non dopo."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Resterò senza denti mentre l'impianto guarisce?",
+     "c": "No. Durante il periodo di guarigione porta denti provvisori."
+    },
+    {
+     "s": "Quanto dura il trattamento implantare?",
+     "c": "I denti definitivi si applicano circa tre mesi dopo l'intervento, quando l'impianto si è unito all'osso."
+    },
+    {
+     "s": "L'impianto si può inserire il giorno dell'estrazione?",
+     "c": "Sì, quando larghezza e densità dell'osso sono buone. Lo decidiamo dopo la visita e la radiografia."
+    },
+    {
+     "s": "Quale sistema implantare usate?",
+     "c": "Usiamo SIN, l'impianto Intra-Lock. A fine trattamento riceve la tessera dell'impianto. Le sue radiografie restano conservate in studio e le guardiamo insieme quando viene."
+    },
+    {
+     "s": "Vivo all'estero. Quante volte devo venire?",
+     "c": "Il trattamento ha due fasi a circa tre mesi di distanza: l'intervento e i denti definitivi. Ci mandi la radiografia su WhatsApp e le diremo di che cosa ha bisogno il suo caso."
+    }
+   ],
+   "ilgili": [
+    "zirconia-crowns",
+    "root-canal-treatment"
+   ]
+  },
+  {
+   "id": "zirconia-crowns",
+   "slug": "corone-in-zirconio",
+   "ad": "Corone in zirconio",
+   "sorun": "Corone vecchie o consumate",
+   "kisa": "Rifatte in zirconio monolitico, in una tonalità scelta per lei.",
+   "baslik": "Corone monolitiche in zirconio a Şişli, Istanbul | Dt. Ekin Sipahi",
+   "aciklama": "Corone monolitiche in zirconio per denti anteriori e posteriori a Şişli, Istanbul. Impronta digitale, tonalità scelta per ogni paziente. Aperto ogni giorno 07:00–23:00.",
+   "h1": "Corone monolitiche in zirconio, in una tonalità adatta al suo viso.",
+   "giris": "Usiamo lo zirconio monolitico su tutti i denti, anche su quelli anteriori. L'impronta è digitale, la tonalità è scelta per lei e non facciamo denti che sembrano piastrelle bianche.",
+   "konu": "corone in zirconio",
+   "ozet": [
+    [
+     "Materiale",
+     "Zirconio monolitico, su denti anteriori e posteriori"
+    ],
+    [
+     "Impronta",
+     "Digitale, con uno scanner intraorale 3D"
+    ],
+    [
+     "Applicazione",
+     "Nella maggior parte dei casi un giorno dopo la scansione"
+    ],
+    [
+     "Tonalità",
+     "Scelta per ogni paziente"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Quando la corona è la risposta giusta",
+     "p": [
+      "La corona serve a un dente che ha perso molta della sua struttura, per esempio dopo una grande otturazione o una devitalizzazione, e per rifare corone vecchie. Se il dente ha bisogno di una devitalizzazione, quella viene prima; la corona si fa dopo. Non limiamo denti sani senza motivo: quando il desiderio è soltanto un sorriso più bello, guardiamo prima le faccette in composito."
+     ]
+    },
+    {
+     "h": "Perché lo zirconio monolitico",
+     "p": [
+      "Lo zirconio è duro e resistente. Le ceramiche vetrose possono sembrare un po' più delicate ma sono più fragili. Riteniamo lo zirconio monolitico il materiale migliore e lo usiamo su ogni dente, anche davanti."
+     ]
+    },
+    {
+     "h": "Tonalità e forma",
+     "p": [
+      "Non esiste una tonalità standard. Il colore si sceglie per ogni persona, e puntiamo al risultato più naturale, non al più bianco. Anche la forma dei denti si sceglie pensando al suo viso."
+     ]
+    },
+    {
+     "h": "Quanti giorni ci vogliono",
+     "p": [
+      "L'impronta si prende in digitale con uno scanner 3D. Il nostro laboratorio partner lavora anche nei fine settimana e, nella maggior parte dei casi, le corone si applicano un giorno dopo la scansione. Nel frattempo porta denti provvisori. I provvisori servono solo all'aspetto: con quelli non si mastica cibo duro."
+     ]
+    },
+    {
+     "h": "Prendersi cura di una corona",
+     "p": [
+      "Un dente sotto una corona può comunque cariarsi se non viene spazzolato, fino a perdere il dente. Il cattivo odore sotto una corona dipende da un adattamento scarso o da una carie sottostante; con una corona ben adattata, in genere non è un problema."
+     ]
+    }
+   ],
+   "vaka": "zirkonyum",
+   "sorular": [
+    {
+     "s": "Usate lo zirconio anche sui denti anteriori?",
+     "c": "Sì. Usiamo lo zirconio monolitico su tutti i denti, anche su quelli anteriori."
+    },
+    {
+     "s": "Quanto devo aspettare le corone?",
+     "c": "L'impronta è digitale e, nella maggior parte dei casi, le corone si applicano un giorno dopo la scansione. Nel frattempo porta denti provvisori."
+    },
+    {
+     "s": "I miei denti sembreranno troppo bianchi?",
+     "c": "No. La tonalità è scelta per ogni paziente e puntiamo a un risultato naturale."
+    },
+    {
+     "s": "Il dente sotto una corona può cariarsi?",
+     "c": "Sì, se non viene spazzolato e curato. La corona non sostituisce lo spazzolino."
+    }
+   ],
+   "ilgili": [
+    "composite-veneers",
+    "dental-implants"
+   ]
+  },
+  {
+   "id": "composite-veneers",
+   "slug": "faccette-in-composito",
+   "ad": "Faccette in composito",
+   "sorun": "Un sorriso che vuole cambiare",
+   "kisa": "Faccette in composito applicate senza limare i denti.",
+   "baslik": "Faccette in composito senza limare i denti, Şişli Istanbul | Dt. Ekin Sipahi",
+   "aciklama": "Faccette in composito (bonding) applicate senza limare i denti, a Şişli, Istanbul. Il progetto si prova nella sua bocca prima di fare qualcosa di definitivo.",
+   "h1": "Faccette in composito, applicate senza limare i suoi denti.",
+   "giris": "La maggior parte di chi ci chiede di cambiare il sorriso vuole denti più dritti e più belli senza farli limare. Le faccette in composito fanno proprio questo, e sono il trattamento estetico che eseguiamo più spesso.",
+   "konu": "faccette in composito",
+   "ozet": [
+    [
+     "Riduzione del dente",
+     "Nessuna"
+    ],
+    [
+     "Sedute",
+     "In genere due"
+    ],
+    [
+     "Materiali",
+     "Compositi Tokuyama Estelite Asteria e 3M"
+    ],
+    [
+     "Prima di qualsiasi passo definitivo",
+     "Il progetto si prova nella sua bocca"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Che cos'è una faccetta in composito",
+     "p": [
+      "Una faccetta in composito, detta anche bonding, è un sottile strato di composito del colore del dente, modellato direttamente sul dente. Il dente non viene limato. È adatta a denti leggermente affollati, a spazi tra i denti e a bordi consumati."
+     ]
+    },
+    {
+     "h": "Lo vede prima di decidere",
+     "p": [
+      "Cominciamo con una prova nella sua bocca. Vede il progetto sui suoi denti e non si fa nulla di definitivo finché non lo approva. Se c'è qualcosa che non le piace, lo cambiamo insieme. Il lavoro di solito si finisce lo stesso giorno; si torna ancora una volta per la lucidatura."
+     ]
+    },
+    {
+     "h": "Composito o porcellana?",
+     "p": [
+      "Le faccette in porcellana ed e.max richiedono di asportare da 0,5 a 1 mm di dente. Non esiste una faccetta in porcellana che lasci il dente del tutto intatto. Per questo non riteniamo giusto limare i denti dei pazienti giovani soltanto per migliorare l'aspetto. La porcellana la consideriamo di più per pazienti più avanti con gli anni e con poco affollamento, e prima di scegliere guardiamo anche abitudini come il serramento dei denti."
+     ]
+    },
+    {
+     "h": "Quanto durano",
+     "p": [
+      "Con una buona cura e visite di pulizia regolari, a una faccetta in composito spesso basta una lucidatura. Abbiamo pazienti che tornano dopo vent'anni solo per farsela lucidare. Le macchie superficiali si tolgono con la lucidatura durante la visita di pulizia; il colore in sé non cambia in modo permanente."
+     ]
+    }
+   ],
+   "vaka": "kompozit",
+   "sorular": [
+    {
+     "s": "I miei denti vengono limati per le faccette in composito?",
+     "c": "No. Le faccette in composito si applicano senza limare i denti."
+    },
+    {
+     "s": "Quante visite richiedono le faccette in composito?",
+     "c": "Di solito si finisce lo stesso giorno, con un'altra visita per la lucidatura. Prima il progetto si prova nella sua bocca."
+    },
+    {
+     "s": "Si possono fare faccette in porcellana senza limare?",
+     "c": "No. Le faccette in porcellana ed e.max richiedono una riduzione del dente da 0,5 a 1 mm. Se non vuole che i suoi denti vengano limati, il composito è la scelta migliore."
+    },
+    {
+     "s": "Le faccette in composito si macchiano?",
+     "c": "Possono formarsi macchie superficiali, che si tolgono con la lucidatura durante la visita di pulizia."
+    }
+   ],
+   "ilgili": [
+    "teeth-whitening",
+    "zirconia-crowns"
+   ]
+  },
+  {
+   "id": "root-canal-treatment",
+   "slug": "devitalizzazione",
+   "ad": "Devitalizzazione",
+   "sorun": "Un dente che teme di perdere",
+   "kisa": "Di solito si finisce in una sola visita, così il dente resta nella sua bocca.",
+   "baslik": "Devitalizzazione in una sola visita, Şişli Istanbul | Dt. Ekin Sipahi",
+   "aciklama": "Devitalizzazione a Şişli, Istanbul, di solito finita in una seduta da 10 a 60 minuti. L'obiettivo è conservare il suo dente. Aperto ogni giorno 07:00–23:00.",
+   "h1": "Devitalizzazione, di solito in una sola visita.",
+   "giris": "La devitalizzazione è il modo per conservare un dente molto cariato o dolente invece di toglierlo. Nel nostro studio di solito si finisce in una sola seduta.",
+   "konu": "devitalizzazione",
+   "ozet": [
+    [
+     "Sedute",
+     "Di solito una"
+    ],
+    [
+     "Tempo in poltrona",
+     "Da 10 a 60 minuti, a seconda dei canali"
+    ],
+    [
+     "Mangiare",
+     "Quando l'anestesia è passata"
+    ],
+    [
+     "Gravidanza e allattamento",
+     "Il trattamento si può fare"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Quando serve",
+     "p": [
+      "Una lieve sensibilità di solito significa che la carie si sta avvicinando al nervo. Se la si lascia stare, più avanti può diventare un caso di devitalizzazione; quanto presto dipende da quanto è profonda la carie. Quando il dolore è cominciato, non aspetti. Non consigliamo rimedi casalinghi per il mal di denti: un analgesico può calmarlo per un po', ma la carie continua ad andare in profondità."
+     ]
+    },
+    {
+     "h": "Quanto dura",
+     "p": [
+      "Nel nostro studio una devitalizzazione dura da 10 minuti a un'ora e si finisce in una seduta. I denti posteriori con più canali, o canali curvi, richiedono più tempo. Può mangiare quando l'anestesia è passata. Dopo può esserci un po' di sensibilità quando gran parte del dente era distrutta."
+     ]
+    },
+    {
+     "h": "Ascesso e gonfiore",
+     "p": [
+      "Un dente con un ascesso si cura con una devitalizzazione che drena anche l'infezione. I soli antibiotici non risolvono, e li prescriviamo solo quando la radiografia ne mostra il motivo. Se il dente non si può salvare, viene tolto; la decisione si prende dopo la visita. Un gonfiore che si estende verso l'occhio o il collo, oppure difficoltà a respirare o a deglutire, richiedono subito un ospedale."
+     ]
+    },
+    {
+     "h": "Dopo la devitalizzazione",
+     "p": [
+      "Se il dente ha perso molta della sua struttura, dopo la devitalizzazione viene coperto con una corona, in quest'ordine. Una devitalizzazione fallita si può rifare. Alcuni denti la seconda volta non si possono salvare; dipende dal dente e dall'osso intorno, e le diciamo qual è il suo caso."
+     ]
+    },
+    {
+     "h": "Un esempio dallo studio",
+     "p": [
+      "Un paziente è venuto da noi dopo un colpo a un dente anteriore. La devitalizzazione è stata finita in due sedute. Il dente si era scurito, quindi è stato schiarito dall'interno in qualche visita in più, senza cambiare l'aspetto del sorriso."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Quante visite richiede una devitalizzazione?",
+     "c": "Di solito una. Dura da 10 minuti a un'ora, a seconda dei canali."
+    },
+    {
+     "s": "Quando posso mangiare dopo una devitalizzazione?",
+     "c": "Quando l'anestesia è passata."
+    },
+    {
+     "s": "Si può fare una devitalizzazione in gravidanza?",
+     "c": "Sì. Devitalizzazioni e otturazioni si possono fare in gravidanza e durante l'allattamento."
+    },
+    {
+     "s": "Una devitalizzazione fallita si può rifare?",
+     "c": "Sì, il ritrattamento è possibile. Alcuni denti non si possono salvare; glielo diciamo dopo la visita e la radiografia."
+    }
+   ],
+   "ilgili": [
+    "zirconia-crowns",
+    "wisdom-tooth-removal"
+   ]
+  },
+  {
+   "id": "wisdom-tooth-removal",
+   "slug": "estrazione-dente-del-giudizio",
+   "ad": "Estrazione del dente del giudizio",
+   "sorun": "Un dente del giudizio che dà problemi",
+   "kisa": "Quello che fa male si toglie. Quello che non dà fastidio si lascia stare.",
+   "baslik": "Estrazione del dente del giudizio a Şişli, Istanbul | Dt. Ekin Sipahi",
+   "aciklama": "Estrazione del dente del giudizio a Şişli, Istanbul. I denti del giudizio dolenti si tolgono, quelli tranquilli si lasciano stare. Aperto ogni giorno 07:00–23:00, domenica compresa.",
+   "h1": "Denti del giudizio: quello che fa male si toglie, quello tranquillo resta.",
+   "giris": "Un dente del giudizio che fa male va tolto; nient'altro lo calma. Un dente del giudizio che non dà fastidio non va toccato.",
+   "konu": "un dente del giudizio",
+   "ozet": [
+    [
+     "Durata dell'estrazione",
+     "Da 1 a 20 minuti, a seconda della posizione del dente"
+    ],
+    [
+     "Anestesia",
+     "Passa in circa due ore"
+    ],
+    [
+     "Punti",
+     "Solo dopo estrazioni difficili"
+    ],
+    [
+     "Sport",
+     "Dopo 48 ore"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Toglierlo o lasciarlo?",
+     "p": [
+      "Il dolore di un dente del giudizio si estende all'orecchio, alla gola e a tutto un lato del viso. Quando succede, il dente si toglie. Se il suo dente del giudizio non dà dolore né danni, non lo togliamo solo perché c'è."
+     ]
+    },
+    {
+     "h": "Quanto è difficile l'estrazione",
+     "p": [
+      "Un'estrazione dura da un minuto a venti minuti. Più il dente è inclinato, più è difficile; i più difficili sono i denti con la corona girata all'indietro e quelli coricati su un fianco. Le diciamo di che tipo è il suo dopo la radiografia."
+     ]
+    },
+    {
+     "h": "I primi giorni dopo",
+     "liste": [
+      "Non sputi. Il leggero trasudamento si ingoia. Sputare è una causa frequente di sanguinamento che non si ferma.",
+      "Niente di molto caldo o molto freddo. Niente tè e niente alcol.",
+      "Fumi il meno possibile, e per niente almeno il primo giorno.",
+      "Non mastichi da quel lato. Si lavi i denti come al solito e tenga pulita la zona.",
+      "Usi il ghiaccio dopo un'estrazione difficile, per contenere il gonfiore.",
+      "Il dolore dura qualche giorno; dopo un'estrazione chirurgica può durare fino a una settimana.",
+      "Se il sanguinamento è forte, o l'anestesia non è passata dopo due ore, ci contatti."
+     ]
+    },
+    {
+     "h": "Un dolore che comincia dopo qualche giorno",
+     "p": [
+      "Un dolore che comincia da uno a tre giorni dopo l'estrazione, con un alveolo dall'aspetto vuoto, è un'alveolite. Sputare, fumare molto e bere con la cannuccia sono le cause più comuni. Torni da noi e la curiamo."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Tutti i denti del giudizio vanno tolti?",
+     "c": "No. Un dente del giudizio che fa male si toglie. Uno che non dà fastidio si lascia stare."
+    },
+    {
+     "s": "Quanto dura l'estrazione di un dente del giudizio?",
+     "c": "Da un minuto a circa venti, a seconda di come è posizionato il dente."
+    },
+    {
+     "s": "Posso farmi togliere un dente del giudizio di domenica?",
+     "c": "Sì. Lo studio è aperto ogni giorno dalle 07:00 alle 23:00, e la domenica la maggior parte dei nostri pazienti viene per un dolore."
+    },
+    {
+     "s": "Quando posso fare sport dopo l'estrazione?",
+     "c": "Dopo 48 ore."
+    }
+   ],
+   "ilgili": [
+    "root-canal-treatment",
+    "dental-implants"
+   ]
+  },
+  {
+   "id": "teeth-whitening",
+   "slug": "sbiancamento-dentale",
+   "ad": "Sbiancamento dentale",
+   "sorun": "Denti che si sono scuriti",
+   "kisa": "Sbiancamento fatto in studio, in una seduta di circa un'ora.",
+   "baslik": "Sbiancamento dentale in studio a Şişli, Istanbul | Dt. Ekin Sipahi",
+   "aciklama": "Sbiancamento dentale fatto in studio in una seduta di circa un'ora, a Şişli, Istanbul. A chi è adatto, quanto dura e che cosa evitare dopo.",
+   "h1": "Sbiancamento dentale, fatto in studio in circa un'ora.",
+   "giris": "Sbianchiamo i denti in studio, in una sola seduta. Non diamo mascherine per lo sbiancamento da fare a casa.",
+   "konu": "sbiancamento dentale",
+   "ozet": [
+    [
+     "Dove",
+     "In studio"
+    ],
+    [
+     "Seduta",
+     "Una, di circa un'ora"
+    ],
+    [
+     "Materiale",
+     "Biowhiten"
+    ],
+    [
+     "Dopo",
+     "Eviti cibi e bevande che macchiano per una settimana"
+    ]
+   ],
+   "bolumler": [
+    {
+     "h": "Lo sbiancamento fa male?",
+     "p": [
+      "Uno sbiancamento fatto bene non danneggia i denti. La sensibilità che può restare dopo dipende molto dal materiale usato. Noi usiamo Biowhiten."
+     ]
+    },
+    {
+     "h": "Chi deve aspettare",
+     "p": [
+      "Non sbianchiamo denti già molto sensibili. Prima si cura la causa della sensibilità, per esempio con otturazioni o con una piccola procedura sulla gengiva, e dopo lo sbiancamento può diventare possibile."
+     ]
+    },
+    {
+     "h": "Quanto dura",
+     "p": [
+      "Varia da persona a persona: possono essere tre mesi o un anno, in media da uno a due anni. Il fumo, quanto tè e caffè beve e il tartaro lo accorciano. Lo sbiancamento si può ripetere."
+     ]
+    },
+    {
+     "h": "Dopo la seduta",
+     "p": [
+      "Per una settimana stia lontano da ciò che macchia, come il vino rosso. Se l'obiettivo è anche una forma diversa oltre a un colore più chiaro, le faccette in composito possono essere la risposta migliore, e glielo diciamo."
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "s": "Quanto dura lo sbiancamento?",
+     "c": "Una seduta di circa un'ora, in studio."
+    },
+    {
+     "s": "Date mascherine per lo sbiancamento a casa?",
+     "c": "No. Sbianchiamo solo in studio."
+    },
+    {
+     "s": "Quanto dura il risultato?",
+     "c": "In media da uno a due anni. Fumo, tè, caffè e tartaro lo accorciano."
+    },
+    {
+     "s": "I miei denti sono molto sensibili. Posso sbiancarli?",
+     "c": "Non subito. Prima si cura la causa della sensibilità; dopo lo sbiancamento può essere possibile."
+    }
+   ],
+   "ilgili": [
+    "composite-veneers",
+    "zirconia-crowns"
+   ]
+  }
+ ],
+ "vakalar": {
+  "zirkonyum": [
+   {
+    "baslik": "Corone vecchie, rifatte",
+    "metin": "Prima: corone superiori consumate e denti inferiori macchiati. Dopo: entrambi rifatti in zirconio monolitico.",
+    "once": "/img/zirkonyum-once.webp",
+    "sonra": "/img/zirkonyum-sonra.webp"
+   },
+   {
+    "baslik": "Denti consumati e macchiati",
+    "metin": "Prima: macchie, usura e bordi scheggiati. Dopo: il sorriso ricostruito in zirconio monolitico, con una tonalità rimasta naturale.",
+    "once": "/img/zirkonyum-2-once.webp",
+    "sonra": "/img/zirkonyum-2-sonra.webp"
+   }
+  ],
+  "kompozit": [
+   {
+    "baslik": "Un sorriso nuovo, senza limare i denti",
+    "metin": "I denti non sono stati limati per niente. È stato usato solo composito.",
+    "once": "/img/kompozit-once.webp",
+    "sonra": "/img/kompozit-sonra.webp"
+   }
+  ],
+  "kanal": [
+   {
+    "baslik": "Un dente anteriore scurito dopo un colpo",
+    "metin": "Devitalizzazione in due sedute, poi il dente è stato schiarito dall'interno in qualche visita in più.",
+    "once": "/img/kanal-once.webp",
+    "sonra": "/img/kanal-sonra.webp"
+   }
+  ]
+ }
+}
