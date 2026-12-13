@@ -30,4 +30,12 @@ Boş olan alan sitede hiç görünmez; doldurulduğunda kendiliğinden çıkar.
 - İletişim ve yurt dışı sayfası: röntgen / fotoğrafa bir gün içinde yanıt.
 - KVKK: veri sorumlusu Dt. Ekin Sipahi; klinik muayenehane olarak kayıtlı.
 - Laboratuvar kliniğin kendisinin değil: metinlerde "anlaşmalı laboratuvarımız".
-- Bekleyen: kurs / sertifika ve diploma fotoğrafları (hekim gönderecek); kompozit lamina seans sayısı (sitede "genellikle iki seans"; hekim "aynı gün" dedi, teyit bekliyor).
+- Bekleyen: kompozit lamina seans sayısı (sitede "genellikle iki seans"; hekim "aynı gün" dedi, teyit bekliyor).
+
+## 13.12.2026 — diploma ve kurs belgeleri eklendi
+
+- Hekimler sayfasında "Eğitim ve belgeler" bölümü (5 dil): lisans diploması ve 11 kurs belgesi, kurum ve tarihleriyle.
+- Görseller `public/img/belgeler/`: hekimin gönderdiği fotoğraflardan perspektifi düzeltilip kırpıldı (`<ad>.webp` 1200 px, `<ad>-k.webp` 640 px).
+- Diplomadaki diploma numarası bulanıklaştırıldı (herkese açık site ve depo). Hekim isterse açık hali konur.
+- Kişi şemasına lisans diploması (`hasCredential`) eklendi.
+- Bekleyen: Implants / Digitals / Posteriors belgelerinde tarih ve kurum yazmıyor; hekimden yıl ve düzenleyen kurum bekleniyor.

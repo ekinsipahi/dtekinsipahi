@@ -264,7 +264,108 @@
    "Vor einem Implantat prüfen wir, ob Ihr eigener Zahn erhalten werden kann.",
    "Zähne werden in einer natürlichen Farbe gefertigt. Wir machen keine Zähne, die wie weiße Fliesen aussehen.",
    "Ein Kieferorthopäde, ein Chirurg und ein Parodontologe arbeiten mit der Praxis zusammen."
-  ]
+  ],
+  "belgeler": {
+   "etiket": "Ausbildung und Zertifikate",
+   "baslik": "Sein Diplom und die Kurse, die er besucht hat.",
+   "giris": "Das Zahnmedizin-Diplom von Dt. Ekin Sipahi und die Kurse, die er seit seiner Studienzeit besucht hat. Die Kursdokumente sind Teilnahmebescheinigungen, keine Fachzahnarzttitel.",
+   "buyut": "Dokument größer öffnen",
+   "liste": [
+    {
+     "src": "diploma",
+     "ad": "Abschlussdiplom Zahnmedizin",
+     "ayrinti": [
+      "Istanbul Kent Universität, Zahnmedizinische Fakultät",
+      "1. Juli 2025"
+     ]
+    },
+    {
+     "src": "arti-anterior-2026",
+     "ad": "Ästhetische Frontzahnrestaurationen",
+     "ayrinti": [
+      "Artı Kurs, digitales zahnmedizinisches Fortbildungsprogramm",
+      "27.–28. Juni 2026"
+     ]
+    },
+    {
+     "src": "arti-fonksiyonel-2026",
+     "ad": "Funktionelle Zahnheilkunde",
+     "ayrinti": [
+      "Artı Kurs, digitales zahnmedizinisches Fortbildungsprogramm",
+      "9.–10. Mai 2026"
+     ]
+    },
+    {
+     "src": "endodonti-2-2026",
+     "ad": "Advanced Endodontic Hands-on Course, Modul 2",
+     "ayrinti": [
+      "ID Çapar Dental Akademi",
+      "17.–18. Januar 2026, Istanbul"
+     ]
+    },
+    {
+     "src": "endodonti-1-2025",
+     "ad": "Advanced Endodontic Hands-on Course, Modul 1",
+     "ayrinti": [
+      "ID Çapar Dental Akademi",
+      "18.–19. Oktober 2025, Istanbul"
+     ]
+    },
+    {
+     "src": "akyadent-2025",
+     "ad": "Grundkurs Implantologie und Implantatprothetik",
+     "ayrinti": [
+      "Akyadent",
+      "6.–7. September 2025, Istanbul"
+     ]
+    },
+    {
+     "src": "dentis-2025",
+     "ad": "Umfassender Kurs Implantatprothetik",
+     "ayrinti": [
+      "Dentis Akademi",
+      "30.–31. August 2025, Istanbul"
+     ]
+    },
+    {
+     "src": "kompozit-2025",
+     "ad": "Direct Composite Veneer Master Class",
+     "ayrinti": [
+      "Tokuyama Türkiye · Mars Dental Akademi",
+      "23.–24. August 2025, Istanbul"
+     ]
+    },
+    {
+     "src": "endoart-2023",
+     "ad": "Advanced Endodontic Hands-on Course, Modul 1",
+     "ayrinti": [
+      "Endoart · Incidental",
+      "21.–22. Oktober 2023, Istanbul"
+     ]
+    },
+    {
+     "src": "implants",
+     "ad": "Implants",
+     "ayrinti": [
+      "2 Tage, 20 Stunden Theorie und Praxis"
+     ]
+    },
+    {
+     "src": "digitals",
+     "ad": "Digitals",
+     "ayrinti": [
+      "2 Tage, 20 Stunden Theorie und Praxis"
+     ]
+    },
+    {
+     "src": "posteriors",
+     "ad": "Posteriors",
+     "ayrinti": [
+      "2 Tage, 20 Stunden Theorie und Praxis"
+     ]
+    }
+   ]
+  }
  },
  "iletisim": {
   "baslik": "Kontakt und Anfahrt | Dt. Ekin Sipahi, Şişli Istanbul",

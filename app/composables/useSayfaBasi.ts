@@ -74,6 +74,13 @@ export function hekimSema() {
     'image': site.alan + '/img/ekin-sipahi.webp',
     'knowsLanguage': ['tr', 'en'],
     'alumniOf': { '@type': 'CollegeOrUniversity', 'name': 'İstanbul Kent Üniversitesi' },
+    'hasCredential': {
+      '@type': 'EducationalOccupationalCredential',
+      'credentialCategory': 'degree',
+      'name': 'Diş Hekimliği Lisans Diploması',
+      'dateCreated': '2025-07-01',
+      'recognizedBy': { '@type': 'CollegeOrUniversity', 'name': 'İstanbul Kent Üniversitesi' },
+    },
     'sameAs': [site.instagram],
     'worksFor': klinikSema(),
   }

@@ -264,7 +264,108 @@
    "İmplanttan önce kendi dişinizin kurtarılıp kurtarılamayacağına bakarız.",
    "Dişler doğal bir tonda yapılır. Beyaz çinilere benzeyen dişler yapmayız.",
    "Bir ortodontist, bir cerrah ve bir periodontolog klinikle birlikte çalışır."
-  ]
+  ],
+  "belgeler": {
+   "etiket": "Eğitim ve belgeler",
+   "baslik": "Diploması ve katıldığı kurslar.",
+   "giris": "Dt. Ekin Sipahi'nin lisans diploması ve öğrencilik yıllarından bugüne katıldığı kurslar. Kurs belgeleri katılım belgesidir; uzmanlık belgesi değildir.",
+   "buyut": "Belgeyi büyük aç",
+   "liste": [
+    {
+     "src": "diploma",
+     "ad": "Diş Hekimliği Lisans Diploması",
+     "ayrinti": [
+      "İstanbul Kent Üniversitesi Diş Hekimliği Fakültesi",
+      "1 Temmuz 2025"
+     ]
+    },
+    {
+     "src": "arti-anterior-2026",
+     "ad": "Anterior Estetik Restorasyonlar",
+     "ayrinti": [
+      "Artı Kurs Dijital Dental Eğitim Programı",
+      "27–28 Haziran 2026"
+     ]
+    },
+    {
+     "src": "arti-fonksiyonel-2026",
+     "ad": "Fonksiyonel Diş Hekimliği",
+     "ayrinti": [
+      "Artı Kurs Dijital Dental Eğitim Programı",
+      "9–10 Mayıs 2026"
+     ]
+    },
+    {
+     "src": "endodonti-2-2026",
+     "ad": "İleri Endodonti Uygulamalı Kursu, 2. modül",
+     "ayrinti": [
+      "ID Çapar Dental Akademi",
+      "17–18 Ocak 2026, İstanbul"
+     ]
+    },
+    {
+     "src": "endodonti-1-2025",
+     "ad": "İleri Endodonti Uygulamalı Kursu, 1. modül",
+     "ayrinti": [
+      "ID Çapar Dental Akademi",
+      "18–19 Ekim 2025, İstanbul"
+     ]
+    },
+    {
+     "src": "akyadent-2025",
+     "ad": "Temel Seviye İmplantoloji ve İmplantüstü Protez",
+     "ayrinti": [
+      "Akyadent",
+      "6–7 Eylül 2025, İstanbul"
+     ]
+    },
+    {
+     "src": "dentis-2025",
+     "ad": "Kapsamlı İmplantüstü Protez Eğitimi",
+     "ayrinti": [
+      "Dentis Akademi",
+      "30–31 Ağustos 2025, İstanbul"
+     ]
+    },
+    {
+     "src": "kompozit-2025",
+     "ad": "Direct Composite Veneer Master Class",
+     "ayrinti": [
+      "Tokuyama Türkiye · Mars Dental Akademi",
+      "23–24 Ağustos 2025, İstanbul"
+     ]
+    },
+    {
+     "src": "endoart-2023",
+     "ad": "İleri Endodonti Uygulamalı Kursu, 1. modül",
+     "ayrinti": [
+      "Endoart · Incidental",
+      "21–22 Ekim 2023, İstanbul"
+     ]
+    },
+    {
+     "src": "implants",
+     "ad": "Implants",
+     "ayrinti": [
+      "2 gün, 20 saat teorik ve uygulamalı eğitim"
+     ]
+    },
+    {
+     "src": "digitals",
+     "ad": "Digitals",
+     "ayrinti": [
+      "2 gün, 20 saat teorik ve uygulamalı eğitim"
+     ]
+    },
+    {
+     "src": "posteriors",
+     "ad": "Posteriors",
+     "ayrinti": [
+      "2 gün, 20 saat teorik ve uygulamalı eğitim"
+     ]
+    }
+   ]
+  }
  },
  "iletisim": {
   "baslik": "İletişim ve Yol Tarifi | Dt. Ekin Sipahi, Şişli İstanbul",
