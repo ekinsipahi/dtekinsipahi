@@ -285,9 +285,9 @@
  "ozel": {
   "sisli": {
    "ad": "Şişli",
-   "baslik": "Dentiste à Şişli, Istanbul : consultation en anglais | Dt. Ekin Sipahi",
+   "baslik": "Dentiste à Şişli, Istanbul | Dt. Ekin Sipahi",
    "aciklama": "Dentiste à Şişli, Istanbul, consultation en anglais. Un cabinet familial sur Abide-i Hürriyet Caddesi, à cinq minutes à pied du métro. Ouvert tous les jours de 07:00 à 23:00.",
-   "h1": "Un dentiste au centre de Şişli : consultation en anglais.",
+   "h1": "Un dentiste au centre de Şişli.",
    "giris": "Dentiste à Şişli : notre cabinet est à Şişli Merkez, tout au début de Abide-i Hürriyet Caddesi. Dt. Ekin Sipahi parle anglais et travaille ici avec Dr. Dt. Devrim Biriken Sipahi.",
    "konu": "une visite au cabinet de Şişli",
    "ozet": [
@@ -350,9 +350,9 @@
   },
   "nisantasi": {
    "ad": "Nişantaşı",
-   "baslik": "Dentiste près de Nişantaşı : consultation en anglais | Dt. Ekin Sipahi",
+   "baslik": "Dentiste près de Nişantaşı | Dt. Ekin Sipahi",
    "aciklama": "Dentiste près de Nişantaşı, à distance de marche, consultation en anglais. Facettes en composite sans tailler les dents, obturations et implants dans un cabinet familial de Şişli.",
-   "h1": "Un dentiste à distance de marche de Nişantaşı : consultation en anglais.",
+   "h1": "Un dentiste à distance de marche de Nişantaşı.",
    "giris": "Dentiste près de Nişantaşı : notre cabinet n'est pas à Nişantaşı même. Il est à Şişli Merkez, assez près pour y aller à pied. Les patients de Nişantaşı et de Teşvikiye viennent chez nous pour tous les types de soins.",
    "konu": "une visite depuis Nişantaşı",
    "foto": {
@@ -397,9 +397,9 @@
   },
   "tesvikiye": {
    "ad": "Teşvikiye",
-   "baslik": "Dentiste près de Teşvikiye : consultation en anglais | Dt. Ekin Sipahi",
+   "baslik": "Dentiste près de Teşvikiye | Dt. Ekin Sipahi",
    "aciklama": "Dentiste près de Teşvikiye, Istanbul, consultation en anglais. Ce que comprend le premier examen, comment les implants sont planifiés, et quand les facettes en céramique ont du sens.",
-   "h1": "Un dentiste près de Teşvikiye : consultation en anglais.",
+   "h1": "Un dentiste près de Teşvikiye.",
    "giris": "Dentiste près de Teşvikiye : les patients de Teşvikiye commencent généralement par une question : que se passe-t-il à la première visite ? Voici la réponse, étape par étape.",
    "konu": "une visite depuis Teşvikiye",
    "foto": {
@@ -451,9 +451,9 @@
   },
   "osmanbey": {
    "ad": "Osmanbey",
-   "baslik": "Dentiste près d'Osmanbey : consultation en anglais | Dt. Ekin Sipahi",
+   "baslik": "Dentiste près d'Osmanbey | Dt. Ekin Sipahi",
    "aciklama": "Dentiste à une station de métro d'Osmanbey, Istanbul, consultation en anglais. Ouvert de 07:00 à 23:00 tous les jours, vous pouvez donc venir avant ou après le travail.",
-   "h1": "Un dentiste à une station de métro d'Osmanbey : consultation en anglais.",
+   "h1": "Un dentiste à une station de métro d'Osmanbey.",
    "giris": "Dentiste près d'Osmanbey : depuis Osmanbey, la station M2 suivante en direction de Hacıosman est Şişli-Mecidiyeköy. Notre cabinet est à environ cinq minutes à pied de là.",
    "konu": "une visite depuis Osmanbey",
    "foto": {
@@ -497,9 +497,9 @@
   },
   "mecidiyekoy": {
    "ad": "Mecidiyeköy",
-   "baslik": "Dentiste près de Mecidiyeköy : consultation en anglais | Dt. Ekin Sipahi",
+   "baslik": "Dentiste près de Mecidiyeköy | Dt. Ekin Sipahi",
    "aciklama": "Dentiste à cinq minutes à pied du métro Şişli-Mecidiyeköy, consultation en anglais. Rendez-vous tôt le matin et tard le soir, tous les jours de 07:00 à 23:00.",
-   "h1": "Un dentiste à cinq minutes du métro de Mecidiyeköy : consultation en anglais.",
+   "h1": "Un dentiste à cinq minutes du métro de Mecidiyeköy.",
    "giris": "Dentiste près de Mecidiyeköy : si vous travaillez à Mecidiyeköy, le cabinet est à quelques pas de la station de métro Şişli-Mecidiyeköy, et il est ouvert avant le début de votre journée de travail et bien après sa fin.",
    "konu": "une visite depuis Mecidiyeköy",
    "foto": {
@@ -543,9 +543,9 @@
   },
   "taksim": {
    "ad": "Taksim",
-   "baslik": "Dentiste près de Taksim : consultation en anglais, deux stations de métro | Dt. Ekin Sipahi",
+   "baslik": "Dentiste près de Taksim, deux stations de métro | Dt. Ekin Sipahi",
    "aciklama": "Dentiste à deux stations de métro de Taksim, Istanbul, consultation en anglais. M2 jusqu'à Şişli-Mecidiyeköy, puis cinq minutes à pied. Ouvert tous les jours de 07:00 à 23:00.",
-   "h1": "Un dentiste à deux stations de métro de Taksim : consultation en anglais.",
+   "h1": "Un dentiste à deux stations de métro de Taksim.",
    "giris": "Dentiste près de Taksim : notre cabinet n'est pas à Taksim. Il est à Şişli Merkez, et depuis Taksim vous le rejoignez avec le métro M2 sans changer de ligne.",
    "konu": "une visite depuis Taksim",
    "foto": {
@@ -591,9 +591,9 @@
   },
   "cihangir": {
    "ad": "Cihangir",
-   "baslik": "Dentiste pour expatriés à Cihangir : consultation en anglais | Dt. Ekin Sipahi",
+   "baslik": "Dentiste pour expatriés à Cihangir | Dt. Ekin Sipahi",
    "aciklama": "Dentiste pour les étrangers qui vivent à Cihangir, Istanbul, consultation en anglais. Nous commençons sur WhatsApp, en anglais. Cabinet familial à Şişli, ouvert tous les jours de 07:00 à 23:00.",
-   "h1": "Un dentiste pour les personnes qui vivent à Cihangir : consultation en anglais.",
+   "h1": "Un dentiste pour les personnes qui vivent à Cihangir.",
    "giris": "Dentiste pour étrangers à Cihangir : la plupart de nos patients étrangers vivent autour de Cihangir et de Şişli. Avec presque tous, le premier contact est un message WhatsApp.",
    "konu": "une visite depuis Cihangir",
    "foto": {
@@ -637,9 +637,9 @@
   },
   "levent": {
    "ad": "Levent",
-   "baslik": "Dentiste près de Levent : consultation en anglais, deux stations de métro | Dt. Ekin Sipahi",
+   "baslik": "Dentiste près de Levent, deux stations de métro | Dt. Ekin Sipahi",
    "aciklama": "Dentiste à deux stations de métro de Levent, Istanbul, consultation en anglais. M2 jusqu'à Şişli-Mecidiyeköy sans changer de ligne. Ouvert tous les jours de 07:00 à 23:00.",
-   "h1": "Un dentiste à deux stations de métro de Levent : consultation en anglais.",
+   "h1": "Un dentiste à deux stations de métro de Levent.",
    "giris": "Dentiste près de Levent : depuis Levent, vous rejoignez notre cabinet avec le métro M2 sans changer de ligne : deux stations, puis environ cinq minutes à pied.",
    "konu": "une visite depuis Levent",
    "foto": {

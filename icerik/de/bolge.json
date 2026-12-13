@@ -285,9 +285,9 @@
  "ozel": {
   "sisli": {
    "ad": "Şişli",
-   "baslik": "Zahnarzt in Şişli, Istanbul: Behandlung auf Englisch | Dt. Ekin Sipahi",
+   "baslik": "Zahnarzt in Şişli, Istanbul | Dt. Ekin Sipahi",
    "aciklama": "Zahnarzt in Şişli, Istanbul, der Zahnarzt spricht Englisch. Eine Familienpraxis in der Abide-i Hürriyet Caddesi, fünf Minuten zu Fuß von der Metro. Täglich geöffnet 07:00–23:00.",
-   "h1": "Zahnarzt im Zentrum von Şişli: Behandlung auf Englisch.",
+   "h1": "Zahnarzt im Zentrum von Şişli.",
    "giris": "Unsere Praxis liegt in Şişli Merkez, ganz am Anfang der Abide-i Hürriyet Caddesi. Dt. Ekin Sipahi spricht Englisch und arbeitet hier gemeinsam mit Dr. Dt. Devrim Biriken Sipahi.",
    "konu": "einen Besuch in der Praxis in Şişli",
    "ozet": [
@@ -350,9 +350,9 @@
   },
   "nisantasi": {
    "ad": "Nişantaşı",
-   "baslik": "Zahnarzt nahe Nişantaşı: Behandlung auf Englisch | Dt. Ekin Sipahi",
+   "baslik": "Zahnarzt nahe Nişantaşı | Dt. Ekin Sipahi",
    "aciklama": "Zahnarzt zu Fuß von Nişantaşı erreichbar, der Zahnarzt spricht Englisch. Komposit-Veneers ohne Beschleifen der Zähne, Füllungen und Implantate in einer Familienpraxis in Şişli.",
-   "h1": "Zahnarzt nahe Nişantaşı, zu Fuß erreichbar: Behandlung auf Englisch.",
+   "h1": "Zahnarzt nahe Nişantaşı, zu Fuß erreichbar.",
    "giris": "Unsere Praxis liegt nicht in Nişantaşı selbst. Sie liegt in Şişli Merkez, nah genug, um zu Fuß zu gehen. Patienten aus Nişantaşı und Teşvikiye kommen für jede Art von Behandlung zu uns.",
    "konu": "einen Besuch aus Nişantaşı",
    "foto": {
@@ -397,9 +397,9 @@
   },
   "tesvikiye": {
    "ad": "Teşvikiye",
-   "baslik": "Zahnarzt nahe Teşvikiye: Behandlung auf Englisch | Dt. Ekin Sipahi",
+   "baslik": "Zahnarzt nahe Teşvikiye | Dt. Ekin Sipahi",
    "aciklama": "Zahnarzt nahe Teşvikiye, Istanbul, der Zahnarzt spricht Englisch. Was die erste Untersuchung umfasst, wie Implantate geplant werden und wann Keramik-Veneers sinnvoll sind.",
-   "h1": "Zahnarzt nahe Teşvikiye: Behandlung auf Englisch.",
+   "h1": "Zahnarzt nahe Teşvikiye.",
    "giris": "Patienten aus Teşvikiye beginnen meist mit einer Frage: Was passiert beim ersten Besuch? Hier ist die Antwort, Schritt für Schritt.",
    "konu": "einen Besuch aus Teşvikiye",
    "foto": {
@@ -451,9 +451,9 @@
   },
   "osmanbey": {
    "ad": "Osmanbey",
-   "baslik": "Zahnarzt nahe Osmanbey: Behandlung auf Englisch | Dt. Ekin Sipahi",
+   "baslik": "Zahnarzt nahe Osmanbey | Dt. Ekin Sipahi",
    "aciklama": "Zahnarzt eine Metro-Station von Osmanbey entfernt, Istanbul, der Zahnarzt spricht Englisch. Täglich von 07:00 bis 23:00 Uhr geöffnet, sodass Sie vor oder nach der Arbeit kommen können.",
-   "h1": "Zahnarzt eine Metro-Station von Osmanbey entfernt: Behandlung auf Englisch.",
+   "h1": "Zahnarzt eine Metro-Station von Osmanbey entfernt.",
    "giris": "Von Osmanbey ist die nächste Station der M2 in Richtung Hacıosman Şişli-Mecidiyeköy. Von dort ist unsere Praxis etwa fünf Minuten zu Fuß entfernt.",
    "konu": "einen Besuch aus Osmanbey",
    "foto": {
@@ -497,9 +497,9 @@
   },
   "mecidiyekoy": {
    "ad": "Mecidiyeköy",
-   "baslik": "Zahnarzt nahe Mecidiyeköy: Behandlung auf Englisch | Dt. Ekin Sipahi",
+   "baslik": "Zahnarzt nahe Mecidiyeköy | Dt. Ekin Sipahi",
    "aciklama": "Zahnarzt fünf Minuten zu Fuß von der Metro Şişli-Mecidiyeköy, der Zahnarzt spricht Englisch. Termine früh am Morgen und spät am Abend, täglich 07:00–23:00.",
-   "h1": "Zahnarzt fünf Minuten von der Metro Mecidiyeköy: Behandlung auf Englisch.",
+   "h1": "Zahnarzt fünf Minuten von der Metro Mecidiyeköy.",
    "giris": "Wenn Sie in Mecidiyeköy arbeiten, ist die Praxis ein kurzer Fußweg von der Metrostation Şişli-Mecidiyeköy entfernt, und sie hat geöffnet, bevor Ihr Arbeitstag beginnt, und noch lange nach seinem Ende.",
    "konu": "einen Besuch aus Mecidiyeköy",
    "foto": {
@@ -543,9 +543,9 @@
   },
   "taksim": {
    "ad": "Taksim",
-   "baslik": "Zahnarzt nahe Taksim: Behandlung auf Englisch, zwei Metro-Stationen | Dt. Ekin Sipahi",
+   "baslik": "Zahnarzt nahe Taksim, zwei Metro-Stationen | Dt. Ekin Sipahi",
    "aciklama": "Zahnarzt zwei Metro-Stationen von Taksim entfernt, Istanbul, der Zahnarzt spricht Englisch. M2 bis Şişli-Mecidiyeköy, dann fünf Minuten zu Fuß. Täglich geöffnet 07:00–23:00.",
-   "h1": "Zahnarzt zwei Metro-Stationen von Taksim entfernt: Behandlung auf Englisch.",
+   "h1": "Zahnarzt zwei Metro-Stationen von Taksim entfernt.",
    "giris": "Unsere Praxis liegt nicht in Taksim. Sie liegt in Şişli Merkez, und von Taksim erreichen Sie sie mit der Metro M2, ohne umzusteigen.",
    "konu": "einen Besuch aus Taksim",
    "foto": {
@@ -591,9 +591,9 @@
   },
   "cihangir": {
    "ad": "Cihangir",
-   "baslik": "Zahnarzt in Istanbul für Ausländer in Cihangir | Dt. Ekin Sipahi",
+   "baslik": "Zahnarzt für Ausländer in Cihangir | Dt. Ekin Sipahi",
    "aciklama": "Zahnarzt für Ausländer, die in Cihangir, Istanbul, leben: Behandlung auf Englisch. Wir beginnen auf WhatsApp, auf Englisch. Familienpraxis in Şişli, täglich geöffnet 07:00–23:00.",
-   "h1": "Zahnarzt in Istanbul für Ausländer, die in Cihangir leben: Behandlung auf Englisch.",
+   "h1": "Zahnarzt für Ausländer, die in Cihangir leben.",
    "giris": "Die meisten unserer ausländischen Patienten leben rund um Cihangir und Şişli. Bei fast allen ist der erste Kontakt eine WhatsApp-Nachricht.",
    "konu": "einen Besuch aus Cihangir",
    "foto": {
@@ -637,9 +637,9 @@
   },
   "levent": {
    "ad": "Levent",
-   "baslik": "Zahnarzt nahe Levent: Behandlung auf Englisch, zwei Metro-Stationen | Dt. Ekin Sipahi",
+   "baslik": "Zahnarzt nahe Levent, zwei Metro-Stationen | Dt. Ekin Sipahi",
    "aciklama": "Zahnarzt zwei Metro-Stationen von Levent entfernt, Istanbul, der Zahnarzt spricht Englisch. M2 bis Şişli-Mecidiyeköy ohne Umsteigen. Täglich geöffnet 07:00–23:00.",
-   "h1": "Zahnarzt zwei Metro-Stationen von Levent entfernt: Behandlung auf Englisch.",
+   "h1": "Zahnarzt zwei Metro-Stationen von Levent entfernt.",
    "giris": "Von Levent erreichen Sie unsere Praxis mit der Metro M2 ohne Umsteigen: zwei Stationen, dann etwa fünf Minuten zu Fuß.",
    "konu": "einen Besuch aus Levent",
    "foto": {

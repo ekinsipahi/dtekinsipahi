@@ -90,9 +90,9 @@
  "ozel": {
   "sisli": {
    "ad": "Şişli",
-   "baslik": "Engelsktalande tandläkare i Şişli, Istanbul | Dt. Ekin Sipahi",
+   "baslik": "Tandläkare i Şişli, Istanbul | Dt. Ekin Sipahi",
    "aciklama": "Engelsktalande tandläkare i Şişli, Istanbul. En familjeklinik på Abide-i Hürriyet Caddesi, fem minuter till fots från tunnelbanan. Öppet varje dag 07:00–23:00.",
-   "h1": "En engelsktalande tandläkare i centrala Şişli.",
+   "h1": "En tandläkare i centrala Şişli.",
    "giris": "Vår klinik ligger i Şişli Merkez, allra i början av Abide-i Hürriyet Caddesi. Dt. Ekin Sipahi talar engelska och arbetar här tillsammans med Dr. Dt. Devrim Biriken Sipahi.",
    "konu": "ett besök på kliniken i Şişli",
    "ozet": [
@@ -155,9 +155,9 @@
   },
   "taksim": {
    "ad": "Taksim",
-   "baslik": "Engelsktalande tandläkare nära Taksim, två stationer med tunnelbana | Dt. Ekin Sipahi",
+   "baslik": "Tandläkare nära Taksim, två stationer med tunnelbana | Dt. Ekin Sipahi",
    "aciklama": "Engelsktalande tandläkare två tunnelbanestationer från Taksim, Istanbul. M2 till Şişli-Mecidiyeköy, sedan fem minuter till fots. Öppet varje dag 07:00–23:00.",
-   "h1": "En engelsktalande tandläkare två tunnelbanestationer från Taksim.",
+   "h1": "En tandläkare två tunnelbanestationer från Taksim.",
    "giris": "Vår klinik ligger inte i Taksim. Den ligger i Şişli Merkez, och från Taksim når du den med tunnelbana M2 utan att byta linje.",
    "konu": "ett besök från Taksim",
    "foto": {
