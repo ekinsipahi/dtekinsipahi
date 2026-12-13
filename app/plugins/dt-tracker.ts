@@ -21,6 +21,7 @@ export function dtSayfaTuru(yol: string): string {
     case 'tedavi': return 'treatment'
     case 'bolge':
     case 'haftasonu': return 'pseo-area'
+    case 'yerkonu': return r.i.startsWith('acil/') ? 'emergency' : r.i.startsWith('implant/') ? 'treatment' : 'pseo-area'
     case 'hekimler': return 'doctor'
     case 'iletisim': return 'contact'
     case 'niyet': return NIYET_TURU[r.i] ?? 'pseo-area'

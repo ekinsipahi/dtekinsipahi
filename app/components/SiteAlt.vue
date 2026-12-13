@@ -5,7 +5,7 @@ const { ic, ui, dil, yol, wa, f } = useIc()
 // Alt bilgide yalnızca kliniğe en yakın yedi bölge durur (bütün bölgeler tek yerde listelenmez).
 const route = useRoute()
 // Bölge sayfalarında bu satır çıkmaz: bölge sayfaları birbirine bağlanmaz.
-const bolgede = computed(() => ['bolge', 'haftasonu'].includes(rotaBul(route.path)?.t ?? ''))
+const bolgede = computed(() => ['bolge', 'haftasonu', 'yerkonu'].includes(rotaBul(route.path)?.t ?? ''))
 const yakin = ((alanlar.darDiller as string[]).includes(dil) ? alanlar.darBolgeler : alanlar.altBilgi as string[]).filter(s => yol('bolge', s)).map(s => ({ ad: alanAd(ic, s), yol: yol('bolge', s)! }))
 </script>
 

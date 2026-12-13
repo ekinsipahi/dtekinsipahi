@@ -1,5 +1,5 @@
 // Sitedeki bütün adresleri icerik/ altındaki veriden üretir → app/data/rota.json
-// Her kayıt: u = adres, d = dil, t = tür (ana, tedaviler, tedavi, niyet, bolge, haftasonu, hekimler, iletisim, gizlilik), i = sayfa kimliği.
+// Her kayıt: u = adres, d = dil, t = tür (ana, tedaviler, tedavi, niyet, bolge, haftasonu, yerkonu, hekimler, iletisim, gizlilik), i = sayfa kimliği.
 // Aynı (t, i) çifti farklı dillerde aynı sayfanın çevirisidir (hreflang bunu kullanır).
 // `npm run dev|build|generate` bunu kendiliğinden çalıştırır.
 import fs from 'node:fs'
@@ -36,6 +36,18 @@ for (const dil of alanlar.diller) {
   if (fs.existsSync(hsYol)) {
     const hs = JSON.parse(fs.readFileSync(hsYol, 'utf8'))
     for (const a of alanlar.ilceler) if (!hs.haric.includes(a.slug) && yerVar(a.slug)) ekle(`${onek}/${hs.seg}/${a.slug}/`, 'haftasonu', a.slug)
+  }
+  // Yer × konu sayfaları (implant, acil, pazar): yalnızca verisi olan yerler (yerkonu.json > kanit). Kimlik = "<aile>/<yer>".
+  // Yerin kendi bölge sayfası yayında olmalı: konu sayfası onun altında durur.
+  const ykYol = path.join(kok, 'icerik', dil, 'yerkonu.json')
+  if (fs.existsSync(ykYol)) {
+    for (const aile of JSON.parse(fs.readFileSync(ykYol, 'utf8')).aileler) {
+      for (const slug of [...Object.keys(aile.ozel ?? {}), ...Object.keys(aile.yerler)]) {
+        if (!(slug in aile.kanit)) throw new Error(`yerkonu ${aile.id}/${slug}: kanıt (gösterim sayısı) yok`)
+        if (!yerVar(slug)) throw new Error(`yerkonu ${aile.id}/${slug}: yerin bölge sayfası yayında değil`)
+        ekle(`${onek}/${aile.seg}/${slug}/`, 'yerkonu', `${aile.id}/${slug}`)
+      }
+    }
   }
 }
 

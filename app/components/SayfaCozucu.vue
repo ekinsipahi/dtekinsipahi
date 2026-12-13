@@ -33,11 +33,27 @@ else if (t === 'bolge' || t === 'haftasonu') {
   kirinti = [{ ad: baslikAd(i), yol: kayit.u }]
   // Bölge sayfaları birbirine bağlanmaz (klinik tek yerde, Şişli'de): altta tedaviler durur.
   ilgili = ic.tedaviler.map(x => ({ ad: x.ad, yol: yol('tedavi', x.id)!, kisa: x.giris }))
+  // Yerin kendi konu sayfaları (ör. Halkalı implant): yalnızca aynı yer, başka bölgeye bağlantı yok.
+  if (t === 'bolge') {
+    const konular = yerinKonulari(ic, i).map(k => ({ k, s: yerKonuSayfasi(ic, k.kimlik) })).filter(x => x.s && yol('yerkonu', x.k.kimlik))
+    ilgili.unshift(...konular.map(x => ({ ad: f(x.k.aile.sablon.kirinti, { ad: x.s!.ad }), yol: yol('yerkonu', x.k.kimlik)!, kisa: x.s!.giris })))
+  }
   const hs = niyet('weekend-dentist-istanbul')
   if (t === 'haftasonu' && hs) ilgili.unshift({ ad: hs.ad, yol: yol('niyet', hs.id)!, kisa: hs.giris })
   ilgiliBaslik = ui.icerik.ilgiliBolge
 }
-if (['tedavi', 'niyet', 'bolge', 'haftasonu'].includes(t) && !sayfa) throw createError({ statusCode: 404, statusMessage: 'Page not found', fatal: true })
+else if (t === 'yerkonu') {
+  // Yer × konu sayfası: kırıntıda yerin kendi bölge sayfası, altta konunun genel sayfası ve tedaviler. Başka yere bağlantı yok.
+  sayfa = yerKonuSayfasi(ic, i)
+  const b = yerKonuBul(ic, i)!
+  const ad = b.aile.ozel?.[b.slug]?.ad ?? b.aile.yerler[b.slug]?.ad ?? alanAd(ic, b.slug)
+  kirinti = [{ ad: alanAd(ic, b.slug), yol: yol('bolge', b.slug)! }, { ad: f(b.aile.sablon.kirinti, { ad }), yol: kayit.u }]
+  const ana = b.aile.ana[0] === 'tedavi' ? tedavi(b.aile.ana[1]) : niyet(b.aile.ana[1])
+  ilgili = ic.tedaviler.filter(x => x.id !== ana?.id).map(x => ({ ad: x.ad, yol: yol('tedavi', x.id)!, kisa: x.giris }))
+  if (ana) ilgili.unshift({ ad: ana.ad, yol: yol(b.aile.ana[0], ana.id!)!, kisa: ana.giris })
+  ilgiliBaslik = ui.icerik.ilgiliBolge
+}
+if (['tedavi', 'niyet', 'bolge', 'haftasonu', 'yerkonu'].includes(t) && !sayfa) throw createError({ statusCode: 404, statusMessage: 'Page not found', fatal: true })
 </script>
 
 <template>

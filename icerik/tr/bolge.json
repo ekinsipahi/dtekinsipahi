@@ -34,6 +34,13 @@
     ]
    },
    {
+    "h": "{ad} tarafından implant için gelenler",
+    "p": [
+     "İmplanttan söz etmeden önce kendi dişinizin kurtarılıp kurtarılamayacağına bakarız. Kurtarılamıyorsa implant röntgen ve dijital tarama üzerinde planlanır; iyileşirken geçici diş takarsınız.",
+     "Tek implant da yaparız, tam çene restorasyonu da. Kalıcı dişler, implant kemikle kaynaştıktan sonra, cerrahiden yaklaşık üç ay sonra takılır. Röntgeninizi WhatsApp'tan gönderirseniz vakanızın neye ihtiyacı olduğunu söyleriz."
+    ]
+   },
+   {
     "h": "Vakanıza iki hekim bakar",
     "p": [
      "Bir dişçi arıyorsanız, burada tek ziyarette iki görüş alırsınız. Dr. Dt. Devrim Biriken Sipahi 35 yıldır diş hekimliği yapıyor. Oğlu Dt. Ekin Sipahi implant ve dijital iş akışıyla çalışıyor. Vakanıza birlikte bakarlar; hangi tedavinin gerektiğini, hangisinin gerekmediğini açıkça duyarsınız.",
@@ -69,6 +76,10 @@
    {
     "s": "{ad} bölgesinden kliniğe nasıl gelirim?",
     "c": "{kisa}"
+   },
+   {
+    "s": "{ad} tarafından implant için gelirsem dişsiz kalır mıyım?",
+    "c": "Hayır. İyileşme süresince geçici diş takarsınız; kalıcı dişler cerrahiden yaklaşık üç ay sonra takılır."
    },
    {
     "s": "Akşam ve hafta sonu açık mısınız?",
@@ -272,6 +283,102 @@
    "yol": "Altunizade'den metrobüs köprüyü geçer ve birkaç durakta Mecidiyeköy'e ulaşır.",
    "kisa": "Altunizade'den Mecidiyeköy'e metrobüs, aktarmasız.",
    "terim": "diş kliniği"
+  },
+  "sultangazi": {
+   "ad": "Sultangazi",
+   "yol": "Sultangazi tarafından gelirken hedef Mecidiyeköy'dür: metrobüs ile M2 ve M7 metro hatları Mecidiyeköy'de buluşur. Size en uygun güzergâhı WhatsApp'tan yazın, birlikte bakalım.",
+   "kisa": "Metrobüs ya da M2 / M7 metro ile Mecidiyeköy'e; duraktan klinik yürüyerek yaklaşık beş dakikadır.",
+   "terim": "dişçi"
+  },
+  "bagcilar": {
+   "ad": "Bağcılar",
+   "yol": "Bağcılar tarafından gelirken hedef Mecidiyeköy'dür: metrobüs ile M2 ve M7 metro hatları Mecidiyeköy'de buluşur. Size en uygun güzergâhı WhatsApp'tan yazın, birlikte bakalım.",
+   "kisa": "Metrobüs ya da M2 / M7 metro ile Mecidiyeköy'e; duraktan klinik yürüyerek yaklaşık beş dakikadır.",
+   "terim": "dişçi"
+  },
+  "kucukcekmece": {
+   "ad": "Küçükçekmece",
+   "yol": "Küçükçekmece tarafından gelirken hedef Mecidiyeköy'dür: metrobüs ile M2 ve M7 metro hatları Mecidiyeköy'de buluşur. Size en uygun güzergâhı WhatsApp'tan yazın, birlikte bakalım.",
+   "kisa": "Metrobüs ya da M2 / M7 metro ile Mecidiyeköy'e; duraktan klinik yürüyerek yaklaşık beş dakikadır.",
+   "terim": "dişçi"
+  },
+  "basaksehir": {
+   "ad": "Başakşehir",
+   "yol": "Başakşehir tarafından gelirken hedef Mecidiyeköy'dür: metrobüs ile M2 ve M7 metro hatları Mecidiyeköy'de buluşur. Size en uygun güzergâhı WhatsApp'tan yazın, birlikte bakalım.",
+   "kisa": "Metrobüs ya da M2 / M7 metro ile Mecidiyeköy'e; duraktan klinik yürüyerek yaklaşık beş dakikadır.",
+   "terim": "dişçi"
+  },
+  "gultepe": {
+   "ad": "Gültepe",
+   "yol": "Gültepe tarafından gelirken hedef Mecidiyeköy'dür: metrobüs ile M2 ve M7 metro hatları Mecidiyeköy'de buluşur. Size en uygun güzergâhı WhatsApp'tan yazın, birlikte bakalım.",
+   "kisa": "Metrobüs ya da M2 / M7 metro ile Mecidiyeköy'e; duraktan klinik yürüyerek yaklaşık beş dakikadır.",
+   "terim": "dişçi"
+  },
+  "hamidiye": {
+   "ad": "Hamidiye",
+   "yol": "Hamidiye tarafından gelirken hedef Mecidiyeköy'dür: metrobüs ile M2 ve M7 metro hatları Mecidiyeköy'de buluşur. Size en uygun güzergâhı WhatsApp'tan yazın, birlikte bakalım.",
+   "kisa": "Metrobüs ya da M2 / M7 metro ile Mecidiyeköy'e; duraktan klinik yürüyerek yaklaşık beş dakikadır.",
+   "terim": "dişçi"
+  },
+  "yahya-kemal": {
+   "ad": "Yahya Kemal",
+   "yol": "Yahya Kemal tarafından gelirken hedef Mecidiyeköy'dür: metrobüs ile M2 ve M7 metro hatları Mecidiyeköy'de buluşur. Size en uygun güzergâhı WhatsApp'tan yazın, birlikte bakalım.",
+   "kisa": "Metrobüs ya da M2 / M7 metro ile Mecidiyeköy'e; duraktan klinik yürüyerek yaklaşık beş dakikadır.",
+   "terim": "dişçi"
+  },
+  "ornektepe": {
+   "ad": "Örnektepe",
+   "yol": "Örnektepe tarafından gelirken hedef Mecidiyeköy'dür: metrobüs ile M2 ve M7 metro hatları Mecidiyeköy'de buluşur. Size en uygun güzergâhı WhatsApp'tan yazın, birlikte bakalım.",
+   "kisa": "Metrobüs ya da M2 / M7 metro ile Mecidiyeköy'e; duraktan klinik yürüyerek yaklaşık beş dakikadır.",
+   "terim": "diş kliniği"
+  },
+  "yildirim": {
+   "ad": "Yıldırım",
+   "yol": "Yıldırım tarafından gelirken hedef Mecidiyeköy'dür: metrobüs ile M2 ve M7 metro hatları Mecidiyeköy'de buluşur. Size en uygun güzergâhı WhatsApp'tan yazın, birlikte bakalım.",
+   "kisa": "Metrobüs ya da M2 / M7 metro ile Mecidiyeköy'e; duraktan klinik yürüyerek yaklaşık beş dakikadır.",
+   "terim": "dişçi"
+  },
+  "soganli": {
+   "ad": "Soğanlı",
+   "yol": "Soğanlı tarafından gelirken hedef Mecidiyeköy'dür: metrobüs ile M2 ve M7 metro hatları Mecidiyeköy'de buluşur. Size en uygun güzergâhı WhatsApp'tan yazın, birlikte bakalım.",
+   "kisa": "Metrobüs ya da M2 / M7 metro ile Mecidiyeköy'e; duraktan klinik yürüyerek yaklaşık beş dakikadır.",
+   "terim": "dişçi"
+  },
+  "cebeci": {
+   "ad": "Cebeci",
+   "yol": "Cebeci tarafından gelirken hedef Mecidiyeköy'dür: metrobüs ile M2 ve M7 metro hatları Mecidiyeköy'de buluşur. Size en uygun güzergâhı WhatsApp'tan yazın, birlikte bakalım.",
+   "kisa": "Metrobüs ya da M2 / M7 metro ile Mecidiyeköy'e; duraktan klinik yürüyerek yaklaşık beş dakikadır.",
+   "terim": "dişçi"
+  },
+  "habibler": {
+   "ad": "Habibler",
+   "yol": "Habibler tarafından gelirken hedef Mecidiyeköy'dür: metrobüs ile M2 ve M7 metro hatları Mecidiyeköy'de buluşur. Size en uygun güzergâhı WhatsApp'tan yazın, birlikte bakalım.",
+   "kisa": "Metrobüs ya da M2 / M7 metro ile Mecidiyeköy'e; duraktan klinik yürüyerek yaklaşık beş dakikadır.",
+   "terim": "dişçi"
+  },
+  "gunesli": {
+   "ad": "Güneşli",
+   "yol": "Güneşli tarafından gelirken hedef Mecidiyeköy'dür: metrobüs ile M2 ve M7 metro hatları Mecidiyeköy'de buluşur. Size en uygun güzergâhı WhatsApp'tan yazın, birlikte bakalım.",
+   "kisa": "Metrobüs ya da M2 / M7 metro ile Mecidiyeköy'e; duraktan klinik yürüyerek yaklaşık beş dakikadır.",
+   "terim": "dişçi"
+  },
+  "halkali": {
+   "ad": "Halkalı",
+   "yol": "Halkalı tarafından gelirken hedef Mecidiyeköy'dür: metrobüs ile M2 ve M7 metro hatları Mecidiyeköy'de buluşur. Size en uygun güzergâhı WhatsApp'tan yazın, birlikte bakalım.",
+   "kisa": "Metrobüs ya da M2 / M7 metro ile Mecidiyeköy'e; duraktan klinik yürüyerek yaklaşık beş dakikadır.",
+   "terim": "dişçi"
+  },
+  "yenikoy": {
+   "ad": "Yeniköy",
+   "yol": "Yeniköy tarafından gelirken hedef Mecidiyeköy'dür: metrobüs ile M2 ve M7 metro hatları Mecidiyeköy'de buluşur. Size en uygun güzergâhı WhatsApp'tan yazın, birlikte bakalım.",
+   "kisa": "Metrobüs ya da M2 / M7 metro ile Mecidiyeköy'e; duraktan klinik yürüyerek yaklaşık beş dakikadır.",
+   "terim": "dişçi"
+  },
+  "ferikoy": {
+   "ad": "Feriköy",
+   "yol": "Feriköy tarafından gelirken hedef Mecidiyeköy'dür: metrobüs ile M2 ve M7 metro hatları Mecidiyeköy'de buluşur. Size en uygun güzergâhı WhatsApp'tan yazın, birlikte bakalım.",
+   "kisa": "Metrobüs ya da M2 / M7 metro ile Mecidiyeköy'e; duraktan klinik yürüyerek yaklaşık beş dakikadır.",
+   "terim": "dişçi"
   }
  },
  "ozel": {

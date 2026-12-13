@@ -52,6 +52,17 @@ export interface BolgeSablon {
   sorular: Soru[]
 }
 
+/** Yer × konu ailesi (implant, acil, pazar): yalnızca verisi olan yerler için sayfa çıkar (icerik/<dil>/yerkonu.json). */
+export interface YerKonuAile {
+  id: string
+  seg: string
+  ana: [string, string]                      // ailenin genel sayfası: [tür, kimlik]
+  kanit: Record<string, number>
+  yerler: Record<string, Partial<Yer>>       // boş kayıt: yer bilgisi bolge.yer'den gelir
+  ozel?: Record<string, Sayfa>               // kliniğin bulunduğu yer için elle yazılan sayfa
+  sablon: BolgeSablon
+}
+
 export interface Meta {
   kod: string
   html: string
@@ -70,6 +81,7 @@ export interface Icerik {
   niyetler: Sayfa[]
   bolge: { sablon: BolgeSablon, yer: Record<string, Yer>, ozel: Record<string, Sayfa> }
   haftasonu: null | { seg: string, haric: string[], sablon: BolgeSablon }
+  yerkonu: null | { aileler: YerKonuAile[] }
 }
 
 export interface RotaKaydi { u: string, d: string, t: string, i: string }

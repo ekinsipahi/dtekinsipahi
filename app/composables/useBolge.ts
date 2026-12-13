@@ -1,7 +1,7 @@
 // Bölge (ilçe / semt) sayfaları: icerik/alanlar.json'daki kayıt + o dilin şablonu ve yol tarifi → Sayfa.
 // Elle yazılmış sayfalar (bolge.ozel) olduğu gibi kullanılır; diğerleri şablondan çıkar.
 import alanlar from '~~/icerik/alanlar.json'
-import type { Icerik, Sayfa, BolgeSablon } from '~/data/tip'
+import type { Icerik, Sayfa, BolgeSablon, Yer, YerKonuAile } from '~/data/tip'
 
 interface Alan { slug: string, konum: number[], ilce?: string, genis?: boolean }
 const ilceler = alanlar.ilceler as Alan[]
@@ -26,8 +26,7 @@ export function alanAd(ic: Icerik, slug: string): string {
 
 const FOTO = ['/img/devrim-muayene.webp', '/img/bekleme-salonu.webp']
 
-function sablondan(ic: Icerik, s: BolgeSablon, a: Alan, sira: number): Sayfa {
-  const yer = ic.bolge.yer[a.slug]!
+function sablondan(ic: Icerik, s: BolgeSablon, a: Alan, sira: number, yer: Yer = ic.bolge.yer[a.slug]!): Sayfa {
   const km = String(alanKm(a)).replace('.', ic.dil === 'en' ? '.' : ',')
   // Dar dillerde ilçenin adı içerikte olmayabilir: o zaman semt notu yazılmaz (adres parçası metne düşmesin).
   const ilceAd = a.ilce ? (ic.bolge.ozel[a.ilce]?.ad ?? ic.bolge.yer[a.ilce]?.ad ?? '') : ''
@@ -56,6 +55,32 @@ export function bolgeSayfasi(ic: Icerik, slug: string): Sayfa | undefined {
   if (ozel) return { ...ozel, id: slug, slug }
   if (!ic.bolge.yer[slug]) return undefined
   return sablondan(ic, ic.bolge.sablon, a, [...hepsi.keys()].indexOf(slug))
+}
+
+/** "<aile>/<yer>" kimliğinden yer × konu ailesi ve yer. */
+export function yerKonuBul(ic: Icerik, kimlik: string): { aile: YerKonuAile, slug: string } | undefined {
+  const [aileId, slug] = kimlik.split('/')
+  const aile = ic.yerkonu?.aileler.find(x => x.id === aileId)
+  return aile && slug ? { aile, slug } : undefined
+}
+
+/** Yer × konu sayfası (ör. Halkalı implant, Sarıyer acil dişçi): ailenin şablonu + yerin adı ve yol tarifi. */
+export function yerKonuSayfasi(ic: Icerik, kimlik: string): Sayfa | undefined {
+  const b = yerKonuBul(ic, kimlik)
+  const a = b && hepsi.get(b.slug)
+  if (!b || !a) return undefined
+  const sira = [...hepsi.keys()].indexOf(b.slug)
+  const ozel = b.aile.ozel?.[b.slug]
+  if (ozel) return { ...ozel, id: kimlik, slug: b.slug }
+  if (!(b.slug in b.aile.yerler)) return undefined
+  const yer = { ...ic.bolge.yer[b.slug], ...b.aile.yerler[b.slug] } as Yer
+  if (!yer.ad || !yer.yol || !yer.kisa) return undefined
+  return { ...sablondan(ic, b.aile.sablon, a, sira, yer), id: kimlik }
+}
+
+/** Bir yerin yayındaki konu sayfaları (bölge sayfası yalnızca kendi yerinin konu sayfalarına bağlanır). */
+export function yerinKonulari(ic: Icerik, slug: string): { aile: YerKonuAile, kimlik: string }[] {
+  return (ic.yerkonu?.aileler ?? []).filter(x => slug in x.yerler || !!x.ozel?.[slug]).map(aile => ({ aile, kimlik: `${aile.id}/${slug}` }))
 }
 
 export function haftasonuSayfasi(ic: Icerik, slug: string): Sayfa | undefined {

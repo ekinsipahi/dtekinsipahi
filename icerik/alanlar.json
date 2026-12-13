@@ -1,10 +1,10 @@
 {
-  "_not": "Bölge sayfalarının dilden bağımsız verisi. diller = yayındaki dil aileleri (bir dili kapatmak için listeden çıkarın). darDiller = yalnızca çekirdek sayfalar + darBolgeler yayınlanan diller (İstanbul'daki yabancılar için; bolge.json yalnızca o bölgeleri içerir). genis: true olan semtler bütün dillerde, diğer semtler yalnızca tr ve en dillerinde yayınlanır. İlçeler bütün dillerde yayınlanır. kanitliBolgeler / kanitliNiyetler = bölge ve niyet sayfaları yalnızca arkasında gerçek arama (Search Console / Ubersuggest) olan konular için yayınlanır: listesi olan dilde yalnızca listedekiler çıkar, boş liste = o dilde o türden sayfa yok, listesi olmayan dil hepsini yayınlar. Metinler json dosyalarında durur; listeye eklenen sayfa geri gelir. 13.12.2026 hekim kararları: 'sadece gerçekten talep olan keywordler'; yabancı dilde semt/ilçe sayfası yok; Türkçede Üsküdar, Ataköy, Altunizade, Eyüpsultan (arama yok) ve Anadolu yakası (Kadıköy, Erenköy, Suadiye, Göztepe, Acıbadem: 'sonra bakarız') kapalı; diller = '<diş hekimi> istanbul' araması görülen diller (Ubersuggest dünya geneli aylık: de 210, ru 140, fr 140, ro 40, nl 40, it 30, ar 10; da Search Console'da 21 gösterim). İsveççe, Lehçe, Bulgarca kapalı (arama yok; klasörleri duruyor, diller listesine eklenince geri gelir). İngilizce niyetler: open now / walk in 207 gösterim, dental work istanbul 99, english speaking dentist istanbul 10/ay; hafta sonu ve pazar İngilizce araması yok. Türkçe 'yurt dışından gelenler' sayfasının araması yok.",
+  "_not": "Bölge sayfalarının dilden bağımsız verisi. diller = yayındaki dil aileleri (bir dili kapatmak için listeden çıkarın). darDiller = yalnızca çekirdek sayfalar + darBolgeler yayınlanan diller (İstanbul'daki yabancılar için; bolge.json yalnızca o bölgeleri içerir). genis: true olan semtler bütün dillerde, diğer semtler yalnızca tr ve en dillerinde yayınlanır. İlçeler bütün dillerde yayınlanır. kanitliBolgeler / kanitliNiyetler = bölge ve niyet sayfaları yalnızca arkasında gerçek arama (Search Console / Ubersuggest) olan konular için yayınlanır: listesi olan dilde yalnızca listedekiler çıkar, boş liste = o dilde o türden sayfa yok, listesi olmayan dil hepsini yayınlar. Metinler json dosyalarında durur; listeye eklenen sayfa geri gelir. 13.12.2026 hekim kararları: 'sadece gerçekten talep olan keywordler'; yabancı dilde semt/ilçe sayfası yok; Türkçede Üsküdar, Ataköy, Altunizade, Eyüpsultan (arama yok) ve Anadolu yakası (Kadıköy, Erenköy, Suadiye, Göztepe, Acıbadem: 'sonra bakarız') kapalı; diller = '<diş hekimi> istanbul' araması görülen diller (Ubersuggest dünya geneli aylık: de 210, ru 140, fr 140, ro 40, nl 40, it 30, ar 10; da Search Console'da 21 gösterim). İsveççe, Lehçe, Bulgarca kapalı (arama yok; klasörleri duruyor, diller listesine eklenince geri gelir). İngilizce niyetler: open now / walk in 207 gösterim, dental work istanbul 99, english speaking dentist istanbul 10/ay; hafta sonu ve pazar İngilizce araması yok. Türkçe 'yurt dışından gelenler' sayfasının araması yok. 13.12.2026 gece (hekim: \"drd'de çalışan keywordler için ekinsipahi'de sayfa aç; yakın ama bir tık daha geniş; Silivri çok uzak, atla\"): drdevrim.com Search Console'unda 16 ayda 300+ gösterim almış, kliniğe kuş uçuşu 18 km'den yakın Avrupa yakası yerleri eklendi (Sultangazi, Bağcılar, Küçükçekmece, Başakşehir, Eyüpsultan + 12 semt: Gültepe, Hamidiye, Yahya Kemal, Örnektepe, Yıldırım, Soğanlı, Cebeci, Habibler, Güneşli, Halkalı, Yeniköy, Feriköy). İkinci koşul: yer adıyla yapılmış diş araması 20+ gösterim; bunu sağlamayan Kumkapı, Beyazıt, Kocasinan, Talatpaşa, Sümer, Sultançiftliği açılmadı. Silivri, Çatalca, Arnavutköy, Büyükçekmece, Esenyurt, Beylikdüzü, Avcılar ve Anadolu yakası kapalı. Ataköy ve Göktürk hekimin adıyla kapattığı yerler olarak kapalı kaldı. Yer × implant sayfaları icerik/tr/yerkonu.json içinde (implant, acil, pazar): her ailenin veri koşulu dosyadaki 'kural' satırındadır.",
   "diller": ["en", "tr", "ru", "de", "fr", "it", "ro", "ar", "da", "nl"],
   "semtDilleri": ["tr", "en"],
   "darDiller": ["it", "ro", "ar", "da", "nl"],
   "darBolgeler": ["sisli", "taksim", "sultanahmet"],
-  "kanitliBolgeler": { "tr": ["sisli", "kagithane", "beyoglu", "besiktas", "sariyer", "fatih", "gaziosmanpasa", "bayrampasa", "zeytinburnu", "gungoren", "esenler", "bakirkoy", "bahcelievler", "nisantasi", "tesvikiye", "osmanbey", "mecidiyekoy", "kurtulus", "taksim", "cihangir", "levent", "etiler", "caglayan", "nurtepe", "seyrantepe", "alibeykoy", "aksaray", "karagumruk", "maslak", "yenibosna", "sirinevler"], "en": ["sisli", "nisantasi", "cihangir", "fatih"], "de": [], "fr": [], "ru": [], "it": [], "ro": [], "ar": [], "da": [], "nl": [] },
+  "kanitliBolgeler": { "tr": ["sisli", "kagithane", "beyoglu", "besiktas", "sariyer", "fatih", "gaziosmanpasa", "bayrampasa", "zeytinburnu", "gungoren", "esenler", "bakirkoy", "bahcelievler", "nisantasi", "tesvikiye", "osmanbey", "mecidiyekoy", "kurtulus", "taksim", "cihangir", "levent", "etiler", "caglayan", "nurtepe", "seyrantepe", "alibeykoy", "aksaray", "karagumruk", "maslak", "yenibosna", "sirinevler", "sultangazi", "bagcilar", "kucukcekmece", "basaksehir", "gultepe", "hamidiye", "yahya-kemal", "ornektepe", "yildirim", "soganli", "cebeci", "habibler", "gunesli", "halkali", "yenikoy", "eyupsultan", "ferikoy"], "en": ["sisli", "nisantasi", "cihangir", "fatih"], "de": [], "fr": [], "ru": [], "it": [], "ro": [], "ar": [], "da": [], "nl": [] },
   "kanitliNiyetler": { "tr": ["emergency-dentist-istanbul", "dentist-open-late-istanbul", "weekend-dentist-istanbul", "dentist-open-sunday-istanbul"], "en": ["emergency-dentist-istanbul", "dentist-open-late-istanbul", "english-speaking-dentist-istanbul", "dental-treatment-in-istanbul"], "de": [], "fr": [], "ru": [], "it": [], "ro": [], "ar": [], "da": [], "nl": [] },
   "sagdanSola": ["ar"],
   "dilAdlari": { "en": "English", "tr": "Türkçe", "ru": "Русский", "de": "Deutsch", "fr": "Français", "it": "Italiano", "ro": "Română", "ar": "العربية", "da": "Dansk", "nl": "Nederlands", "sv": "Svenska", "pl": "Polski", "bg": "Български" },
@@ -27,7 +27,11 @@
     { "slug": "bakirkoy", "konum": [40.981, 28.872] },
     { "slug": "bahcelievler", "konum": [41.002, 28.860] },
     { "slug": "uskudar", "konum": [41.023, 29.015] },
-    { "slug": "kadikoy", "konum": [40.990, 29.028] }
+    { "slug": "kadikoy", "konum": [40.990, 29.028] },
+    { "slug": "sultangazi", "konum": [41.106, 28.868] },
+    { "slug": "bagcilar", "konum": [41.039, 28.856] },
+    { "slug": "kucukcekmece", "konum": [41.000, 28.790] },
+    { "slug": "basaksehir", "konum": [41.093, 28.802] }
   ],
   "semtler": [
     { "slug": "nisantasi", "ilce": "sisli", "konum": [41.052, 28.994], "genis": true },
@@ -61,6 +65,17 @@
     { "slug": "acibadem", "ilce": "kadikoy", "konum": [41.005, 29.043] },
     { "slug": "goztepe", "ilce": "kadikoy", "konum": [40.977, 29.060] },
     { "slug": "erenkoy", "ilce": "kadikoy", "konum": [40.972, 29.073] },
-    { "slug": "suadiye", "ilce": "kadikoy", "konum": [40.962, 29.083] }
+    { "slug": "suadiye", "ilce": "kadikoy", "konum": [40.962, 29.083] },
+    { "slug": "gultepe", "ilce": "kagithane", "konum": [41.078, 28.996] },
+    { "slug": "hamidiye", "ilce": "kagithane", "konum": [41.092, 28.972] },
+    { "slug": "yahya-kemal", "ilce": "kagithane", "konum": [41.075, 28.968] },
+    { "slug": "ornektepe", "ilce": "beyoglu", "konum": [41.058, 28.957] },
+    { "slug": "yildirim", "ilce": "bayrampasa", "konum": [41.040, 28.902] },
+    { "slug": "soganli", "ilce": "bahcelievler", "konum": [41.004, 28.852] },
+    { "slug": "cebeci", "ilce": "sultangazi", "konum": [41.110, 28.880] },
+    { "slug": "habibler", "ilce": "sultangazi", "konum": [41.128, 28.852] },
+    { "slug": "gunesli", "ilce": "bagcilar", "konum": [41.035, 28.822] },
+    { "slug": "halkali", "ilce": "kucukcekmece", "konum": [41.035, 28.790] },
+    { "slug": "yenikoy", "ilce": "sariyer", "konum": [41.120, 29.068] }
   ]
 }

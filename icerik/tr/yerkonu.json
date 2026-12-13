@@ -1,0 +1,501 @@
+{
+ "_not": "Yer × konu sayfaları (13.12.2026 gece; hekim: \"aynı keywordlerin implant keywordlerini targetla\", \"acil intentleri için aç, pazar açık için aç; hafta sonu / cumartesi açık keywordleri varsa onları da ekle\", \"talebi yoksa kurma\"). Bir yer yalnızca ailenin 'kural' satırındaki veri koşulunu sağlıyorsa listeye girer; kanit = gösterim sayısı. yerler: değer boşsa yerin adı / yol tarifi bolge.json > yer kaydından gelir; elle yazılmış bölge sayfası olan yerlerde burada durur. ozel: kliniğin bulunduğu Şişli için elle yazılan sayfa. Metinlerdeki klinik bilgisi sitedeki tedavi ve niyet sayfalarından alınmıştır; yeni klinik iddiası eklenmez.",
+ "aileler": [
+  {
+   "id": "implant",
+   "seg": "implant",
+   "ana": [
+    "tedavi",
+    "dental-implants"
+   ],
+   "kural": "Search Console'da (dbs + drd, 16 ay) '<yer> implant' araması 20+ gösterim. Şişli için ayrı sayfa yok: implant tedavi sayfası zaten 'Şişli implant' sayfasıdır. Zirkonyum için yer adlı arama görülmedi: sayfa açılmadı.",
+   "kanit": {
+    "tesvikiye": 433,
+    "besiktas": 174,
+    "halkali": 136,
+    "cebeci": 104,
+    "mecidiyekoy": 73,
+    "nisantasi": 21
+   },
+   "yerler": {
+    "tesvikiye": {
+     "ad": "Teşvikiye",
+     "yol": "Teşvikiye ile aynı ilçedeyiz: klinik Şişli Merkez'de, Abide-i Hürriyet Caddesi'nin hemen başındadır.",
+     "kisa": "Teşvikiye tarafından kısa bir yolculukla: Şişli-Mecidiyeköy metro istasyonundan klinik yürüyerek yaklaşık beş dakikadır."
+    },
+    "besiktas": {},
+    "halkali": {},
+    "cebeci": {},
+    "mecidiyekoy": {
+     "ad": "Mecidiyeköy",
+     "yol": "Mecidiyeköy ile aynı ilçedeyiz: klinik Şişli Merkez'de, Abide-i Hürriyet Caddesi'nin hemen başındadır.",
+     "kisa": "Mecidiyeköy tarafından kısa bir yolculukla: Şişli-Mecidiyeköy metro istasyonundan klinik yürüyerek yaklaşık beş dakikadır."
+    },
+    "nisantasi": {
+     "ad": "Nişantaşı",
+     "yol": "Nişantaşı ile aynı ilçedeyiz: klinik Şişli Merkez'de, Abide-i Hürriyet Caddesi'nin hemen başındadır.",
+     "kisa": "Nişantaşı tarafından kısa bir yolculukla: Şişli-Mecidiyeköy metro istasyonundan klinik yürüyerek yaklaşık beş dakikadır."
+    }
+   },
+   "ozel": {},
+   "sablon": {
+    "baslik": "{ad} İmplant: Dijital Planlama, İki Hekim | Dt. Ekin Sipahi",
+    "aciklama": "{ad} implant arayanlar için Şişli Merkez'de aile diş kliniği, yaklaşık {km} km uzaklıkta. İmplant dijital tarama üzerinde planlanır, iyileşirken geçici diş takılır. Her gün 07:00–23:00 açık.",
+    "kirinti": "{ad} implant",
+    "h1": "{ad} tarafından implant için gelenler: önce dişin kurtarılıp kurtarılamayacağına bakarız.",
+    "giris": "{ad} implant arıyorsanız kliniğimiz Şişli Merkez'de, düz hatla yaklaşık {km} km uzakta. Vakanıza iki hekim birlikte bakar: Dt. Ekin Sipahi ve 35 yıllık hekimlik deneyimiyle Dr. Dt. Devrim Biriken Sipahi. İmplant röntgen ve dijital tarama üzerinde planlanır; iyileşirken geçici diş takarsınız.",
+    "konu": "{ad} bölgesinden implant için ziyaret",
+    "ozet": [
+     [
+      "Klinik",
+      "Şişli Merkez, İstanbul"
+     ],
+     [
+      "{ad} bölgesine uzaklık",
+      "Yaklaşık {km} km"
+     ],
+     [
+      "Kalıcı dişler",
+      "Cerrahiden yaklaşık üç ay sonra"
+     ],
+     [
+      "İyileşme sırasında",
+      "Geçici diş"
+     ]
+    ],
+    "semtNot": "",
+    "bolumler": [
+     {
+      "h": "İlk soru: diş kalabilir mi?",
+      "p": [
+       "İmplant, kaybedilmiş ya da kurtarılamayan bir dişin yerine konur. Kullanılabilir dişleri implant yapmak için çekmeyi doğru bulmuyoruz. Bu yüzden ilk adım hep aynıdır: kanal tedavisi ya da bir onarımla dişin ağzınızda kalıp kalamayacağına bakarız."
+      ]
+     },
+     {
+      "h": "Tek diş ya da tam çene",
+      "p": [
+       "Tek implant yaparız, tam çene restorasyonu da yaparız. Tam çenede genellikle vidalı dişler kullanırız; simante kaplamalar birkaç dişlik restorasyonlar içindir. Kemik yetersizse kısa implantlar baktığımız seçeneklerden biridir."
+      ]
+     },
+     {
+      "h": "Ne ters gidebilir, o zaman ne yaparız",
+      "p": [
+       "Bir implant tutmayabilir. Nedenler genellikle implant çevresindeki iltihap, yoğun sigara kullanımı ve yetersiz fırçalamadır. Tutmayan implant yeniden yapılabilir, bazen farklı bir konumda. Bunu tedaviden sonra değil, önce söyleriz."
+      ]
+     },
+     {
+      "h": "{ad} bölgesinden kliniğe ulaşım",
+      "p": [
+       "{yol}",
+       "Şişli-Mecidiyeköy metro istasyonundan ve Mecidiyeköy metrobüs durağından klinik yürüyerek yaklaşık beş dakikadır. Klinik dördüncü kattadır ve binada asansör var. Araçla gelirseniz binanın önünde park yeri var."
+      ]
+     }
+    ],
+    "sorular": [
+     {
+      "s": "{ad} içinde implant yapan bir kliniğiniz var mı?",
+      "c": "Kliniğimiz Şişli Merkez'dedir; {ad} bölgesine düz hatla yaklaşık {km} km uzaklıktadır. İmplant tedavisinin bütün aşamaları burada yapılır."
+     },
+     {
+      "s": "İmplant iyileşirken dişsiz mi kalacağım?",
+      "c": "Hayır. İyileşme süresince geçici diş takarsınız."
+     },
+     {
+      "s": "İmplant tedavisi ne kadar sürer?",
+      "c": "Kalıcı dişler, implant kemikle kaynaştıktan sonra, cerrahiden yaklaşık üç ay sonra takılır."
+     },
+     {
+      "s": "Hangi implant sistemini kullanıyorsunuz?",
+      "c": "SIN kullanıyoruz: Intra-Lock'un implantı. Tedavi bitince implant kartınızı veririz."
+     },
+     {
+      "s": "{ad} bölgesinden kliniğe nasıl gelirim?",
+      "c": "{kisa}"
+     }
+    ]
+   }
+  },
+  {
+   "id": "acil",
+   "seg": "acil-disci",
+   "ana": [
+    "niyet",
+    "emergency-dentist-istanbul"
+   ],
+   "kural": "Search Console'da (dbs + drd, 16 ay) yer adıyla acil / gece / gün boyu açık / nöbet aramaları toplamı 100+ gösterim ya da 'acil' sözcüklü arama 40+. Sayfa saatleri açıkça söyler: her gün 07:00–23:00, geceleri kapalı.",
+   "kanit": {
+    "basaksehir": 1181,
+    "sultangazi": 965,
+    "sisli": 911,
+    "bayrampasa": 764,
+    "zeytinburnu": 524,
+    "kagithane": 469,
+    "kucukcekmece": 438,
+    "gaziosmanpasa": 433,
+    "sariyer": 356,
+    "yenibosna": 298,
+    "halkali": 290,
+    "bakirkoy": 237,
+    "mecidiyekoy": 233,
+    "gultepe": 185,
+    "esenler": 167,
+    "fatih": 164,
+    "bahcelievler": 134,
+    "gunesli": 119,
+    "alibeykoy": 53,
+    "besiktas": 47
+   },
+   "yerler": {
+    "basaksehir": {},
+    "sultangazi": {},
+    "bayrampasa": {},
+    "zeytinburnu": {},
+    "kagithane": {},
+    "kucukcekmece": {},
+    "gaziosmanpasa": {},
+    "sariyer": {},
+    "yenibosna": {},
+    "halkali": {},
+    "bakirkoy": {},
+    "mecidiyekoy": {
+     "ad": "Mecidiyeköy",
+     "yol": "Mecidiyeköy ile aynı ilçedeyiz: klinik Şişli Merkez'de, Abide-i Hürriyet Caddesi'nin hemen başındadır.",
+     "kisa": "Mecidiyeköy tarafından kısa bir yolculukla: Şişli-Mecidiyeköy metro istasyonundan klinik yürüyerek yaklaşık beş dakikadır."
+    },
+    "gultepe": {},
+    "esenler": {},
+    "fatih": {},
+    "bahcelievler": {},
+    "gunesli": {},
+    "alibeykoy": {},
+    "besiktas": {}
+   },
+   "ozel": {
+    "sisli": {
+     "ad": "Şişli",
+     "baslik": "Şişli Acil Dişçi: Her Gün 07:00–23:00 Açık | Dt. Ekin Sipahi",
+     "aciklama": "Şişli acil dişçi arayanlar için: Şişli Merkez'deki aile diş kliniği her gün 07:00 ile 23:00 arasında açık. Metro ve metrobüs yürüyerek beş dakika. Önce arayın ya da yazın.",
+     "h1": "Şişli'de diş ağrısı mı var? Her gün 07:00 ile 23:00 arasında açığız.",
+     "giris": "Şişli acil dişçi arıyorsanız kliniğimiz Şişli Merkez'de, Abide-i Hürriyet Caddesi'nin hemen başında. Biz bir diş kliniğiyiz, hastane değiliz; geceleri hizmet veren bir klinik de değiliz. Ama haftanın yedi günü 07:00 ile 23:00 arasında buradayız.",
+     "konu": "Şişli'de acil diş ziyareti",
+     "ozet": [
+      [
+       "Açık",
+       "Her gün, 07:00 – 23:00"
+      ],
+      [
+       "Kapalı",
+       "23:00 – 07:00"
+      ],
+      [
+       "Adres",
+       "Abide-i Hürriyet Cd. No:148, 4. kat, Şişli"
+      ],
+      [
+       "Gelmeden önce",
+       "Arayın ya da WhatsApp'tan yazın"
+      ]
+     ],
+     "bolumler": [
+      {
+       "h": "Ağrıyan bir diş için neler yaparız",
+       "p": [
+        "Ağrıyla bize gelenlerin çoğunun ihtiyacı iki şeyden biridir: genellikle tek seansta biten bir kanal tedavisi ya da 20 yaş dişi çekimi. Apseli bir diş, enfeksiyonu da boşaltan bir kanal tedavisiyle tedavi edilir. Diş kurtarılamıyorsa çekilir; buna muayene ve röntgenden sonra karar verilir."
+       ]
+      },
+      {
+       "h": "Şişli'de neredeyiz",
+       "p": [
+        "Klinik Şişli Merkez'de, Abide-i Hürriyet Caddesi'nin hemen başındadır. Metro ve metrobüs yürüyerek yaklaşık beşer dakika uzaklıktadır.",
+        "Klinik dördüncü kattadır ve binada asansör var. Araçla gelirseniz binanın önünde park yeri var."
+       ]
+      },
+      {
+       "h": "Ne zaman hastaneye gitmelisiniz",
+       "p": [
+        "Göze ya da boyna doğru yayılan şişlik, nefes alma veya yutma güçlüğü, günün hangi saati olursa olsun doğrudan hastanenin acil bölümüne gitmek için bir nedendir. Kliniğimizin kapalı olduğu 23:00 ile 07:00 arasında da aynısı geçerlidir."
+       ]
+      },
+      {
+       "h": "Bize hızlıca nasıl ulaşırsınız",
+       "p": [
+        "WhatsApp'tan yazın ya da arayın. Nerenin ve ne zamandır ağrıdığını söyleyin; bir fotoğraf yardımcı olur. Aynı gün hangi saatte geleceğinizi size söyleriz."
+       ]
+      }
+     ],
+     "sorular": [
+      {
+       "s": "Şişli'de 24 saat açık ya da nöbetçi dişçi misiniz?",
+       "c": "Hayır. Klinik her gün 07:00 ile 23:00 arasında açıktır, 23:00 ile 07:00 arasında kapalıdır. Nöbetçi diş hekimi uygulamamız yok."
+      },
+      {
+       "s": "Bugün randevusuz gelebilir miyim?",
+       "c": "Çoğu zaman evet, ama size doğru saati söyleyebilmemiz için lütfen önce arayın ya da yazın."
+      },
+      {
+       "s": "Yüzüm şişti. Ne yapmalıyım?",
+       "c": "Hemen bizimle iletişime geçin. Şişlik göze ya da boyna yayılıyorsa veya nefes alma ya da yutma güçlüğü varsa hastanenin acil bölümüne gidin."
+      },
+      {
+       "s": "Cumartesi ve pazar günü de açık mısınız?",
+       "c": "Evet. Her gün 07:00 ile 23:00 arasında, cumartesi ve pazar dahil."
+      }
+     ]
+    }
+   },
+   "sablon": {
+    "baslik": "{ad} Acil Dişçi: Her Gün 07:00–23:00 Açık | Dt. Ekin Sipahi",
+    "aciklama": "{ad} acil dişçi arayanlar için: Şişli Merkez'deki aile diş kliniği her gün 07:00 ile 23:00 arasında açık, yaklaşık {km} km uzaklıkta. Önce arayın ya da yazın, ne zaman geleceğinizi söyleyelim.",
+    "kirinti": "{ad} acil dişçi",
+    "h1": "{ad} tarafında diş ağrısı mı var? Her gün 07:00 ile 23:00 arasında açığız.",
+    "giris": "{ad} acil dişçi arıyorsanız yola çıkmadan önce bizi arayın ya da yazın. Kliniğimiz {ad} içinde değil; Şişli Merkez'de, düz hatla yaklaşık {km} km uzakta. Biz bir diş kliniğiyiz, hastane değiliz; geceleri hizmet veren bir klinik de değiliz. Ama haftanın yedi günü 07:00 ile 23:00 arasında buradayız.",
+    "konu": "{ad} bölgesinden acil diş ziyareti",
+    "ozet": [
+     [
+      "Açık",
+      "Her gün, 07:00 – 23:00"
+     ],
+     [
+      "Kapalı",
+      "23:00 – 07:00"
+     ],
+     [
+      "{ad} bölgesine uzaklık",
+      "Yaklaşık {km} km"
+     ],
+     [
+      "Gelmeden önce",
+      "Arayın ya da WhatsApp'tan yazın"
+     ]
+    ],
+    "semtNot": "",
+    "bolumler": [
+     {
+      "h": "Ağrıyan bir diş için neler yaparız",
+      "p": [
+       "Ağrıyla bize gelenlerin çoğunun ihtiyacı iki şeyden biridir: genellikle tek seansta biten bir kanal tedavisi ya da 20 yaş dişi çekimi. Apseli bir diş, enfeksiyonu da boşaltan bir kanal tedavisiyle tedavi edilir. Diş kurtarılamıyorsa çekilir; buna muayene ve röntgenden sonra karar verilir."
+      ]
+     },
+     {
+      "h": "{ad} bölgesinden kliniğe ulaşım",
+      "p": [
+       "{yol}",
+       "Şişli-Mecidiyeköy metro istasyonundan ve Mecidiyeköy metrobüs durağından klinik yürüyerek yaklaşık beş dakikadır. Klinik dördüncü kattadır ve binada asansör var. Araçla gelirseniz binanın önünde park yeri var."
+      ]
+     },
+     {
+      "h": "Ne zaman hastaneye gitmelisiniz",
+      "p": [
+       "Göze ya da boyna doğru yayılan şişlik, nefes alma veya yutma güçlüğü, günün hangi saati olursa olsun doğrudan hastanenin acil bölümüne gitmek için bir nedendir. Kliniğimizin kapalı olduğu 23:00 ile 07:00 arasında da aynısı geçerlidir."
+      ]
+     },
+     {
+      "h": "Bize hızlıca nasıl ulaşırsınız",
+      "p": [
+       "WhatsApp'tan yazın ya da arayın. Nerenin ve ne zamandır ağrıdığını söyleyin; bir fotoğraf yardımcı olur. Aynı gün hangi saatte geleceğinizi size söyleriz."
+      ]
+     }
+    ],
+    "sorular": [
+     {
+      "s": "{ad} tarafında 24 saat açık ya da nöbetçi dişçi misiniz?",
+      "c": "Hayır. Kliniğimiz Şişli Merkez'dedir; her gün 07:00 ile 23:00 arasında açıktır, 23:00 ile 07:00 arasında kapalıdır. Nöbetçi diş hekimi uygulamamız yok."
+     },
+     {
+      "s": "Bugün randevusuz gelebilir miyim?",
+      "c": "Çoğu zaman evet, ama size doğru saati söyleyebilmemiz için lütfen önce arayın ya da yazın."
+     },
+     {
+      "s": "Yüzüm şişti. Ne yapmalıyım?",
+      "c": "Hemen bizimle iletişime geçin. Şişlik göze ya da boyna yayılıyorsa veya nefes alma ya da yutma güçlüğü varsa hastanenin acil bölümüne gidin."
+     },
+     {
+      "s": "{ad} bölgesinden kliniğe nasıl gelirim?",
+      "c": "{kisa}"
+     },
+     {
+      "s": "Cumartesi ve pazar günü de açık mısınız?",
+      "c": "Evet. Her gün 07:00 ile 23:00 arasında, cumartesi ve pazar dahil."
+     }
+    ]
+   }
+  },
+  {
+   "id": "pazar",
+   "seg": "pazar-acik-disci",
+   "ana": [
+    "niyet",
+    "dentist-open-sunday-istanbul"
+   ],
+   "kural": "Yer adlı pazar / cumartesi / hafta sonu araması Search Console'da görülmüyor; bu aramalar yer adı olmadan yapılıyor. Kanıt sayfa düzeyindedir: o yerin drdevrim.com (düşüşten önceki 90 gün) ya da dbs (28 gün) hafta sonu sayfası bu aramalardan 20+ gösterim almış. Cumartesi ve hafta sonu soruları aynı sayfanın içindedir; ayrı cumartesi × yer sayfası açılmadı.",
+   "kanit": {
+    "eyupsultan": 133,
+    "bagcilar": 118,
+    "kagithane": 156,
+    "sultangazi": 66,
+    "aksaray": 38,
+    "kucukcekmece": 35,
+    "bayrampasa": 28,
+    "sisli": 25
+   },
+   "yerler": {
+    "eyupsultan": {},
+    "bagcilar": {},
+    "kagithane": {},
+    "sultangazi": {},
+    "aksaray": {},
+    "kucukcekmece": {},
+    "bayrampasa": {}
+   },
+   "ozel": {
+    "sisli": {
+     "ad": "Şişli",
+     "baslik": "Şişli Pazar Günü Açık Dişçi: 07:00–23:00 | Dt. Ekin Sipahi",
+     "aciklama": "Şişli'de pazar günü açık dişçi arayanlar için: Şişli Merkez'deki aile diş kliniği cumartesi ve pazar 07:00 ile 23:00 arasında açık. İki hekim de klinikte.",
+     "h1": "Şişli'de pazar günü açık dişçi.",
+     "giris": "Kliniğimiz Şişli Merkez'de, Abide-i Hürriyet Caddesi'nin hemen başında. Pazar günleri 07:00 ile 23:00 arasında açığız; cumartesi de aynı saatlerde. Pazar günü gördüğümüz hastaların çoğu ağrı nedeniyle gelir.",
+     "konu": "Şişli'de pazar günü ziyaret",
+     "ozet": [
+      [
+       "Pazar saatleri",
+       "07:00 – 23:00"
+      ],
+      [
+       "Cumartesi",
+       "07:00 – 23:00"
+      ],
+      [
+       "Adres",
+       "Abide-i Hürriyet Cd. No:148, 4. kat, Şişli"
+      ],
+      [
+       "Kimler klinikte",
+       "İki hekim de"
+      ]
+     ],
+     "bolumler": [
+      {
+       "h": "Klinikte bir pazar nasıl geçer",
+       "p": [
+        "Pazar günleri gelenlerin neredeyse hepsinin ağrısı vardır. Tedavi genellikle ikisinden biridir: 20 yaş dişi çekilir ya da kanal tedavisi yapılır. Kanal tedavisi çoğunlukla tek seansta biter; yani ağrıdan kurtulmak için pazartesiyi beklemeniz gerekmez."
+       ]
+      },
+      {
+       "h": "Cumartesi ve pazar: eksik bir hizmet değil",
+       "p": [
+        "Hafta sonu Dr. Dt. Devrim Biriken Sipahi ve Dt. Ekin Sipahi ikisi de buradadır ve her tedavi yapılır. Anlaşmalı laboratuvarımız hafta sonları da çalışır; kaplamalar ve implant dişleri de ilerleyebilir."
+       ]
+      },
+      {
+       "h": "Şişli'de neredeyiz",
+       "p": [
+        "Klinik Şişli Merkez'de, Abide-i Hürriyet Caddesi'nin hemen başındadır. Metro ve metrobüs yürüyerek yaklaşık beşer dakika uzaklıktadır.",
+        "Klinik dördüncü kattadır ve binada asansör var. Araçla gelirseniz binanın önünde park yeri var."
+       ]
+      },
+      {
+       "h": "Önce arayın",
+       "p": [
+        "Gelmeden önce yazın ya da arayın. O gün uygun olan saati size söyleriz."
+       ]
+      }
+     ],
+     "sorular": [
+      {
+       "s": "Şişli'de pazar günü gerçekten açık mısınız?",
+       "c": "Evet. Her pazar 07:00 ile 23:00 arasında. Bayramlarda da aynı saatlerde açığız."
+      },
+      {
+       "s": "Dişçiler cumartesi açık mı?",
+       "c": "Bizde evet. Cumartesi günü de 07:00 ile 23:00 arasında açığız; iki hekim de klinikte."
+      },
+      {
+       "s": "Pazar günü diş çekilebilir mi?",
+       "c": "Evet. 20 yaş dişi çekimi, pazar günlerinin en sık yapılan tedavilerinden biridir."
+      },
+      {
+       "s": "Hafta sonu iki hekim de klinikte mi?",
+       "c": "Evet. İki hekim de cumartesi ve pazar günü çalışır."
+      }
+     ]
+    }
+   },
+   "sablon": {
+    "baslik": "{ad} Pazar Günü Açık Dişçi: 07:00–23:00 | Dt. Ekin Sipahi",
+    "aciklama": "{ad} tarafında pazar günü açık dişçi arayanlar için: Şişli Merkez'deki aile diş kliniği cumartesi ve pazar 07:00 ile 23:00 arasında açık, yaklaşık {km} km uzaklıkta. İki hekim de klinikte.",
+    "kirinti": "{ad} pazar açık dişçi",
+    "h1": "{ad} tarafında pazar günü açık dişçi arayanlar için.",
+    "giris": "Kliniğimiz {ad} içinde değil; Şişli Merkez'de, düz hatla yaklaşık {km} km uzakta. Pazar günleri 07:00 ile 23:00 arasında açığız; cumartesi de aynı saatlerde. Pazar günü gördüğümüz hastaların çoğu ağrı nedeniyle gelir.",
+    "konu": "{ad} bölgesinden pazar günü ziyaret",
+    "ozet": [
+     [
+      "Pazar saatleri",
+      "07:00 – 23:00"
+     ],
+     [
+      "Cumartesi",
+      "07:00 – 23:00"
+     ],
+     [
+      "{ad} bölgesine uzaklık",
+      "Yaklaşık {km} km"
+     ],
+     [
+      "Kimler klinikte",
+      "İki hekim de"
+     ]
+    ],
+    "semtNot": "",
+    "bolumler": [
+     {
+      "h": "Klinikte bir pazar nasıl geçer",
+      "p": [
+       "Pazar günleri gelenlerin neredeyse hepsinin ağrısı vardır. Tedavi genellikle ikisinden biridir: 20 yaş dişi çekilir ya da kanal tedavisi yapılır. Kanal tedavisi çoğunlukla tek seansta biter; yani ağrıdan kurtulmak için pazartesiyi beklemeniz gerekmez."
+      ]
+     },
+     {
+      "h": "Cumartesi ve pazar: eksik bir hizmet değil",
+      "p": [
+       "Hafta sonu Dr. Dt. Devrim Biriken Sipahi ve Dt. Ekin Sipahi ikisi de buradadır ve her tedavi yapılır. Anlaşmalı laboratuvarımız hafta sonları da çalışır; kaplamalar ve implant dişleri de ilerleyebilir."
+      ]
+     },
+     {
+      "h": "{ad} bölgesinden kliniğe ulaşım",
+      "p": [
+       "{yol}",
+       "Şişli-Mecidiyeköy metro istasyonundan ve Mecidiyeköy metrobüs durağından klinik yürüyerek yaklaşık beş dakikadır. Klinik dördüncü kattadır ve binada asansör var. Araçla gelirseniz binanın önünde park yeri var."
+      ]
+     },
+     {
+      "h": "Önce arayın",
+      "p": [
+       "Gelmeden önce yazın ya da arayın. O gün uygun olan saati size söyleriz."
+      ]
+     }
+    ],
+    "sorular": [
+     {
+      "s": "{ad} tarafında pazar günü açık dişçi misiniz?",
+      "c": "Kliniğimiz Şişli Merkez'dedir; {ad} bölgesine düz hatla yaklaşık {km} km uzaklıktadır. Her pazar 07:00 ile 23:00 arasında açığız. Bayramlarda da aynı saatlerde açığız."
+     },
+     {
+      "s": "Dişçiler cumartesi açık mı?",
+      "c": "Bizde evet. Cumartesi günü de 07:00 ile 23:00 arasında açığız; iki hekim de klinikte."
+     },
+     {
+      "s": "Pazar günü diş çekilebilir mi?",
+      "c": "Evet. 20 yaş dişi çekimi, pazar günlerinin en sık yapılan tedavilerinden biridir."
+     },
+     {
+      "s": "Hafta sonu iki hekim de klinikte mi?",
+      "c": "Evet. İki hekim de cumartesi ve pazar günü çalışır."
+     },
+     {
+      "s": "{ad} bölgesinden kliniğe nasıl gelirim?",
+      "c": "{kisa}"
+     }
+    ]
+   }
+  }
+ ]
+}
