@@ -280,7 +280,7 @@
    "sorular": [
     {
      "s": "Êtes-vous vraiment ouverts le dimanche ?",
-     "c": "Oui. Tous les dimanches de 07:00 à 23:00."
+     "c": "Oui. Tous les dimanches de 07:00 à 23:00. Nous sommes ouverts aussi pendant les fêtes (bayram), aux mêmes horaires."
     },
     {
      "s": "Une dent peut-elle être extraite un dimanche ?",
@@ -414,7 +414,7 @@
      "h": "Combien de temps vous devez rester",
      "liste": [
       "Couronnes en zircone : l'empreinte est numérique et, dans la plupart des cas, les couronnes sont posées un jour après le scan.",
-      "Facettes en composite : généralement deux séances.",
+      "Facettes en composite : généralement le jour même, plus une visite pour le polissage.",
       "Implants : deux étapes. La chirurgie, puis les dents définitives environ trois mois plus tard. Vous portez des dents provisoires entre les deux.",
       "Blanchiment : une séance d'environ une heure.",
       "Traitement de canal : généralement une séance."

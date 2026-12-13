@@ -280,7 +280,7 @@
    "sorular": [
     {
      "s": "Gerçekten pazar günü açık mısınız?",
-     "c": "Evet. Her pazar 07:00 ile 23:00 arasında."
+     "c": "Evet. Her pazar 07:00 ile 23:00 arasında. Bayramlarda da aynı saatlerde açığız."
     },
     {
      "s": "Pazar günü diş çekilebilir mi?",
@@ -338,7 +338,7 @@
      "h": "Ne kadar kalmanız gerekir",
      "liste": [
       "Zirkonyum kaplama: ölçü dijitaldir ve çoğu durumda kaplamalar taramadan bir gün sonra takılır.",
-      "Kompozit lamina: genellikle iki seans.",
+      "Kompozit lamina: genellikle aynı gün biter, cila için bir seans daha.",
       "İmplant: iki aşama. Cerrahi ve yaklaşık üç ay sonra kalıcı dişler. Arada geçici diş takarsınız.",
       "Beyazlatma: yaklaşık bir saatlik tek seans.",
       "Kanal tedavisi: genellikle tek seans."

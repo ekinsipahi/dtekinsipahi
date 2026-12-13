@@ -215,7 +215,7 @@
     {
      "h": "Karar vermeden önce görürsünüz",
      "p": [
-      "Kendi ağzınızda bir denemeyle başlarız. Tasarımı dişlerinizin üzerinde görürsünüz ve siz onaylamadan kalıcı hiçbir şey yapılmaz. Beğenmediğiniz bir yer varsa birlikte değiştiririz. İş genellikle iki seansta biter."
+      "Kendi ağzınızda bir denemeyle başlarız. Tasarımı dişlerinizin üzerinde görürsünüz ve siz onaylamadan kalıcı hiçbir şey yapılmaz. Beğenmediğiniz bir yer varsa birlikte değiştiririz. İş genellikle aynı gün biter; cila için bir seans daha gelirsiniz."
      ]
     },
     {
@@ -239,7 +239,7 @@
     },
     {
      "s": "Kompozit lamina kaç seans sürer?",
-     "c": "Genellikle iki seans. Tasarım önce ağzınızda denenir."
+     "c": "Genellikle aynı gün biter; cila için bir seans daha gelirsiniz. Tasarım önce ağzınızda denenir."
     },
     {
      "s": "Porselen lamina kesmeden yapılabilir mi?",
