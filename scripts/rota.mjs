@@ -32,7 +32,6 @@ for (const dil of alanlar.diller) {
   }
   ekle(`${onek}/${seg.hekimler}/`, 'hekimler')
   ekle(`${onek}/${seg.iletisim}/`, 'iletisim')
-  if (seg.gizlilik) ekle(`${onek}/${seg.gizlilik}/`, 'gizlilik') // aydınlatma metni: dizine girmez, site haritasında yok
   const hsYol = path.join(kok, 'icerik', dil, 'haftasonu.json')
   if (fs.existsSync(hsYol)) {
     const hs = JSON.parse(fs.readFileSync(hsYol, 'utf8'))

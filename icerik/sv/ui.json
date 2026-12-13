@@ -9,8 +9,7 @@
    "tedaviler": "behandlingar",
    "bolge": "tandlakare",
    "hekimler": "tandlakarna",
-   "iletisim": "kontakt",
-   "gizlilik": "integritet"
+   "iletisim": "kontakt"
   }
  },
  "ortak": {
@@ -407,52 +406,5 @@
   "sorun": "Något gick fel",
   "h1": "Den här sidan finns inte.",
   "ana": "Gå till startsidan"
- },
- "gizlilik": {
-  "ad": "Integritet",
-  "baslik": "Integritetspolicy | Dt. Ekin Sipahi",
-  "aciklama": "Vad den här webbplatsen registrerar när du besöker den, varför, och hur du kontaktar oss om det.",
-  "h1": "Integritetspolicy",
-  "giris": "Den här sidan förklarar med enkla ord vad som registreras när du besöker webbplatsen och vad som händer när du skriver till oss.",
-  "bolumler": [
-   {
-    "h": "Vem som är ansvarig",
-    "p": [
-     "Webbplatsen tillhör Dt. Ekin Sipahi, som arbetar på Dr. Dt. Devrim Biriken Sipahis tandklinik, Merkez Mah., Abide-i Hürriyet Cd. No:148 D:11, Şişli, Istanbul. Vid frågor om dina uppgifter, ring eller skriv till {tel}. Personuppgiftsansvarig är Dt. Ekin Sipahi. Kliniken är en tandläkarpraktik registrerad i Dr. Dt. Devrim Biriken Sipahis namn."
-    ]
-   },
-   {
-    "h": "Vad som registreras när du surfar",
-    "p": [
-     "Webbplatsen sätter inga cookies. För att kunna skilja besök åt sparas en slumpmässig identifierare i webbläsarens lokala lagring. Tillsammans med den registrerar vi vilka sidor du öppnar, hur länge du stannar och hur långt du scrollar, vilka kontaktknappar du trycker på (telefon, WhatsApp, karta), sidan du kom från, din enhetstyp, skärmstorlek och webbläsare, din IP-adress med det land och den stad som kan utläsas av den, samt annonsklickidentifierare om länken du följde innehöll någon.",
-     "Utifrån dessa uppgifter uppskattar systemet vad ett besök gäller, till exempel akut smärta eller att man undersöker en behandling. Uppskattningen är inte kopplad till ditt namn."
-    ]
-   },
-   {
-    "h": "Varför vi registrerar det",
-    "p": [
-     "Vi använder uppgifterna för att se vilka sidor som är till nytta, för att förbättra webbplatsen och för att skilja riktiga besökare från automatiserad trafik. Vi säljer dem inte och lämnar inte ut dem till annonsörer."
-    ]
-   },
-   {
-    "h": "Var uppgifterna lagras",
-    "p": [
-     "Besöksuppgifterna skickas till dentaltourism.tr, en webbplats som drivs av samma klinik, och lagras på servrar i Frankfurt, Tyskland. Typsnitten på webbplatsen läses in från Google Fonts, så din webbläsare kontaktar också Google när en sida öppnas."
-    ]
-   },
-   {
-    "h": "När du skriver eller ringer",
-    "p": [
-     "Om du kontaktar oss via WhatsApp eller telefon använder vi det du berättar, inklusive foton och röntgenbilder du skickar, bara för att svara dig och ordna ditt besök. WhatsApp är en tjänst från Meta och har egna integritetsvillkor."
-    ]
-   },
-   {
-    "h": "Dina val",
-    "p": [
-     "Om du rensar webbplatsens data i din webbläsare försvinner identifieraren. Du kan fråga oss om dessa uppgifter, eller be om att få dem raderade, på {tel}. Om du befinner dig i Türkiye anges dina rättigheter i artikel 11 i lag nr 6698 (KVKK)."
-    ]
-   }
-  ],
-  "tarih": "Senast uppdaterad: 14 december 2026"
  }
 }

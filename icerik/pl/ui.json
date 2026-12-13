@@ -9,8 +9,7 @@
    "tedaviler": "leczenie",
    "bolge": "dentysta",
    "hekimler": "dentysci",
-   "iletisim": "kontakt",
-   "gizlilik": "prywatnosc"
+   "iletisim": "kontakt"
   }
  },
  "ortak": {
@@ -407,52 +406,5 @@
   "sorun": "Coś poszło nie tak",
   "h1": "Takiej strony nie ma.",
   "ana": "Przejdź na stronę główną"
- },
- "gizlilik": {
-  "ad": "Prywatność",
-  "baslik": "Informacja o prywatności | Dt. Ekin Sipahi",
-  "aciklama": "Co ta strona zapisuje podczas wizyty, w jakim celu i jak się z nami skontaktować w tej sprawie.",
-  "h1": "Informacja o prywatności",
-  "giris": "Ta strona wyjaśnia prostymi słowami, co jest zapisywane podczas wizyty na stronie i co się dzieje, gdy do nas piszesz.",
-  "bolumler": [
-   {
-    "h": "Kto za to odpowiada",
-    "p": [
-     "Ta strona należy do Dt. Ekin Sipahi, który pracuje w Klinice Stomatologicznej Dr. Dt. Devrim Biriken Sipahi, Merkez Mah., Abide-i Hürriyet Cd. No:148 D:11, Şişli, Stambuł. W każdej sprawie dotyczącej Twoich danych zadzwoń lub napisz pod numer {tel}. Administratorem danych jest Dt. Ekin Sipahi. Klinika to praktyka stomatologiczna zarejestrowana na nazwisko Dr. Dt. Devrim Biriken Sipahi."
-    ]
-   },
-   {
-    "h": "Co jest zapisywane podczas przeglądania",
-    "p": [
-     "Strona nie ustawia plików cookie. Aby odróżnić wizyty, w pamięci lokalnej Twojej przeglądarki przechowywany jest losowy identyfikator. Razem z nim zapisujemy otwierane strony, czas pobytu i głębokość przewijania, które przyciski kontaktu naciskasz (telefon, WhatsApp, mapa), stronę, z której przychodzisz, typ urządzenia, rozmiar ekranu i przeglądarkę, Twój adres IP wraz z krajem i miastem na jego podstawie oraz identyfikatory kliknięć reklamowych, jeśli link, z którego korzystasz, je zawierał.",
-     "Na podstawie tych zapisów system szacuje, czego dotyczy wizyta, na przykład pilnego bólu albo szukania informacji o zabiegu. To oszacowanie nie jest powiązane z Twoim imieniem i nazwiskiem."
-    ]
-   },
-   {
-    "h": "Po co to zapisujemy",
-    "p": [
-     "Używamy tych zapisów, aby sprawdzać, które strony są przydatne, ulepszać stronę i odróżniać prawdziwych odwiedzających od ruchu automatycznego. Nie sprzedajemy ich i nie przekazujemy reklamodawcom."
-    ]
-   },
-   {
-    "h": "Gdzie zapisy są przechowywane",
-    "p": [
-     "Zapisy wizyt są wysyłane do dentaltourism.tr, strony prowadzonej przez tę samą klinikę, i przechowywane na serwerach we Frankfurcie w Niemczech. Czcionki na tej stronie są ładowane z Google Fonts, więc przy otwarciu strony Twoja przeglądarka łączy się także z Google."
-    ]
-   },
-   {
-    "h": "Gdy piszesz lub dzwonisz",
-    "p": [
-     "Jeśli kontaktujesz się z nami przez WhatsApp lub telefon, to, co nam przekażesz, łącznie ze zdjęciami i zdjęciami rentgenowskimi, wykorzystujemy wyłącznie po to, by Ci odpowiedzieć i umówić wizytę. WhatsApp jest usługą firmy Meta i ma własne zasady prywatności."
-    ]
-   },
-   {
-    "h": "Twoje możliwości",
-    "p": [
-     "Wyczyszczenie danych tej strony w przeglądarce usuwa identyfikator. O te zapisy możesz zapytać lub poprosić o ich usunięcie pod numerem {tel}. Jeśli jesteś w Turcji, Twoje prawa określa art. 11 ustawy nr 6698 (KVKK)."
-    ]
-   }
-  ],
-  "tarih": "Ostatnia aktualizacja: 14 grudnia 2026"
  }
 }

@@ -9,8 +9,7 @@
    "tedaviler": "tratamente",
    "bolge": "dentist",
    "hekimler": "medici",
-   "iletisim": "contact",
-   "gizlilik": "confidentialitate"
+   "iletisim": "contact"
   }
  },
  "ortak": {
@@ -407,52 +406,5 @@
   "sorun": "Ceva nu a mers bine",
   "h1": "Această pagină nu există.",
   "ana": "Mergeți la pagina principală"
- },
- "gizlilik": {
-  "ad": "Confidențialitate",
-  "baslik": "Notă de confidențialitate | Dt. Ekin Sipahi",
-  "aciklama": "Ce înregistrează acest site când îl vizitați, de ce și cum ne puteți contacta în această privință.",
-  "h1": "Notă de confidențialitate",
-  "giris": "Această pagină explică pe înțelesul tuturor ce se înregistrează când vizitați acest site și ce se întâmplă când ne scrieți.",
-  "bolumler": [
-   {
-    "h": "Cine răspunde",
-    "p": [
-     "Acest site aparține lui Dt. Ekin Sipahi, care lucrează la Clinica stomatologică Dr. Dt. Devrim Biriken Sipahi, Merkez Mah., Abide-i Hürriyet Cd. No:148 D:11, Şişli, Istanbul. Pentru orice întrebare despre datele dumneavoastră, sunați sau scrieți la {tel}. Operatorul de date este Dt. Ekin Sipahi. Clinica este un cabinet stomatologic înregistrat pe numele Dr. Dt. Devrim Biriken Sipahi."
-    ]
-   },
-   {
-    "h": "Ce se înregistrează când navigați",
-    "p": [
-     "Site-ul nu setează cookie-uri. Pentru a deosebi vizitele, în spațiul de stocare local al browserului dumneavoastră se păstrează un identificator aleatoriu. Împreună cu acesta înregistrăm paginile pe care le deschideți, cât timp rămâneți și cât derulați pagina, ce butoane de contact apăsați (telefon, WhatsApp, hartă), pagina de la care ați venit, tipul dispozitivului, dimensiunea ecranului și browserul, adresa dumneavoastră IP împreună cu țara și orașul deduse din ea, precum și identificatorii de clic publicitar, dacă linkul urmat conținea unul.",
-     "Pe baza acestor înregistrări, sistemul estimează despre ce este o vizită, de exemplu o durere urgentă sau informare despre un tratament. Estimarea nu este legată de numele dumneavoastră."
-    ]
-   },
-   {
-    "h": "De ce le înregistrăm",
-    "p": [
-     "Folosim aceste înregistrări ca să vedem ce pagini sunt utile, ca să îmbunătățim site-ul și ca să deosebim vizitatorii reali de traficul automat. Nu le vindem și nu le dăm agenților de publicitate."
-    ]
-   },
-   {
-    "h": "Unde sunt păstrate înregistrările",
-    "p": [
-     "Înregistrările vizitelor sunt trimise către dentaltourism.tr, un site administrat de aceeași clinică, și sunt stocate pe servere din Frankfurt, Germania. Fonturile acestui site se încarcă de la Google Fonts, așa că browserul dumneavoastră contactează și Google atunci când se deschide o pagină."
-    ]
-   },
-   {
-    "h": "Când scrieți sau sunați",
-    "p": [
-     "Dacă ne contactați pe WhatsApp sau la telefon, folosim ce ne spuneți, inclusiv fotografiile și radiografiile trimise, doar pentru a vă răspunde și pentru a stabili vizita. WhatsApp este un serviciu Meta și are propriile condiții de confidențialitate."
-    ]
-   },
-   {
-    "h": "Alegerile dumneavoastră",
-    "p": [
-     "Ștergerea datelor acestui site din browser elimină identificatorul. Ne puteți întreba despre aceste înregistrări sau puteți cere ștergerea lor la {tel}. Dacă vă aflați în Türkiye, articolul 11 din Legea nr. 6698 (KVKK) stabilește drepturile dumneavoastră."
-    ]
-   }
-  ],
-  "tarih": "Ultima actualizare: 14 decembrie 2026"
  }
 }

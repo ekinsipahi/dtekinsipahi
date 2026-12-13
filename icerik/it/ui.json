@@ -9,8 +9,7 @@
    "tedaviler": "trattamenti",
    "bolge": "dentista",
    "hekimler": "dentisti",
-   "iletisim": "contatti",
-   "gizlilik": "privacy"
+   "iletisim": "contatti"
   }
  },
  "ortak": {
@@ -407,52 +406,5 @@
   "sorun": "Qualcosa è andato storto",
   "h1": "Questa pagina non esiste.",
   "ana": "Vai alla home page"
- },
- "gizlilik": {
-  "ad": "Privacy",
-  "baslik": "Informativa sulla privacy | Dt. Ekin Sipahi",
-  "aciklama": "Che cosa registra questo sito quando lo visita, perché, e come contattarci in merito.",
-  "h1": "Informativa sulla privacy",
-  "giris": "Questa pagina spiega con parole semplici che cosa viene registrato quando visita il sito e che cosa succede quando ci scrive.",
-  "bolumler": [
-   {
-    "h": "Chi è responsabile",
-    "p": [
-     "Questo sito appartiene a Dt. Ekin Sipahi, che lavora presso lo studio dentistico Dr. Dt. Devrim Biriken Sipahi, Merkez Mah., Abide-i Hürriyet Cd. No:148 D:11, Şişli, Istanbul. Per qualsiasi domanda sui suoi dati può chiamare o scrivere al numero {tel}. Il titolare del trattamento è Dt. Ekin Sipahi. Lo studio è un ambulatorio odontoiatrico registrato a nome di Dr. Dt. Devrim Biriken Sipahi."
-    ]
-   },
-   {
-    "h": "Che cosa viene registrato mentre naviga",
-    "p": [
-     "Il sito non installa cookie. Per distinguere le visite, nella memoria locale del suo browser viene conservato un identificativo casuale. Insieme a questo registriamo le pagine che apre, quanto tempo si ferma e fin dove scorre la pagina, quali pulsanti di contatto preme (telefono, WhatsApp, mappa), la pagina da cui arriva, il tipo di dispositivo, le dimensioni dello schermo e il browser, il suo indirizzo IP con il paese e la città che se ne ricavano, e gli identificativi dei clic pubblicitari se il link che ha seguito ne conteneva uno.",
-     "Da questi dati il sistema stima di che cosa tratta una visita, per esempio un dolore urgente o la ricerca di informazioni su un trattamento. La stima non è collegata al suo nome."
-    ]
-   },
-   {
-    "h": "Perché li registriamo",
-    "p": [
-     "Usiamo questi dati per vedere quali pagine sono utili, per migliorare il sito e per distinguere i visitatori reali dal traffico automatico. Non li vendiamo e non li cediamo a inserzionisti."
-    ]
-   },
-   {
-    "h": "Dove sono conservati i dati",
-    "p": [
-     "I dati delle visite vengono inviati a dentaltourism.tr, un sito gestito dallo stesso studio, e conservati su server a Francoforte, in Germania. I caratteri di questo sito vengono caricati da Google Fonts, quindi quando si apre una pagina il suo browser contatta anche Google."
-    ]
-   },
-   {
-    "h": "Quando ci scrive o ci chiama",
-    "p": [
-     "Se ci contatta su WhatsApp o per telefono, usiamo ciò che ci dice, comprese le fotografie e le radiografie che ci invia, soltanto per risponderle e per fissare la sua visita. WhatsApp è un servizio di Meta e ha le proprie condizioni sulla privacy."
-    ]
-   },
-   {
-    "h": "Le sue scelte",
-    "p": [
-     "Cancellando i dati di questo sito nel suo browser si elimina l'identificativo. Può chiederci informazioni su questi dati, o chiederne la cancellazione, al numero {tel}. Se si trova in Türkiye, l'articolo 11 della Legge n. 6698 (KVKK) stabilisce i suoi diritti."
-    ]
-   }
-  ],
-  "tarih": "Ultimo aggiornamento: 14 dicembre 2026"
  }
 }

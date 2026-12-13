@@ -9,8 +9,7 @@
    "tedaviler": "tedaviler",
    "bolge": "dis-hekimi",
    "hekimler": "hekimler",
-   "iletisim": "iletisim",
-   "gizlilik": "kvkk"
+   "iletisim": "iletisim"
   }
  },
  "ortak": {
@@ -407,52 +406,5 @@
   "sorun": "Bir şeyler ters gitti",
   "h1": "Bu sayfa yok.",
   "ana": "Ana sayfaya git"
- },
- "gizlilik": {
-  "ad": "KVKK ve gizlilik",
-  "baslik": "KVKK Aydınlatma Metni | Dt. Ekin Sipahi",
-  "aciklama": "Bu siteyi ziyaret ettiğinizde neyin kaydedildiği, neden kaydedildiği ve bu konuda bize nasıl ulaşacağınız.",
-  "h1": "KVKK aydınlatma metni",
-  "giris": "Bu sayfa, siteyi ziyaret ettiğinizde neyin kaydedildiğini ve bize yazdığınızda ne olduğunu sade bir dille anlatır.",
-  "bolumler": [
-   {
-    "h": "Sorumlu kim",
-    "p": [
-     "Bu site, Dr. Dt. Devrim Biriken Sipahi Diş Kliniği'nde çalışan Dt. Ekin Sipahi'ye aittir. Adres: Merkez Mah., Abide-i Hürriyet Cd. No:148 D:11, Şişli, İstanbul. Verilerinizle ilgili her soru için {tel} numarasını arayabilir ya da bu numaraya yazabilirsiniz. Veri sorumlusu Dt. Ekin Sipahi'dir. Klinik, Dr. Dt. Devrim Biriken Sipahi adına kayıtlı bir diş hekimi muayenehanesidir."
-    ]
-   },
-   {
-    "h": "Sitede gezerken neler kaydedilir",
-    "p": [
-     "Site çerez kullanmaz. Ziyaretleri birbirinden ayırmak için tarayıcınızın yerel depolama alanında rastgele bir kimlik tutulur. Bununla birlikte şunlar kaydedilir: açtığınız sayfalar, sayfada kaldığınız süre ve ne kadar aşağı indiğiniz, bastığınız iletişim düğmeleri (telefon, WhatsApp, harita), geldiğiniz sayfa, cihaz türünüz, ekran boyutunuz ve tarayıcınız, IP adresiniz ile bundan çıkarılan ülke ve şehir, tıkladığınız bağlantıda varsa reklam tıklama kimlikleri.",
-     "Sistem bu kayıtlardan ziyaretin ne hakkında olduğunu tahmin eder; örneğin acil bir ağrı ya da bir tedaviyi araştırma. Bu tahmin adınızla ilişkilendirilmez."
-    ]
-   },
-   {
-    "h": "Neden kaydedilir",
-    "p": [
-     "Bu kayıtları hangi sayfaların işe yaradığını görmek, siteyi geliştirmek ve gerçek ziyaretçileri otomatik trafikten ayırmak için kullanırız. Kayıtları satmayız ve reklam verenlere aktarmayız."
-    ]
-   },
-   {
-    "h": "Kayıtlar nerede tutulur",
-    "p": [
-     "Ziyaret kayıtları, aynı kliniğin işlettiği dentaltourism.tr sitesine gönderilir ve Almanya'da, Frankfurt'taki sunucularda saklanır. Sitedeki yazı tipleri Google Fonts üzerinden yüklenir; bu nedenle sayfa açılırken tarayıcınız Google ile de bağlantı kurar."
-    ]
-   },
-   {
-    "h": "Bize yazdığınızda ya da aradığınızda",
-    "p": [
-     "WhatsApp ya da telefonla bize ulaştığınızda, gönderdiğiniz fotoğraf ve röntgenler dahil paylaştığınız bilgileri yalnızca size cevap vermek ve ziyaretinizi ayarlamak için kullanırız. WhatsApp bir Meta hizmetidir ve kendi gizlilik koşulları vardır."
-    ]
-   },
-   {
-    "h": "Seçenekleriniz",
-    "p": [
-     "Tarayıcınızda bu sitenin verilerini silerseniz kimlik de silinir. Bu kayıtlar hakkında bilgi almak ya da silinmelerini istemek için {tel} numarasından bize ulaşabilirsiniz. 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun 11. maddesi haklarınızı düzenler."
-    ]
-   }
-  ],
-  "tarih": "Son güncelleme: 14 Aralık 2026"
  }
 }

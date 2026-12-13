@@ -41,7 +41,6 @@ const yakin = ((alanlar.darDiller as string[]).includes(dil) ? alanlar.darBolgel
     <div class="w son">
       <span>© {{ site.ad }}</span>
       <span>{{ ui.alt.uyari }}</span>
-      <NuxtLink v-if="yol('gizlilik')" :to="yol('gizlilik')!" rel="nofollow">{{ ui.gizlilik.ad }}</NuxtLink>
     </div>
   </footer>
 </template>

@@ -9,8 +9,7 @@
    "tedaviler": "behandelingen",
    "bolge": "tandarts",
    "hekimler": "tandartsen",
-   "iletisim": "contact",
-   "gizlilik": "privacy"
+   "iletisim": "contact"
   }
  },
  "ortak": {
@@ -407,52 +406,5 @@
   "sorun": "Er is iets misgegaan",
   "h1": "Deze pagina bestaat niet.",
   "ana": "Ga naar de homepage"
- },
- "gizlilik": {
-  "ad": "Privacy",
-  "baslik": "Privacyverklaring | Dt. Ekin Sipahi",
-  "aciklama": "Wat deze site vastlegt als u haar bezoekt, waarom, en hoe u ons erover kunt bereiken.",
-  "h1": "Privacyverklaring",
-  "giris": "Deze pagina legt in gewone woorden uit wat er wordt vastgelegd als u deze site bezoekt en wat er gebeurt als u ons schrijft.",
-  "bolumler": [
-   {
-    "h": "Wie er verantwoordelijk is",
-    "p": [
-     "Deze site is van Dt. Ekin Sipahi, die werkt in de tandartspraktijk van Dr. Dt. Devrim Biriken Sipahi, Merkez Mah., Abide-i Hürriyet Cd. No:148 D:11, Şişli, Istanbul. Voor elke vraag over uw gegevens kunt u bellen of schrijven naar {tel}. De verwerkingsverantwoordelijke is Dt. Ekin Sipahi. De praktijk is een tandartspraktijk die op naam van Dr. Dt. Devrim Biriken Sipahi is geregistreerd."
-    ]
-   },
-   {
-    "h": "Wat er wordt vastgelegd als u surft",
-    "p": [
-     "De site plaatst geen cookies. Om bezoeken van elkaar te onderscheiden, wordt een willekeurige identificatiecode bewaard in de lokale opslag van uw browser. Daarnaast leggen we vast welke pagina's u opent, hoe lang u blijft en hoe ver u scrolt, welke contactknoppen u indrukt (telefoon, WhatsApp, kaart), van welke pagina u kwam, uw type apparaat, schermgrootte en browser, uw IP-adres met het land en de stad die daaruit worden afgeleid, en advertentieklik-ID's als de link die u volgde er een bevatte.",
-     "Uit deze gegevens schat het systeem waar een bezoek over gaat, bijvoorbeeld acute pijn of oriëntatie op een behandeling. Die schatting wordt niet aan uw naam gekoppeld."
-    ]
-   },
-   {
-    "h": "Waarom wij dit vastleggen",
-    "p": [
-     "Wij gebruiken deze gegevens om te zien welke pagina's nuttig zijn, om de site te verbeteren en om echte bezoekers te scheiden van geautomatiseerd verkeer. We verkopen ze niet en geven ze niet door aan adverteerders."
-    ]
-   },
-   {
-    "h": "Waar de gegevens worden bewaard",
-    "p": [
-     "Bezoekgegevens worden verzonden naar dentaltourism.tr, een site van dezelfde praktijk, en opgeslagen op servers in Frankfurt, Duitsland. De lettertypen van deze site worden geladen vanaf Google Fonts, dus uw browser maakt ook contact met Google als een pagina opent."
-    ]
-   },
-   {
-    "h": "Als u schrijft of belt",
-    "p": [
-     "Als u contact met ons opneemt via WhatsApp of telefoon, gebruiken wij wat u ons vertelt, inclusief de foto's en röntgenfoto's die u stuurt, alleen om u te antwoorden en uw bezoek te regelen. WhatsApp is een dienst van Meta en heeft eigen privacyvoorwaarden."
-    ]
-   },
-   {
-    "h": "Uw keuzes",
-    "p": [
-     "Door de gegevens van deze site in uw browser te wissen, verdwijnt de identificatiecode. U kunt ons naar deze gegevens vragen, of vragen ze te verwijderen, via {tel}. Als u in Türkiye bent, beschrijft artikel 11 van wet nr. 6698 (KVKK) uw rechten."
-    ]
-   }
-  ],
-  "tarih": "Laatst bijgewerkt: 14 december 2026"
  }
 }
