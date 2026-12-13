@@ -111,6 +111,7 @@ onMounted(() => {
   .menu a { padding: 15px 0; border-bottom: 1px solid rgb(255 255 255 / 0.18); font-size: 17px; }
 }
 @media (max-width: 620px) {
+  .bas { column-gap: 12px; }
   .gizle-m { display: none; }
   .logo img { height: 44px; }
   .ad { font-size: 17px; }
