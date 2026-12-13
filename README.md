@@ -15,7 +15,7 @@ Node 22 gerekir.
 
 ## Yayın
 
-`netlify.toml` hazır: derleme komutu `npm run generate`, yayın klasörü `.output/public`.
+`netlify.toml` hazır: derleme komutu `npm run generate`, yayın klasörü `dist` (Netlify üzerinde Nuxt çıktıyı oraya yazar).
 Netlify'da bu depoyu bağlamak ve alan adını (ekinsipahi.com.tr) eklemek yeterli.
 
 ## İçerik nerede
