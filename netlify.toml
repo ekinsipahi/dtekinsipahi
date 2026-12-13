@@ -1,6 +1,7 @@
 [build]
   command = "npm run generate"
-  publish = ".output/public"
+  # Netlify üzerinde Nuxt çıktıyı "dist" klasörüne yazar (netlify-static ön ayarı); yerelde dist, .output/public kısayoludur.
+  publish = "dist"
 
 [build.environment]
   NODE_VERSION = "22"
