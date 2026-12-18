@@ -1,7 +1,7 @@
 {
  "sablon": {
   "baslik": "Tandlæge nær {ad}, Istanbul | Dt. Ekin Sipahi",
-  "aciklama": "En tandklinik i Istanbul, familieklinikken i Şişli, cirka {km} km fra {ad}. To tandlæger planlægger hver sag sammen: 35 års erfaring og digital implantologi. Åben hver dag 07:00–23:00.",
+  "aciklama": "Vores tandklinik i Şişli, Istanbul, ligger cirka {km} km fra {ad}. To tandlæger planlægger hver sag sammen: 35 års erfaring og digital implantologi. Åben hver dag 07:00–23:00.",
   "kirinti": "Tandlæge nær {ad}",
   "h1": "En familietandlæge til patienter, der kommer fra {ad}.",
   "giris": "Vores klinik ligger ikke i {ad}. Den ligger i Şişli Merkez, cirka {km} km væk i luftlinje. Her tager en mor og hendes søn sig af dig: Dr. Dt. Devrim Biriken Sipahi, med 35 år i faget, og Dt. Ekin Sipahi.",
@@ -91,7 +91,7 @@
   "sisli": {
    "ad": "Şişli",
    "baslik": "Tandlæge i Şişli, Istanbul | Dt. Ekin Sipahi",
-   "aciklama": "Engelsktalende tandlæge i Şişli, Istanbul. En familieklinik på Abide-i Hürriyet Caddesi, fem minutters gang fra metroen. Åben hver dag 07:00–23:00.",
+   "aciklama": "Engelsktalende tandlæge i Şişli, Istanbul. På Abide-i Hürriyet Caddesi, fem minutters gang fra metroen. Åben hver dag 07:00–23:00.",
    "h1": "En tandlæge i centrum af Şişli.",
    "giris": "Vores tandklinik i Istanbul ligger i Şişli Merkez, helt i begyndelsen af Abide-i Hürriyet Caddesi. Dt. Ekin Sipahi taler engelsk og arbejder her sammen med Dr. Dt. Devrim Biriken Sipahi.",
    "konu": "et besøg på klinikken i Şişli",

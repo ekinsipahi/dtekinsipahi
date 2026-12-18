@@ -1,7 +1,7 @@
 {
  "sablon": {
   "baslik": "Zahnarzt nahe {ad}, Istanbul | Dt. Ekin Sipahi",
-  "aciklama": "Eine Familienpraxis in Şişli, etwa {km} km von {ad} entfernt. Zwei Zahnärzte planen jeden Fall gemeinsam: 35 Jahre Erfahrung und digitale Implantologie. Täglich geöffnet 07:00–23:00.",
+  "aciklama": "Unsere Zahnarztpraxis in Şişli liegt etwa {km} km von {ad} entfernt. Zwei Zahnärzte planen jeden Fall gemeinsam: 35 Jahre Erfahrung und digitale Implantologie. Täglich geöffnet 07:00–23:00.",
   "kirinti": "Zahnarzt nahe {ad}",
   "h1": "Ein Familienzahnarzt für Patienten aus {ad}.",
   "giris": "Unsere Praxis liegt nicht in {ad}. Sie liegt in Şişli Merkez, in der Luftlinie etwa {km} km entfernt. Hier kümmern sich eine Mutter und ihr Sohn um Sie: Dr. Dt. Devrim Biriken Sipahi, mit 35 Jahren Praxis, und Dt. Ekin Sipahi.",
@@ -286,7 +286,7 @@
   "sisli": {
    "ad": "Şişli",
    "baslik": "Zahnarzt in Şişli, Istanbul | Dt. Ekin Sipahi",
-   "aciklama": "Zahnarzt in Şişli, Istanbul, der Zahnarzt spricht Englisch. Eine Familienpraxis in der Abide-i Hürriyet Caddesi, fünf Minuten zu Fuß von der Metro. Täglich geöffnet 07:00–23:00.",
+   "aciklama": "Zahnarzt in Şişli, Istanbul, der Zahnarzt spricht Englisch. In der Abide-i Hürriyet Caddesi, fünf Minuten zu Fuß von der Metro. Täglich geöffnet 07:00–23:00.",
    "h1": "Zahnarzt im Zentrum von Şişli.",
    "giris": "Unsere Praxis liegt in Şişli Merkez, ganz am Anfang der Abide-i Hürriyet Caddesi. Dt. Ekin Sipahi spricht Englisch und arbeitet hier gemeinsam mit Dr. Dt. Devrim Biriken Sipahi.",
    "konu": "einen Besuch in der Praxis in Şişli",
@@ -351,7 +351,7 @@
   "nisantasi": {
    "ad": "Nişantaşı",
    "baslik": "Zahnarzt nahe Nişantaşı | Dt. Ekin Sipahi",
-   "aciklama": "Zahnarzt zu Fuß von Nişantaşı erreichbar, der Zahnarzt spricht Englisch. Komposit-Veneers ohne Beschleifen der Zähne, Füllungen und Implantate in einer Familienpraxis in Şişli.",
+   "aciklama": "Zahnarzt zu Fuß von Nişantaşı erreichbar, der Zahnarzt spricht Englisch. Komposit-Veneers ohne Beschleifen der Zähne, Füllungen und Implantate in Şişli.",
    "h1": "Zahnarzt nahe Nişantaşı, zu Fuß erreichbar.",
    "giris": "Unsere Praxis liegt nicht in Nişantaşı selbst. Sie liegt in Şişli Merkez, nah genug, um zu Fuß zu gehen. Patienten aus Nişantaşı und Teşvikiye kommen für jede Art von Behandlung zu uns.",
    "konu": "einen Besuch aus Nişantaşı",
@@ -592,7 +592,7 @@
   "cihangir": {
    "ad": "Cihangir",
    "baslik": "Zahnarzt für Ausländer in Cihangir | Dt. Ekin Sipahi",
-   "aciklama": "Zahnarzt für Ausländer, die in Cihangir, Istanbul, leben: Behandlung auf Englisch. Wir beginnen auf WhatsApp, auf Englisch. Familienpraxis in Şişli, täglich geöffnet 07:00–23:00.",
+   "aciklama": "Zahnarzt für Ausländer, die in Cihangir, Istanbul, leben: Behandlung auf Englisch. Schreiben Sie uns auf WhatsApp. Unsere Praxis in Şişli ist täglich 07:00–23:00 geöffnet.",
    "h1": "Zahnarzt für Ausländer, die in Cihangir leben.",
    "giris": "Die meisten unserer ausländischen Patienten leben rund um Cihangir und Şişli. Bei fast allen ist der erste Kontakt eine WhatsApp-Nachricht.",
    "konu": "einen Besuch aus Cihangir",

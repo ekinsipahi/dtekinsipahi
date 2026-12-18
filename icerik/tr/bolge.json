@@ -1,7 +1,7 @@
 {
  "sablon": {
   "baslik": "{ad} {Terim}: İki Hekim, 35 Yıllık Deneyim | Dt. Ekin Sipahi",
-  "aciklama": "{ad} {terim} arayanlar için Şişli'de aile diş kliniği, yaklaşık {km} km uzaklıkta. İki hekim her vakayı birlikte planlar: 35 yıllık deneyim ve dijital implantoloji. Her gün 07:00–23:00 açık.",
+  "aciklama": "{ad} {terim}: Şişli'deki kliniğimiz yaklaşık {km} km uzaklıkta. İki hekim her vakayı birlikte planlar: 35 yıllık deneyim ve dijital implantoloji. Her gün 07:00–23:00 açık.",
   "kirinti": "{ad} {terim}",
   "h1": "{ad} tarafında diş hekimi arayanlar için: Şişli'de iki hekimli aile kliniği.",
   "giris": "Kliniğimiz {ad} içinde değil; Şişli Merkez'de, düz hatla yaklaşık {km} km uzakta. {ad} {terim} arayan hastalarımızla burada bir anne ve oğlu ilgilenir: 35 yıllık hekimlik deneyimiyle Dr. Dt. Devrim Biriken Sipahi ve Dt. Ekin Sipahi.",
@@ -385,7 +385,7 @@
   "sisli": {
    "ad": "Şişli",
    "baslik": "Şişli Diş Hekimi | Dt. Ekin Sipahi",
-   "aciklama": "Şişli diş hekimi: Abide-i Hürriyet Caddesi'nde, metroya yürüyerek beş dakika uzaklıkta aile diş kliniği. Her gün 07:00–23:00 açık.",
+   "aciklama": "Şişli diş hekimi: Abide-i Hürriyet Caddesi'nde, metroya yürüyerek beş dakika. İki hekim, 35 yıllık deneyim. Her gün 07:00–23:00 açık.",
    "h1": "Şişli merkezde diş hekimi.",
    "giris": "Şişli diş hekimi arıyorsanız, diş kliniğimiz Şişli Merkez'de, Abide-i Hürriyet Caddesi'nin hemen başında. Dt. Ekin Sipahi, Dr. Dt. Devrim Biriken Sipahi ile birlikte burada çalışır ve İngilizce konuşur.",
    "konu": "Şişli'deki kliniğe bir ziyaret",
@@ -450,7 +450,7 @@
   "nisantasi": {
    "ad": "Nişantaşı",
    "baslik": "Nişantaşı Diş Hekimi, Yürüme Mesafesinde | Dt. Ekin Sipahi",
-   "aciklama": "Nişantaşı diş hekimi, yürüme mesafesinde. Şişli'de aile diş kliniğinde dişler kesilmeden kompozit lamina, dolgu ve implant.",
+   "aciklama": "Nişantaşı diş hekimi, yürüme mesafesinde. Dişler kesilmeden kompozit lamina, dolgu ve implant. Her gün 07:00–23:00 açık.",
    "h1": "Nişantaşı diş hekimi: yürüme mesafesinde bir aile kliniği.",
    "giris": "Nişantaşı diş hekimi arıyorsanız: diş kliniğimiz Nişantaşı'nın içinde değil. Şişli Merkez'de, yürünebilecek kadar yakın. Nişantaşı ve Teşvikiye tarafından gelen hastalar her tür tedavi için bize gelir.",
    "konu": "Nişantaşı tarafından yapılacak bir ziyaret",
@@ -691,7 +691,7 @@
   "cihangir": {
    "ad": "Cihangir",
    "baslik": "Cihangir Diş Hekimi | Dt. Ekin Sipahi",
-   "aciklama": "Cihangir diş hekimi, İstanbul. WhatsApp'tan başlarız. Şişli'de aile diş kliniği, her gün 07:00–23:00 açık. Yurt dışından gelenlere İngilizce.",
+   "aciklama": "Cihangir diş hekimi: Şişli'deki kliniğimiz her gün 07:00–23:00 açık. WhatsApp'tan yazabilirsiniz; yurt dışından gelenlerle İngilizce konuşuyoruz.",
    "h1": "Cihangir'de yaşayanlar için diş hekimi.",
    "giris": "Cihangir diş hekimi arıyorsanız: yabancı hastalarımızın çoğu Cihangir ve Şişli çevresinde yaşıyor. Neredeyse hepsiyle ilk temas bir WhatsApp mesajıdır.",
    "konu": "Cihangir tarafından yapılacak bir ziyaret",

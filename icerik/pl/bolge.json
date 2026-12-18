@@ -1,7 +1,7 @@
 {
  "sablon": {
   "baslik": "Dentysta w Stambule blisko {ad} | Dt. Ekin Sipahi",
-  "aciklama": "Rodzinna klinika stomatologiczna w Stambule, w Şişli, około {km} km od {ad}. Dwoje dentystów wspólnie planuje każdy przypadek: 35 lat doświadczenia i cyfrowa implantologia. Czynne codziennie 07:00–23:00.",
+  "aciklama": "Nasza klinika stomatologiczna w Stambule, w Şişli, około {km} km od {ad}. Dwoje dentystów wspólnie planuje każdy przypadek: 35 lat doświadczenia i cyfrowa implantologia. Czynne codziennie 07:00–23:00.",
   "kirinti": "Dentysta blisko {ad}",
   "h1": "Rodzinny dentysta dla pacjentów przyjeżdżających z {ad}.",
   "giris": "Nasza klinika nie leży w {ad}. Jest w Şişli Merkez, około {km} km stąd w linii prostej. Opiekuje się Tobą tu matka z synem: Dr. Dt. Devrim Biriken Sipahi, z 35-letnią praktyką, i Dt. Ekin Sipahi.",
@@ -91,7 +91,7 @@
   "sisli": {
    "ad": "Şişli",
    "baslik": "Dentysta w Şişli, Stambuł | Dt. Ekin Sipahi",
-   "aciklama": "Dentysta w Stambule, w Şişli, mówiący po angielsku. Rodzinna klinika stomatologiczna przy Abide-i Hürriyet Caddesi, pięć minut pieszo od metra. Czynne codziennie 07:00–23:00.",
+   "aciklama": "Dentysta w Stambule, w Şişli, mówiący po angielsku. Klinika przy Abide-i Hürriyet Caddesi, pięć minut pieszo od metra. Czynne codziennie 07:00–23:00.",
    "h1": "Dentysta w centrum Şişli.",
    "giris": "Nasza klinika jest w Şişli Merkez, na samym początku Abide-i Hürriyet Caddesi. Dt. Ekin Sipahi mówi po angielsku i pracuje tu razem z Dr. Dt. Devrim Biriken Sipahi.",
    "konu": "wizyta w klinice w Şişli",

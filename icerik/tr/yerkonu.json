@@ -40,7 +40,7 @@
    "ozel": {},
    "sablon": {
     "baslik": "{ad} İmplant: Dijital Planlama, İki Hekim | Dt. Ekin Sipahi",
-    "aciklama": "{ad} implant arayanlar için Şişli Merkez'de aile diş kliniği, yaklaşık {km} km uzaklıkta. İmplant dijital tarama üzerinde planlanır, iyileşirken geçici diş takılır. Her gün 07:00–23:00 açık.",
+    "aciklama": "{ad} implant: Şişli Merkez'deki kliniğimiz yaklaşık {km} km uzaklıkta. İmplant dijital tarama üzerinde planlanır, iyileşirken geçici diş takılır. Her gün 07:00–23:00 açık.",
     "kirinti": "{ad} implant",
     "h1": "{ad} tarafından implant için gelenler: önce dişin kurtarılıp kurtarılamayacağına bakarız.",
     "giris": "{ad} implant arıyorsanız kliniğimiz Şişli Merkez'de, düz hatla yaklaşık {km} km uzakta. Vakanıza iki hekim birlikte bakar: Dt. Ekin Sipahi ve 35 yıllık hekimlik deneyimiyle Dr. Dt. Devrim Biriken Sipahi. İmplant röntgen ve dijital tarama üzerinde planlanır; iyileşirken geçici diş takarsınız.",
@@ -174,7 +174,7 @@
     "sisli": {
      "ad": "Şişli",
      "baslik": "Şişli Acil Dişçi: Her Gün 07:00–23:00 Açık | Dt. Ekin Sipahi",
-     "aciklama": "Şişli acil dişçi arayanlar için: Şişli Merkez'deki aile diş kliniği her gün 07:00 ile 23:00 arasında açık. Metro ve metrobüs yürüyerek beş dakika. Önce arayın ya da yazın.",
+     "aciklama": "Şişli acil dişçi: Şişli Merkez'deki kliniğimiz her gün 07:00 ile 23:00 arasında açık. Metro ve metrobüs yürüyerek beş dakika. Önce arayın ya da yazın.",
      "h1": "Şişli'de diş ağrısı mı var? Her gün 07:00 ile 23:00 arasında açığız.",
      "giris": "Şişli acil dişçi arıyorsanız kliniğimiz Şişli Merkez'de, Abide-i Hürriyet Caddesi'nin hemen başında. Biz bir diş kliniğiyiz, hastane değiliz; geceleri hizmet veren bir klinik de değiliz. Ama haftanın yedi günü 07:00 ile 23:00 arasında buradayız.",
      "konu": "Şişli'de acil diş ziyareti",
@@ -245,7 +245,7 @@
    },
    "sablon": {
     "baslik": "{ad} Acil Dişçi: Her Gün 07:00–23:00 Açık | Dt. Ekin Sipahi",
-    "aciklama": "{ad} acil dişçi arayanlar için: Şişli Merkez'deki aile diş kliniği her gün 07:00 ile 23:00 arasında açık, yaklaşık {km} km uzaklıkta. Önce arayın ya da yazın, ne zaman geleceğinizi söyleyelim.",
+    "aciklama": "{ad} acil dişçi: Şişli Merkez'deki kliniğimiz her gün 07:00 ile 23:00 arasında açık, yaklaşık {km} km uzaklıkta. Önce arayın ya da yazın, ne zaman geleceğinizi söyleyelim.",
     "kirinti": "{ad} acil dişçi",
     "h1": "{ad} tarafında diş ağrısı mı var? Her gün 07:00 ile 23:00 arasında açığız.",
     "giris": "{ad} acil dişçi arıyorsanız yola çıkmadan önce bizi arayın ya da yazın. Kliniğimiz {ad} içinde değil; Şişli Merkez'de, düz hatla yaklaşık {km} km uzakta. Biz bir diş kliniğiyiz, hastane değiliz; geceleri hizmet veren bir klinik de değiliz. Ama haftanın yedi günü 07:00 ile 23:00 arasında buradayız.",
@@ -351,7 +351,7 @@
     "sisli": {
      "ad": "Şişli",
      "baslik": "Şişli Pazar Günü Açık Dişçi: 07:00–23:00 | Dt. Ekin Sipahi",
-     "aciklama": "Şişli'de pazar günü açık dişçi arayanlar için: Şişli Merkez'deki aile diş kliniği cumartesi ve pazar 07:00 ile 23:00 arasında açık. İki hekim de klinikte.",
+     "aciklama": "Şişli'de pazar günü açık dişçi: Şişli Merkez'deki kliniğimiz cumartesi ve pazar 07:00 ile 23:00 arasında açık. İki hekim de klinikte.",
      "h1": "Şişli'de pazar günü açık dişçi.",
      "giris": "Kliniğimiz Şişli Merkez'de, Abide-i Hürriyet Caddesi'nin hemen başında. Pazar günleri 07:00 ile 23:00 arasında açığız; cumartesi de aynı saatlerde. Pazar günü gördüğümüz hastaların çoğu ağrı nedeniyle gelir.",
      "konu": "Şişli'de pazar günü ziyaret",
@@ -430,7 +430,7 @@
    },
    "sablon": {
     "baslik": "{ad} Pazar Günü Açık Dişçi: 07:00–23:00 | Dt. Ekin Sipahi",
-    "aciklama": "{ad} tarafında pazar günü açık dişçi arayanlar için: Şişli Merkez'deki aile diş kliniği cumartesi ve pazar 07:00 ile 23:00 arasında açık, yaklaşık {km} km uzaklıkta. İki hekim de klinikte.",
+    "aciklama": "{ad} pazar günü açık dişçi: Şişli Merkez'deki kliniğimiz cumartesi ve pazar 07:00 ile 23:00 arasında açık, yaklaşık {km} km uzaklıkta. İki hekim de klinikte.",
     "kirinti": "{ad} pazar açık dişçi",
     "h1": "{ad} tarafında pazar günü açık dişçi arayanlar için.",
     "giris": "Kliniğimiz {ad} içinde değil; Şişli Merkez'de, düz hatla yaklaşık {km} km uzakta. Pazar günleri 07:00 ile 23:00 arasında açığız; cumartesi de aynı saatlerde. Pazar günü gördüğümüz hastaların çoğu ağrı nedeniyle gelir.",

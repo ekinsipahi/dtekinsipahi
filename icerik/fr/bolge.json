@@ -1,7 +1,7 @@
 {
  "sablon": {
   "baslik": "Dentiste près de {ad}, Istanbul | Dt. Ekin Sipahi",
-  "aciklama": "Un cabinet dentaire familial à Şişli, à environ {km} km depuis {ad}. Deux dentistes planifient chaque cas ensemble : 35 ans d'expérience et implantologie numérique. Ouvert tous les jours de 07:00 à 23:00.",
+  "aciklama": "Notre cabinet dentaire est à Şişli, à environ {km} km depuis {ad}. Deux dentistes planifient chaque cas ensemble : 35 ans d'expérience et implantologie numérique. Ouvert tous les jours de 07:00 à 23:00.",
   "kirinti": "Dentiste près de {ad}",
   "h1": "Un dentiste de famille pour les patients qui viennent depuis {ad}.",
   "giris": "Notre cabinet ne se trouve pas à {ad}. Il est à Şişli Merkez, à environ {km} km à vol d'oiseau. Ici, une mère et son fils prennent soin de vous : Dr. Dt. Devrim Biriken Sipahi, avec 35 ans de pratique, et Dt. Ekin Sipahi.",
@@ -286,7 +286,7 @@
   "sisli": {
    "ad": "Şişli",
    "baslik": "Dentiste à Şişli, Istanbul | Dt. Ekin Sipahi",
-   "aciklama": "Dentiste à Şişli, Istanbul, consultation en anglais. Un cabinet familial sur Abide-i Hürriyet Caddesi, à cinq minutes à pied du métro. Ouvert tous les jours de 07:00 à 23:00.",
+   "aciklama": "Dentiste à Şişli, Istanbul, consultation en anglais. Sur Abide-i Hürriyet Caddesi, à cinq minutes à pied du métro. Ouvert tous les jours de 07:00 à 23:00.",
    "h1": "Un dentiste au centre de Şişli.",
    "giris": "Dentiste à Şişli : notre cabinet est à Şişli Merkez, tout au début de Abide-i Hürriyet Caddesi. Dt. Ekin Sipahi parle anglais et travaille ici avec Dr. Dt. Devrim Biriken Sipahi.",
    "konu": "une visite au cabinet de Şişli",
@@ -351,7 +351,7 @@
   "nisantasi": {
    "ad": "Nişantaşı",
    "baslik": "Dentiste près de Nişantaşı | Dt. Ekin Sipahi",
-   "aciklama": "Dentiste près de Nişantaşı, à distance de marche, consultation en anglais. Facettes en composite sans tailler les dents, obturations et implants dans un cabinet familial de Şişli.",
+   "aciklama": "Dentiste près de Nişantaşı, à distance de marche, consultation en anglais. Facettes en composite sans tailler les dents, obturations et implants, à Şişli.",
    "h1": "Un dentiste à distance de marche de Nişantaşı.",
    "giris": "Dentiste près de Nişantaşı : notre cabinet n'est pas à Nişantaşı même. Il est à Şişli Merkez, assez près pour y aller à pied. Les patients de Nişantaşı et de Teşvikiye viennent chez nous pour tous les types de soins.",
    "konu": "une visite depuis Nişantaşı",
@@ -592,7 +592,7 @@
   "cihangir": {
    "ad": "Cihangir",
    "baslik": "Dentiste pour expatriés à Cihangir | Dt. Ekin Sipahi",
-   "aciklama": "Dentiste pour les étrangers qui vivent à Cihangir, Istanbul, consultation en anglais. Nous commençons sur WhatsApp, en anglais. Cabinet familial à Şişli, ouvert tous les jours de 07:00 à 23:00.",
+   "aciklama": "Dentiste pour les étrangers qui vivent à Cihangir, Istanbul, consultation en anglais. Écrivez-nous sur WhatsApp. Notre cabinet à Şişli est ouvert tous les jours de 07:00 à 23:00.",
    "h1": "Un dentiste pour les personnes qui vivent à Cihangir.",
    "giris": "Dentiste pour étrangers à Cihangir : la plupart de nos patients étrangers vivent autour de Cihangir et de Şişli. Avec presque tous, le premier contact est un message WhatsApp.",
    "konu": "une visite depuis Cihangir",

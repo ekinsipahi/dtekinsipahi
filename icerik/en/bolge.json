@@ -1,7 +1,7 @@
 {
  "sablon": {
   "baslik": "Dentist near {ad}, Istanbul | Dt. Ekin Sipahi",
-  "aciklama": "A family dental clinic in Şişli, about {km} km from {ad}. Two dentists plan every case together: 35 years of experience and digital implantology. Open every day 07:00–23:00.",
+  "aciklama": "Our dental clinic in Şişli is about {km} km from {ad}. Two dentists plan every case together: 35 years of experience and digital implantology. Open every day 07:00–23:00.",
   "kirinti": "Dentist near {ad}",
   "h1": "A family dentist for patients coming from {ad}.",
   "giris": "Our clinic is not in {ad}. It is in Şişli Merkez, about {km} km away in a straight line. Here you are looked after by a mother and her son: Dr. Dt. Devrim Biriken Sipahi, with 35 years in practice, and Dt. Ekin Sipahi.",
@@ -286,7 +286,7 @@
   "sisli": {
    "ad": "Şişli",
    "baslik": "Dentist in Şişli, Istanbul | Dt. Ekin Sipahi",
-   "aciklama": "English-speaking dentist in Şişli, Istanbul. A family clinic on Abide-i Hürriyet Caddesi, five minutes on foot from the metro. Open every day 07:00–23:00.",
+   "aciklama": "English-speaking dentist in Şişli, Istanbul. On Abide-i Hürriyet Caddesi, five minutes on foot from the metro. Open every day 07:00–23:00.",
    "h1": "A dentist in the centre of Şişli.",
    "giris": "Our clinic is in Şişli Merkez, at the very beginning of Abide-i Hürriyet Caddesi. Dt. Ekin Sipahi speaks English and works here together with Dr. Dt. Devrim Biriken Sipahi.",
    "konu": "a visit to the clinic in Şişli",
@@ -351,7 +351,7 @@
   "nisantasi": {
    "ad": "Nişantaşı",
    "baslik": "Dentist near Nişantaşı | Dt. Ekin Sipahi",
-   "aciklama": "English-speaking dentist within walking distance of Nişantaşı. Composite veneers without cutting teeth, fillings and implants in a family clinic in Şişli.",
+   "aciklama": "English-speaking dentist within walking distance of Nişantaşı. Composite veneers without cutting teeth, fillings and implants, in Şişli.",
    "h1": "A dentist within walking distance of Nişantaşı.",
    "giris": "Our clinic is not in Nişantaşı itself. It is in Şişli Merkez, close enough to walk. Patients from Nişantaşı and Teşvikiye come to us for every kind of treatment.",
    "konu": "a visit from Nişantaşı",
@@ -592,7 +592,7 @@
   "cihangir": {
    "ad": "Cihangir",
    "baslik": "Dentist for Expats in Cihangir | Dt. Ekin Sipahi",
-   "aciklama": "English-speaking dentist for foreigners living in Cihangir, Istanbul. We start on WhatsApp, in English. Family clinic in Şişli, open every day 07:00–23:00.",
+   "aciklama": "English-speaking dentist for foreigners living in Cihangir, Istanbul. Message us on WhatsApp in English. Our clinic is in Şişli, open every day 07:00–23:00.",
    "h1": "A dentist for people living in Cihangir.",
    "giris": "Most of our foreign patients live around Cihangir and Şişli. With almost all of them, the first contact is a WhatsApp message.",
    "konu": "a visit from Cihangir",

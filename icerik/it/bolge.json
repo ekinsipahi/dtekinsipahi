@@ -1,7 +1,7 @@
 {
  "sablon": {
   "baslik": "Dentista vicino a {ad}, Istanbul | Dt. Ekin Sipahi",
-  "aciklama": "Uno studio dentistico di famiglia a Şişli, a circa {km} km da {ad}. Due dentisti pianificano ogni caso insieme: 35 anni di esperienza e implantologia digitale. Aperto ogni giorno 07:00–23:00.",
+  "aciklama": "Il nostro studio dentistico a Şişli è a circa {km} km da {ad}. Due dentisti pianificano ogni caso insieme: 35 anni di esperienza e implantologia digitale. Aperto ogni giorno 07:00–23:00.",
   "kirinti": "Dentista vicino a {ad}",
   "h1": "Un dentista di famiglia per chi viene da {ad}.",
   "giris": "Il nostro studio non è a {ad}. È a Şişli Merkez, a circa {km} km in linea d'aria. Qui si prendono cura di lei una madre e suo figlio: Dr. Dt. Devrim Biriken Sipahi, con 35 anni di attività, e Dt. Ekin Sipahi.",
@@ -90,8 +90,8 @@
  "ozel": {
   "sisli": {
    "ad": "Şişli",
-   "baslik": "Dentista a Şişli, Istanbul: studio dentistico di famiglia | Dt. Ekin Sipahi",
-   "aciklama": "Un dentista a Istanbul, a Şişli. Uno studio dentistico di famiglia in Abide-i Hürriyet Caddesi, a cinque minuti a piedi dalla metropolitana. Aperto ogni giorno 07:00–23:00.",
+   "baslik": "Dentista a Şişli, Istanbul | Dt. Ekin Sipahi",
+   "aciklama": "Un dentista a Istanbul, a Şişli. In Abide-i Hürriyet Caddesi, a cinque minuti a piedi dalla metropolitana. Aperto ogni giorno 07:00–23:00.",
    "h1": "Un dentista nel centro di Şişli, a Istanbul.",
    "giris": "Il nostro studio è a Şişli Merkez, proprio all'inizio di Abide-i Hürriyet Caddesi. Dt. Ekin Sipahi parla inglese e lavora qui insieme a Dr. Dt. Devrim Biriken Sipahi.",
    "konu": "una visita allo studio di Şişli",
