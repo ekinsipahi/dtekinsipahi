@@ -3,8 +3,8 @@
   "baslik": "Zahnarzt nahe {ad}, Istanbul | Dt. Ekin Sipahi",
   "aciklama": "Unsere Zahnarztpraxis in Şişli liegt etwa {km} km von {ad} entfernt. Zwei Zahnärzte planen jeden Fall gemeinsam: 35 Jahre Erfahrung und digitale Implantologie. Täglich geöffnet 07:00–23:00.",
   "kirinti": "Zahnarzt nahe {ad}",
-  "h1": "Ein Familienzahnarzt für Patienten aus {ad}.",
-  "giris": "Unsere Praxis liegt nicht in {ad}. Sie liegt in Şişli Merkez, in der Luftlinie etwa {km} km entfernt. Hier kümmern sich eine Mutter und ihr Sohn um Sie: Dr. Dt. Devrim Biriken Sipahi, mit 35 Jahren Praxis, und Dt. Ekin Sipahi.",
+  "h1": "Ein Zahnarzt in Şişli für Patienten aus {ad}.",
+  "giris": "Unsere Praxis liegt nicht in {ad}. Sie liegt in Şişli Merkez, in der Luftlinie etwa {km} km entfernt. Hier kümmern sich zwei Zahnärzte um Sie: Dr. Dt. Devrim Biriken Sipahi, mit 35 Jahren Praxis, und Dt. Ekin Sipahi.",
   "konu": "einen Besuch aus {ad}",
   "ozet": [
    [
@@ -36,7 +36,7 @@
    {
     "h": "Zwei Zahnärzte schauen sich Ihren Fall an",
     "p": [
-     "Bei uns bekommen Sie in einem Besuch zwei Meinungen. Dr. Dt. Devrim Biriken Sipahi ist seit 35 Jahren Zahnärztin. Ihr Sohn, Dt. Ekin Sipahi, arbeitet mit Implantaten und einem digitalen Arbeitsablauf. Gemeinsam schauen sie sich Ihren Fall an, und Sie erfahren offen, welche Behandlung nötig ist und welche nicht.",
+     "Bei uns bekommen Sie in einem Besuch zwei Meinungen. Dr. Dt. Devrim Biriken Sipahi ist seit 35 Jahren Zahnärztin. Dt. Ekin Sipahi arbeitet mit Implantaten und einem digitalen Arbeitsablauf. Gemeinsam schauen sie sich Ihren Fall an, und Sie erfahren offen, welche Behandlung nötig ist und welche nicht.",
      "Wir erhalten einen Zahn, wann immer er erhalten werden kann. Vor einem Implantat prüfen wir, ob eine Wurzelbehandlung oder eine Versorgung Ihren eigenen Zahn retten kann."
     ]
    },
@@ -329,7 +329,7 @@
     {
      "h": "Zwei Zahnärzte, zwei Behandlungsstühle",
      "p": [
-      "Die Praxis hat zwei Behandlungsräume. Sie werden von Dr. Dt. Devrim Biriken Sipahi gesehen, die seit 35 Jahren Zahnärztin ist, und von ihrem Sohn Dt. Ekin Sipahi. Ein Kieferorthopäde, ein Chirurg und ein Parodontologe arbeiten ebenfalls mit uns zusammen, sodass die meisten Behandlungen hier abgeschlossen werden."
+      "Die Praxis hat zwei Behandlungsräume. Sie werden von Dr. Dt. Devrim Biriken Sipahi gesehen, die seit 35 Jahren Zahnärztin ist, und von Dt. Ekin Sipahi. Ein Kieferorthopäde, ein Chirurg und ein Parodontologe arbeiten ebenfalls mit uns zusammen, sodass die meisten Behandlungen hier abgeschlossen werden."
      ]
     }
    ],

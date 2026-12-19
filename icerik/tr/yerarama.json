@@ -8,7 +8,7 @@
   },
   "hekim": {
    "s": "{ad} diş hekimi arıyorum; kliniğinizde kim bakıyor?",
-   "c": "Sizi iki hekim görür: 35 yıldır diş hekimliği yapan Dr. Dt. Devrim Biriken Sipahi ve oğlu Dt. Ekin Sipahi. Vakanıza birlikte bakar, hangi tedavinin gerektiğini ve hangisinin gerekmediğini açıkça söyleriz."
+   "c": "Sizi iki hekim görür: 35 yıldır diş hekimliği yapan Dr. Dt. Devrim Biriken Sipahi ve Dt. Ekin Sipahi. Vakanıza birlikte bakar, hangi tedavinin gerektiğini ve hangisinin gerekmediğini açıkça söyleriz."
   },
   "muayene": {
    "s": "{ad} diş hekimi muayene için randevu almam gerekir mi?",
@@ -28,11 +28,11 @@
   },
   "poliklinik": {
    "s": "{ad} diş polikliniği misiniz?",
-   "c": "Hayır. Poliklinik değil, iki hekimli bir aile diş kliniğiyiz. Bir ortodontist, bir cerrah ve bir periodontolog da bizimle çalışır; bu yüzden çoğu tedavi burada tamamlanır."
+   "c": "Hayır. Poliklinik değil, iki hekimli bir diş kliniğiyiz. Bir ortodontist, bir cerrah ve bir periodontolog da bizimle çalışır; bu yüzden çoğu tedavi burada tamamlanır."
   },
   "hastane": {
    "s": "{ad} diş hastanesi misiniz?",
-   "c": "Hayır. Hastane değil, iki hekimli bir aile diş kliniğiyiz. Göze ya da boyna yayılan şişlik, nefes alma veya yutma güçlüğü varsa hastanenin acil bölümüne gidin."
+   "c": "Hayır. Hastane değil, iki hekimli bir diş kliniğiyiz. Göze ya da boyna yayılan şişlik, nefes alma veya yutma güçlüğü varsa hastanenin acil bölümüne gidin."
   },
   "acik": {
    "s": "{ad} açık dişçi arıyorum; şu anda açık mısınız?",

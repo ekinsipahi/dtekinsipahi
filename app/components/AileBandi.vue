@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Her tedavi, bölge ve niyet sayfasında duran güven bölümü: iki hekim, 35 yıl, aile kliniği.
+// Her tedavi, bölge ve niyet sayfasında duran güven bölümü: iki hekim, 35 yıl (19.12: "aile kliniği / anne ve oğul" denmez).
 const { ui, yol } = useIc()
 </script>
 

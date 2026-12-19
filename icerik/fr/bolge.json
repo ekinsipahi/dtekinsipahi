@@ -3,8 +3,8 @@
   "baslik": "Dentiste près de {ad}, Istanbul | Dt. Ekin Sipahi",
   "aciklama": "Notre cabinet dentaire est à Şişli, à environ {km} km depuis {ad}. Deux dentistes planifient chaque cas ensemble : 35 ans d'expérience et implantologie numérique. Ouvert tous les jours de 07:00 à 23:00.",
   "kirinti": "Dentiste près de {ad}",
-  "h1": "Un dentiste de famille pour les patients qui viennent depuis {ad}.",
-  "giris": "Notre cabinet ne se trouve pas à {ad}. Il est à Şişli Merkez, à environ {km} km à vol d'oiseau. Ici, une mère et son fils prennent soin de vous : Dr. Dt. Devrim Biriken Sipahi, avec 35 ans de pratique, et Dt. Ekin Sipahi.",
+  "h1": "Un dentiste à Şişli pour les patients qui viennent depuis {ad}.",
+  "giris": "Notre cabinet ne se trouve pas à {ad}. Il est à Şişli Merkez, à environ {km} km à vol d'oiseau. Ici, deux dentistes prennent soin de vous : Dr. Dt. Devrim Biriken Sipahi, avec 35 ans de pratique, et Dt. Ekin Sipahi.",
   "konu": "une visite depuis {ad}",
   "ozet": [
    [
@@ -36,7 +36,7 @@
    {
     "h": "Deux dentistes examinent votre cas",
     "p": [
-     "Ici, vous avez deux avis en une seule visite. Dr. Dt. Devrim Biriken Sipahi est dentiste depuis 35 ans. Son fils, Dt. Ekin Sipahi, travaille avec les implants et un flux de travail numérique. Ils examinent votre cas ensemble, et vous entendez clairement quel soin est nécessaire et lequel ne l'est pas.",
+     "Ici, vous avez deux avis en une seule visite. Dr. Dt. Devrim Biriken Sipahi est dentiste depuis 35 ans. Dt. Ekin Sipahi travaille avec les implants et un flux de travail numérique. Ils examinent votre cas ensemble, et vous entendez clairement quel soin est nécessaire et lequel ne l'est pas.",
      "Nous gardons une dent chaque fois qu'elle peut être gardée. Avant un implant, nous regardons si un traitement de canal ou une restauration peut sauver votre propre dent."
     ]
    },
@@ -329,7 +329,7 @@
     {
      "h": "Deux dentistes, deux fauteuils",
      "p": [
-      "Le cabinet a deux salles de soins. Vous êtes reçu par Dr. Dt. Devrim Biriken Sipahi, dentiste depuis 35 ans, et par son fils Dt. Ekin Sipahi. Un orthodontiste, un chirurgien et un parodontologue travaillent aussi avec nous, de sorte que la plupart des soins se terminent ici."
+      "Le cabinet a deux salles de soins. Vous êtes reçu par Dr. Dt. Devrim Biriken Sipahi, dentiste depuis 35 ans, et par Dt. Ekin Sipahi. Un orthodontiste, un chirurgien et un parodontologue travaillent aussi avec nous, de sorte que la plupart des soins se terminent ici."
      ]
     }
    ],

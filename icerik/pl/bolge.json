@@ -3,8 +3,8 @@
   "baslik": "Dentysta w Stambule blisko {ad} | Dt. Ekin Sipahi",
   "aciklama": "Nasza klinika stomatologiczna w Stambule, w Şişli, około {km} km od {ad}. Dwoje dentystów wspólnie planuje każdy przypadek: 35 lat doświadczenia i cyfrowa implantologia. Czynne codziennie 07:00–23:00.",
   "kirinti": "Dentysta blisko {ad}",
-  "h1": "Rodzinny dentysta dla pacjentów przyjeżdżających z {ad}.",
-  "giris": "Nasza klinika nie leży w {ad}. Jest w Şişli Merkez, około {km} km stąd w linii prostej. Opiekuje się Tobą tu matka z synem: Dr. Dt. Devrim Biriken Sipahi, z 35-letnią praktyką, i Dt. Ekin Sipahi.",
+  "h1": "Dentysta w Şişli dla pacjentów przyjeżdżających z {ad}.",
+  "giris": "Nasza klinika nie leży w {ad}. Jest w Şişli Merkez, około {km} km stąd w linii prostej. Opiekuje się Tobą tu dwoje dentystów: Dr. Dt. Devrim Biriken Sipahi, z 35-letnią praktyką, i Dt. Ekin Sipahi.",
   "konu": "wizyta z {ad}",
   "ozet": [
    [
@@ -36,7 +36,7 @@
    {
     "h": "Na Twój przypadek patrzy dwoje dentystów",
     "p": [
-     "Dostajesz tu dwie opinie podczas jednej wizyty. Dr. Dt. Devrim Biriken Sipahi jest dentystką od 35 lat. Jej syn, Dt. Ekin Sipahi, pracuje z implantami i cyfrowym sposobem pracy. Oglądają Twój przypadek razem, a Ty słyszysz wprost, które leczenie jest potrzebne, a które nie.",
+     "Dostajesz tu dwie opinie podczas jednej wizyty. Dr. Dt. Devrim Biriken Sipahi jest dentystką od 35 lat. Dt. Ekin Sipahi pracuje z implantami i cyfrowym sposobem pracy. Oglądają Twój przypadek razem, a Ty słyszysz wprost, które leczenie jest potrzebne, a które nie.",
      "Ząb zachowujemy zawsze, gdy się da. Przed implantem sprawdzamy, czy leczenie kanałowe lub odbudowa uratują Twój własny ząb."
     ]
    },
@@ -134,7 +134,7 @@
     {
      "h": "Dwoje dentystów, dwa fotele",
      "p": [
-      "W klinice są dwa gabinety zabiegowe. Przyjmuje Cię Dr. Dt. Devrim Biriken Sipahi, dentystka od 35 lat, i jej syn Dt. Ekin Sipahi. Z nami współpracują także ortodonta, chirurg i periodontolog, więc większość leczenia kończymy tutaj."
+      "W klinice są dwa gabinety zabiegowe. Przyjmuje Cię Dr. Dt. Devrim Biriken Sipahi, dentystka od 35 lat, i Dt. Ekin Sipahi. Z nami współpracują także ortodonta, chirurg i periodontolog, więc większość leczenia kończymy tutaj."
      ]
     }
    ],

@@ -3,8 +3,8 @@
   "baslik": "Dentista vicino a {ad}, Istanbul | Dt. Ekin Sipahi",
   "aciklama": "Il nostro studio dentistico a Şişli è a circa {km} km da {ad}. Due dentisti pianificano ogni caso insieme: 35 anni di esperienza e implantologia digitale. Aperto ogni giorno 07:00–23:00.",
   "kirinti": "Dentista vicino a {ad}",
-  "h1": "Un dentista di famiglia per chi viene da {ad}.",
-  "giris": "Il nostro studio non è a {ad}. È a Şişli Merkez, a circa {km} km in linea d'aria. Qui si prendono cura di lei una madre e suo figlio: Dr. Dt. Devrim Biriken Sipahi, con 35 anni di attività, e Dt. Ekin Sipahi.",
+  "h1": "Un dentista a Şişli per chi viene da {ad}.",
+  "giris": "Il nostro studio non è a {ad}. È a Şişli Merkez, a circa {km} km in linea d'aria. Qui si prendono cura di lei due dentisti: Dr. Dt. Devrim Biriken Sipahi, con 35 anni di attività, e Dt. Ekin Sipahi.",
   "konu": "una visita da {ad}",
   "ozet": [
    [
@@ -36,7 +36,7 @@
    {
     "h": "Due dentisti guardano il suo caso",
     "p": [
-     "Qui ottiene due pareri in una sola visita. Dr. Dt. Devrim Biriken Sipahi è dentista da 35 anni. Suo figlio, Dt. Ekin Sipahi, lavora con gli impianti e con un flusso di lavoro digitale. Guardano il suo caso insieme, e lei sente chiaramente quale trattamento serve e quale no.",
+     "Qui ottiene due pareri in una sola visita. Dr. Dt. Devrim Biriken Sipahi è dentista da 35 anni. Dt. Ekin Sipahi lavora con gli impianti e con un flusso di lavoro digitale. Guardano il suo caso insieme, e lei sente chiaramente quale trattamento serve e quale no.",
      "Conserviamo un dente ogni volta che si può conservare. Prima di un impianto verifichiamo se una devitalizzazione o un restauro possono salvare il suo dente."
     ]
    },
@@ -134,7 +134,7 @@
     {
      "h": "Due dentisti, due poltrone",
      "p": [
-      "Lo studio ha due sale di trattamento. La visitano Dr. Dt. Devrim Biriken Sipahi, dentista da 35 anni, e suo figlio Dt. Ekin Sipahi. Con noi lavorano anche un ortodontista, un chirurgo e un parodontologo, quindi la maggior parte dei trattamenti si completa qui."
+      "Lo studio ha due sale di trattamento. La visitano Dr. Dt. Devrim Biriken Sipahi, dentista da 35 anni, e Dt. Ekin Sipahi. Con noi lavorano anche un ortodontista, un chirurgo e un parodontologo, quindi la maggior parte dei trattamenti si completa qui."
      ]
     }
    ],

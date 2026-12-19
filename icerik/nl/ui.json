@@ -69,9 +69,9 @@
  },
  "aile": {
   "fotoAlt": "Dr. Dt. Devrim Biriken Sipahi en Dt. Ekin Sipahi behandelen samen een patiënt",
-  "etiket": "Een familiepraktijk",
-  "baslik": "Een moeder en haar zoon zorgen hier voor u.",
-  "metin": "Dr. Dt. Devrim Biriken Sipahi staat al 35 jaar achter de stoel. Haar zoon, Dt. Ekin Sipahi, brengt implantologie en digitale tandheelkunde mee. Uw plan wordt door beiden gemaakt en we zeggen u eerlijk wat u wel en niet nodig heeft.",
+  "etiket": "Twee tandartsen",
+  "baslik": "Twee tandartsen zorgen hier voor u.",
+  "metin": "Dr. Dt. Devrim Biriken Sipahi staat al 35 jaar achter de stoel. Dt. Ekin Sipahi brengt implantologie en digitale tandheelkunde mee. Uw plan wordt door beiden gemaakt en we zeggen u eerlijk wat u wel en niet nodig heeft.",
   "r1": "jaar ervaring",
   "r2": "tandartsen bij elke casus",
   "r3": "digitale planning",
@@ -97,13 +97,13 @@
  "ana": {
   "baslik": "Dt. Ekin Sipahi | Tandarts in Şişli, Istanbul",
   "aciklama": "35 jaar ervaring gecombineerd met digitale implantologie. Dt. Ekin Sipahi en Dr. Dt. Devrim Biriken Sipahi plannen elke casus samen in onze tandartspraktijk in Şişli, Istanbul. Elke dag open 07:00–23:00.",
-  "etiket": "Een familiepraktijk, twee generaties",
+  "etiket": "Twee tandartsen in Şişli",
   "h1": "Vijfendertig jaar ervaring, gecombineerd met digitale implantologie.",
   "giris": "In welke staat uw tanden ook zijn, kom langs en laat ons kijken. Dr. Dt. Devrim Biriken Sipahi en Dt. Ekin Sipahi plannen elke casus samen en voor bijna elke casus is er een weg vooruit.",
   "waRontgen": "Stuur ons uw röntgenfoto via WhatsApp",
   "guven": "{puan} op Google uit {sayi} beoordelingen · Engels gesproken · Elke dag open {a}–{k}",
   "fotoAlt": "Dr. Dt. Devrim Biriken Sipahi en Dt. Ekin Sipahi behandelen samen een patiënt",
-  "fotoYazi": "Moeder en zoon aan het werk in de praktijk in Şişli.",
+  "fotoYazi": "Dr. Dt. Devrim Biriken Sipahi en Dt. Ekin Sipahi in de praktijk in Şişli.",
   "guc": [
    {
     "rakam": "35",
@@ -136,7 +136,7 @@
   },
   "sonucIpucu": "Sleep de lijn over de foto.",
   "hekimEtiket": "De tandartsen",
-  "hekimH": "Twee generaties kijken naar elke casus.",
+  "hekimH": "Twee tandartsen kijken naar elke casus.",
   "devrimUnvan": "Tandarts, 35 jaar in de praktijk",
   "devrimP": "De praktijk draagt haar naam en werkt volgens haar regel: alleen de behandeling doen die de tand nodig heeft. Prothetiek, composietveneers, wortelkanaalbehandelingen en moeilijke extracties zijn haar dagelijkse werk.",
   "ekinUnvan": "Tandarts, orale implantologie",
@@ -228,8 +228,8 @@
   "baslik": "De tandartsen: Dt. Ekin Sipahi en Dr. Dt. Devrim Biriken Sipahi",
   "aciklama": "Dr. Dt. Devrim Biriken Sipahi en Dt. Ekin Sipahi houden samen praktijk in Şişli, Istanbul: 35 jaar klinische ervaring en scholing in orale implantologie en digitale tandheelkunde.",
   "kirinti": "De tandartsen",
-  "h1": "Twee generaties kijken naar elke casus.",
-  "giris": "U wordt behandeld door een moeder en haar zoon. De een brengt 35 jaar achter de stoel mee, de ander implantologie en een digitale werkwijze. Het plan voor een moeilijke casus wordt door beiden gemaakt.",
+  "h1": "Twee tandartsen kijken naar elke casus.",
+  "giris": "U wordt behandeld door twee tandartsen. De een brengt 35 jaar achter de stoel mee, de ander implantologie en een digitale werkwijze. Het plan voor een moeilijke casus wordt door beiden gemaakt.",
   "devrimUnvan": "Tandarts, 35 jaar in de praktijk",
   "devrimP": [
    "Zij is afgestudeerd aan de tandheelkundefaculteit van de Universiteit van Ankara en behandelt al 35 jaar patiënten. De praktijk draagt haar naam en werkt volgens haar regel: alleen de behandeling doen die de tand nodig heeft.",
@@ -248,7 +248,7 @@
   "ekinUnvan": "Tandarts, orale implantologie",
   "ekinP": [
    "Hij is in 2025 afgestudeerd aan de tandheelkundefaculteit van de Istanbul Kent Universiteit, na twee jaar klinische stage aan de faculteit. In hetzelfde jaar begon hij patiënten te behandelen in de praktijk van zijn moeder. Hij volgt nog een masteropleiding orale implantologie aan dezelfde universiteit, die in 2028 afgerond zal zijn.",
-   "Tot nu toe heeft hij meer dan 200 implantaten geplaatst. Bij gevallen van drie of vier implantaten voert hij de operatie zelf uit: hij plaatst de implantaten, maakt de scan voor de tanden en plaatst ze na de hoogtecontrole, terwijl Dr. Dt. Devrim Biriken Sipahi de casus als geheel in het oog houdt. Bij zeer complexe gevallen met ernstig botverlies wordt de operatie gedaan door de chirurg die met de praktijk samenwerkt, en maakt hij de tanden samen met zijn moeder.",
+   "Tot nu toe heeft hij meer dan 200 implantaten geplaatst. Bij gevallen van drie of vier implantaten voert hij de operatie zelf uit: hij plaatst de implantaten, maakt de scan voor de tanden en plaatst ze na de hoogtecontrole, terwijl Dr. Dt. Devrim Biriken Sipahi de casus als geheel in het oog houdt. Bij zeer complexe gevallen met ernstig botverlies wordt de operatie gedaan door de chirurg die met de praktijk samenwerkt, en maakt hij de tanden samen met Dr. Dt. Devrim Biriken Sipahi.",
    "Zijn werk bestaat uit implantaten, operaties aan zacht weefsel en andere chirurgische ingrepen, en tanden die met een digitale werkwijze op een 3D-scanner worden gemaakt. Ook doet hij wortelkanaalbehandelingen, veneers en extracties. Hij spreekt Engels en praat zelf met patiënten uit het buitenland."
   ],
   "diller": "Talen",

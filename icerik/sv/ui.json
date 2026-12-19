@@ -69,9 +69,9 @@
  },
  "aile": {
   "fotoAlt": "Dr. Dt. Devrim Biriken Sipahi och Dt. Ekin Sipahi behandlar en patient tillsammans",
-  "etiket": "En familjeklinik",
-  "baslik": "Här tar en mor och hennes son hand om dig.",
-  "metin": "Dr. Dt. Devrim Biriken Sipahi har 35 år i yrket. Hennes son, Dt. Ekin Sipahi, tillför implantologi och digital tandvård. Din plan görs av dem båda, och du får veta tydligt vad du behöver och vad du inte behöver.",
+  "etiket": "Två tandläkare",
+  "baslik": "Här tar två tandläkare hand om dig.",
+  "metin": "Dr. Dt. Devrim Biriken Sipahi har 35 år i yrket. Dt. Ekin Sipahi tillför implantologi och digital tandvård. Din plan görs av dem båda, och du får veta tydligt vad du behöver och vad du inte behöver.",
   "r1": "års erfarenhet",
   "r2": "tandläkare i varje fall",
   "r3": "digital planering",
@@ -97,13 +97,13 @@
  "ana": {
   "baslik": "Dt. Ekin Sipahi | Tandläkare i Şişli, Istanbul",
   "aciklama": "Tandklinik i Istanbul där 35 års erfarenhet möter digital implantologi. Dt. Ekin Sipahi och Dr. Dt. Devrim Biriken Sipahi planerar varje fall tillsammans i Şişli. Öppet varje dag 07:00–23:00.",
-  "etiket": "En familjeklinik, två generationer",
+  "etiket": "Två tandläkare i Şişli",
   "h1": "Tandläkare i Istanbul: trettiofem års erfarenhet och digital implantologi.",
   "giris": "Oavsett hur dina tänder mår, kom så tar vi en titt. Dr. Dt. Devrim Biriken Sipahi och Dt. Ekin Sipahi planerar varje fall tillsammans, och nästan alltid finns det en väg framåt.",
   "waRontgen": "Skicka din röntgenbild på WhatsApp",
   "guven": "{puan} på Google från {sayi} omdömen · Engelska talas · Öppet varje dag {a}–{k}",
   "fotoAlt": "Dr. Dt. Devrim Biriken Sipahi och Dt. Ekin Sipahi behandlar en patient tillsammans",
-  "fotoYazi": "Mor och son i arbete på kliniken i Şişli.",
+  "fotoYazi": "Dr. Dt. Devrim Biriken Sipahi och Dt. Ekin Sipahi på kliniken i Şişli.",
   "guc": [
    {
     "rakam": "35",
@@ -136,7 +136,7 @@
   },
   "sonucIpucu": "Dra linjen över fotot.",
   "hekimEtiket": "Tandläkarna",
-  "hekimH": "Två generationer tittar på varje fall.",
+  "hekimH": "Två tandläkare tittar på varje fall.",
   "devrimUnvan": "Tandläkare, 35 år i yrket",
   "devrimP": "Kliniken bär hennes namn och arbetar efter hennes regel: gör bara den behandling tanden behöver. Protetik, kompositfasader, rotfyllningar och svåra tanduttagningar hör till hennes vardag.",
   "ekinUnvan": "Tandläkare, oral implantologi",
@@ -228,8 +228,8 @@
   "baslik": "Tandläkarna: Dt. Ekin Sipahi och Dr. Dt. Devrim Biriken Sipahi",
   "aciklama": "Dr. Dt. Devrim Biriken Sipahi och Dt. Ekin Sipahi arbetar tillsammans i Şişli, Istanbul: 35 års klinisk erfarenhet och utbildning i oral implantologi och digital tandvård.",
   "kirinti": "Tandläkarna",
-  "h1": "Två generationer tittar på varje fall.",
-  "giris": "Du behandlas av en mor och hennes son. Den ena har 35 år i yrket, den andra tillför implantologi och ett digitalt arbetsflöde. Planen för ett svårt fall görs av dem båda.",
+  "h1": "Två tandläkare tittar på varje fall.",
+  "giris": "Du behandlas av två tandläkare. Den ena har 35 år i yrket, den andra tillför implantologi och ett digitalt arbetsflöde. Planen för ett svårt fall görs av dem båda.",
   "devrimUnvan": "Tandläkare, 35 år i yrket",
   "devrimP": [
    "Hon är utexaminerad från tandläkarfakulteten vid Ankara universitet och har behandlat patienter i 35 år. Kliniken bär hennes namn och arbetar efter hennes regel: gör bara den behandling tanden behöver.",
@@ -248,7 +248,7 @@
   "ekinUnvan": "Tandläkare, oral implantologi",
   "ekinP": [
    "Han tog examen från tandläkarfakulteten vid İstanbul Kent universitet 2025, efter två års klinisk praktik vid fakulteten. Samma år började han behandla patienter på sin mors klinik. Han fortsätter på ett masterprogram i oral implantologi vid samma universitet, som beräknas vara klart 2028.",
-   "Han har hittills satt in fler än 200 implantat. I fall med tre eller fyra implantat gör han kirurgin själv: han sätter in implantaten, tar skanningen för tänderna och sätter dem på plats efter höjdkontrollen, medan Dr. Dt. Devrim Biriken Sipahi följer fallet som helhet. I mycket komplexa fall med kraftig benförlust görs kirurgin av den kirurg som arbetar med kliniken, och han gör tänderna tillsammans med sin mor.",
+   "Han har hittills satt in fler än 200 implantat. I fall med tre eller fyra implantat gör han kirurgin själv: han sätter in implantaten, tar skanningen för tänderna och sätter dem på plats efter höjdkontrollen, medan Dr. Dt. Devrim Biriken Sipahi följer fallet som helhet. I mycket komplexa fall med kraftig benförlust görs kirurgin av den kirurg som arbetar med kliniken, och han gör tänderna tillsammans med Dr. Dt. Devrim Biriken Sipahi.",
    "Hans arbete är implantat, mjukvävnadsingrepp och andra kirurgiska ingrepp samt tänder som görs med ett digitalt arbetsflöde på en 3D-skanner. Han gör också rotfyllningar, fasader och tanduttagningar. Han talar engelska och pratar själv med patienter från utlandet."
   ],
   "diller": "Språk",

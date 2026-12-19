@@ -3,8 +3,8 @@
   "baslik": "Tandläkare nära {ad}, Istanbul | Dt. Ekin Sipahi",
   "aciklama": "Vår tandklinik i Şişli ligger cirka {km} km från {ad}. Två tandläkare planerar varje fall tillsammans: 35 års erfarenhet och digital implantologi. Öppet varje dag 07:00–23:00.",
   "kirinti": "Tandläkare nära {ad}",
-  "h1": "En familjetandläkare för patienter som kommer från {ad}.",
-  "giris": "Vår klinik ligger inte i {ad}. Den ligger i Şişli Merkez, cirka {km} km bort fågelvägen. Här tar en mor och hennes son hand om dig: Dr. Dt. Devrim Biriken Sipahi, med 35 år i yrket, och Dt. Ekin Sipahi.",
+  "h1": "En tandläkare i Şişli för patienter som kommer från {ad}.",
+  "giris": "Vår klinik ligger inte i {ad}. Den ligger i Şişli Merkez, cirka {km} km bort fågelvägen. Här tar två tandläkare hand om dig: Dr. Dt. Devrim Biriken Sipahi, med 35 år i yrket, och Dt. Ekin Sipahi.",
   "konu": "ett besök från {ad}",
   "ozet": [
    [
@@ -36,7 +36,7 @@
    {
     "h": "Två tandläkare tittar på ditt fall",
     "p": [
-     "Här får du två bedömningar i ett besök. Dr. Dt. Devrim Biriken Sipahi har varit tandläkare i 35 år. Hennes son, Dt. Ekin Sipahi, arbetar med implantat och ett digitalt arbetsflöde. De tittar på ditt fall tillsammans, och du får veta tydligt vilken behandling som behövs och vilken som inte behövs.",
+     "Här får du två bedömningar i ett besök. Dr. Dt. Devrim Biriken Sipahi har varit tandläkare i 35 år. Dt. Ekin Sipahi arbetar med implantat och ett digitalt arbetsflöde. De tittar på ditt fall tillsammans, och du får veta tydligt vilken behandling som behövs och vilken som inte behövs.",
      "Vi behåller en tand när den går att behålla. Före ett implantat undersöker vi om en rotfyllning eller en restaurering kan rädda din egen tand."
     ]
    },
@@ -134,7 +134,7 @@
     {
      "h": "Två tandläkare, två stolar",
      "p": [
-      "Kliniken har två behandlingsrum. Du tas emot av Dr. Dt. Devrim Biriken Sipahi, som har varit tandläkare i 35 år, och av hennes son Dt. Ekin Sipahi. En ortodontist, en kirurg och en parodontolog arbetar också med oss, så de flesta behandlingar blir klara här."
+      "Kliniken har två behandlingsrum. Du tas emot av Dr. Dt. Devrim Biriken Sipahi, som har varit tandläkare i 35 år, och av Dt. Ekin Sipahi. En ortodontist, en kirurg och en parodontolog arbetar också med oss, så de flesta behandlingar blir klara här."
      ]
     }
    ],

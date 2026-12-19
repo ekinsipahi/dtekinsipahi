@@ -69,9 +69,9 @@
  },
  "aile": {
   "fotoAlt": "Dr. Dt. Devrim Biriken Sipahi und Dt. Ekin Sipahi behandeln gemeinsam einen Patienten",
-  "etiket": "Eine Familienpraxis",
-  "baslik": "Hier kümmern sich eine Mutter und ihr Sohn um Sie.",
-  "metin": "Dr. Dt. Devrim Biriken Sipahi hat 35 Jahre Berufserfahrung am Behandlungsstuhl. Ihr Sohn, Dt. Ekin Sipahi, bringt Implantologie und digitale Zahnmedizin mit. Ihren Behandlungsplan erstellen beide gemeinsam, und Sie erfahren offen, was Sie brauchen und was nicht.",
+  "etiket": "Zwei Zahnärzte",
+  "baslik": "Hier kümmern sich zwei Zahnärzte um Sie.",
+  "metin": "Dr. Dt. Devrim Biriken Sipahi hat 35 Jahre Berufserfahrung am Behandlungsstuhl. Dt. Ekin Sipahi bringt Implantologie und digitale Zahnmedizin mit. Ihren Behandlungsplan erstellen beide gemeinsam, und Sie erfahren offen, was Sie brauchen und was nicht.",
   "r1": "Jahre Erfahrung",
   "r2": "Zahnärzte bei jedem Fall",
   "r3": "digitale Planung",
@@ -97,13 +97,13 @@
  "ana": {
   "baslik": "Dt. Ekin Sipahi | Zahnarzt in Şişli, Istanbul",
   "aciklama": "35 Jahre Erfahrung, verbunden mit digitaler Implantologie. Dt. Ekin Sipahi und Dr. Dt. Devrim Biriken Sipahi planen jeden Fall gemeinsam, in Şişli, Istanbul. Täglich geöffnet 07:00–23:00.",
-  "etiket": "Eine Familienpraxis, zwei Generationen",
+  "etiket": "Zwei Zahnärzte in Şişli",
   "h1": "Fünfunddreißig Jahre Erfahrung, verbunden mit digitaler Implantologie.",
   "giris": "Ganz gleich, in welchem Zustand Ihre Zähne sind: Kommen Sie, wir schauen sie uns an. Dr. Dt. Devrim Biriken Sipahi und Dt. Ekin Sipahi planen jeden Fall gemeinsam, und fast immer gibt es einen Weg nach vorn.",
   "waRontgen": "Röntgenbild per WhatsApp senden",
   "guven": "{puan} bei Google aus {sayi} Bewertungen · Wir sprechen Englisch · Täglich geöffnet {a}–{k}",
   "fotoAlt": "Dr. Dt. Devrim Biriken Sipahi und Dt. Ekin Sipahi behandeln gemeinsam einen Patienten",
-  "fotoYazi": "Mutter und Sohn bei der Arbeit in der Praxis in Şişli.",
+  "fotoYazi": "Dr. Dt. Devrim Biriken Sipahi und Dt. Ekin Sipahi in der Praxis in Şişli.",
   "guc": [
    {
     "rakam": "35",
@@ -136,7 +136,7 @@
   },
   "sonucIpucu": "Ziehen Sie die Linie über das Foto.",
   "hekimEtiket": "Die Zahnärzte",
-  "hekimH": "Zwei Generationen schauen sich jeden Fall an.",
+  "hekimH": "Zwei Zahnärzte schauen sich jeden Fall an.",
   "devrimUnvan": "Zahnärztin, 35 Jahre in der Praxis",
   "devrimP": "Die Praxis trägt ihren Namen und arbeitet nach ihrem Grundsatz: nur die Behandlung durchführen, die der Zahn braucht. Zahnersatz, Komposit-Veneers, Wurzelbehandlungen und schwierige Zahnentfernungen sind ihre tägliche Arbeit.",
   "ekinUnvan": "Zahnarzt, orale Implantologie",
@@ -228,8 +228,8 @@
   "baslik": "Die Zahnärzte: Dt. Ekin Sipahi und Dr. Dt. Devrim Biriken Sipahi",
   "aciklama": "Dr. Dt. Devrim Biriken Sipahi und Dt. Ekin Sipahi praktizieren gemeinsam in Şişli, Istanbul: 35 Jahre klinische Erfahrung und Ausbildung in oraler Implantologie und digitaler Zahnmedizin.",
   "kirinti": "Die Zahnärzte",
-  "h1": "Zwei Generationen schauen sich jeden Fall an.",
-  "giris": "Sie werden von einer Mutter und ihrem Sohn behandelt. Die eine bringt 35 Jahre am Behandlungsstuhl mit, der andere Implantologie und einen digitalen Arbeitsablauf. Den Plan für einen schwierigen Fall erstellen beide gemeinsam.",
+  "h1": "Zwei Zahnärzte schauen sich jeden Fall an.",
+  "giris": "Sie werden von zwei Zahnärzten behandelt. Die eine bringt 35 Jahre am Behandlungsstuhl mit, der andere Implantologie und einen digitalen Arbeitsablauf. Den Plan für einen schwierigen Fall erstellen beide gemeinsam.",
   "devrimUnvan": "Zahnärztin, 35 Jahre in der Praxis",
   "devrimP": [
    "Sie hat an der Zahnmedizinischen Fakultät der Universität Ankara studiert und behandelt seit 35 Jahren Patienten. Die Praxis trägt ihren Namen und arbeitet nach ihrem Grundsatz: nur die Behandlung durchführen, die der Zahn braucht.",
@@ -248,7 +248,7 @@
   "ekinUnvan": "Zahnarzt, orale Implantologie",
   "ekinP": [
    "Er hat 2025 sein Studium an der Zahnmedizinischen Fakultät der Istanbul Kent Universität abgeschlossen; davor absolvierte er dort zwei Jahre klinisches Praktikum. Im selben Jahr begann er, in der Praxis seiner Mutter Patienten zu behandeln. Er setzt an derselben Universität ein Masterprogramm in oraler Implantologie fort, das 2028 endet.",
-   "Bisher hat er mehr als 200 Implantate gesetzt. Bei Fällen mit drei oder vier Implantaten operiert er selbst: Er setzt die Implantate, macht den Scan für die Zähne und befestigt sie nach der Höhenkontrolle; Dr. Dt. Devrim Biriken Sipahi behält den Fall als Ganzes im Blick. In sehr komplexen Fällen mit starkem Knochenmangel operiert der Chirurg, der mit der Praxis zusammenarbeitet; den Zahnersatz fertigt er gemeinsam mit seiner Mutter an.",
+   "Bisher hat er mehr als 200 Implantate gesetzt. Bei Fällen mit drei oder vier Implantaten operiert er selbst: Er setzt die Implantate, macht den Scan für die Zähne und befestigt sie nach der Höhenkontrolle; Dr. Dt. Devrim Biriken Sipahi behält den Fall als Ganzes im Blick. In sehr komplexen Fällen mit starkem Knochenmangel operiert der Chirurg, der mit der Praxis zusammenarbeitet; den Zahnersatz fertigt er gemeinsam mit Dr. Dt. Devrim Biriken Sipahi an.",
    "Er arbeitet mit Implantaten, Weichgewebeeingriffen und anderen chirurgischen Verfahren sowie mit Zähnen, die in einem digitalen Arbeitsablauf mit einem 3D-Scanner entstehen. Er führt außerdem Wurzelbehandlungen, Veneers und Zahnentfernungen durch. Er spricht Englisch und redet mit Patienten aus dem Ausland selbst."
   ],
   "diller": "Sprachen",

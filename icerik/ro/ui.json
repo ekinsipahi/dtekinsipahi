@@ -69,9 +69,9 @@
  },
  "aile": {
   "fotoAlt": "Dr. Dt. Devrim Biriken Sipahi și Dt. Ekin Sipahi tratând împreună un pacient",
-  "etiket": "O clinică de familie",
-  "baslik": "O mamă și fiul ei au grijă de dumneavoastră aici.",
-  "metin": "Dr. Dt. Devrim Biriken Sipahi are 35 de ani de practică la fotoliul stomatologic. Fiul ei, Dt. Ekin Sipahi, aduce implantologia și stomatologia digitală. Planul dumneavoastră îl fac amândoi și vi se spune pe șleau de ce aveți nevoie și de ce nu.",
+  "etiket": "Doi dentiști",
+  "baslik": "Doi dentiști au grijă de dumneavoastră aici.",
+  "metin": "Dr. Dt. Devrim Biriken Sipahi are 35 de ani de practică la fotoliul stomatologic. Dt. Ekin Sipahi aduce implantologia și stomatologia digitală. Planul dumneavoastră îl fac amândoi și vi se spune pe șleau de ce aveți nevoie și de ce nu.",
   "r1": "ani de experiență",
   "r2": "medici pentru fiecare caz",
   "r3": "planificare digitală",
@@ -97,13 +97,13 @@
  "ana": {
   "baslik": "Dt. Ekin Sipahi | Dentist în Şişli, Istanbul",
   "aciklama": "35 de ani de experiență, îmbinați cu implantologia digitală. Dt. Ekin Sipahi și Dr. Dt. Devrim Biriken Sipahi planifică împreună fiecare caz, într-o clinică stomatologică din Şişli, Istanbul. Deschis în fiecare zi, 07:00–23:00.",
-  "etiket": "O clinică de familie, două generații",
+  "etiket": "Doi dentiști în Şişli",
   "h1": "Treizeci și cinci de ani de experiență, îmbinați cu implantologia digitală.",
   "giris": "Oricum ar arăta dinții dumneavoastră, veniți să ne uităm împreună. Dr. Dt. Devrim Biriken Sipahi și Dt. Ekin Sipahi planifică fiecare caz împreună și, aproape întotdeauna, există o soluție.",
   "waRontgen": "Trimiteți-ne radiografia pe WhatsApp",
   "guven": "{puan} pe Google din {sayi} recenzii · Se vorbește engleza · Deschis în fiecare zi {a}–{k}",
   "fotoAlt": "Dr. Dt. Devrim Biriken Sipahi și Dt. Ekin Sipahi tratând împreună un pacient",
-  "fotoYazi": "Mama și fiul la lucru, în clinica din Şişli.",
+  "fotoYazi": "Dr. Dt. Devrim Biriken Sipahi și Dt. Ekin Sipahi, în clinica din Şişli.",
   "guc": [
    {
     "rakam": "35",
@@ -136,7 +136,7 @@
   },
   "sonucIpucu": "Trageți linia peste fotografie.",
   "hekimEtiket": "Medicii stomatologi",
-  "hekimH": "Fiecare caz este privit de două generații.",
+  "hekimH": "Fiecare caz este privit de doi dentiști.",
   "devrimUnvan": "Medic stomatolog, 35 de ani de practică",
   "devrimP": "Clinica îi poartă numele și lucrează după regula ei: se face doar tratamentul de care dintele are nevoie. Protezarea, fațetele din compozit, tratamentele de canal și extracțiile dificile sunt munca ei de zi cu zi.",
   "ekinUnvan": "Medic stomatolog, implantologie orală",
@@ -228,8 +228,8 @@
   "baslik": "Medicii stomatologi: Dt. Ekin Sipahi și Dr. Dt. Devrim Biriken Sipahi",
   "aciklama": "Dr. Dt. Devrim Biriken Sipahi și Dt. Ekin Sipahi lucrează împreună în Şişli, Istanbul: 35 de ani de experiență clinică și formare în implantologie orală și stomatologie digitală.",
   "kirinti": "Medicii stomatologi",
-  "h1": "Fiecare caz este privit de două generații.",
-  "giris": "Sunteți tratat de o mamă și de fiul ei. Una aduce 35 de ani la fotoliul stomatologic, celălalt aduce implantologia și un flux de lucru digital. Planul pentru un caz dificil îl fac amândoi.",
+  "h1": "Fiecare caz este privit de doi dentiști.",
+  "giris": "Sunteți tratat de doi dentiști. Una aduce 35 de ani la fotoliul stomatologic, celălalt aduce implantologia și un flux de lucru digital. Planul pentru un caz dificil îl fac amândoi.",
   "devrimUnvan": "Medic stomatolog, 35 de ani de practică",
   "devrimP": [
    "Absolventă a Facultății de Stomatologie a Universității din Ankara, tratează pacienți de 35 de ani. Clinica îi poartă numele și lucrează după regula ei: se face doar tratamentul de care dintele are nevoie.",
@@ -248,7 +248,7 @@
   "ekinUnvan": "Medic stomatolog, implantologie orală",
   "ekinP": [
    "A absolvit Facultatea de Stomatologie a Universității İstanbul Kent în 2025, după doi ani de internat clinic la facultate. În același an a început să trateze pacienți în clinica mamei sale. Continuă un master în implantologie orală la aceeași universitate, pe care îl va încheia în 2028.",
-   "Până acum a plasat peste 200 de implanturi. În cazurile cu trei sau patru implanturi face el însuși chirurgia: plasează implanturile, ia scanarea pentru dinți și îi montează după verificarea înălțimii, în timp ce Dr. Dt. Devrim Biriken Sipahi urmărește cazul în ansamblu. În cazurile foarte complexe, cu pierdere osoasă severă, chirurgia o face chirurgul care colaborează cu clinica, iar dinții îi realizează împreună cu mama sa.",
+   "Până acum a plasat peste 200 de implanturi. În cazurile cu trei sau patru implanturi face el însuși chirurgia: plasează implanturile, ia scanarea pentru dinți și îi montează după verificarea înălțimii, în timp ce Dr. Dt. Devrim Biriken Sipahi urmărește cazul în ansamblu. În cazurile foarte complexe, cu pierdere osoasă severă, chirurgia o face chirurgul care colaborează cu clinica, iar dinții îi realizează împreună cu Dr. Dt. Devrim Biriken Sipahi.",
    "Lucrează cu implanturi, intervenții asupra țesuturilor moi și alte proceduri chirurgicale, precum și cu dinți realizați printr-un flux de lucru digital, pe un scanner 3D. Face și tratamente de canal, fațete și extracții. Vorbește engleza și discută chiar el cu pacienții din străinătate."
   ],
   "diller": "Limbi",

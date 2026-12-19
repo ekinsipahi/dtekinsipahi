@@ -69,9 +69,9 @@
  },
  "aile": {
   "fotoAlt": "Dr. Dt. Devrim Biriken Sipahi ve Dt. Ekin Sipahi bir hastayı birlikte tedavi ediyor",
-  "etiket": "Bir aile kliniği",
-  "baslik": "Burada anne ve oğul sizinle ilgilenir.",
-  "metin": "Dr. Dt. Devrim Biriken Sipahi'nin 35 yıllık hekimlik deneyimi var. Oğlu Dt. Ekin Sipahi implantolojiyi ve dijital diş hekimliğini getiriyor. Planınızı ikisi birlikte yapar; neye ihtiyacınız olduğunu, neye olmadığını size açıkça söyleriz.",
+  "etiket": "İki hekim",
+  "baslik": "Burada iki hekim sizinle ilgilenir.",
+  "metin": "Dr. Dt. Devrim Biriken Sipahi'nin 35 yıllık hekimlik deneyimi var. Dt. Ekin Sipahi implantolojiyi ve dijital diş hekimliğini getiriyor. Planınızı ikisi birlikte yapar; neye ihtiyacınız olduğunu, neye olmadığını size açıkça söyleriz.",
   "r1": "yıllık deneyim",
   "r2": "her vakada iki hekim",
   "r3": "dijital planlama",
@@ -97,13 +97,13 @@
  "ana": {
   "baslik": "Dt. Ekin Sipahi | Şişli, İstanbul'da Diş Hekimi",
   "aciklama": "35 yıllık deneyim, dijital implantolojiyle bir arada. Dt. Ekin Sipahi ve Dr. Dt. Devrim Biriken Sipahi her vakayı Şişli, İstanbul'da birlikte planlar. Her gün 07:00–23:00 açık.",
-  "etiket": "Bir aile kliniği, iki kuşak",
+  "etiket": "Şişli'de iki hekimli klinik",
   "h1": "Otuz beş yıllık deneyim, dijital implantolojiyle bir arada.",
   "giris": "Dişleriniz hangi durumda olursa olsun, gelin birlikte bakalım. Dr. Dt. Devrim Biriken Sipahi ve Dt. Ekin Sipahi her vakayı birlikte planlar; neredeyse her durumda ilerlemenin bir yolu vardır.",
   "waRontgen": "Röntgeninizi WhatsApp'tan gönderin",
   "guven": "Google'da {sayi} yorumda {puan} · İngilizce konuşulur · Her gün {a}–{k} açık",
   "fotoAlt": "Dr. Dt. Devrim Biriken Sipahi ve Dt. Ekin Sipahi bir hastayı birlikte tedavi ediyor",
-  "fotoYazi": "Şişli'deki klinikte anne ve oğul iş başında.",
+  "fotoYazi": "Dr. Dt. Devrim Biriken Sipahi ve Dt. Ekin Sipahi, Şişli'deki klinikte.",
   "guc": [
    {
     "rakam": "35",
@@ -136,7 +136,7 @@
   },
   "sonucIpucu": "Çizgiyi fotoğrafın üzerinde sürükleyin.",
   "hekimEtiket": "Hekimler",
-  "hekimH": "Her vakaya iki kuşak birlikte bakar.",
+  "hekimH": "Her vakaya iki hekim birlikte bakar.",
   "devrimUnvan": "Diş hekimi, 35 yıllık hekimlik deneyimi",
   "devrimP": "Klinik onun adını taşır ve onun kuralıyla çalışır: dişin ihtiyacı olan tedaviyi yapmak, fazlasını yapmamak. Protez, kompozit lamina, kanal tedavisi ve zor çekimler onun günlük işidir.",
   "ekinUnvan": "Diş hekimi, ağız implantolojisi",
@@ -228,8 +228,8 @@
   "baslik": "Hekimler: Dt. Ekin Sipahi ve Dr. Dt. Devrim Biriken Sipahi",
   "aciklama": "Dr. Dt. Devrim Biriken Sipahi ve Dt. Ekin Sipahi Şişli, İstanbul'da birlikte çalışır: 35 yıllık klinik deneyim ile ağız implantolojisi ve dijital diş hekimliği eğitimi.",
   "kirinti": "Hekimler",
-  "h1": "Her vakaya iki kuşak birlikte bakar.",
-  "giris": "Sizi bir anne ve oğlu tedavi eder. Biri 35 yıllık hekimlik deneyimini, öbürü implantolojiyi ve dijital bir iş akışını getiriyor. Zor bir vakanın planını ikisi birlikte yapar.",
+  "h1": "Her vakaya iki hekim birlikte bakar.",
+  "giris": "Sizi iki hekim tedavi eder. Biri 35 yıllık hekimlik deneyimini, öbürü implantolojiyi ve dijital bir iş akışını getiriyor. Zor bir vakanın planını ikisi birlikte yapar.",
   "devrimUnvan": "Diş hekimi, 35 yıllık hekimlik deneyimi",
   "devrimP": [
    "Ankara Üniversitesi Diş Hekimliği Fakültesi mezunu olan Dr. Dt. Devrim Biriken Sipahi 35 yıldır hasta tedavi ediyor. Klinik onun adını taşır ve onun kuralıyla çalışır: dişin ihtiyacı olan tedaviyi yapmak.",
@@ -248,7 +248,7 @@
   "ekinUnvan": "Diş hekimi, ağız implantolojisi",
   "ekinP": [
    "2025'te İstanbul Kent Üniversitesi Diş Hekimliği Fakültesi'nden mezun oldu; öncesinde fakültede iki yıl staj yaptı. Aynı yıl annesinin kliniğinde hasta tedavi etmeye başladı. Aynı üniversitede ağız implantolojisi yüksek lisansına devam ediyor; program 2028'de bitecek.",
-   "Bugüne kadar 200'den fazla implant yerleştirdi. Üç dört implantlı vakalarda cerrahiyi kendisi yapar: implantları yerleştirir, dişler için taramayı alır ve yükseklik kontrolünden sonra dişleri yapıştırır; Dr. Dt. Devrim Biriken Sipahi vakanın geneline bakar. Kemiğin çok yetersiz olduğu çok komplike vakalarda cerrahiyi klinikle çalışan cerrah yapar; protezi annesiyle birlikte yapar.",
+   "Bugüne kadar 200'den fazla implant yerleştirdi. Üç dört implantlı vakalarda cerrahiyi kendisi yapar: implantları yerleştirir, dişler için taramayı alır ve yükseklik kontrolünden sonra dişleri yapıştırır; Dr. Dt. Devrim Biriken Sipahi vakanın geneline bakar. Kemiğin çok yetersiz olduğu çok komplike vakalarda cerrahiyi klinikle çalışan cerrah yapar; protezi Dr. Dt. Devrim Biriken Sipahi ile birlikte yapar.",
    "İşi implant, yumuşak doku operasyonları ve diğer cerrahi işlemler ile 3D tarayıcıyla dijital iş akışında yapılan dişlerdir. Kanal tedavisi, lamina ve çekim de yapar. İngilizce konuşur ve yurt dışından gelen hastalarla kendisi görüşür."
   ],
   "diller": "Diller",

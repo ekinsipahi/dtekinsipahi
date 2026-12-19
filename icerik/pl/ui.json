@@ -69,9 +69,9 @@
  },
  "aile": {
   "fotoAlt": "Dr. Dt. Devrim Biriken Sipahi i Dt. Ekin Sipahi leczą razem jednego pacjenta",
-  "etiket": "Klinika rodzinna",
-  "baslik": "Opiekuje się Tobą tu matka z synem.",
-  "metin": "Dr. Dt. Devrim Biriken Sipahi pracuje przy fotelu od 35 lat. Jej syn, Dt. Ekin Sipahi, wnosi implantologię i stomatologię cyfrową. Plan leczenia przygotowują oboje, a Ty słyszysz wprost, czego potrzebujesz, a czego nie.",
+  "etiket": "Dwoje dentystów",
+  "baslik": "Opiekuje się Tobą tu dwoje dentystów.",
+  "metin": "Dr. Dt. Devrim Biriken Sipahi pracuje przy fotelu od 35 lat. Dt. Ekin Sipahi wnosi implantologię i stomatologię cyfrową. Plan leczenia przygotowują oboje, a Ty słyszysz wprost, czego potrzebujesz, a czego nie.",
   "r1": "lat doświadczenia",
   "r2": "dentystów przy każdym przypadku",
   "r3": "planowanie cyfrowe",
@@ -97,13 +97,13 @@
  "ana": {
   "baslik": "Dt. Ekin Sipahi | Dentysta w Stambule, w Şişli",
   "aciklama": "35 lat doświadczenia połączone z cyfrową implantologią. Dt. Ekin Sipahi i Dr. Dt. Devrim Biriken Sipahi wspólnie planują każdy przypadek w Şişli w Stambule. Czynne codziennie 07:00–23:00.",
-  "etiket": "Klinika rodzinna, dwa pokolenia",
+  "etiket": "Dwoje dentystów w Şişli",
   "h1": "Trzydzieści pięć lat doświadczenia połączone z cyfrową implantologią.",
   "giris": "Niezależnie od tego, jak wyglądają Twoje zęby, przyjdź i pozwól nam spojrzeć. Dr. Dt. Devrim Biriken Sipahi i Dt. Ekin Sipahi wspólnie planują każdy przypadek, a prawie zawsze jest jakieś wyjście.",
   "waRontgen": "Wyślij nam zdjęcie rentgenowskie na WhatsAppie",
   "guven": "{puan} w Google z {sayi} opinii · Mówimy po angielsku · Czynne codziennie {a}–{k}",
   "fotoAlt": "Dr. Dt. Devrim Biriken Sipahi i Dt. Ekin Sipahi leczą razem jednego pacjenta",
-  "fotoYazi": "Matka i syn przy pracy w klinice w Şişli.",
+  "fotoYazi": "Dr. Dt. Devrim Biriken Sipahi i Dt. Ekin Sipahi w klinice w Şişli.",
   "guc": [
    {
     "rakam": "35",
@@ -136,7 +136,7 @@
   },
   "sonucIpucu": "Przeciągnij linię po zdjęciu.",
   "hekimEtiket": "Dentyści",
-  "hekimH": "Na każdy przypadek patrzą dwa pokolenia.",
+  "hekimH": "Na każdy przypadek patrzy dwoje dentystów.",
   "devrimUnvan": "Dentystka, 35 lat praktyki",
   "devrimP": "Klinika nosi jej imię i pracuje według jej zasady: wykonać tylko to leczenie, którego ząb potrzebuje. Protetyka, licówki kompozytowe, leczenie kanałowe i trudne usuwanie zębów to jej codzienna praca.",
   "ekinUnvan": "Dentysta, implantologia stomatologiczna",
@@ -228,8 +228,8 @@
   "baslik": "Dentyści: Dt. Ekin Sipahi i Dr. Dt. Devrim Biriken Sipahi",
   "aciklama": "Dr. Dt. Devrim Biriken Sipahi i Dt. Ekin Sipahi pracują razem w Şişli w Stambule: 35 lat doświadczenia klinicznego oraz wykształcenie w implantologii stomatologicznej i stomatologii cyfrowej.",
   "kirinti": "Dentyści",
-  "h1": "Na każdy przypadek patrzą dwa pokolenia.",
-  "giris": "Leczy Cię matka z synem. Jedno wnosi 35 lat pracy przy fotelu, drugie implantologię i cyfrowy sposób pracy. Plan trudnego przypadku tworzą oboje.",
+  "h1": "Na każdy przypadek patrzy dwoje dentystów.",
+  "giris": "Leczy Cię dwoje dentystów. Jedno wnosi 35 lat pracy przy fotelu, drugie implantologię i cyfrowy sposób pracy. Plan trudnego przypadku tworzą oboje.",
   "devrimUnvan": "Dentystka, 35 lat praktyki",
   "devrimP": [
    "Absolwentka Wydziału Stomatologii Uniwersytetu w Ankarze, leczy pacjentów od 35 lat. Klinika nosi jej imię i pracuje według jej zasady: wykonać tylko to leczenie, którego ząb potrzebuje.",
@@ -248,7 +248,7 @@
   "ekinUnvan": "Dentysta, implantologia stomatologiczna",
   "ekinP": [
    "Ukończył Wydział Stomatologii Uniwersytetu Kent w Stambule w 2025 roku, po dwóch latach praktyk klinicznych na wydziale. W tym samym roku zaczął leczyć pacjentów w klinice matki. Kontynuuje studia magisterskie z implantologii stomatologicznej na tym samym uniwersytecie, które ma zakończyć w 2028 roku.",
-   "Do tej pory wszczepił ponad 200 implantów. Przy przypadkach z trzema lub czterema implantami sam wykonuje zabieg chirurgiczny: wszczepia implanty, wykonuje skan do zębów i zakłada je po sprawdzeniu wysokości, a Dr. Dt. Devrim Biriken Sipahi czuwa nad całością przypadku. W bardzo złożonych przypadkach z dużym ubytkiem kości zabieg wykonuje chirurg współpracujący z kliniką, a zęby wykonuje razem z matką.",
+   "Do tej pory wszczepił ponad 200 implantów. Przy przypadkach z trzema lub czterema implantami sam wykonuje zabieg chirurgiczny: wszczepia implanty, wykonuje skan do zębów i zakłada je po sprawdzeniu wysokości, a Dr. Dt. Devrim Biriken Sipahi czuwa nad całością przypadku. W bardzo złożonych przypadkach z dużym ubytkiem kości zabieg wykonuje chirurg współpracujący z kliniką, a zęby wykonuje razem z Dr. Dt. Devrim Biriken Sipahi.",
    "Zajmuje się implantami, zabiegami na tkankach miękkich i innymi zabiegami chirurgicznymi oraz zębami wykonywanymi cyfrowo na skanerze 3D. Wykonuje także leczenie kanałowe, licówki i usuwanie zębów. Mówi po angielsku i sam rozmawia z pacjentami z zagranicy."
   ],
   "diller": "Języki",

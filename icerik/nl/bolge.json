@@ -3,8 +3,8 @@
   "baslik": "Tandarts bij {ad}, Istanbul | Dt. Ekin Sipahi",
   "aciklama": "Onze tandartspraktijk in Şişli ligt ongeveer {km} km van {ad}. Twee tandartsen plannen elke casus samen: 35 jaar ervaring en digitale implantologie. Elke dag open 07:00–23:00.",
   "kirinti": "Tandarts bij {ad}",
-  "h1": "Een familietandarts voor patiënten uit {ad}.",
-  "giris": "Onze tandartspraktijk in Istanbul ligt niet in {ad}. Ze ligt in Şişli Merkez, in een rechte lijn ongeveer {km} km verderop. Hier wordt u verzorgd door een moeder en haar zoon: Dr. Dt. Devrim Biriken Sipahi, met 35 jaar in de praktijk, en Dt. Ekin Sipahi.",
+  "h1": "Een tandarts in Şişli voor patiënten uit {ad}.",
+  "giris": "Onze tandartspraktijk in Istanbul ligt niet in {ad}. Ze ligt in Şişli Merkez, in een rechte lijn ongeveer {km} km verderop. Hier wordt u verzorgd door twee tandartsen: Dr. Dt. Devrim Biriken Sipahi, met 35 jaar in de praktijk, en Dt. Ekin Sipahi.",
   "konu": "een bezoek vanuit {ad}",
   "ozet": [
    [
@@ -36,7 +36,7 @@
    {
     "h": "Twee tandartsen bekijken uw casus",
     "p": [
-     "Wat u hier krijgt, zijn twee meningen in één bezoek. Dr. Dt. Devrim Biriken Sipahi is al 35 jaar tandarts. Haar zoon, Dt. Ekin Sipahi, werkt met implantaten en een digitale werkwijze. Samen bekijken ze uw casus en u hoort eerlijk welke behandeling nodig is en welke niet.",
+     "Wat u hier krijgt, zijn twee meningen in één bezoek. Dr. Dt. Devrim Biriken Sipahi is al 35 jaar tandarts. Dt. Ekin Sipahi werkt met implantaten en een digitale werkwijze. Samen bekijken ze uw casus en u hoort eerlijk welke behandeling nodig is en welke niet.",
      "We behouden een tand zodra het kan. Voor een implantaat controleren we of een wortelkanaalbehandeling of een restauratie uw eigen tand kan redden."
     ]
    },
@@ -134,7 +134,7 @@
     {
      "h": "Twee tandartsen, twee stoelen",
      "p": [
-      "De praktijk heeft twee behandelkamers. U wordt gezien door Dr. Dt. Devrim Biriken Sipahi, die al 35 jaar tandarts is, en door haar zoon Dt. Ekin Sipahi. Een orthodontist, een chirurg en een parodontoloog werken ook met ons samen, zodat de meeste behandelingen hier worden afgerond."
+      "De praktijk heeft twee behandelkamers. U wordt gezien door Dr. Dt. Devrim Biriken Sipahi, die al 35 jaar tandarts is, en door Dt. Ekin Sipahi. Een orthodontist, een chirurg en een parodontoloog werken ook met ons samen, zodat de meeste behandelingen hier worden afgerond."
      ]
     }
    ],

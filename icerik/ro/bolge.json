@@ -3,8 +3,8 @@
   "baslik": "Dentist lângă {ad}, Istanbul | Dt. Ekin Sipahi",
   "aciklama": "Clinica noastră stomatologică din Şişli este la aproximativ {km} km de {ad}. Doi medici planifică împreună fiecare caz: 35 de ani de experiență și implantologie digitală. Deschis în fiecare zi, 07:00–23:00.",
   "kirinti": "Dentist lângă {ad}",
-  "h1": "Un dentist de familie pentru pacienții care vin din {ad}.",
-  "giris": "Clinica noastră nu este în {ad}. Este în Şişli Merkez, la aproximativ {km} km distanță în linie dreaptă. Aici aveți grijă de o mamă și de fiul ei: Dr. Dt. Devrim Biriken Sipahi, cu 35 de ani de practică, și Dt. Ekin Sipahi.",
+  "h1": "Un dentist în Şişli pentru pacienții care vin din {ad}.",
+  "giris": "Clinica noastră nu este în {ad}. Este în Şişli Merkez, la aproximativ {km} km distanță în linie dreaptă. Aici vă îngrijesc doi dentiști: Dr. Dt. Devrim Biriken Sipahi, cu 35 de ani de practică, și Dt. Ekin Sipahi.",
   "konu": "o vizită din {ad}",
   "ozet": [
    [
@@ -36,7 +36,7 @@
    {
     "h": "Doi medici se uită la cazul dumneavoastră",
     "p": [
-     "Aici primiți două păreri într-o singură vizită. Dr. Dt. Devrim Biriken Sipahi este medic stomatolog de 35 de ani. Fiul ei, Dt. Ekin Sipahi, lucrează cu implanturi și cu un flux de lucru digital. Se uită împreună la cazul dumneavoastră și aflați pe șleau ce tratament este necesar și care nu.",
+     "Aici primiți două păreri într-o singură vizită. Dr. Dt. Devrim Biriken Sipahi este medic stomatolog de 35 de ani. Dt. Ekin Sipahi lucrează cu implanturi și cu un flux de lucru digital. Se uită împreună la cazul dumneavoastră și aflați pe șleau ce tratament este necesar și care nu.",
      "Păstrăm un dinte ori de câte ori se poate păstra. Înainte de un implant, verificăm dacă un tratament de canal sau o restaurare poate salva dintele dumneavoastră."
     ]
    },
@@ -134,7 +134,7 @@
     {
      "h": "Doi medici, două fotolii",
      "p": [
-      "Clinica are două cabinete de tratament. Sunteți văzut de Dr. Dt. Devrim Biriken Sipahi, medic stomatolog de 35 de ani, și de fiul ei, Dt. Ekin Sipahi. Cu noi lucrează și un ortodont, un chirurg și un parodontolog, așa că cele mai multe tratamente se finalizează aici."
+      "Clinica are două cabinete de tratament. Sunteți văzut de Dr. Dt. Devrim Biriken Sipahi, medic stomatolog de 35 de ani, și de Dt. Ekin Sipahi. Cu noi lucrează și un ortodont, un chirurg și un parodontolog, așa că cele mai multe tratamente se finalizează aici."
      ]
     }
    ],

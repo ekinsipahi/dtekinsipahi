@@ -69,9 +69,9 @@
  },
  "aile": {
   "fotoAlt": "Dr. Dt. Devrim Biriken Sipahi and Dt. Ekin Sipahi treating a patient together",
-  "etiket": "A family clinic",
-  "baslik": "A mother and her son look after you here.",
-  "metin": "Dr. Dt. Devrim Biriken Sipahi has 35 years in the chair. Her son, Dt. Ekin Sipahi, brings implantology and digital dentistry. Your plan is made by both of them, and you are told plainly what you need and what you do not.",
+  "etiket": "Two dentists",
+  "baslik": "Two dentists look after you here.",
+  "metin": "Dr. Dt. Devrim Biriken Sipahi has 35 years in the chair. Dt. Ekin Sipahi brings implantology and digital dentistry. Your plan is made by both of them, and you are told plainly what you need and what you do not.",
   "r1": "years of experience",
   "r2": "dentists on every case",
   "r3": "digital planning",
@@ -97,13 +97,13 @@
  "ana": {
   "baslik": "Dt. Ekin Sipahi | Dentist in Şişli, Istanbul",
   "aciklama": "35 years of experience joined with digital implantology. Dt. Ekin Sipahi and Dr. Dt. Devrim Biriken Sipahi plan every case together in Şişli, Istanbul. Open every day 07:00–23:00.",
-  "etiket": "A family clinic, two generations",
+  "etiket": "Two dentists in Şişli",
   "h1": "Thirty-five years of experience, joined with digital implantology.",
   "giris": "Whatever state your teeth are in, come and let us look. Dr. Dt. Devrim Biriken Sipahi and Dt. Ekin Sipahi plan every case together, and for almost every case there is a way forward.",
   "waRontgen": "Send us your X-ray on WhatsApp",
   "guven": "{puan} on Google from {sayi} reviews · English spoken · Open every day {a}–{k}",
   "fotoAlt": "Dr. Dt. Devrim Biriken Sipahi and Dt. Ekin Sipahi treating a patient together",
-  "fotoYazi": "Mother and son at work in the clinic in Şişli.",
+  "fotoYazi": "Dr. Dt. Devrim Biriken Sipahi and Dt. Ekin Sipahi at the clinic in Şişli.",
   "guc": [
    {
     "rakam": "35",
@@ -136,7 +136,7 @@
   },
   "sonucIpucu": "Drag the line across the photograph.",
   "hekimEtiket": "The dentists",
-  "hekimH": "Two generations look at every case.",
+  "hekimH": "Two dentists look at every case.",
   "devrimUnvan": "Dentist, 35 years in practice",
   "devrimP": "The clinic carries her name and works by her rule: do only the treatment the tooth needs. Prosthetics, composite veneers, root canal treatment and difficult extractions are her daily work.",
   "ekinUnvan": "Dentist, oral implantology",
@@ -228,8 +228,8 @@
   "baslik": "The Dentists: Dt. Ekin Sipahi and Dr. Dt. Devrim Biriken Sipahi",
   "aciklama": "Dr. Dt. Devrim Biriken Sipahi and Dt. Ekin Sipahi practise together in Şişli, Istanbul: 35 years of clinical experience and training in oral implantology and digital dentistry.",
   "kirinti": "The dentists",
-  "h1": "Two generations look at every case.",
-  "giris": "You are treated by a mother and her son. One brings 35 years in the chair, the other brings implantology and a digital workflow. The plan for a difficult case is made by both.",
+  "h1": "Two dentists look at every case.",
+  "giris": "You are treated by two dentists. One brings 35 years in the chair, the other brings implantology and a digital workflow. The plan for a difficult case is made by both.",
   "devrimUnvan": "Dentist, 35 years in practice",
   "devrimP": [
    "A graduate of the Ankara University Faculty of Dentistry, she has been treating patients for 35 years. The clinic carries her name and works by her rule: do only the treatment the tooth needs.",
@@ -248,7 +248,7 @@
   "ekinUnvan": "Dentist, oral implantology",
   "ekinP": [
    "He graduated from the Istanbul Kent University Faculty of Dentistry in 2025, after two years of clinical internship at the faculty. In the same year he started treating patients in his mother's clinic. He is continuing a master's programme in oral implantology at the same university, due to finish in 2028.",
-   "He has placed more than 200 implants so far. In cases of three or four implants he does the surgery himself: he places the implants, takes the scan for the teeth and fits them after the height check, while Dr. Dt. Devrim Biriken Sipahi keeps an eye on the case as a whole. In very complex cases with severe bone loss the surgery is done by the surgeon who works with the clinic, and he makes the teeth together with his mother.",
+   "He has placed more than 200 implants so far. In cases of three or four implants he does the surgery himself: he places the implants, takes the scan for the teeth and fits them after the height check, while Dr. Dt. Devrim Biriken Sipahi keeps an eye on the case as a whole. In very complex cases with severe bone loss the surgery is done by the surgeon who works with the clinic, and he makes the teeth together with Dr. Dt. Devrim Biriken Sipahi.",
    "His work is implants, soft-tissue operations and other surgical procedures, and teeth made with a digital workflow on a 3D scanner. He also does root canal treatment, veneers and extractions. He speaks English and talks to patients from abroad himself."
   ],
   "diller": "Languages",

@@ -69,9 +69,9 @@
  },
  "aile": {
   "fotoAlt": "Dr. Dt. Devrim Biriken Sipahi e Dt. Ekin Sipahi mentre curano insieme un paziente",
-  "etiket": "Uno studio di famiglia",
-  "baslik": "Qui si prendono cura di lei una madre e suo figlio.",
-  "metin": "Dr. Dt. Devrim Biriken Sipahi ha 35 anni di esperienza in studio. Suo figlio, Dt. Ekin Sipahi, porta l'implantologia e l'odontoiatria digitale. Il suo piano di cura lo fanno insieme, e le dicono chiaramente di che cosa ha bisogno e di che cosa no.",
+  "etiket": "Due dentisti",
+  "baslik": "Qui si prendono cura di lei due dentisti.",
+  "metin": "Dr. Dt. Devrim Biriken Sipahi ha 35 anni di esperienza in studio. Dt. Ekin Sipahi porta l'implantologia e l'odontoiatria digitale. Il suo piano di cura lo fanno insieme, e le dicono chiaramente di che cosa ha bisogno e di che cosa no.",
   "r1": "anni di esperienza",
   "r2": "dentisti per ogni caso",
   "r3": "pianificazione digitale",
@@ -97,13 +97,13 @@
  "ana": {
   "baslik": "Dt. Ekin Sipahi | Dentista a Şişli, Istanbul",
   "aciklama": "35 anni di esperienza uniti all'implantologia digitale. Dt. Ekin Sipahi e Dr. Dt. Devrim Biriken Sipahi pianificano ogni caso insieme a Şişli, Istanbul. Aperto ogni giorno 07:00–23:00.",
-  "etiket": "Uno studio di famiglia, due generazioni",
+  "etiket": "Due dentisti a Şişli",
   "h1": "Trentacinque anni di esperienza, uniti all'implantologia digitale.",
   "giris": "Qualunque sia lo stato dei suoi denti, venga a farli vedere. Dr. Dt. Devrim Biriken Sipahi e Dt. Ekin Sipahi pianificano ogni caso insieme, e quasi sempre una strada c'è.",
   "waRontgen": "Ci mandi la sua radiografia su WhatsApp",
   "guven": "{puan} su Google da {sayi} recensioni · si parla inglese · aperto ogni giorno {a}–{k}",
   "fotoAlt": "Dr. Dt. Devrim Biriken Sipahi e Dt. Ekin Sipahi mentre curano insieme un paziente",
-  "fotoYazi": "Madre e figlio al lavoro nello studio di Şişli.",
+  "fotoYazi": "Dr. Dt. Devrim Biriken Sipahi e Dt. Ekin Sipahi nello studio di Şişli.",
   "guc": [
    {
     "rakam": "35",
@@ -136,7 +136,7 @@
   },
   "sonucIpucu": "Trascini la linea sulla fotografia.",
   "hekimEtiket": "I dentisti",
-  "hekimH": "Due generazioni guardano ogni caso.",
+  "hekimH": "Due dentisti guardano ogni caso.",
   "devrimUnvan": "Dentista, 35 anni di attività",
   "devrimP": "Lo studio porta il suo nome e segue la sua regola: fare solo il trattamento di cui il dente ha bisogno. Protesi, faccette in composito, devitalizzazioni ed estrazioni difficili sono il suo lavoro di ogni giorno.",
   "ekinUnvan": "Dentista, implantologia orale",
@@ -228,8 +228,8 @@
   "baslik": "I dentisti: Dt. Ekin Sipahi e Dr. Dt. Devrim Biriken Sipahi",
   "aciklama": "Dr. Dt. Devrim Biriken Sipahi e Dt. Ekin Sipahi esercitano insieme a Şişli, Istanbul: 35 anni di esperienza clinica e formazione in implantologia orale e odontoiatria digitale.",
   "kirinti": "I dentisti",
-  "h1": "Due generazioni guardano ogni caso.",
-  "giris": "A curarla sono una madre e suo figlio. Una porta 35 anni di esperienza in studio, l'altro porta l'implantologia e un flusso di lavoro digitale. Il piano per un caso difficile lo fanno insieme.",
+  "h1": "Due dentisti guardano ogni caso.",
+  "giris": "A curarla sono due dentisti. Una porta 35 anni di esperienza in studio, l'altro porta l'implantologia e un flusso di lavoro digitale. Il piano per un caso difficile lo fanno insieme.",
   "devrimUnvan": "Dentista, 35 anni di attività",
   "devrimP": [
    "Laureata alla Facoltà di Odontoiatria dell'Università di Ankara, cura i pazienti da 35 anni. Lo studio porta il suo nome e segue la sua regola: fare solo il trattamento di cui il dente ha bisogno.",
@@ -248,7 +248,7 @@
   "ekinUnvan": "Dentista, implantologia orale",
   "ekinP": [
    "Si è laureato alla Facoltà di Odontoiatria dell'Università Kent di Istanbul nel 2025, dopo due anni di tirocinio clinico presso la facoltà. Nello stesso anno ha iniziato a curare i pazienti nello studio di sua madre. Sta proseguendo un master in implantologia orale presso la stessa università, che terminerà nel 2028.",
-   "Finora ha inserito più di 200 impianti. Nei casi con tre o quattro impianti esegue lui stesso l'intervento: inserisce gli impianti, fa la scansione per i denti e li applica dopo il controllo dell'altezza, mentre Dr. Dt. Devrim Biriken Sipahi segue il caso nel suo insieme. Nei casi molto complessi con grave perdita di osso l'intervento lo esegue il chirurgo che collabora con lo studio, e i denti li realizza insieme a sua madre.",
+   "Finora ha inserito più di 200 impianti. Nei casi con tre o quattro impianti esegue lui stesso l'intervento: inserisce gli impianti, fa la scansione per i denti e li applica dopo il controllo dell'altezza, mentre Dr. Dt. Devrim Biriken Sipahi segue il caso nel suo insieme. Nei casi molto complessi con grave perdita di osso l'intervento lo esegue il chirurgo che collabora con lo studio, e i denti li realizza insieme a Dr. Dt. Devrim Biriken Sipahi.",
    "Si occupa di impianti, interventi sui tessuti molli e altre procedure chirurgiche, e di denti realizzati con un flusso di lavoro digitale su scanner 3D. Esegue anche devitalizzazioni, faccette ed estrazioni. Parla inglese e si rivolge di persona ai pazienti che vengono dall'estero."
   ],
   "diller": "Lingue",

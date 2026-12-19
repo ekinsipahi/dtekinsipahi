@@ -3,8 +3,8 @@
   "baslik": "{ad} {Terim}: İki Hekim, 35 Yıllık Deneyim | Dt. Ekin Sipahi",
   "aciklama": "{ad} {terim}: Şişli'deki kliniğimiz yaklaşık {km} km uzaklıkta. İki hekim her vakayı birlikte planlar: 35 yıllık deneyim ve dijital implantoloji. Her gün 07:00–23:00 açık.",
   "kirinti": "{ad} {terim}",
-  "h1": "{ad} tarafında diş hekimi arayanlar için: Şişli'de iki hekimli aile kliniği.",
-  "giris": "Kliniğimiz {ad} içinde değil; Şişli Merkez'de, düz hatla yaklaşık {km} km uzakta. {ad} {terim} arayan hastalarımızla burada bir anne ve oğlu ilgilenir: 35 yıllık hekimlik deneyimiyle Dr. Dt. Devrim Biriken Sipahi ve Dt. Ekin Sipahi.",
+  "h1": "{ad} {terim}: Şişli Merkez'de iki hekimli klinik.",
+  "giris": "Kliniğimiz {ad} içinde değil; Şişli Merkez'de, düz hatla yaklaşık {km} km uzakta. {ad} {terim} arayan hastalarımızla burada iki hekim ilgilenir: 35 yıllık hekimlik deneyimiyle Dr. Dt. Devrim Biriken Sipahi ve Dt. Ekin Sipahi.",
   "konu": "{ad} bölgesinden ziyaret",
   "ozet": [
    [
@@ -43,7 +43,7 @@
    {
     "h": "Vakanıza iki hekim bakar",
     "p": [
-     "Bir dişçi arıyorsanız, burada tek ziyarette iki görüş alırsınız. Dr. Dt. Devrim Biriken Sipahi 35 yıldır diş hekimliği yapıyor. Oğlu Dt. Ekin Sipahi implant ve dijital iş akışıyla çalışıyor. Vakanıza birlikte bakarlar; hangi tedavinin gerektiğini, hangisinin gerekmediğini açıkça duyarsınız.",
+     "Bir dişçi arıyorsanız, burada tek ziyarette iki görüş alırsınız. Dr. Dt. Devrim Biriken Sipahi 35 yıldır diş hekimliği yapıyor. Dt. Ekin Sipahi implant ve dijital iş akışıyla çalışıyor. Vakanıza birlikte bakarlar; hangi tedavinin gerektiğini, hangisinin gerekmediğini açıkça duyarsınız.",
      "Bir diş kurtarılabiliyorsa kurtarırız. İmplanttan önce, kanal tedavisi ya da bir onarımın kendi dişinizi kurtarıp kurtaramayacağına bakarız."
     ]
    },
@@ -428,7 +428,7 @@
     {
      "h": "İki hekim, iki koltuk",
      "p": [
-      "Klinikte iki tedavi odası var. Sizi 35 yıldır diş hekimliği yapan Dr. Dt. Devrim Biriken Sipahi ve oğlu Dt. Ekin Sipahi görür. Bir ortodontist, bir cerrah ve bir periodontolog da bizimle çalışır; bu yüzden çoğu tedavi burada tamamlanır."
+      "Klinikte iki tedavi odası var. Sizi 35 yıldır diş hekimliği yapan Dr. Dt. Devrim Biriken Sipahi ve Dt. Ekin Sipahi görür. Bir ortodontist, bir cerrah ve bir periodontolog da bizimle çalışır; bu yüzden çoğu tedavi burada tamamlanır."
      ]
     }
    ],
@@ -451,7 +451,7 @@
    "ad": "Nişantaşı",
    "baslik": "Nişantaşı Diş Hekimi, Yürüme Mesafesinde | Dt. Ekin Sipahi",
    "aciklama": "Nişantaşı diş hekimi, yürüme mesafesinde. Dişler kesilmeden kompozit lamina, dolgu ve implant. Her gün 07:00–23:00 açık.",
-   "h1": "Nişantaşı diş hekimi: yürüme mesafesinde bir aile kliniği.",
+   "h1": "Nişantaşı diş hekimi: yürüme mesafesinde iki hekimli klinik.",
    "giris": "Nişantaşı diş hekimi arıyorsanız: diş kliniğimiz Nişantaşı'nın içinde değil. Şişli Merkez'de, yürünebilecek kadar yakın. Nişantaşı ve Teşvikiye tarafından gelen hastalar her tür tedavi için bize gelir.",
    "konu": "Nişantaşı tarafından yapılacak bir ziyaret",
    "foto": {
@@ -498,7 +498,7 @@
    "ad": "Teşvikiye",
    "baslik": "Teşvikiye Diş Hekimi | Dt. Ekin Sipahi",
    "aciklama": "Teşvikiye diş hekimi, İstanbul. İlk muayenede neler olur, implant nasıl planlanır ve porselen lamina ne zaman mantıklıdır.",
-   "h1": "Teşvikiye diş hekimi: Şişli'deki aile kliniği.",
+   "h1": "Teşvikiye diş hekimi: Şişli'deki kliniğimiz.",
    "giris": "Teşvikiye tarafından gelen hastalar genellikle tek bir soruyla başlar: ilk ziyarette ne olur? İşte yanıtı, adım adım.",
    "konu": "Teşvikiye tarafından yapılacak bir ziyaret",
    "foto": {

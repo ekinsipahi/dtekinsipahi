@@ -3,8 +3,8 @@
   "baslik": "Dentist near {ad}, Istanbul | Dt. Ekin Sipahi",
   "aciklama": "Our dental clinic in Şişli is about {km} km from {ad}. Two dentists plan every case together: 35 years of experience and digital implantology. Open every day 07:00–23:00.",
   "kirinti": "Dentist near {ad}",
-  "h1": "A family dentist for patients coming from {ad}.",
-  "giris": "Our clinic is not in {ad}. It is in Şişli Merkez, about {km} km away in a straight line. Here you are looked after by a mother and her son: Dr. Dt. Devrim Biriken Sipahi, with 35 years in practice, and Dt. Ekin Sipahi.",
+  "h1": "A dentist in Şişli for patients coming from {ad}.",
+  "giris": "Our clinic is not in {ad}. It is in Şişli Merkez, about {km} km away in a straight line. Here you are looked after by two dentists: Dr. Dt. Devrim Biriken Sipahi, with 35 years in practice, and Dt. Ekin Sipahi.",
   "konu": "a visit from {ad}",
   "ozet": [
    [
@@ -36,7 +36,7 @@
    {
     "h": "Two dentists look at your case",
     "p": [
-     "What you get here is two opinions in one visit. Dr. Dt. Devrim Biriken Sipahi has been a dentist for 35 years. Her son, Dt. Ekin Sipahi, works with implants and a digital workflow. They look at your case together, and you hear plainly which treatment is needed and which is not.",
+     "What you get here is two opinions in one visit. Dr. Dt. Devrim Biriken Sipahi has been a dentist for 35 years. Dt. Ekin Sipahi works with implants and a digital workflow. They look at your case together, and you hear plainly which treatment is needed and which is not.",
      "We keep a tooth whenever it can be kept. Before an implant, we check whether a root canal treatment or a restoration can save your own tooth."
     ]
    },
@@ -329,7 +329,7 @@
     {
      "h": "Two dentists, two chairs",
      "p": [
-      "The clinic has two treatment rooms. You are seen by Dr. Dt. Devrim Biriken Sipahi, who has been a dentist for 35 years, and by her son Dt. Ekin Sipahi. An orthodontist, a surgeon and a periodontist also work with us, so most treatments are completed here."
+      "The clinic has two treatment rooms. You are seen by Dr. Dt. Devrim Biriken Sipahi, who has been a dentist for 35 years, and by Dt. Ekin Sipahi. An orthodontist, a surgeon and a periodontist also work with us, so most treatments are completed here."
      ]
     }
    ],
